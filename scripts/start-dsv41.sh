@@ -72,6 +72,19 @@ GID_PY=/home/joseyarashio/.cache/dsv41-1017-logs/roce_gid.py
 HEAD_GID="$(python3 "$GID_PY" rocep1s0f0,roceP2p1s0f0 --repair)" || { echo "ERROR: head RoCE v2 GID index not found"; exit 1; }
 WORKER_GID="$(ssh -o BatchMode=yes joseyarashio@"$WORKER_IP" "python3 $GID_PY rocep1s0f1,roceP2p1s0f1 --repair")" || { echo "ERROR: worker RoCE v2 GID index not found"; exit 1; }
 echo "RoCE v2 GID index: head $HEAD_GID, worker $WORKER_GID"
+if [ "$HEAD_GID" != "$WORKER_GID" ]; then
+  # Each node is consistent on its own but they disagree (2026-11-18: after a Node2-only reboot Node1 came back
+  # at 4 while the old rank0 still held entry 3; Node2 at 3). A pair in this state is already broken, so stop
+  # both ranks to free the entries, re-activate the rails on both nodes, and look again.
+  echo "WARN: head and worker RoCE v2 GID index differ ($HEAD_GID vs $WORKER_GID); stopping ranks and resetting rails on both nodes"
+  docker rm -f dsv41-rank0 >/dev/null 2>&1 || true
+  pkill -f "[t]ensorfold-native" 2>/dev/null || true
+  ssh -o BatchMode=yes joseyarashio@"$WORKER_IP" "docker rm -f dsv41-rank1 >/dev/null 2>&1 || true; pkill -f '[t]f-dsv41-lanes' 2>/dev/null || true" || true
+  sleep 3
+  HEAD_GID="$(python3 "$GID_PY" rocep1s0f0,roceP2p1s0f0 --reset --repair)" || { echo "ERROR: head RoCE v2 GID index not found after reset"; exit 1; }
+  WORKER_GID="$(ssh -o BatchMode=yes joseyarashio@"$WORKER_IP" "python3 $GID_PY rocep1s0f1,roceP2p1s0f1 --reset --repair")" || { echo "ERROR: worker RoCE v2 GID index not found after reset"; exit 1; }
+  echo "RoCE v2 GID index after reset: head $HEAD_GID, worker $WORKER_GID"
+fi
 [ "$HEAD_GID" = "$WORKER_GID" ] || { echo "ERROR: head and worker RoCE v2 GID index differ ($HEAD_GID vs $WORKER_GID)"; exit 1; }
 GID_INDEX="$HEAD_GID"
 

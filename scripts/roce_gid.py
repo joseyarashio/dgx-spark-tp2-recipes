@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Find the RoCE v2 IPv4 GID index of each RDMA device and print the one index they share.
 
-Usage: roce_gid.py DEV[,DEV...] [--repair] [--sysfs ROOT]
+Usage: roce_gid.py DEV[,DEV...] [--repair] [--reset] [--sysfs ROOT]
 
 The served ring (TF_RDMA_GID_INDEX) and NCCL (NCCL_IB_GID_INDEX) take one GID index per process, applied
 to every rail. That index is not fixed: when a peer reboots, the link flaps and the kernel can rebuild the
@@ -13,6 +13,8 @@ then the index whose gid is ::ffff:<ipv4> and whose type is "RoCE v2".
 --repair: when a device has no such entry, or the rails disagree, re-activate the NetworkManager connection
 bound to that netdev (`sudo -n nmcli con up <name>`, matched by DEVICE, not by name: Node2's connection names
 are swapped relative to their devices) and look again.
+--reset: re-activate the rails unconditionally, then look again (used by start-dsv41.sh when the two nodes
+disagree; the ranks must be stopped first).
 Prints the index on stdout and exits 0; otherwise prints the reason on stderr and exits 1.
 """
 import os, subprocess, sys, time
@@ -86,6 +88,17 @@ def repair(sysfs, devs):
 def main(argv):
     devs = argv[0].split(",") if argv else []
     sysfs = argv[argv.index("--sysfs") + 1] if "--sysfs" in argv else "/sys"
+    if "--reset" in argv:
+        # Re-activate the rails even when this node looks fine on its own. The two nodes can each be consistent
+        # yet disagree (2026-11-18: Node2 rebooted, Node1's table was rebuilt while the old rank0 still held
+        # entry 3, so its RoCE v2 entry came back at 4 against Node2's 3). With no rank holding an entry, the
+        # rebuilt table takes the lowest free index again. Callers must stop the ranks first.
+        repair(sysfs, devs)
+        for _ in range(15):
+            time.sleep(1)
+            found, why = scan(sysfs, devs)
+            if None not in found.values() and len(set(found.values())) == 1:
+                break
     found, why = scan(sysfs, devs)
     shared = set(found.values())
     if (None in shared or len(shared) != 1) and "--repair" in argv:
