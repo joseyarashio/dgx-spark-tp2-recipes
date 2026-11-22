@@ -1,0 +1,16 @@
+2026-11-22 12:44:29 === D1 A/B start; live md5 4947e2a4 (p19 4947e2a4, p18 3378db64); n1 3.89 GiB, n2 3.05 GiB ===
+2026-11-22 12:44:30 GID fix deployed: n1 585ff6bf n2 585ff6bf start c87e19da; plain lookup n1=3 n2=3
+2026-11-22 12:44:30 [p18] restart start; n1 3.87 GiB, n2 3.04 GiB; clk 2385 MHz, 42 
+2026-11-22 12:45:21 [p18] restart ok in 51 s; live md5 3378db64; RoCE v2 GID index: head 3, worker 3 
+2026-11-22 12:46:22 [p18] idle 60 s; n1 5.58 GiB, n2 6.21 GiB; clk 2385 MHz, 43 
+2026-11-22 12:49:17 [p18] D1 rc=0; {"agg_median": 73.42, "agg_all": [73.42, 43.67, 89.55, 43.99, 88.43, 43.58, 90.4]}; clk 2392 MHz, 58 
+2026-11-22 12:49:17 [p19] restart start; n1 5.15 GiB, n2 5.76 GiB; clk 2392 MHz, 58 
+2026-11-22 12:50:06 [p19] restart ok in 49 s; live md5 4947e2a4; RoCE v2 GID index: head 3, worker 3 
+2026-11-22 12:51:07 [p19] idle 60 s; n1 5.70 GiB, n2 6.17 GiB; clk 2392 MHz, 46 
+2026-11-22 12:54:02 [p19] D1 rc=0; {"agg_median": 73.9, "agg_all": [73.9, 44.15, 90.37, 43.24, 89.68, 44.08, 89.38]}; clk 2392 MHz, 58 
+2026-11-22 12:54:02 p18 same_prefix: agg tok/s [89.55, 88.43, 90.4] median 89.5 | worst-worker TTFT [3.57, 3.6, 3.57] | non-200 0
+p18 fresh_prefix: agg tok/s [43.67, 43.99, 43.58] median 43.7 | worst-worker TTFT [15.74, 15.63, 15.78] | non-200 0
+p19 same_prefix: agg tok/s [90.37, 89.68, 89.38] median 89.7 | worst-worker TTFT [3.56, 3.59, 3.6] | non-200 0
+p19 fresh_prefix: agg tok/s [44.15, 43.24, 44.08] median 44.1 | worst-worker TTFT [15.53, 15.87, 15.38] | non-200 0
+2026-11-22 12:54:02 restarts rank0 0 rank1 0; crash p18 0 p19 0; n1 5.10 GiB, n2 5.75 GiB
+2026-11-22 12:54:02 === done; p19 in service (live md5 4947e2a4) ===

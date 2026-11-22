@@ -1,0 +1,83 @@
+{
+  "label": "p19_retest",
+  "time": "2026-11-18 20:48:02",
+  "reps": [
+    {
+      "short_ttft_s": 1.4803,
+      "long_ttft_s": 7.5102,
+      "status": [
+        200,
+        200
+      ],
+      "clk": [
+        2392,
+        2470
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "short_ttft_s": 1.4813,
+      "long_ttft_s": 7.5243,
+      "status": [
+        200,
+        200
+      ],
+      "clk": [
+        2392,
+        2463
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "short_ttft_s": 1.4744,
+      "long_ttft_s": 8.4712,
+      "status": [
+        200,
+        200
+      ],
+      "clk": [
+        2392,
+        2463
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "short_ttft_s": 1.4841,
+      "long_ttft_s": 8.1871,
+      "status": [
+        200,
+        200
+      ],
+      "clk": [
+        2392,
+        2457
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "short_ttft_s": 1.4891,
+      "long_ttft_s": 7.7061,
+      "status": [
+        200,
+        200
+      ],
+      "clk": [
+        2392,
+        2457
+      ],
+      "external": 0,
+      "idle_before": true
+    }
+  ],
+  "summary": {
+    "cutin_median_s": 1.4813,
+    "cutin_min_s": 1.4744,
+    "cutin_max_s": 1.4891,
+    "clean": 5,
+    "total": 5
+  }
+}

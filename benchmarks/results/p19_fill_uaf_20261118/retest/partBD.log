@@ -1,0 +1,62 @@
+
+=== PART B: Single-Stream Decode, Cold Prefill & Cut-In ===
+  [temp_0.30][code] 93.82 tok/s | accept: 0.770 | tpr: 3.80
+  [temp_0.30][prose] 66.39 tok/s | accept: 0.622 | tpr: 2.18
+  [temp_0.30][structured] 110.93 tok/s | accept: 0.851 | tpr: 5.12
+  [temp_0.0][code] 91.67 tok/s | accept: 0.740 | tpr: 3.69
+  [temp_0.0][prose] 69.69 tok/s | accept: 0.656 | tpr: 2.48
+  [temp_0.0][structured] 109.14 tok/s | accept: 0.848 | tpr: 5.05
+  [Cold Prefill 8k] tokens=13450 | prefill_s=6.05s | tok/s=2222.8
+  [Cold Prefill 32k] tokens=54438 | prefill_s=25.06s | tok/s=2172.4
+  [Cut-In] Long 32K TTFT=25.0729s | Short Prompt TTFT (+1.0s behind)=0.9425s
+
+=== PART C: Concurrency Scaling (C1 / C2 / C4 / C6) & Port 8889 Tiered 429 Stress Test ===
+  [Concurrency C1 via :8889] Wall=4.28s | Aggregate=89.77 tok/s | Per-stream mean=93.3 tok/s
+  [Concurrency C2 via :8889] Wall=8.40s | Aggregate=91.43 tok/s | Per-stream mean=56.2 tok/s
+  [Concurrency C4 via :8889] Wall=12.78s | Aggregate=120.22 tok/s | Per-stream mean=40.05 tok/s
+  [Concurrency C6 via :8889] Wall=17.05s | Aggregate=135.1 tok/s | Per-stream mean=29.44 tok/s
+  [Stress Test C14 Burst via :8889] Sending 16 concurrent requests (6 active + 8 queued + 2 immediate 429)...
+    -> Status counts: {200: 16}
+    -> Immediate 429 (queue_full, >8th req): []
+    -> Tiered timeout 429 (escaped standby queue): []
+    -> Completed 200 OK: [('worker_0', 17.7383), ('worker_1', 17.7125), ('worker_10', 9.6742), ('worker_11', 9.5581), ('worker_12', 13.3038), ('worker_13', 12.9866), ('worker_14', 16.8133), ('worker_15', 17.0024), ('worker_2', 16.754), ('worker_3', 16.3971), ('worker_4', 15.8924), ('worker_5', 16.7535), ('worker_6', 2.9914), ('worker_7', 3.3069), ('worker_8', 6.3072), ('worker_9', 6.0029)]
+  [Stress Test C8 Heavy Stall via :8889] 4 long active requests (900 tokens) + 4 standby queue waiters (testing tiered timeout dropout)...
+    -> Heavy Stall Status counts: {200: 8}
+    -> Tiered timeout 429 dropouts: []
+
+============================================================
+ PART D: Multi-Agent Concurrency & Advanced Cache-Hit Benchmark
+============================================================
+Generated synthetic shared codebase: 105000 chars (~30000 tokens)
+
+  [D1: 4-Subagent Simultaneous Project Review (Burst Delay-Hit Scenario)]
+    -> Wall-clock total: 14.52s | Aggregate throughput: 70.51 tok/s
+    -> Leader (Worker 0) TTFT: 1.05s | Follower Mean TTFT: 6.27s
+    -> Delay-Hit Penalty Gap: +5.22s
+       worker_0: TTFT=1.05s, wall=6.19s, out_tok=256, cached=26624
+       worker_1: TTFT=9.68s, wall=14.51s, out_tok=256, cached=26624
+       worker_2: TTFT=7.11s, wall=12.99s, out_tok=256, cached=26624
+       worker_3: TTFT=2.02s, wall=8.76s, out_tok=256, cached=26624
+
+  [D2: Staggered In-Flight Arrival (Prefill Pipeline Overlap)]
+    -> Staggered batch wall-clock: 12.54s
+       worker_0 (offset +0s): TTFT=0.98s, wall=2.58s, cached=26624
+       worker_1 (offset +3s): TTFT=0.93s, wall=2.53s, cached=26624
+       worker_2 (offset +6s): TTFT=0.92s, wall=2.46s, cached=26624
+       worker_3 (offset +10s): TTFT=0.93s, wall=2.52s, cached=26624
+
+  [D3: 6-Turn Deep Autonomous Agent Tool Loop (Cache Growth & Retention)]
+    -> Turn 1: prompt_tok=220, cached_tok=0 (0.0%), TTFT=0.314s, out_speed=75.8 tok/s
+    -> Turn 2: prompt_tok=584, cached_tok=0 (0.0%), TTFT=0.510s, out_speed=70.5 tok/s
+    -> Turn 3: prompt_tok=1013, cached_tok=0 (0.0%), TTFT=0.679s, out_speed=65.1 tok/s
+    -> Turn 4: prompt_tok=1503, cached_tok=0 (0.0%), TTFT=0.862s, out_speed=64.3 tok/s
+    -> Turn 5: prompt_tok=2055, cached_tok=0 (0.0%), TTFT=1.125s, out_speed=70.9 tok/s
+    -> Turn 6: prompt_tok=2669, cached_tok=2048 (76.7%), TTFT=0.547s, out_speed=71.2 tok/s
+
+  [D4: Mixed Workload Priority Slicing (2 Background + 2 Foreground Interactive)]
+    -> Mixed workload total wall: 5.03s
+       bg_worker_1 (low, delay=0.0s): TTFT=0.95s, wall=3.56s, sc=200
+       bg_worker_2 (low, delay=0.2s): TTFT=1.71s, wall=4.82s, sc=200
+       fg_user_1 (high, delay=1.5s): TTFT=0.53s, wall=2.77s, sc=200
+       fg_user_2 (high, delay=2.5s): TTFT=0.12s, wall=2.26s, sc=200
+=== Saved /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/full_eval_partBD_p19_retest.json ===

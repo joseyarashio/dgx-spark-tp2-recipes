@@ -1,0 +1,1 @@
+exact PASS {'greedy_chat_nothink': ('cf711760676e', 'cf711760676e'), 'greedy_code_nothink': ('a5c88d7bef40', 'a5c88d7bef40'), 'greedy_think': ('8daf5a3e9d78', '8daf5a3e9d78'), 'sampled_seed_nothink': ('e1b812065df7', 'e1b812065df7'), 'greedy_tools': ('f183400b375d', 'f183400b375d')}

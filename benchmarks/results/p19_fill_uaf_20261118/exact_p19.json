@@ -1,0 +1,71 @@
+[
+ {
+  "status": 200,
+  "wall": 1.331,
+  "finish": "stop",
+  "token_sha": "cf711760676e",
+  "ttft": 0.281868316,
+  "cached": 0,
+  "prompt_tokens": 11,
+  "content": "Binary search works by repeatedly dividing a sorted array in half and comparing the target value to the middle element. If the target is smaller, the search continues in the left half; if larger, in the right half, discarding the other half each time. This halving process continues until the target is found or the search space is empty, giving it O(log n) time complexity.",
+  "tool_calls": null,
+  "name": "greedy_chat_nothink"
+ },
+ {
+  "status": 200,
+  "wall": 0.918,
+  "finish": "stop",
+  "token_sha": "a5c88d7bef40",
+  "ttft": 0.090782624,
+  "cached": 0,
+  "prompt_tokens": 15,
+  "content": "```python\ndef is_prime(n):\n    if n < 2:\n        return False\n    if n < 4:\n        return True\n    if n % 2 == 0 or n % 3 == 0:\n        return False\n    i = 5\n    while i * i <= n:\n        if n % i == 0 or n % (i + 2) == 0:\n            return False\n        i += 6\n    return True\n```",
+  "tool_calls": null,
+  "name": "greedy_code_nothink"
+ },
+ {
+  "status": 200,
+  "wall": 0.477,
+  "finish": "stop",
+  "token_sha": "8daf5a3e9d78",
+  "ttft": 0.181749791,
+  "cached": 0,
+  "prompt_tokens": 44,
+  "content": "391",
+  "tool_calls": null,
+  "name": "greedy_think"
+ },
+ {
+  "status": 200,
+  "wall": 0.298,
+  "finish": "stop",
+  "token_sha": "e1b812065df7",
+  "ttft": 0.08100178,
+  "cached": 0,
+  "prompt_tokens": 12,
+  "content": "Here are three prime numbers over 50:\n\n- **53**\n- **59**\n- **61**",
+  "tool_calls": null,
+  "name": "sampled_seed_nothink"
+ },
+ {
+  "status": 200,
+  "wall": 0.85,
+  "finish": "tool_calls",
+  "token_sha": "f183400b375d",
+  "ttft": 0.43692574,
+  "cached": 0,
+  "prompt_tokens": 272,
+  "content": "I'll check the current weather in Taipei for you.",
+  "tool_calls": [
+   {
+    "id": "call_c5ca69adb8709c391fee7cfe",
+    "type": "function",
+    "function": {
+     "name": "get_weather",
+     "arguments": "{\"city\":\"Taipei\"}"
+    }
+   }
+  ],
+  "name": "greedy_tools"
+ }
+]

@@ -1,0 +1,4 @@
+17c17
+< exec /home/joseyarashio/TensorFold-dsv41-zig/out/native/bin/tensorfold-native serve \
+---
+> exec /home/joseyarashio/TensorFold-dsv41-zig/out.p19/native/bin/tensorfold-native serve \

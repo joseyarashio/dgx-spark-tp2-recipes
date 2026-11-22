@@ -1,0 +1,4 @@
+p18 same_prefix: agg tok/s [89.55, 88.43, 90.4] median 89.5 | worst-worker TTFT [3.57, 3.6, 3.57] | non-200 0
+p18 fresh_prefix: agg tok/s [43.67, 43.99, 43.58] median 43.7 | worst-worker TTFT [15.74, 15.63, 15.78] | non-200 0
+p19 same_prefix: agg tok/s [90.37, 89.68, 89.38] median 89.7 | worst-worker TTFT [3.56, 3.59, 3.6] | non-200 0
+p19 fresh_prefix: agg tok/s [44.15, 43.24, 44.08] median 44.1 | worst-worker TTFT [15.53, 15.87, 15.38] | non-200 0

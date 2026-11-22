@@ -1,0 +1,257 @@
+{
+  "label": "ab20261122_1244_p19",
+  "time": "2026-11-22 12:54:01",
+  "reps": [
+    {
+      "rep": 0,
+      "mode": "same_prefix",
+      "wall_s": 13.86,
+      "agg_tok_s": 73.9,
+      "ttft": {
+        "worker_0": 6.45,
+        "worker_1": 7.35,
+        "worker_2": 5.55,
+        "worker_3": 1.17
+      },
+      "cached": {
+        "worker_0": 26624,
+        "worker_1": 26624,
+        "worker_2": 26624,
+        "worker_3": 26624
+      },
+      "status": {
+        "worker_0": 200,
+        "worker_1": 200,
+        "worker_2": 200,
+        "worker_3": 200
+      },
+      "engine": [
+        "2026-11-22T04:51:07.788501443Z info: prompt cache: read 26624 learned tokens from disk",
+        "2026-11-22T04:51:08.904408234Z info: prompt cache: 27967 tokens, resumed at 26624, kept 0; 1 states, 6 MiB and 0 MiB spare of 2048 MiB (hits 1, misses 0, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:51:12.395237188Z [tensorfold] done chatcmpl-92de4f00ffec3b89893680a982f19af8 prompt=27967 cached=26624 thinking=False effort=none tokens=256 sha=b89d7a5ef6ed finish=length rounds=94 accepted=161/229",
+        "2026-11-22T04:51:13.279388097Z info: prompt cache: 27970 tokens, resumed at 26624, kept 0; 1 states, 6 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 0, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:51:14.175992744Z info: prompt cache: 27966 tokens, resumed at 26624, kept 0; 1 states, 6 MiB and 0 MiB spare of 2048 MiB (hits 3, misses 0, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:51:15.083248539Z info: prompt cache: 27970 tokens, resumed at 26624, kept 0; 1 states, 6 MiB and 0 MiB spare of 2048 MiB (hits 4, misses 0, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:51:20.873209573Z [tensorfold] done chatcmpl-dedab8a40a52ad6bf7ac87ef6d921701 prompt=27970 cached=26624 thinking=False effort=none tokens=256 sha=4174702d93df finish=length rounds=88 accepted=167/220",
+        "2026-11-22T04:51:21.466249968Z [tensorfold] done chatcmpl-64267fa9c4f3ef9abba18d393cd57fa7 prompt=27970 cached=26624 thinking=False effort=none tokens=256 sha=e70af302c2d3 finish=length rounds=99 accepted=156/212",
+        "2026-11-22T04:51:21.564962183Z [tensorfold] done chatcmpl-30468a456a3ebae6e161dddf9e291b0e prompt=27966 cached=26624 thinking=False effort=none tokens=256 sha=1749f5acb28c finish=length rounds=102 accepted=153/207"
+      ]
+    },
+    {
+      "rep": 1,
+      "mode": "fresh_prefix",
+      "wall_s": 23.2,
+      "agg_tok_s": 44.15,
+      "ttft": {
+        "worker_0": 12.84,
+        "worker_1": 13.76,
+        "worker_2": 15.53,
+        "worker_3": 14.65
+      },
+      "cached": {
+        "worker_0": 0,
+        "worker_1": 26624,
+        "worker_2": 26624,
+        "worker_3": 26624
+      },
+      "status": {
+        "worker_0": 200,
+        "worker_1": 200,
+        "worker_2": 200,
+        "worker_3": 200
+      },
+      "engine": [
+        "2026-11-22T04:51:42.436130489Z info: prompt cache: 27979 tokens, resumed at 0, kept 1; 2 states, 12 MiB and 0 MiB spare of 2048 MiB (hits 4, misses 1, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:51:43.357105197Z info: prompt cache: 27983 tokens, resumed at 26624, kept 0; 2 states, 12 MiB and 0 MiB spare of 2048 MiB (hits 5, misses 1, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:51:44.240202062Z info: prompt cache: 27980 tokens, resumed at 26624, kept 0; 2 states, 12 MiB and 0 MiB spare of 2048 MiB (hits 6, misses 1, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:51:45.124727401Z info: prompt cache: 27983 tokens, resumed at 26624, kept 0; 2 states, 12 MiB and 0 MiB spare of 2048 MiB (hits 7, misses 1, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:51:51.988548186Z [tensorfold] done chatcmpl-bda9fdae91589d13c503635ce50a08e9 prompt=27983 cached=26624 thinking=False effort=none tokens=256 sha=7ec0293eaa38 finish=length rounds=93 accepted=162/217",
+        "2026-11-22T04:51:52.493102722Z [tensorfold] done chatcmpl-b723ce1763c29ecbc95a6a1b3185673f prompt=27983 cached=26624 thinking=False effort=none tokens=256 sha=719f1001cb0a finish=length rounds=101 accepted=154/220",
+        "2026-11-22T04:51:52.714307691Z [tensorfold] done chatcmpl-b4b2e014c6f149172e0961461104ba42 prompt=27979 cached=0 thinking=False effort=none tokens=256 sha=cd1f189c4b0e finish=length rounds=106 accepted=149/206",
+        "2026-11-22T04:51:52.777817552Z [tensorfold] done chatcmpl-81bad944635a16770caec1e701f29acd prompt=27980 cached=26624 thinking=False effort=none tokens=256 sha=4d8a11c1d07d finish=length rounds=107 accepted=149/191"
+      ]
+    },
+    {
+      "rep": 2,
+      "mode": "same_prefix",
+      "wall_s": 11.33,
+      "agg_tok_s": 90.37,
+      "ttft": {
+        "worker_0": 0.91,
+        "worker_1": 2.68,
+        "worker_2": 3.56,
+        "worker_3": 1.8
+      },
+      "cached": {
+        "worker_0": 26624,
+        "worker_1": 26624,
+        "worker_2": 26624,
+        "worker_3": 26624
+      },
+      "status": {
+        "worker_0": 200,
+        "worker_1": 200,
+        "worker_2": 200,
+        "worker_3": 200
+      },
+      "engine": [
+        "2026-11-22T04:52:01.718839314Z info: prompt cache: 27966 tokens, resumed at 26624, kept 0; 2 states, 12 MiB and 0 MiB spare of 2048 MiB (hits 8, misses 1, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:02.607370598Z info: prompt cache: 27967 tokens, resumed at 26624, kept 0; 2 states, 12 MiB and 0 MiB spare of 2048 MiB (hits 9, misses 1, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:03.490179301Z info: prompt cache: 27970 tokens, resumed at 26624, kept 0; 2 states, 12 MiB and 0 MiB spare of 2048 MiB (hits 10, misses 1, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:04.370750655Z info: prompt cache: 27970 tokens, resumed at 26624, kept 0; 2 states, 12 MiB and 0 MiB spare of 2048 MiB (hits 11, misses 1, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:11.099258931Z [tensorfold] done chatcmpl-a9c8cef551430adae5f248ed6d5d0a3d prompt=27970 cached=26624 thinking=False effort=none tokens=256 sha=82db46a1eab3 finish=length rounds=90 accepted=165/219",
+        "2026-11-22T04:52:11.670885901Z [tensorfold] done chatcmpl-00fe7d7dd86d939d7463a3c9bf3b4008 prompt=27966 cached=26624 thinking=False effort=none tokens=256 sha=3c4570df7ac4 finish=length rounds=98 accepted=158/213",
+        "2026-11-22T04:52:12.023183229Z [tensorfold] done chatcmpl-2c79847ded4c54f39869f3285f68e5eb prompt=27970 cached=26624 thinking=False effort=none tokens=256 sha=8d81e3a5ac12 finish=length rounds=103 accepted=152/212",
+        "2026-11-22T04:52:12.122726925Z [tensorfold] done chatcmpl-c6ea79932e9900834db7088b1be59efa prompt=27967 cached=26624 thinking=False effort=none tokens=256 sha=176e1daa936d finish=length rounds=106 accepted=149/206"
+      ]
+    },
+    {
+      "rep": 3,
+      "mode": "fresh_prefix",
+      "wall_s": 23.68,
+      "agg_tok_s": 43.24,
+      "ttft": {
+        "worker_0": 14.09,
+        "worker_1": 13.17,
+        "worker_2": 14.98,
+        "worker_3": 15.87
+      },
+      "cached": {
+        "worker_0": 26624,
+        "worker_1": 0,
+        "worker_2": 26624,
+        "worker_3": 26624
+      },
+      "status": {
+        "worker_0": 200,
+        "worker_1": 200,
+        "worker_2": 200,
+        "worker_3": 200
+      },
+      "engine": [
+        "2026-11-22T04:52:33.318444578Z info: prompt cache: 27983 tokens, resumed at 0, kept 1; 3 states, 19 MiB and 0 MiB spare of 2048 MiB (hits 11, misses 2, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:34.243211800Z info: prompt cache: 27979 tokens, resumed at 26624, kept 0; 3 states, 19 MiB and 0 MiB spare of 2048 MiB (hits 12, misses 2, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:35.128068571Z info: prompt cache: 27983 tokens, resumed at 26624, kept 0; 3 states, 19 MiB and 0 MiB spare of 2048 MiB (hits 13, misses 2, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:36.019963733Z info: prompt cache: 27980 tokens, resumed at 26624, kept 0; 3 states, 19 MiB and 0 MiB spare of 2048 MiB (hits 14, misses 2, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:42.869377881Z [tensorfold] done chatcmpl-e48ecfae29dac93fd84d3c5a0f33378c prompt=27983 cached=0 thinking=False effort=none tokens=256 sha=50169ce54b7c finish=length rounds=93 accepted=162/207",
+        "2026-11-22T04:52:43.206335826Z [tensorfold] done chatcmpl-b8a08db1854813b0508288783f4e0aba prompt=27980 cached=26624 thinking=False effort=none tokens=256 sha=4cc8b3816068 finish=length rounds=97 accepted=158/199",
+        "2026-11-22T04:52:43.490778055Z [tensorfold] done chatcmpl-3df9f5581d7da60bcc276f8d779ba56e prompt=27983 cached=26624 thinking=False effort=none tokens=256 sha=e5b8d46b512a finish=length rounds=102 accepted=154/222",
+        "2026-11-22T04:52:43.815158998Z [tensorfold] done chatcmpl-88478223af48566d6fb1051e85a44fb3 prompt=27979 cached=26624 thinking=False effort=none tokens=256 sha=17f89105ddbc finish=length rounds=111 accepted=145/215"
+      ]
+    },
+    {
+      "rep": 4,
+      "mode": "same_prefix",
+      "wall_s": 11.42,
+      "agg_tok_s": 89.68,
+      "ttft": {
+        "worker_0": 0.9,
+        "worker_1": 1.84,
+        "worker_2": 3.59,
+        "worker_3": 2.72
+      },
+      "cached": {
+        "worker_0": 26624,
+        "worker_1": 26624,
+        "worker_2": 26624,
+        "worker_3": 26624
+      },
+      "status": {
+        "worker_0": 200,
+        "worker_1": 200,
+        "worker_2": 200,
+        "worker_3": 200
+      },
+      "engine": [
+        "2026-11-22T04:52:52.745934801Z info: prompt cache: 27966 tokens, resumed at 26624, kept 0; 3 states, 19 MiB and 0 MiB spare of 2048 MiB (hits 15, misses 2, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:53.684543794Z info: prompt cache: 27970 tokens, resumed at 26624, kept 0; 3 states, 19 MiB and 0 MiB spare of 2048 MiB (hits 16, misses 2, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:54.567784975Z info: prompt cache: 27967 tokens, resumed at 26624, kept 0; 3 states, 19 MiB and 0 MiB spare of 2048 MiB (hits 17, misses 2, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:52:55.438932799Z info: prompt cache: 27970 tokens, resumed at 26624, kept 0; 3 states, 19 MiB and 0 MiB spare of 2048 MiB (hits 18, misses 2, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:53:02.254908058Z [tensorfold] done chatcmpl-0c1107596df4f4423ac8b9b19f03dffb prompt=27970 cached=26624 thinking=False effort=none tokens=256 sha=916df2b25a9d finish=length rounds=92 accepted=163/216",
+        "2026-11-22T04:53:02.649428128Z [tensorfold] done chatcmpl-d10b99769475c44130216f9740997867 prompt=27966 cached=26624 thinking=False effort=none tokens=256 sha=e3e40db1b9ac finish=length rounds=99 accepted=156/216",
+        "2026-11-22T04:53:02.856062516Z [tensorfold] done chatcmpl-835e9d11c6562762dd5473416ce73529 prompt=27967 cached=26624 thinking=False effort=none tokens=256 sha=b89803cb7492 finish=length rounds=102 accepted=153/206",
+        "2026-11-22T04:53:03.248543594Z [tensorfold] done chatcmpl-02e68b13bc31af081212fe9015722e75 prompt=27970 cached=26624 thinking=False effort=none tokens=256 sha=3c66ad1f08ac finish=length rounds=113 accepted=142/216"
+      ]
+    },
+    {
+      "rep": 5,
+      "mode": "fresh_prefix",
+      "wall_s": 23.23,
+      "agg_tok_s": 44.08,
+      "ttft": {
+        "worker_0": 12.68,
+        "worker_1": 13.6,
+        "worker_2": 14.49,
+        "worker_3": 15.38
+      },
+      "cached": {
+        "worker_0": 0,
+        "worker_1": 26624,
+        "worker_2": 26624,
+        "worker_3": 26624
+      },
+      "status": {
+        "worker_0": 200,
+        "worker_1": 200,
+        "worker_2": 200,
+        "worker_3": 200
+      },
+      "engine": [
+        "2026-11-22T04:53:23.955350048Z info: prompt cache: 27979 tokens, resumed at 0, kept 1; 4 states, 25 MiB and 0 MiB spare of 2048 MiB (hits 18, misses 3, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:53:24.877342429Z info: prompt cache: 27983 tokens, resumed at 26624, kept 0; 4 states, 25 MiB and 0 MiB spare of 2048 MiB (hits 19, misses 3, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:53:25.765392849Z info: prompt cache: 27983 tokens, resumed at 26624, kept 0; 4 states, 25 MiB and 0 MiB spare of 2048 MiB (hits 20, misses 3, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:53:26.655183454Z info: prompt cache: 27980 tokens, resumed at 26624, kept 0; 4 states, 25 MiB and 0 MiB spare of 2048 MiB (hits 21, misses 3, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:53:33.314815367Z [tensorfold] done chatcmpl-89b9b84454bcd8566efb66ab288f9937 prompt=27983 cached=26624 thinking=False effort=none tokens=256 sha=48b564876e5a finish=length rounds=88 accepted=167/217",
+        "2026-11-22T04:53:33.746126445Z [tensorfold] done chatcmpl-19a90e499aa1c00756655a974a8a5bd9 prompt=27983 cached=26624 thinking=False effort=none tokens=256 sha=99d30c4ab204 finish=length rounds=95 accepted=160/212",
+        "2026-11-22T04:53:34.400407549Z [tensorfold] done chatcmpl-d98fd98a3b14a5dfb9792bdf265d4abe prompt=27980 cached=26624 thinking=False effort=none tokens=256 sha=85672870dde6 finish=length rounds=108 accepted=147/199",
+        "2026-11-22T04:53:34.492789500Z [tensorfold] done chatcmpl-7e01f7131e6f882606bfc021a5ed5195 prompt=27979 cached=0 thinking=False effort=none tokens=256 sha=da32c07ae25e finish=length rounds=112 accepted=143/216"
+      ]
+    },
+    {
+      "rep": 6,
+      "mode": "same_prefix",
+      "wall_s": 11.46,
+      "agg_tok_s": 89.38,
+      "ttft": {
+        "worker_0": 0.91,
+        "worker_1": 3.6,
+        "worker_2": 1.8,
+        "worker_3": 2.69
+      },
+      "cached": {
+        "worker_0": 26624,
+        "worker_1": 26624,
+        "worker_2": 26624,
+        "worker_3": 26624
+      },
+      "status": {
+        "worker_0": 200,
+        "worker_1": 200,
+        "worker_2": 200,
+        "worker_3": 200
+      },
+      "engine": [
+        "2026-11-22T04:53:43.427750487Z info: prompt cache: 27966 tokens, resumed at 26624, kept 0; 4 states, 25 MiB and 0 MiB spare of 2048 MiB (hits 22, misses 3, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:53:44.323042877Z info: prompt cache: 27970 tokens, resumed at 26624, kept 0; 4 states, 25 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 3, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:53:45.208364695Z info: prompt cache: 27967 tokens, resumed at 26624, kept 0; 4 states, 25 MiB and 0 MiB spare of 2048 MiB (hits 24, misses 3, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:53:46.120189860Z info: prompt cache: 27970 tokens, resumed at 26624, kept 0; 4 states, 25 MiB and 0 MiB spare of 2048 MiB (hits 25, misses 3, evicted 0, refused 0, failed 0)",
+        "2026-11-22T04:53:52.095325360Z [tensorfold] done chatcmpl-be5ed142451018cd610a97d5600d5675 prompt=27970 cached=26624 thinking=False effort=none tokens=256 sha=cd34dc7e5336 finish=length rounds=76 accepted=179/220",
+        "2026-11-22T04:53:53.679566966Z [tensorfold] done chatcmpl-9279b636aec7253c4edd204b0dd79d64 prompt=27970 cached=26624 thinking=False effort=none tokens=256 sha=7f52d03803a2 finish=length rounds=102 accepted=153/204",
+        "2026-11-22T04:53:53.898626747Z [tensorfold] done chatcmpl-daf2a8e1aebd79d1c4bba1d2538e3ada prompt=27966 cached=26624 thinking=False effort=none tokens=256 sha=e68ff684a3d9 finish=length rounds=106 accepted=149/226",
+        "2026-11-22T04:53:53.963295579Z [tensorfold] done chatcmpl-7f20b85022c5c5886fadaccdc521012a prompt=27967 cached=26624 thinking=False effort=none tokens=256 sha=0cae77cc456a finish=length rounds=108 accepted=148/200"
+      ]
+    }
+  ],
+  "summary": {
+    "agg_median": 73.9,
+    "agg_all": [
+      73.9,
+      44.15,
+      90.37,
+      43.24,
+      89.68,
+      44.08,
+      89.38
+    ]
+  }
+}

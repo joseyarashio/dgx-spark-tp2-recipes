@@ -1,0 +1,19 @@
+token map ok: de40bcdd71f24430 matches engram.json
+=== Starting DeepSeek-V4.1-Flash-1017-TF (Native Zig TP=2) ===
+checkpoint ok: 44 EXL3 shards, 1017 Engram 47+48
+RoCE v2 GID index: head 3, worker 3
+[1/5] Stopping any running GLM-5.3 or previous DeepSeek...
+[stop.sh] No container named glm53-flash-tf on either Spark: nothing to stop
+dsv41-rank0
+dsv41-rank1
+[2/5] Launching Rank 1 on Worker (10.100.184.1)...
+ada80ccfc4bd7882145ec0d5d1b7c89fcb6f2637475994589b9e7c2f4de68669
+[3/5] Launching Rank 0 on Head (10.100.184.2)...
+5c89b3dfc25047f40fd37f72557e2557895e9eee0ca291cc4eda4b79c3b8c726
+[4/5] Waiting for server to become healthy on port 8888...
+.......
+[5/5] Updating OpenCodex provider dgx_spark...
+Provider edit: provider configuration saved.
+Catalog committed with degraded provider observations.
+Subagent roster: dgx_spark/DeepSeek-V4.1-Flash-TF
+=== DeepSeek-V4.1-Flash-1017-TF is LIVE on port 8888! ===

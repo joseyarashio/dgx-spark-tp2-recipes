@@ -1,0 +1,12 @@
+2026-11-18 18:29:35 === p19 stage start; live md5 3378db64 (p18 3378db64); new 4947e2a4; n1 4.76 GiB, n2 4.33 GiB ===
+2026-11-18 18:29:35 rank0.sh diff: 17c17 < exec /home/joseyarashio/TensorFold-dsv41-zig/out/native/bin/tensorfold-native serve \ --- > exec /home/joseyarashio/TensorFold-dsv41-zig/out.p19/native/bin/tensorfold-native serve \ 
+2026-11-18 18:30:29 restart ok; live md5 4947e2a4
+2026-11-18 18:30:29 engine env: MALLOC_ARENA_MAX=4 TF_FILL_CUT_IN=8192 TF_FILL_FIRST=2 TF_FILL_CHUNKS=2 
+2026-11-18 18:31:30 idle 60 s: n1 5.57 GiB, n2 6.25 GiB
+2026-11-18 18:31:34 exact PASS {'greedy_chat_nothink': ('cf711760676e', 'cf711760676e'), 'greedy_code_nothink': ('a5c88d7bef40', 'a5c88d7bef40'), 'greedy_think': ('8daf5a3e9d78', '8daf5a3e9d78'), 'sampled_seed_nothink': ('e1b812065df7', 'e1b812065df7'), 'greedy_tools': ('f183400b375d', 'f183400b375d')}
+2026-11-18 18:34:57 cut-in probe: PASS crash_lines 0 restarts 0 2026-11-18T10:29:49.519965342Z -> 0 2026-11-18T10:29:49.519965342Z | 0 2026-11-18T10:29:46.794165397Z -> 0 2026-11-18T10:29:46.794165397Z
+2026-11-18 19:25:23 scenario rc=0 ([19:25:23 + 50.4m] run_done {"elapsed_min": 50.4, "abort": []})
+2026-11-18 19:29:18 decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 88.91, "sweep_mtp_accept": 0.7309, "sweep_greedy_min": 80.01, "sweep_greedy_max": 96.69, "c2_a)
+2026-11-18 19:39:19 idle tail end: n1 3.70 GiB, n2 3.91 GiB
+2026-11-18 19:39:19 crash lines since start: 0; rank0 0 rank1 0
+2026-11-18 19:39:21 === done (p19 stays in service; rollback: cp /home/joseyarashio/.cache/dsv41-1017-logs/rank0.sh.bak.before-p19 /home/joseyarashio/.cache/dsv41-1017-logs/rank0.sh && ~/start-dsv41.sh) ===

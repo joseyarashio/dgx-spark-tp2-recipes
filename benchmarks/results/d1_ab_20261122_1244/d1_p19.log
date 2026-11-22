@@ -1,0 +1,8 @@
+{"rep": 0, "mode": "same_prefix", "wall_s": 13.86, "agg_tok_s": 73.9, "ttft": {"worker_0": 6.45, "worker_1": 7.35, "worker_2": 5.55, "worker_3": 1.17}}
+{"rep": 1, "mode": "fresh_prefix", "wall_s": 23.2, "agg_tok_s": 44.15, "ttft": {"worker_0": 12.84, "worker_1": 13.76, "worker_2": 15.53, "worker_3": 14.65}}
+{"rep": 2, "mode": "same_prefix", "wall_s": 11.33, "agg_tok_s": 90.37, "ttft": {"worker_0": 0.91, "worker_1": 2.68, "worker_2": 3.56, "worker_3": 1.8}}
+{"rep": 3, "mode": "fresh_prefix", "wall_s": 23.68, "agg_tok_s": 43.24, "ttft": {"worker_0": 14.09, "worker_1": 13.17, "worker_2": 14.98, "worker_3": 15.87}}
+{"rep": 4, "mode": "same_prefix", "wall_s": 11.42, "agg_tok_s": 89.68, "ttft": {"worker_0": 0.9, "worker_1": 1.84, "worker_2": 3.59, "worker_3": 2.72}}
+{"rep": 5, "mode": "fresh_prefix", "wall_s": 23.23, "agg_tok_s": 44.08, "ttft": {"worker_0": 12.68, "worker_1": 13.6, "worker_2": 14.49, "worker_3": 15.38}}
+{"rep": 6, "mode": "same_prefix", "wall_s": 11.46, "agg_tok_s": 89.38, "ttft": {"worker_0": 0.91, "worker_1": 3.6, "worker_2": 1.8, "worker_3": 2.69}}
+{"agg_median": 73.9, "agg_all": [73.9, 44.15, 90.37, 43.24, 89.68, 44.08, 89.38]}

@@ -1,0 +1,6 @@
+{
+  "model": "gpt-6-astra",
+  "ok": false,
+  "wall": 0.1,
+  "error": "<HTTPError 401: 'Unauthorized'>"
+}

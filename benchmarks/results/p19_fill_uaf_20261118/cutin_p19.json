@@ -1,0 +1,221 @@
+{
+ "before": {
+  "rank0": "0 2026-11-18T10:29:49.519965342Z",
+  "rank1": "0 2026-11-18T10:29:46.794165397Z",
+  "md5": "4947e2a4"
+ },
+ "after": {
+  "rank0": "0 2026-11-18T10:29:49.519965342Z",
+  "rank1": "0 2026-11-18T10:29:46.794165397Z",
+  "md5": "4947e2a4"
+ },
+ "crash_lines": "0",
+ "cutin_wait_lines": "0",
+ "pass": true,
+ "rows": [
+  {
+   "rep": 0,
+   "nonce": "17949978947500",
+   "a1": {
+    "status": 200,
+    "prompt_tokens": 59747,
+    "cached": 0,
+    "token_sha": "70b301d54a81",
+    "wall": 27.656
+   },
+   "a2": {
+    "status": 200,
+    "prompt_tokens": 100513,
+    "cached": 59392,
+    "token_sha": "44b0e4743b37",
+    "wall": 31.607,
+    "ttft": 30.68925002
+   },
+   "ref": {
+    "status": 200,
+    "prompt_tokens": 100513,
+    "cached": 100352,
+    "token_sha": "44b0e4743b37",
+    "wall": 1.208
+   },
+   "shorts": [
+    {
+     "status": 200,
+     "prompt_tokens": 6272,
+     "cached": 0,
+     "ttft": 3.78998059,
+     "wall": 3.848,
+     "token_sha": "50dfd4fbf108"
+    },
+    {
+     "status": 200,
+     "prompt_tokens": 6264,
+     "cached": 0,
+     "ttft": 8.011183948,
+     "wall": 8.067,
+     "token_sha": "50dfd4fbf108"
+    },
+    {
+     "status": 200,
+     "prompt_tokens": 6254,
+     "cached": 0,
+     "ttft": 7.578417018,
+     "wall": 7.631,
+     "token_sha": "50dfd4fbf108"
+    },
+    {
+     "status": 200,
+     "prompt_tokens": 6249,
+     "cached": 0,
+     "ttft": 4.311414114,
+     "wall": 4.382,
+     "token_sha": "50dfd4fbf108"
+    }
+   ],
+   "cancel": {
+    "bytes_before_close": 392,
+    "first_token_before_close": false,
+    "closed_at": 2.506
+   },
+   "a2_equals_ref": true,
+   "a2_resumed": true,
+   "shorts_ok": true
+  },
+  {
+   "rep": 1,
+   "nonce": "17949979616211",
+   "a1": {
+    "status": 200,
+    "prompt_tokens": 59625,
+    "cached": 0,
+    "token_sha": "70b301d54a81",
+    "wall": 27.216
+   },
+   "a2": {
+    "status": 200,
+    "prompt_tokens": 100326,
+    "cached": 59392,
+    "token_sha": "0e61085d9d0f",
+    "wall": 31.356,
+    "ttft": 30.655875918
+   },
+   "ref": {
+    "status": 200,
+    "prompt_tokens": 100326,
+    "cached": 98304,
+    "token_sha": "0e61085d9d0f",
+    "wall": 1.986
+   },
+   "shorts": [
+    {
+     "status": 200,
+     "prompt_tokens": 6260,
+     "cached": 0,
+     "ttft": 3.799405259,
+     "wall": 3.849,
+     "token_sha": "50dfd4fbf108"
+    },
+    {
+     "status": 200,
+     "prompt_tokens": 6251,
+     "cached": 0,
+     "ttft": 7.491717918,
+     "wall": 7.544,
+     "token_sha": "50dfd4fbf108"
+    },
+    {
+     "status": 200,
+     "prompt_tokens": 6251,
+     "cached": 0,
+     "ttft": 7.478903157,
+     "wall": 7.533,
+     "token_sha": "50dfd4fbf108"
+    },
+    {
+     "status": 200,
+     "prompt_tokens": 6277,
+     "cached": 0,
+     "ttft": 3.918611182,
+     "wall": 3.971,
+     "token_sha": "50dfd4fbf108"
+    }
+   ],
+   "cancel": {
+    "bytes_before_close": 392,
+    "first_token_before_close": false,
+    "closed_at": 2.506
+   },
+   "a2_equals_ref": true,
+   "a2_resumed": true,
+   "shorts_ok": true
+  },
+  {
+   "rep": 2,
+   "nonce": "17949980281712",
+   "a1": {
+    "status": 200,
+    "prompt_tokens": 59737,
+    "cached": 0,
+    "token_sha": "70b301d54a81",
+    "wall": 27.499
+   },
+   "a2": {
+    "status": 200,
+    "prompt_tokens": 100436,
+    "cached": 59392,
+    "token_sha": "8838900f6e7d",
+    "wall": 32.392,
+    "ttft": 31.50515266
+   },
+   "ref": {
+    "status": 200,
+    "prompt_tokens": 100436,
+    "cached": 98304,
+    "token_sha": "8838900f6e7d",
+    "wall": 2.157
+   },
+   "shorts": [
+    {
+     "status": 200,
+     "prompt_tokens": 6257,
+     "cached": 0,
+     "ttft": 3.702380789,
+     "wall": 3.755,
+     "token_sha": "50dfd4fbf108"
+    },
+    {
+     "status": 200,
+     "prompt_tokens": 6249,
+     "cached": 0,
+     "ttft": 7.395921373,
+     "wall": 7.448,
+     "token_sha": "50dfd4fbf108"
+    },
+    {
+     "status": 200,
+     "prompt_tokens": 6232,
+     "cached": 0,
+     "ttft": 7.489387553,
+     "wall": 7.543,
+     "token_sha": "50dfd4fbf108"
+    },
+    {
+     "status": 200,
+     "prompt_tokens": 6265,
+     "cached": 0,
+     "ttft": 4.348908203,
+     "wall": 4.406,
+     "token_sha": "50dfd4fbf108"
+    }
+   ],
+   "cancel": {
+    "bytes_before_close": 392,
+    "first_token_before_close": false,
+    "closed_at": 2.504
+   },
+   "a2_equals_ref": true,
+   "a2_resumed": true,
+   "shorts_ok": true
+  }
+ ]
+}
