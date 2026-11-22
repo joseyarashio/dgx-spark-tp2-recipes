@@ -10,28 +10,29 @@
     "cpu_pinning": "5-9,15-19 (10x Cortex-X925 Super-Cores)"
   },
   "cryptographic_hashes": {
-    "recipe_commit": "7c39e000f56c8dc34d44aad4a85040a3a712f4e1",
-    "engine_commit": "bd1802772ff0e4e38e56f8fb45f9fea0a7efff99",
-    "patchset_sha256": "f85e08f7eed3de3c2700f27946fd4661599e0bdffa0b9e47e80421ca25daf220",
+    "recipe_commit": "8e8d1fa2f0fdfd3e6c1c89bcea88e6cd2f7ab252",
+    "engine_commit": "f84acc98f09c3ea0aabd5c79e69e6fc56e250786",
+    "patchset_sha256": "c4ef24b470359c47c479b470bacdfae41a26baba65609a7af42e9f8983d9621a",
     "kernel_manifest_sha256": "23910cedc7772d855a3bbd9eccd4404c73a96f2ad4ec8cbe9865a267d7c47c33",
-    "launch_config_sha256": "b75c29285bbbf1bb830d05422a8ee5dd0f85e97aa9e3b8f49a778f8b085d6651",
+    "launch_config_sha256": "547c264844a875054c39911b65f2cc2388b30b6433fd3e6abadb54878c476282",
     "proxy_sha256": "dbc02a5c1e3e6ce30295755e47144e58b52a1a3719dc2b116db4641067a36c44"
   },
   "engine_binaries": {
-    "rank0_tensorfold_native_sha256": "20a48ca4def1c86f846182c5af1df7dd66c6a44af40f0ab315fa69174a7577a5",
+    "rank0_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p19/native/bin/tensorfold-native",
+    "rank0_tensorfold_native_sha256": "44428987a9f0215ac787467b50a4f6f3ee7f5f5e713230618e44f6f4a0d7b96f",
     "rank1_tf_dsv41_lanes_sha256": "c35d6a8342a80b3c836065f115df659f8858113f727ed2db7515ea7367290aed",
     "node2_tf_dsv41_lanes_sha256": "c35d6a8342a80b3c836065f115df659f8858113f727ed2db7515ea7367290aed",
     "rank1_binary_synced": true
   },
   "memory_audit_ledger": {
-    "measured_at": "2026-11-16 17:57:07 +0800",
-    "rank0_engine_active_gib": 105.43,
+    "measured_at": "2026-11-22 16:06:41 +0800",
+    "rank0_engine_active_gib": 105.76,
     "parallel_slots": 8,
     "kv_pool_allocated_tokens": 2097152,
     "host_prompt_cache_budget_gib": 2.0,
     "cuda_graph_lru_cap": 128,
-    "node1_available_memory_gib": 5.06,
-    "node2_available_memory_gib": 8.67,
+    "node1_available_memory_gib": 3.76,
+    "node2_available_memory_gib": 3.99,
     "engram_mode": "O_DIRECT Linux AIO from local NVMe (203 GB tables)"
   }
 }

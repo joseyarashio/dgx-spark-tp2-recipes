@@ -26,7 +26,14 @@ def generate():
     engine_dir = "/home/joseyarashio/TensorFold-dsv41-zig"
     kit_dir = "/home/joseyarashio/dsv41-2m-kit/aot"
 
-    engine_commit = subprocess.run(["git", "-C", engine_dir, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+    # rank0 binary = the exec line of the live rank0.sh (p19 runs out.p19, built from worktree ~/TensorFold-p19).
+    # ENGINE_COMMIT_DIR overrides the git dir whose HEAD is the served engine commit.
+    rank0_bin = os.path.join(engine_dir, "out/native/bin/tensorfold-native")
+    for line in open("/home/joseyarashio/.cache/dsv41-1017-logs/rank0.sh"):
+        if line.startswith("exec ") and "tensorfold-native" in line:
+            rank0_bin = line.split()[1]
+    commit_dir = os.environ.get("ENGINE_COMMIT_DIR", engine_dir)
+    engine_commit = subprocess.run(["git", "-C", commit_dir, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     recipe_commit = subprocess.run(["git", "-C", recipes_dir, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     patchset_sha256 = sha256_dir(os.path.join(recipes_dir, "patches"), ".patch")
     kernel_manifest_sha256 = sha256_dir(kit_dir)
@@ -56,7 +63,8 @@ def generate():
     except Exception:
         active_gib = None
     binaries = {
-        "rank0_tensorfold_native_sha256": sha256_file(os.path.join(engine_dir, "out/native/bin/tensorfold-native")),
+        "rank0_binary_path": rank0_bin,
+        "rank0_tensorfold_native_sha256": sha256_file(rank0_bin),
         "rank1_tf_dsv41_lanes_sha256": sha256_file(os.path.join(engine_dir, "out/bin/tf-dsv41-lanes")),
     }
     node2_lanes = subprocess.run(["ssh", "-o", "BatchMode=yes", "10.100.184.1", "sha256sum", os.path.join(engine_dir, "out/bin/tf-dsv41-lanes")], capture_output=True, text=True).stdout.split()
