@@ -10,29 +10,29 @@
     "cpu_pinning": "5-9,15-19 (10x Cortex-X925 Super-Cores)"
   },
   "cryptographic_hashes": {
-    "recipe_commit": "8e8d1fa2f0fdfd3e6c1c89bcea88e6cd2f7ab252",
-    "engine_commit": "f84acc98f09c3ea0aabd5c79e69e6fc56e250786",
-    "patchset_sha256": "c4ef24b470359c47c479b470bacdfae41a26baba65609a7af42e9f8983d9621a",
+    "recipe_commit": "9f6269d9a414ab02ad0ec2b8368721242a381816",
+    "engine_commit": "0d2b0be1b43622ad53e02ea6e768549123a9f069",
+    "patchset_sha256": "098469327386e3d54bcbf35fddb0f9aaa22accf1e5dcd03fbce840cc981547c7",
     "kernel_manifest_sha256": "23910cedc7772d855a3bbd9eccd4404c73a96f2ad4ec8cbe9865a267d7c47c33",
-    "launch_config_sha256": "547c264844a875054c39911b65f2cc2388b30b6433fd3e6abadb54878c476282",
-    "proxy_sha256": "dbc02a5c1e3e6ce30295755e47144e58b52a1a3719dc2b116db4641067a36c44"
+    "launch_config_sha256": "80d5d2a677ad50803d2f6a71c6b7f3c6c38e65f1d5433566412b74f0c10c7c24",
+    "proxy_sha256": "6003532d013978d1e010e723206dbe542fc2a5d494d2756a5e96bc03bf52b6e3"
   },
   "engine_binaries": {
-    "rank0_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p19/native/bin/tensorfold-native",
-    "rank0_tensorfold_native_sha256": "44428987a9f0215ac787467b50a4f6f3ee7f5f5e713230618e44f6f4a0d7b96f",
+    "rank0_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p20/native/bin/tensorfold-native",
+    "rank0_tensorfold_native_sha256": "1f5b5ca051db18883606993f0b4889d1552f60bfefe43d052c7cf59ce4212c8f",
     "rank1_tf_dsv41_lanes_sha256": "c35d6a8342a80b3c836065f115df659f8858113f727ed2db7515ea7367290aed",
     "node2_tf_dsv41_lanes_sha256": "c35d6a8342a80b3c836065f115df659f8858113f727ed2db7515ea7367290aed",
     "rank1_binary_synced": true
   },
   "memory_audit_ledger": {
-    "measured_at": "2026-11-22 16:06:41 +0800",
-    "rank0_engine_active_gib": 105.76,
+    "measured_at": "2026-12-05 23:38:15 +0800",
+    "rank0_engine_active_gib": 106.12,
     "parallel_slots": 8,
     "kv_pool_allocated_tokens": 2097152,
     "host_prompt_cache_budget_gib": 2.0,
     "cuda_graph_lru_cap": 128,
-    "node1_available_memory_gib": 3.76,
-    "node2_available_memory_gib": 3.99,
+    "node1_available_memory_gib": 3.35,
+    "node2_available_memory_gib": 3.52,
     "engram_mode": "O_DIRECT Linux AIO from local NVMe (203 GB tables)"
   }
 }
