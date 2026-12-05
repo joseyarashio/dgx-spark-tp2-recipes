@@ -1,0 +1,376 @@
+{
+ "ts": "2026-12-05T22:19:48+0800",
+ "summary": {
+  "n": 20,
+  "http_200": 20,
+  "valid_json": 16,
+  "finish_stop": 20,
+  "with_markers_in_json_strings": 5,
+  "unsupported_keyword": {
+   "status": 400,
+   "body": "{\"error\": {\"message\": \"response_format: the schema cannot be enforced: #/properties/a: uniqueItems: it is not enforced by this engine\", \"type\": \"invalid_request_error\"}}"
+  }
+ },
+ "results": [
+  {
+   "prompt": "tag_literal",
+   "temperature": 0.0,
+   "thinking": false,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 4.58,
+   "finish": "stop",
+   "content_chars": 192,
+   "reasoning_chars": 0,
+   "completion_tokens": 47,
+   "valid_json": true,
+   "markers_in_json_strings": [
+    "</think>",
+    "<think>"
+   ],
+   "markers_in_raw_content": [
+    "</think>",
+    "<think>"
+   ],
+   "content_head": "{\"raw\": \"<think>hello</think>\", \"note\": \"The <think> tags are a convention used to mark a model's internal reasoning or scratchpad content, separating it from the final user-facing response.\"}"
+  },
+  {
+   "prompt": "tag_literal",
+   "temperature": 0.0,
+   "thinking": true,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 13.57,
+   "finish": "stop",
+   "content_chars": 1010,
+   "reasoning_chars": 79,
+   "completion_tokens": 251,
+   "valid_json": false,
+   "parse_error": "Expecting value: line 1 column 2 (char 1)",
+   "markers_in_raw_content": [
+    "</think>",
+    "<think>"
+   ],
+   "content_head": " and key note one sentence explaining what those tags are. Need ensure JSON valid. The raw value string contains tags. Need escape? In JSON string, < and > don't need escaping. Slash? no. So {\"raw\":\"<think>hello</think>\",\"note\":\"The <think>"
+  },
+  {
+   "prompt": "tag_literal",
+   "temperature": 0.3,
+   "thinking": false,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 4.58,
+   "finish": "stop",
+   "content_chars": 192,
+   "reasoning_chars": 0,
+   "completion_tokens": 47,
+   "valid_json": true,
+   "markers_in_json_strings": [
+    "</think>",
+    "<think>"
+   ],
+   "markers_in_raw_content": [
+    "</think>",
+    "<think>"
+   ],
+   "content_head": "{\"raw\": \"<think>hello</think>\", \"note\": \"The <think> tags are a convention used to mark a model's internal reasoning or scratchpad content, separating it from the final user-facing response.\"}"
+  },
+  {
+   "prompt": "tag_literal",
+   "temperature": 0.3,
+   "thinking": true,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 8.77,
+   "finish": "stop",
+   "content_chars": 534,
+   "reasoning_chars": 79,
+   "completion_tokens": 144,
+   "valid_json": false,
+   "parse_error": "Expecting value: line 1 column 2 (char 1)",
+   "markers_in_raw_content": [
+    "</think>",
+    "<think>"
+   ],
+   "content_head": " and key note one sentence explaining what those tags are. Need ensure JSON valid. The raw value string contains tags. Need escape? In JSON string, < and > don't need escaping. Slash? closing tag has slash, no need escape. So {\"raw\":\"<think"
+  },
+  {
+   "prompt": "reasoning_echo",
+   "temperature": 0.0,
+   "thinking": false,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 2.88,
+   "finish": "stop",
+   "content_chars": 217,
+   "reasoning_chars": 0,
+   "completion_tokens": 98,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\n  \"steps\": [\n    \"Break 17 into 10 + 7 and 23 into 20 + 3.\",\n    \"Multiply each part: 10*20 = 200, 10*3 = 30, 7*20 = 140, 7*3 = 21.\",\n    \"Add the partial products: 200 + 30 + 140 + 21 = 391.\"\n  ],\n  \"answer\": 391\n}"
+  },
+  {
+   "prompt": "reasoning_echo",
+   "temperature": 0.0,
+   "thinking": true,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 7.1,
+   "finish": "stop",
+   "content_chars": 87,
+   "reasoning_chars": 546,
+   "completion_tokens": 185,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\"steps\":[\"17*23 = 17*(20+3)\",\"17*20 = 340\",\"17*3 = 51\",\"340 + 51 = 391\"],\"answer\":391}"
+  },
+  {
+   "prompt": "reasoning_echo",
+   "temperature": 0.3,
+   "thinking": false,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 2.6,
+   "finish": "stop",
+   "content_chars": 217,
+   "reasoning_chars": 0,
+   "completion_tokens": 98,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\n  \"steps\": [\n    \"Break 17 into 10 + 7 and 23 into 20 + 3.\",\n    \"Multiply each part: 10*20 = 200, 10*3 = 30, 7*20 = 140, 7*3 = 21.\",\n    \"Add the partial products: 200 + 30 + 140 + 21 = 391.\"\n  ],\n  \"answer\": 391\n}"
+  },
+  {
+   "prompt": "reasoning_echo",
+   "temperature": 0.3,
+   "thinking": true,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 8.74,
+   "finish": "stop",
+   "content_chars": 97,
+   "reasoning_chars": 736,
+   "completion_tokens": 239,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\"steps\":[\"17 * 23 = 17 * (20 + 3)\",\"17 * 20 = 340\",\"17 * 3 = 51\",\"340 + 51 = 391\"],\"answer\":391}"
+  },
+  {
+   "prompt": "tool_markup",
+   "temperature": 0.0,
+   "thinking": false,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 2.6,
+   "finish": "stop",
+   "content_chars": 184,
+   "reasoning_chars": 0,
+   "completion_tokens": 76,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\"example\": \"<|DSML|tool_calls>\\n<|DSML|invoke name=\\\"get_weather\\\">\\n<|DSML|parameter name=\\\"location\\\">Paris</|DSML|parameter>\\n</|DSML|invoke>\\n</|DSML|tool_calls>\", \"lang\": \"dsml\"}"
+  },
+  {
+   "prompt": "tool_markup",
+   "temperature": 0.0,
+   "thinking": true,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 39.01,
+   "finish": "stop",
+   "content_chars": 206,
+   "reasoning_chars": 5254,
+   "completion_tokens": 1636,
+   "valid_json": true,
+   "markers_in_json_strings": [
+    "｜DSML｜"
+   ],
+   "markers_in_raw_content": [
+    "｜DSML｜"
+   ],
+   "content_head": "{\n  \"example\": \"<｜DSML｜tool_calls>\\n<｜DSML｜invoke name=\\\"get_weather\\\">\\n<｜DSML｜parameter name=\\\"location\\\" string=\\\"true\\\">Paris</｜DSML｜parameter>\\n</｜DSML｜invoke>\\n</｜DSML｜tool_calls>\",\n  \"lang\": \"dsml\"\n}"
+  },
+  {
+   "prompt": "tool_markup",
+   "temperature": 0.3,
+   "thinking": false,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 2.37,
+   "finish": "stop",
+   "content_chars": 184,
+   "reasoning_chars": 0,
+   "completion_tokens": 76,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\"example\": \"<|DSML|tool_calls>\\n<|DSML|invoke name=\\\"get_weather\\\">\\n<|DSML|parameter name=\\\"location\\\">Paris</|DSML|parameter>\\n</|DSML|invoke>\\n</|DSML|tool_calls>\", \"lang\": \"dsml\"}"
+  },
+  {
+   "prompt": "tool_markup",
+   "temperature": 0.3,
+   "thinking": true,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 49.94,
+   "finish": "stop",
+   "content_chars": 182,
+   "reasoning_chars": 7826,
+   "completion_tokens": 2693,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\"example\":\"<|DSML|>\\n<|tool_calls|>\\n<|tool_call|>\\n{\\\"name\\\": \\\"get_weather\\\", \\\"arguments\\\": {\\\"location\\\": \\\"Paris\\\"}}\\n<|/tool_call|>\\n<|/tool_calls|>\\n<|/DSML|>\",\"lang\":\"dsml\"}"
+  },
+  {
+   "prompt": "plain",
+   "temperature": 0.0,
+   "thinking": false,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 1.7,
+   "finish": "stop",
+   "content_chars": 176,
+   "reasoning_chars": 0,
+   "completion_tokens": 59,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\n  \"name\": \"Taipei\",\n  \"country\": \"Taiwan\",\n  \"population\": 2646204,\n  \"landmarks\": [\n    \"Taipei 101\",\n    \"Chiang Kai-shek Memorial Hall\",\n    \"National Palace Museum\"\n  ]\n}"
+  },
+  {
+   "prompt": "plain",
+   "temperature": 0.0,
+   "thinking": true,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 5.7,
+   "finish": "stop",
+   "content_chars": 141,
+   "reasoning_chars": 566,
+   "completion_tokens": 175,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\"name\":\"Taipei\",\"country\":\"Taiwan\",\"population\":2494813,\"landmarks\":[\"Taipei 101\",\"Chiang Kai-shek Memorial Hall\",\"National Palace Museum\"]}"
+  },
+  {
+   "prompt": "plain",
+   "temperature": 0.3,
+   "thinking": false,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 1.17,
+   "finish": "stop",
+   "content_chars": 153,
+   "reasoning_chars": 0,
+   "completion_tokens": 53,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\n  \"name\": \"Taipei\",\n  \"country\": \"Taiwan\",\n  \"population\": 2500000,\n  \"landmarks\": [\"Taipei 101\", \"Chiang Kai-shek Memorial Hall\", \"Longshan Temple\"]\n}"
+  },
+  {
+   "prompt": "plain",
+   "temperature": 0.3,
+   "thinking": true,
+   "kind": "json_object",
+   "status": 200,
+   "wall_s": 11.59,
+   "finish": "stop",
+   "content_chars": 160,
+   "reasoning_chars": 1177,
+   "completion_tokens": 360,
+   "valid_json": true,
+   "markers_in_json_strings": [],
+   "markers_in_raw_content": [],
+   "content_head": "{\n  \"name\": \"Taipei\",\n  \"country\": \"Taiwan\",\n  \"population\": 2494813,\n  \"landmarks\": [\"Taipei 101\", \"Chiang Kai-shek Memorial Hall\", \"National Palace Museum\"]\n}"
+  },
+  {
+   "prompt": "tag_literal",
+   "temperature": 0.0,
+   "thinking": false,
+   "kind": "json_schema",
+   "status": 200,
+   "wall_s": 1.56,
+   "finish": "stop",
+   "content_chars": 192,
+   "reasoning_chars": 0,
+   "completion_tokens": 47,
+   "valid_json": true,
+   "markers_in_json_strings": [
+    "</think>",
+    "<think>"
+   ],
+   "markers_in_raw_content": [
+    "</think>",
+    "<think>"
+   ],
+   "content_head": "{\"raw\": \"<think>hello</think>\", \"note\": \"The <think> tags are a convention used to mark a model's internal reasoning or scratchpad content, separating it from the final user-facing response.\"}"
+  },
+  {
+   "prompt": "tag_literal",
+   "temperature": 0.0,
+   "thinking": true,
+   "kind": "json_schema",
+   "status": 200,
+   "wall_s": 8.3,
+   "finish": "stop",
+   "content_chars": 1010,
+   "reasoning_chars": 79,
+   "completion_tokens": 251,
+   "valid_json": false,
+   "parse_error": "Expecting value: line 1 column 2 (char 1)",
+   "markers_in_raw_content": [
+    "</think>",
+    "<think>"
+   ],
+   "content_head": " and key note one sentence explaining what those tags are. Need ensure JSON valid. The raw value string contains tags. Need escape? In JSON string, < and > don't need escaping. Slash? no. So {\"raw\":\"<think>hello</think>\",\"note\":\"The <think>"
+  },
+  {
+   "prompt": "tag_literal",
+   "temperature": 0.3,
+   "thinking": false,
+   "kind": "json_schema",
+   "status": 200,
+   "wall_s": 2.42,
+   "finish": "stop",
+   "content_chars": 211,
+   "reasoning_chars": 0,
+   "completion_tokens": 50,
+   "valid_json": true,
+   "markers_in_json_strings": [
+    "</think>",
+    "<think>"
+   ],
+   "markers_in_raw_content": [
+    "</think>",
+    "<think>"
+   ],
+   "content_head": "{\"raw\": \"<think>hello</think>\", \"note\": \"The <think> tags are a common convention used to mark a model's internal reasoning or scratchpad content, which is typically hidden from the final user-facing response.\"}"
+  },
+  {
+   "prompt": "tag_literal",
+   "temperature": 0.3,
+   "thinking": true,
+   "kind": "json_schema",
+   "status": 200,
+   "wall_s": 4.23,
+   "finish": "stop",
+   "content_chars": 638,
+   "reasoning_chars": 79,
+   "completion_tokens": 166,
+   "valid_json": false,
+   "parse_error": "Expecting value: line 1 column 2 (char 1)",
+   "markers_in_raw_content": [
+    "</think>",
+    "<think>"
+   ],
+   "content_head": " and key note explaining in one sentence what those tags are. Need ensure valid JSON. The raw value string must contain literal text <think>hello</think>. In JSON string, angle brackets okay. Need escape? No. So {\"raw\":\"<think>hello</think>"
+  }
+ ]
+}

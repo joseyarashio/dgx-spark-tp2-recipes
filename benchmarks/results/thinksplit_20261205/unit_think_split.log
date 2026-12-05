@@ -1,0 +1,55 @@
+1/7 root.test_0...OK
+2/7 json.test_0...OK
+3/7 think_split_test.test.the reasoning ends at the close token, so a quoted tag stays reasoning...OK
+4/7 think_split_test.test.a tokenizer without a close token keeps the text split...OK
+5/7 think_split_test.test.the stream's reasoning and content end at the close token too...OK
+6/7 think_split_test.test.WordPiece whole replies keep the answer after a decoder inserts space before the close token...OK
+7/7 think_split_test.test.WordPiece streams keep the answer after a decoder inserts space before the close token...OK
+All 7 tests passed.
+1/46 engine_api.test_0...OK
+2/46 lane_host.test.a lane host serves the core's own tokens, in order, and cancels between rounds...OK
+3/46 lane_host.test_0...OK
+4/46 lane_host_reuse_test.test.a lane host resumes a conversation from its kept prompt state and reports the cached tokens...OK
+5/46 lane_host_reuse_test.test.a turn's mark evicting the state it resumed from: the hit is reported first and the entry freed once...OK
+6/46 lane_host_reuse_test.test.a prompt with an image resumes when its image is the same, and not past the image when it differs...OK
+7/46 lane_host_reuse_test.test.a pass in pieces reports its restore after its first piece: a cut-in that evicts its source leaves it nothing to read...OK
+8/46 lane_host_reuse_test.test.the same, the pass cancelled in a later piece...OK
+9/46 prompt_cache.test_0...OK
+10/46 prompt_imprint.test_0...OK
+11/46 keepalive.test.the ticker commits while idle and holds while a request runs...OK
+12/46 keepalive.test.ticks stop once the keep-warm window has passed and resume when a request ends...OK
+13/46 keepalive.test.the window decides due without a thread...OK
+14/46 prompt_imprint_test.test.learned states survive a reopen; the longest usable prefix wins...OK
+15/46 prompt_imprint_test.test.the least recently used state goes first, and a removed one stays gone after a reopen...OK
+16/46 prompt_imprint_test.test.other identities are swept, least recently opened first, until the cap fits...OK
+17/46 prompt_imprint_test.test.reprobe takes each state's bytes and last use from its files; a state without files is dropped...OK
+18/46 prompt_imprint_test.test.a state unread past the ttl expires; reading it moves its last use to now...OK
+19/46 prompt_imprint_test.test.victims are the least recently used, enough to fit, never the kept one; removeMany rewrites once...OK
+20/46 prompt_imprint_test.test.after reprobe the least recently used is the one whose files were used longest ago, not the first written...OK
+21/46 prompt_cache_test.test.a growing conversation resumes each turn where the last one's history ended, and equals a fresh pass...OK
+22/46 prompt_cache_test.test.an entry keys its lookahead tokens: a prompt that differs right after the state does not resume it...OK
+23/46 prompt_cache_test.test.a state within the tail of a prompt's end is passed over for an earlier one, and stays for the conversation that kept it...OK
+24/46 prompt_cache_test.test.planned families resume and keep only at the request's chunk starts...OK
+25/46 prompt_cache_test.test.eviction frees a conversation's superseded state first, then the oldest; a state past the budget is refused...OK
+26/46 prompt_cache_test.test.a failed copy keeps nothing and a failed restore prefills from the start...OK
+27/46 prompt_cache_test.test.marks: the stable prefix with the last prompt and shared blocks, past the resume point, before the end...OK
+28/46 prompt_cache_test.test.prompts under min_prompt keep nothing (their extra prompt call would cost more than reuse saves), longer ones keep as before...OK
+29/46 prompt_cache_test.test.kept states charge their real storage, a save takes spare storage first, and spare stays inside the budget...OK
+30/46 prompt_cache_test.test.a shared system cut outlives its own conversation's turns: a second conversation resumes it after cold prompts fill the budget...OK
+31/46 prompt_cache_test.test.a pass makes room for every state it keeps before it starts, so a peer told of the evictions with the request stays inside the budget...OK
+32/46 prompt_cache_test.test.a state a peer cannot resume is forgotten: the next prompt misses instead of asking again...OK
+33/46 prompt_cache_test.test.a learned harness state outlives its store: a fresh session on a new one resumes it from disk, equal to a fresh pass...OK
+34/46 prompt_cache_test.test.past the learned-state cap the least recently used state is forgotten, and a file that no longer reads is too...OK
+35/46 prompt_cache_test.test.the learned-state cap counts the bytes on disk, not the family's estimate...OK
+36/46 prompt_cache_test.test.a learned state unread past the ttl is forgotten with its files, and a fresh pass learns it again...OK
+37/46 lane_host_test.test.a lane host reports its backend's memory counts, and none without them...OK
+38/46 lane_host_test.test.a request the backend refuses fails alone, in the backend's words...OK
+39/46 lane_host_test.test.a request refused for room while another stream runs is tried again within a second...OK
+40/46 lane_host_test.test.after a long prompt pass, a stream near its max_tokens ends before the next request's pass...OK
+41/46 lane_host_test.test.a prompt pass in pieces: a decoding stream keeps its rounds between them, and the reply is the whole pass's...OK
+42/46 lane_host_test.test.a prompt within the first piece runs whole: the decoding stream waits for it as before...OK
+43/46 lane_host_test.test.a short prompt cuts in: its whole pass runs between a long pass's pieces, and both replies are unchanged...OK
+44/46 lane_host_test.test.a prompt longer than cut_in waits for the pass in pieces, as before...OK
+45/46 lane_host_test.test.a short prompt refused for room as it cuts in waits in the queue and then runs, as it does without cut_in...OK
+46/46 lane_host_test.test.a reply whose grammar refuses its forced close fails alone, with the grammar's words; a schema reaches its stream...OK
+All 46 tests passed.

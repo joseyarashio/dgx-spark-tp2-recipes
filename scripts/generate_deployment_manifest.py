@@ -26,7 +26,7 @@ def generate():
     engine_dir = "/home/joseyarashio/TensorFold-dsv41-zig"
     kit_dir = "/home/joseyarashio/dsv41-2m-kit/aot"
 
-    # rank0 binary = the exec line of the live rank0.sh (p19 runs out.p19, built from worktree ~/TensorFold-p19).
+    # rank0 binary = the exec line of the live rank0.sh (p20 runs out.p20, built from worktree ~/TensorFold-p20).
     # ENGINE_COMMIT_DIR overrides the git dir whose HEAD is the served engine commit.
     rank0_bin = os.path.join(engine_dir, "out/native/bin/tensorfold-native")
     for line in open("/home/joseyarashio/.cache/dsv41-1017-logs/rank0.sh"):

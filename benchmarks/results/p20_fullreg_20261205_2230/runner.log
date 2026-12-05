@@ -1,0 +1,7 @@
+2026-12-05 22:30:19 === p20 full regression start; live md5 f0bf180b (expect f0bf180b); n1 4.72 GiB, n2 5.55 GiB, swap n1 2.00 GiB; rank0 0 rank1 0 ===
+2026-12-05 23:19:43 scenario rc=0 ([23:19:42 + 49.4m] run_done {"elapsed_min": 49.4, "abort": []}); n1 3.49 GiB, n2 3.55 GiB, swap n1 2.03 GiB
+2026-12-05 23:19:43 summary rc=0
+2026-12-05 23:23:43 decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 87.7, "sweep_mtp_accept": 0.7309, "sweep_greedy_min": 78.58, "sweep_greedy_max": 95.33, "c2_agg": 113.46, "c2_streams_ok": true, "c4_agg": 147.46, "c4_streams_ok": true, "c8_)
+2026-12-05 23:33:44 idle tail end: n1 3.48 GiB, n2 3.50 GiB, swap n1 2.03 GiB
+2026-12-05 23:33:44 crash lines since start: 0; rank0 0 rank1 0; OOM kills since start: 0
+2026-12-05 23:33:45 === done ===

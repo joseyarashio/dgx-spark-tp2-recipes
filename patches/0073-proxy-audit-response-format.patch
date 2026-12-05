@@ -1,0 +1,73 @@
+diff --git a/proxy.py.bak.before-rfaudit b/proxy.py
+index 8f2ce92..a45e3c0 100644
+--- a/proxy.py.bak.before-rfaudit
++++ b/proxy.py
+@@ -32,6 +32,22 @@ SHADOW_TAIL_WINDOW = 12000
+ SHADOW_CHECK_STEP = 3000
+ SHORT_NO_THINK_MAX_TOKENS = int(os.environ.get("SPARK_PROXY_SHORT_NO_THINK_MAX_TOKENS", "256"))
+ DSML_CONTENT_MARKERS = ("<｜DSML｜", "</｜DSML｜", "<tool_call>")
++# Added-token spellings that must never appear inside a structured (response_format) reply's content.
++STRUCTURED_LEAK_MARKERS = ("<think>", "</think>", "｜DSML｜", "<dsml:", "</dsml:", "<｜end▁of▁sentence｜>", "<｜place▁holder")
++STRUCTURED_CONTENT_KEEP = 262144  # bytes of a structured reply's content kept to judge it as JSON at the end
++
++
++def _structure_kind(body_json: Any) -> Optional[str]:
++    """The structured-output kind a request asks for (response_format.type, or guided_json/guided_choice), or None."""
++    if not isinstance(body_json, dict):
++        return None
++    rf = body_json.get("response_format")
++    if isinstance(rf, dict) and isinstance(rf.get("type"), str):
++        return rf["type"][:32]
++    for k in ("guided_json", "guided_choice", "structured_outputs"):
++        if body_json.get(k) is not None:
++            return k
++    return None
+ # Reasoning-loop fallback: thinking chat completions ask the engine for the per-request loop stop
+ # ("loop_guard_stop": true). When the guard fires the engine ends the reply (finish_reason=content_filter,
+ # error.code=reasoning_loop) instead of forcing the think block closed (which makes DeepSeek call read_file under
+@@ -171,6 +187,10 @@ def _build_audit_meta(
+         "shadow_loop_ch": None,
+         "shadow_loop_period_chars": None,
+         "shadow_loop_at_chars": None,
++        "response_format": _structure_kind(body_json),
++        "structured_valid_json": None,
++        "structured_leak": None,
++        "_s_content": "",
+         "_first_tok_t": None,
+         "_tc_indices": set(),
+         "_r_tail": "",
+@@ -198,8 +218,25 @@ def _check_shadow_loop(audit: Dict[str, Any], force: bool = False) -> None:
+                 return
+ 
+ 
++def _judge_structured(audit: Dict[str, Any]) -> None:
++    """For a response_format request: whether its content parses as JSON, and whether an added-token spelling leaked."""
++    if audit.get("response_format") in (None, "text"):
++        return
++    txt = audit.get("_s_content") or ""
++    leaks = sorted({m for m in STRUCTURED_LEAK_MARKERS if m in txt})
++    audit["structured_leak"] = leaks[:4] if leaks else False
++    if audit.get("finish_reason") == "stop" and txt:
++        try:
++            json.loads(txt)
++            audit["structured_valid_json"] = True
++        except Exception:
++            audit["structured_valid_json"] = False
++
++
+ def _finalize_audit_record(audit: Dict[str, Any], **updates: Any) -> None:
+     _check_shadow_loop(audit, force=True)
++    audit.update({k: v for k, v in updates.items() if k == "outcome"})
++    _judge_structured(audit)
+     for k in [k for k in audit if k.startswith("_")]:
+         audit.pop(k, None)
+     audit.update(updates)
+@@ -263,6 +300,8 @@ def _update_audit_from_obj(audit: Dict[str, Any], obj: Any, now_perf: float) ->
+             t_txt = ch.get("text") if isinstance(ch.get("text"), str) else ""
+             if c_txt:
+                 audit["c_chars"] += len(c_txt)
++                if audit.get("response_format") not in (None, "text") and len(audit["_s_content"]) < STRUCTURED_CONTENT_KEEP:
++                    audit["_s_content"] += c_txt
+                 if audit.get("shadow_loop_ch") is None or not audit.get("dsml_in_content"):
+                     audit["_c_tail"] = (audit["_c_tail"] + c_txt)[-16000:]
+                 if not audit.get("dsml_in_content") and any(mk in audit["_c_tail"] for mk in DSML_CONTENT_MARKERS):

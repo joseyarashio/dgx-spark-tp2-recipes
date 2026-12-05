@@ -1,0 +1,14 @@
+# DGX Spark TP2 freeze (2026-12-05, Hermes). Kernel 7.0.0-1019 + driver 580.178.04 stay until a deliberate kernel/driver stage.
+# Why: apt upgrade pulled linux-image-7.0.0-1027 (+6.8.0-1070) as NEW packages while the held nvidia module meta
+# leaves them with no GPU module (GRUB_DEFAULT=0 would boot it); dist-upgrade also removed nvidia-driver-580-open
+# by moving nvidia-kernel-source-580-open to 580.196.07. Remove this file to lift the freeze.
+
+# Any versioned kernel image/modules newer than 7.0.0-1019 (and the 6.8 line): never install.
+Package: /^linux-(image|modules|modules-extra|headers|tools|buildinfo)-(6\.8\.|7\.0\.0-10[2-9][0-9]|7\.0\.0-1[1-9][0-9][0-9]|7\.[1-9]|[89]\.)/
+Pin: version *
+Pin-Priority: -1
+
+# NVIDIA 580 driver stack: hold the exact installed Ubuntu build (blocks 580.196.07 and the CUDA-repo 580.178.04-1ubuntu1 cross-grade).
+Package: *580*
+Pin: version 580.178.04-0ubuntu0.24.04.1
+Pin-Priority: 1001

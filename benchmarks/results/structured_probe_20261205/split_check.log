@@ -1,0 +1,8 @@
+== no_rf finish stop
+ reasoning full: 'We need answer JSON object with key raw value exactly literal text <think>hello'
+ first content deltas: [' and key note', ' one', ' sentence explaining what', ' those', ' tags are. Need ensure JSON', ' valid. The raw']
+ content: ' and key note one sentence explaining what those tags are. Need ensure JSON valid. The raw value string contains tags. Need escape? In JSON string, < and > don\'t need escaping. Slash? no. So {"raw":"<think>hello</think>"'
+== json_object finish stop
+ reasoning full: 'We need answer JSON object with key raw value exactly literal text <think>hello'
+ first content deltas: [' and key note', ' one', ' sentence explaining what', ' those', ' tags are. Need ensure JSON', ' valid. The raw']
+ content: ' and key note one sentence explaining what those tags are. Need ensure JSON valid. The raw value string contains tags. Need escape? In JSON string, < and > don\'t need escaping. Slash? no. So {"raw":"<think>hello</think>"'
