@@ -1,0 +1,13 @@
+=== Running Synthetic Vision Challenge Probe ===
+[Challenge 1: Circle/Red]
+Shape: Circle, Color: Red
+
+[Challenge 2: Square/Green]
+Shape: Square, Color: Green
+
+[Challenge 3: Count Quadrants]
+4
+
+[Challenge 4: OCR]
+INVOICE-8899
+

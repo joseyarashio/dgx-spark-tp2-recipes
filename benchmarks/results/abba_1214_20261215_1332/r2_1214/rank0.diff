@@ -1,0 +1,8 @@
+20c20
+<   --alias DeepSeek-V4.1-Flash-TF --alias DeepSeek-V4.1-Flash-1017-TF \
+---
+>   --alias DeepSeek-V4.1-Flash-TF \
+25c25
+<   --learn --learn-dir /home/joseyarashio/.cache/dsv41-nvme-imprint-1214 --learn-gib 186.26 \
+---
+>   --learn --learn-dir /home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r2_1214 --learn-gib 186.26 \

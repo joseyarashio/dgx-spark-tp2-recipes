@@ -1,0 +1,4 @@
+2026-12-15 10:05:50 start 1017 model=DeepSeek-V4.1-Flash-1017-TF
+tokenmap rc=0 probe 4/5
+vision rc=0
+loop: lowmed  t0.30        ok 48/48 loops 0 (0.0%) [content 0 / reasoning 0] finish_length 0 tok_mean 1364

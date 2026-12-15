@@ -152,6 +152,28 @@ sudo journalctl -u spark-ms-dtc -f
 - **[DeepSeek](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)**：官方開源檢查點與 43 層 FP32 路由偏置權重。
 - **[MiaAI-Lab](https://github.com/MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks)**：上游參考修補 Patch 0048 原生工具串流。
 
+## Current serving checkpoint: DeepSeek-V4.1-Flash-1214 (p21, 2026-12-15)
+
+Since 2026-12-15 the pair serves **DeepSeek-V4.1-Flash-1214** on the same p20 engine (`out.p20`, engine 0d2b0be1b) and the same launch flags; only the data changed.
+
+- **Weights:** [nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw) @ `307f7d7c` (exllamav3 1.7.4, `mul1`, 2.90 bpw, 43 shards). Its tensor names match the 1017 EXL3 layout, so `tf-dsv41-rank-cache` and the p20 loader read it unchanged. Differences from the 1017 pack: 4 extra `attn.compressor.ape` tensors (ignored), MTP dense matrices at 4 bpw instead of 6, F16 MTP `gate.bias`.
+- **Why not Mia-AiLab v3 or LibertAIDAI:** both store `indexer.wk` / `engram.wkv` (and Mia also the compressor) as plain F16. The p20 plan expects EXL3 trellises there and stops with `MissingTensor`; Mia's 74-patch engine is not applicable to p20.
+- **Engram:** shards 47 and 48 of `deepseek-ai/DeepSeek-V4.1-Flash-1214` @ `1589ebaa` (sha256 `d2f2b00b…`, `56f2a0e3…`, identical on both nodes). The 1214 tables differ from 1017's.
+- **Kit:** `~/dsv41-1214-kit` symlinks the shared kernels, RoPE tables, token map and `engram.json` from `dsv41-2m-kit`; `vision/gate_bias_vl.safetensors` holds the 43 1214 `ffn.gate.bias_vl` tensors extracted from the nixlab shards.
+- **Chat template:** the served template renders byte-identical to the 1214 `encoding/encoding.py` in 32/32 cases (chat, multi-turn, tools, thinking on/off, efforts); the tokenizer is unchanged from 1017. Check: `scripts/dsv41-1214/template_parity_check.py`.
+- **Imprint:** a fresh store at `~/.cache/dsv41-nvme-imprint-1214`. States learned on 1017 are not reused; the 1017 store stays for rollback.
+- **Launch:** `~/start-dsv41.sh` (= `scripts/start-dsv41.sh`) now starts 1214 from `~/.cache/dsv41-1214-logs/rank{0,1}.sh`. Served ids: `DeepSeek-V4.1-Flash-1214-TF`, `DeepSeek-V4.1-Flash-TF`, `current`, so OpenCodex `dgx_spark` needs no change. Rollback: `~/start-dsv41-1017.sh` (rank scripts in `scripts/rank-1017/`).
+- **Preparation:** `scripts/dsv41-1214/prepare.sh` (download check against `nixlab_expected_sha256.json`, CPU rank caches, kit, Node 2 sync) runs beside the live server.
+
+### 1214 vs 1017: ABBA full regression
+
+Four runs on 2026-12-15 (1017, 1214, 1214, 1017), each from an empty Imprint: OmniScenario-1h, decode gate (reps 3), 10 min idle tail. A result counts only when the 1214−1017 difference exceeds the A/A band, max(|r1−r4|, |r2−r3|). Results: `benchmarks/results/abba_1214_20261215_1332/` (split per run in `_split_by_run/`).
+
+- **Better on 1214:** decode-gate greedy 87.0 → 89.5 tok/s (+2.9%), MTP acceptance 0.7309 → 0.7373, C2 +3.3%, C8 +1.4%; M2 answers by effort 22 → 24; valid delivery in the main load +1.6%; S3a/S3b TTFT p50 −81% / −68%; S5 (vision) p95 −38%; loaded time at ≥2350 MHz 54% → 72%.
+- **Same:** 30-question bank 28/30 in all four runs (same two misses), tokenmap probe 4/5, vision probe 4/4, loop rate (0/739 and 0/771 on 1214), completions, 429s, memory floor (no sample under 3.0 GiB), no crash, rank restart or OOM.
+- **Worse or to watch:** uncached prefill +8.9% (1214 makes more parallel tool calls, so conversations grow faster). Seen once, in one run only: one DSML leak with one unparsable tool argument (a reply cut at 3000 tokens), one reply with 20 tool calls, one P0 rejected in a burst.
+- **Caveat:** a runner bug (`quiet()` reused the loop variable `i`) made run 3 reuse run 2's Imprint, so cache-dependent items (D1–D4, revisit) are excluded from the verdict.
+
 ## Host services (P16 consolidated, 2026-11-09)
 
 User units live in `systemd/` and are installed to `~/.config/systemd/user/` (linger enabled):

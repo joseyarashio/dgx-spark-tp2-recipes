@@ -1,0 +1,1 @@
+lowmed  t0.30        ok 48/48 loops 0 (0.0%) [content 0 / reasoning 0] finish_length 0 tok_mean 1364

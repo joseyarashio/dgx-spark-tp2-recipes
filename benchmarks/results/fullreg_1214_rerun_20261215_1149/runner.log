@@ -1,0 +1,11 @@
+2026-12-15 11:49:14 === 1214 full regression rerun start; model DeepSeek-V4.1-Flash-1214-TF; imprint-1214 states 53; n1 4.70 GiB, n2 5.57 GiB, swap n1 1.39 GiB, swap n2 0.91 GiB; rank0 0 rank1 0 ===
+2026-12-15 12:41:40 scenario rc=0 ([12:41:39 + 52.4m] run_done {"elapsed_min": 52.4, "abort": []}); n1 4.12 GiB, n2 4.18 GiB, swap n1 1.39 GiB, swap n2 0.91 GiB
+2026-12-15 12:41:40 summary rc=0
+2026-12-15 12:45:42 decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.36, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.37, "sweep_greedy_max": 97.39, "c2_agg": 121.06, "c2_streams_ok": true, "c4_agg": 146.16, "c4_streams_ok": true, "c8_agg": 156.59, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-15 12:55:43 idle tail end: n1 4.24 GiB, n2 4.16 GiB, swap n1 1.39 GiB, swap n2 0.91 GiB
+2026-12-15 12:55:43 crash lines since start: 0; rank0 0 rank1 0; OOM kills since start: 0
+2026-12-15 12:55:45 === done; 1214 left serving ===
+2026-12-15 12:55:45 === runner exit ===
+Triggered job: 1214 nixlab 全量回歸 A/B 報告（重跑） (9784f471f09c)
+  Next run: 2026-12-15T14:17:31+08:00
+  Ran now: succeeded.

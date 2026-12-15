@@ -24,12 +24,12 @@ def sha256_dir(path, ext=None):
 def generate():
     recipes_dir = "/home/joseyarashio/dgx-spark-tp2-recipes"
     engine_dir = "/home/joseyarashio/TensorFold-dsv41-zig"
-    kit_dir = "/home/joseyarashio/dsv41-2m-kit/aot"
+    kit_dir = "/home/joseyarashio/dsv41-1214-kit/aot"
 
     # rank0 binary = the exec line of the live rank0.sh (p20 runs out.p20, built from worktree ~/TensorFold-p20).
     # ENGINE_COMMIT_DIR overrides the git dir whose HEAD is the served engine commit.
     rank0_bin = os.path.join(engine_dir, "out/native/bin/tensorfold-native")
-    for line in open("/home/joseyarashio/.cache/dsv41-1017-logs/rank0.sh"):
+    for line in open("/home/joseyarashio/.cache/dsv41-1214-logs/rank0.sh"):
         if line.startswith("exec ") and "tensorfold-native" in line:
             rank0_bin = line.split()[1]
     commit_dir = os.environ.get("ENGINE_COMMIT_DIR", engine_dir)
@@ -39,7 +39,7 @@ def generate():
     kernel_manifest_sha256 = sha256_dir(kit_dir)
 
     launch_h = hashlib.sha256()
-    for sf in ["/home/joseyarashio/start-dsv41.sh", "/home/joseyarashio/.cache/dsv41-1017-logs/rank0.sh", "/home/joseyarashio/.cache/dsv41-1017-logs/rank1.sh"]:
+    for sf in ["/home/joseyarashio/start-dsv41.sh", "/home/joseyarashio/.cache/dsv41-1214-logs/rank0.sh", "/home/joseyarashio/.cache/dsv41-1214-logs/rank1.sh"]:
         if os.path.exists(sf):
             launch_h.update(open(sf, "rb").read())
     launch_config_sha256 = launch_h.hexdigest()
@@ -52,8 +52,8 @@ def generate():
                 return round(int(line.split()[1]) / 1024 / 1024, 2)
         return None
     import re, urllib.request
-    rank0 = open("/home/joseyarashio/.cache/dsv41-1017-logs/rank0.sh").read()
-    rank1 = open("/home/joseyarashio/.cache/dsv41-1017-logs/rank1.sh").read()
+    rank0 = open("/home/joseyarashio/.cache/dsv41-1214-logs/rank0.sh").read()
+    rank1 = open("/home/joseyarashio/.cache/dsv41-1214-logs/rank1.sh").read()
     pool = int(re.search(r"--pool (\d+)", rank1).group(1))
     prompt_cache = float(re.search(r"--prompt-cache-gib ([0-9.]+)", rank0).group(1))
     parallel = int(re.search(r"--parallel (\d+)", rank0).group(1))
@@ -91,6 +91,20 @@ def generate():
             "proxy_sha256": proxy_sha256
         },
         "engine_binaries": binaries,
+        "model_checkpoint": {
+            "served_name": re.search(r"--name (\S+)", rank0).group(1),
+            "model_dir": re.search(r"serve \\\n\s+(\S+)", rank0).group(1),
+            "rank1_engram_dir": re.search(r"--engram (\S+)", rank1).group(1),
+            "rank1_kit": re.search(r"--vision-bias (\S+)", rank1).group(1).rsplit("/vision/", 1)[0],
+            "rank1_rank_cache_dir": rank1.split("\\\n")[2].strip(),
+            "source": "nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw@307f7d7c (base deepseek-ai/DeepSeek-V4.1-Flash-1214@1589ebaa)",
+            "engram_shards_sha256": {
+                "model-00047-of-00048.safetensors": "d2f2b00b1913d0c508acee1c04051c648ce9dcf4e0328702fc5f0ed4d14dc7bf",
+                "model-00048-of-00048.safetensors": "56f2a0e34e77d02ced3a9a25569283b1836dd0480faeb5c26811d9fdb70e9ead"
+            },
+            "vision_bias_sha256": sha256_file(re.search(r"--vision-bias (\S+)", rank1).group(1)),
+            "rank_cache_files": sorted(os.listdir(rank1.split("\\\n")[2].strip()))
+        },
         "memory_audit_ledger": {
             "measured_at": subprocess.run(["date", "+%F %T %z"], capture_output=True, text=True).stdout.strip(),
             "rank0_engine_active_gib": active_gib,

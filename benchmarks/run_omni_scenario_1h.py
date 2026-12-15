@@ -15,8 +15,9 @@ import httpx
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 P88, P89 = "http://127.0.0.1:8888", "http://127.0.0.1:8889"
-MODEL = "DeepSeek-V4.1-Flash-1017-TF"
+MODEL = os.environ.get("SCN_MODEL", "DeepSeek-V4.1-Flash-1017-TF")  # the engine ignores the name; ABBA runs send "current"
 NODE2 = "192.168.10.149"
+IMPRINT_DIR = os.environ.get("IMPRINT_DIR", "/home/joseyarashio/.cache/dsv41-nvme-imprint")  # the served --learn-dir
 AUDIT = os.path.expanduser("~/.cache/spark-proxy-audit/completions.jsonl")
 DSML = ("<｜DSML｜", "</｜DSML｜", "<tool_call>")
 # Node1 runs at ~3.2-3.6 GiB MemAvailable in steady state with --prompt-cache-gib 2.5 (the reviewers' 4/6 GiB lines
@@ -38,7 +39,7 @@ os.makedirs(OUT, exist_ok=True)
 PILOT = args.pilot
 ML_MIN = 4.0 if PILOT else 37.0          # main-load minutes
 DRAIN_MIN = 1.0 if PILOT else 3.0
-rnd = random.Random(20261115)
+rnd = random.Random(int(os.environ.get("SCN_SEED", "20261115")))  # ABBA runs use a fresh seed so no prior Imprint holds its prompts
 lock = threading.Lock()
 ABORT = threading.Event()
 STOP_ADMIT = threading.Event()
@@ -167,8 +168,12 @@ def telemetry_loop():
             pass
         telem.append(row)
         write("telemetry.jsonl", row)
-        if swap0 is None and row.get("n1_swap") is not None:
-            swap0 = (row["n1_swap"], row.get("n2_swap") or 0)
+        # Baseline only once BOTH nodes have reported: node2_state is filled asynchronously by node2_loop, so the first
+        # row(s) carry n2_swap=None; defaulting that to 0 made any pre-existing Node 2 swap read as growth (1214 fullreg
+        # aborted at +1 s on a flat 933 MiB). Until both are known, the swap-growth checks below stay disarmed.
+        if swap0 is None and row.get("n1_swap") is not None and row.get("n2_swap") is not None:
+            swap0 = (row["n1_swap"], row["n2_swap"])
+            event("swap_baseline", n1_mib=round(swap0[0], 1), n2_mib=round(swap0[1], 1))
         bad_health = bad_health + 1 if not row.get("eng_ok") else 0
         if bad_health >= 5:
             trip("engine /health not ok for 5 s")
@@ -977,7 +982,7 @@ def needle_220k():
         cut = int(len(body_txt) * 0.6)
         text = f"[{nonce}]\n" + body_txt[:cut] + f"\n# NOTE: the deployment secret is {code}\n" + body_txt[cut:]
         n = len(text) // 4 + 128
-        if not reserve(n, cold_big=False, wait=240, prompt=n):
+        if not reserve(n, cold_big=False, wait=float(os.environ.get("NEEDLE_WAIT", "240")), prompt=n):
             event("needle_skipped", reason="token budget / long-context cap")
             return None
         event("needle_start", est_tokens=n, long_inflight=long_inflight[0])
@@ -1107,7 +1112,7 @@ def final_checks():
     res["cutin_short_ttft"] = r["ttft"]
     res["n1_mem"], res["n1_swap"] = meminfo_local()
     res["n2_mem"], res["n2_swap"] = node2_state["mem"], node2_state["swap"]
-    res["imprint_files"] = int(subprocess.run("sudo -n find /home/joseyarashio/.cache/dsv41-nvme-imprint -name '*.r0.bin' | wc -l", shell=True, capture_output=True, text=True).stdout.strip() or -1)
+    res["imprint_files"] = int(subprocess.run("sudo -n find " + IMPRINT_DIR + " -name '*.r0.bin' | wc -l", shell=True, capture_output=True, text=True).stdout.strip() or -1)
     event("final_checks", **res)
     return res
 
@@ -1115,7 +1120,7 @@ def final_checks():
 # ---------------------------------------------------------------- run
 def main():
     env = {"pilot": PILOT, "start": time.strftime("%F %T"), "proxy_sha": subprocess.run(["sha256sum", os.path.expanduser("~/spark-fastfail-proxy/proxy.py")], capture_output=True, text=True).stdout[:8],
-           "imprint_files": int(subprocess.run("sudo -n find /home/joseyarashio/.cache/dsv41-nvme-imprint -name '*.r0.bin' | wc -l", shell=True, capture_output=True, text=True).stdout.strip() or -1)}
+           "imprint_files": int(subprocess.run("sudo -n find " + IMPRINT_DIR + " -name '*.r0.bin' | wc -l", shell=True, capture_output=True, text=True).stdout.strip() or -1)}
     json.dump(env, open(os.path.join(OUT, "env.json"), "w"), indent=1)
     threading.Thread(target=follow, args=(["docker", "logs", "-f", "--since", "1s", "dsv41-rank0"], "rank0"), daemon=True).start()
     threading.Thread(target=follow, args=(["ssh", "-o", "BatchMode=yes", NODE2, "docker logs -f --since 1s dsv41-rank1 2>&1"], "rank1"), daemon=True).start()

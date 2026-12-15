@@ -54,9 +54,15 @@ p0 = by["P0"]
 out["gates"]["P0_probe"] = {"n": len(p0), "ok": sum(1 for r in p0 if r.get("status") == 200), "ttft_p50": q([r.get("ttft") for r in p0], .5),
                             "ttft_p95": q([r.get("ttft") for r in p0], .95), "ttft_max": q([r.get("ttft") for r in p0], 1)}
 loaded = [t for t in tel if (t.get("px_active") or 0) > 0]
+def swap_delta(tel, k):
+    v = [t[k] for t in tel if isinstance(t.get(k), (int, float))]
+    return round(v[-1] - v[0], 1) if v else None
+
+
 out["gates"]["mem"] = {"n1_min": round(min(t.get("n1_mem") or 99 for t in tel), 2), "n2_min": round(min(t.get("n2_mem") or 99 for t in tel), 2),
-                       "n1_swap_delta_mib": round((tel[-1].get("n1_swap") or 0) - (tel[0].get("n1_swap") or 0), 1),
-                       "n2_swap_delta_mib": round((tel[-1].get("n2_swap") or 0) - (tel[0].get("n2_swap") or 0), 1)}
+                       # first/last numeric sample: Node 2 swap is None in the first rows (filled asynchronously)
+                       "n1_swap_delta_mib": swap_delta(tel, "n1_swap"),
+                       "n2_swap_delta_mib": swap_delta(tel, "n2_swap")}
 out["observe"]["clock_loaded"] = {"ticks": len(loaded), "ge2350_pct": round(100 * sum(1 for t in loaded if (t.get("n1_clock") or 0) >= 2350) / max(1, len(loaded)), 1),
                                   "n1_clock_p50": q([t.get("n1_clock") for t in loaded], .5), "n1_temp_max": max((t.get("n1_temp") or 0) for t in tel)}
 out["xfail"]["S2_all_reasoning"] = f"{sum(1 for r in by['S2'] if r.get('xfail_all_reasoning'))}/{len(by['S2'])}"

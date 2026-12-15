@@ -55,7 +55,7 @@ def agent(i):
     ])
     msgs = [{"role": "system", "content": "You are a coding agent. Think carefully, then answer precisely."},
             {"role": "user", "content": f"Repository snapshot [{salt}]:\n```python\n{corpus}\n```\n\n{task}"}]
-    return {"messages": msgs, "max_tokens": 16384, "reasoning_effort": "max"}, {"think": True}
+    return {"messages": msgs, "max_tokens": int(os.environ.get("AGENT_MAX", "16384")), "reasoning_effort": "max"}, {"think": True}
 
 
 def run(scn, i, arm):
@@ -103,9 +103,10 @@ def run(scn, i, arm):
                         loop_ch = "content"
                     elif LOOP.search("".join(r)[-12000:]):
                         loop_ch = "reasoning"
-                    if loop_ch:
+                    if loop_ch and os.environ.get("LOOP_CUT", "1") == "1":
                         fin = "loop_cut"
                         break
+                    loop_ch = None
     except Exception as e:
         err = str(e)[:120]
     ct, rt = "".join(c), "".join(r)

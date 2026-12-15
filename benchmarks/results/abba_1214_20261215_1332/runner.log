@@ -1,0 +1,39 @@
+2026-12-15 13:32:40 === ABBA start, seed 20261215; watchdog timer stopped (it heals with 1017) ===
+2026-12-15 13:33:10 [r1_1017] restart with fresh Imprint /home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r1_1017
+2026-12-15 13:34:01 [r1_1017] start rc=0 in 51s; === DeepSeek-V4.1-Flash-1017-TF is LIVE on port 8888! ===
+2026-12-15 13:34:10 [r1_1017] run start; model DeepSeek-V4.1-Flash-1017-TF; [dsv41-debug] Imprint bound: dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r1_1017/00000000564b5344, states=0, disk=0.00 GiB of cap 186.26 GiB, ttl=0s; ; start temp 44/46; n1 5.88 GiB, n2 6.64 GiB, swap n1 1.34 GiB, swap n2 0.91 GiB; rank0 0 rank1 0
+2026-12-15 14:30:35 [r1_1017] scenario rc=0 ([14:30:34 + 56.4m] run_done {"elapsed_min": 56.4, "abort": []}); n1 4.10 GiB, n2 4.15 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB
+2026-12-15 14:34:38 [r1_1017] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 86.87, "sweep_mtp_accept": 0.7309, "sweep_greedy_min": 77.23, "sweep_greedy_max": 95.21, "c2_agg": 114.21, "c2_streams_ok": true, "c4_agg": 142.66, "c4_streams_ok": true, "c8_agg": 156.66, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-15 14:44:38 [r1_1017] idle tail end: n1 4.11 GiB, n2 4.19 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB
+2026-12-15 14:44:39 [r1_1017] crash lines: 0; rank0 0 rank1 0; OOM kills: 0; imprint r0 files 261
+2026-12-15 14:45:11 [r2_1214] restart with fresh Imprint /home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r2_1214
+2026-12-15 14:45:56 [r2_1214] start rc=0 in 45s; === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+2026-12-15 14:46:06 [r2_1214] run start; model DeepSeek-V4.1-Flash-1214-TF; [dsv41-debug] Imprint bound: dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r2_1214/00000000564b5344, states=0, disk=0.00 GiB of cap 186.26 GiB, ttl=0s; ; start temp 44/45; n1 5.96 GiB, n2 6.70 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB; rank0 0 rank1 0
+2026-12-15 15:36:58 [r2_1214] scenario rc=0 ([15:36:57 + 50.9m] run_done {"elapsed_min": 50.9, "abort": []}); n1 3.86 GiB, n2 3.99 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB
+2026-12-15 15:40:57 [r2_1214] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.44, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.18, "sweep_greedy_max": 97.28, "c2_agg": 117.95, "c2_streams_ok": true, "c4_agg": 141.63, "c4_streams_ok": true, "c8_agg": 158.45, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-15 15:50:58 [r2_1214] idle tail end: n1 3.89 GiB, n2 4.01 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB
+2026-12-15 15:50:59 [r2_1214] crash lines: 0; rank0 0 rank1 0; OOM kills: 0; imprint r0 files 256
+2026-12-15 15:51:31 [r2_1214] restart with fresh Imprint /home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r2_1214
+2026-12-15 15:52:16 [r2_1214] start rc=0 in 45s; === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+2026-12-15 15:52:26 [r2_1214] run start; model DeepSeek-V4.1-Flash-1214-TF; [dsv41-debug] Imprint bound: dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r2_1214/00000000564b5344, states=0, disk=0.00 GiB of cap 186.26 GiB, ttl=0s; 
+[dsv41-debug] Imprint bound: dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r2_1214/00000000564b5344, states=256, disk=13.44 GiB of cap 186.26 GiB, ttl=0; start temp 44/45; n1 6.00 GiB, n2 6.70 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB; rank0 0 rank1 0
+2026-12-15 16:43:24 [r2_1214] scenario rc=0 ([16:43:23 + 51.0m] run_done {"elapsed_min": 51.0, "abort": []}); n1 3.91 GiB, n2 4.10 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB
+2026-12-15 16:48:22 [r2_1214] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.62, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.67, "sweep_greedy_max": 97.33, "c2_agg": 118.35, "c2_streams_ok": true, "c4_agg": 147.2, "c4_streams_ok": true, "c8_agg": 157.51, "c8_streams_ok": true, "checks": {"sweep_greed)
+2026-12-15 16:58:22 [r2_1214] idle tail end: n1 3.95 GiB, n2 4.19 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB
+2026-12-15 16:58:23 [r2_1214] crash lines: 0; rank0 0 rank1 0; OOM kills: 0; imprint r0 files 494
+2026-12-15 16:58:53 [r2_1017] restart with fresh Imprint /home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r2_1017
+2026-12-15 16:59:38 [r2_1017] start rc=0 in 45s; === DeepSeek-V4.1-Flash-1017-TF is LIVE on port 8888! ===
+2026-12-15 16:59:48 [r2_1017] run start; model DeepSeek-V4.1-Flash-1017-TF; [dsv41-debug] Imprint bound: dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-abba-r2_1017/00000000564b5344, states=0, disk=0.00 GiB of cap 186.26 GiB, ttl=0s; ; start temp 44/45; n1 5.89 GiB, n2 6.75 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB; rank0 0 rank1 0
+2026-12-15 17:51:36 [r2_1017] scenario rc=0 ([17:51:35 + 51.8m] run_done {"elapsed_min": 51.8, "abort": []}); n1 3.90 GiB, n2 4.14 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB
+2026-12-15 17:55:38 [r2_1017] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 87.13, "sweep_mtp_accept": 0.7309, "sweep_greedy_min": 77.94, "sweep_greedy_max": 94.85, "c2_agg": 114.47, "c2_streams_ok": true, "c4_agg": 145.03, "c4_streams_ok": true, "c8_agg": 154.96, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-15 18:05:39 [r2_1017] idle tail end: n1 3.90 GiB, n2 4.15 GiB, swap n1 1.33 GiB, swap n2 0.91 GiB
+2026-12-15 18:05:39 [r2_1017] crash lines: 0; rank0 0 rank1 0; OOM kills: 0; imprint r0 files 241
+2026-12-15 18:05:43 final: 1017 rank0.sh restored (e8fc6035b70c); 1214 rank0.sh without 1017 alias
+2026-12-15 18:06:33 final start rc=0 === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+2026-12-15 18:06:38 final ids: DeepSeek-V4.1-Flash-1214-TF DeepSeek-V4.1-Flash-TF current
+2026-12-15 18:06:38 watchdog timer restarted
+2026-12-15 18:06:38 === ABBA done; 1214 left serving ===
+2026-12-15 18:06:38 === runner exit ===
+Triggered job: 1214 vs 1017 ABBA 全量回歸報告 (fd87c4c64674)
+  Next run: 2026-12-15T22:32:37.532829+08:00
+  Ran now: succeeded.

@@ -1,0 +1,57 @@
+{
+ "env": {
+  "pilot": false,
+  "start": "2026-12-15 16:59:48",
+  "proxy_sha": "6003532d",
+  "imprint_files": 0
+ },
+ "preflight": {
+  "int_effort_400": true,
+  "xhigh_200": true,
+  "xhigh_engine": {
+   "prompt": 40,
+   "cached": 0,
+   "thinking": true,
+   "effort": "xhigh",
+   "tokens": 15,
+   "finish": "stop"
+  },
+  "over_context_4xx": true,
+  "over_context_status": 400,
+  "malformed_json_4xx": true,
+  "malformed_json_status": 400,
+  "cancel_32k_release_s": 12.76,
+  "cancel_32k_cancelled": "prefill",
+  "cancel_100k_release_s": 5.84,
+  "cancel_100k_cancelled": "prefill",
+  "bad_lines": 0
+ },
+ "standard": {
+  "omni_standard": {
+   "rc": 0,
+   "s": 38.4
+  },
+  "full_eval": {
+   "rc": 0,
+   "s": 324.8
+  }
+ },
+ "final": {
+  "close_wait_8888_8889": 0,
+  "probes": [
+   0.1,
+   0.084,
+   0.083,
+   0.086,
+   0.087
+  ],
+  "cutin_short_ttft": 2.03,
+  "n1_mem": 3.8756027221679688,
+  "n1_swap": 1358.68359375,
+  "n2_mem": 4.169548034667969,
+  "n2_swap": 931.89453125,
+  "imprint_files": 241
+ },
+ "abort": [],
+ "elapsed_min": 51.8
+}

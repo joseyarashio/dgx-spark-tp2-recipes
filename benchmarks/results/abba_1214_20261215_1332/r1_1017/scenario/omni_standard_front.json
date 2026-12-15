@@ -1,0 +1,188 @@
+{
+  "benchmark": "OmniBench-Principal-Test",
+  "profile": "standard",
+  "timestamp": "2026-12-15 13:35:17",
+  "system_before": {
+    "time": "2026-12-15 13:35:17",
+    "engine_8888": {
+      "status": "ok",
+      "model": "DeepSeek-V4.1-Flash-1017-TF",
+      "model_ids": [
+        "DeepSeek-V4.1-Flash-1017-TF",
+        "DeepSeek-V4.1-Flash-TF",
+        "current"
+      ],
+      "max_batch_size": 8,
+      "warming": false,
+      "memory": {
+        "active": 113241050404,
+        "cache": 0,
+        "peak": 113241050404
+      },
+      "live": {
+        "connections": 0,
+        "waiting": 0,
+        "decode_tokens_per_second": 0.0,
+        "prefill_tokens_per_second": 0.0
+      }
+    },
+    "proxy_8889": {
+      "status": "ok",
+      "model": "DeepSeek-V4.1-Flash-1017-TF",
+      "model_ids": [
+        "DeepSeek-V4.1-Flash-1017-TF",
+        "DeepSeek-V4.1-Flash-TF",
+        "current"
+      ],
+      "max_batch_size": 8,
+      "warming": false,
+      "memory": {
+        "active": 113241050404,
+        "cache": 0,
+        "peak": 113241050404
+      },
+      "live": {
+        "connections": 0,
+        "waiting": 0,
+        "decode_tokens_per_second": 0.0,
+        "prefill_tokens_per_second": 0.0
+      }
+    }
+  },
+  "dimensions": {
+    "quality": {
+      "math_gsm8k": {
+        "passed": true,
+        "ttft": 0.1837,
+        "wall_s": 4.9177
+      },
+      "mmlu_moe": {
+        "passed": true,
+        "ttft": 0.28,
+        "wall_s": 0.331
+      },
+      "ifeval_rules": {
+        "passed": true,
+        "interconnect_count": 2,
+        "ends_done": true
+      },
+      "python_code": {
+        "passed": true
+      }
+    },
+    "tool_eval": {
+      "tool_choice_required": {
+        "passed": true,
+        "tool_called": true,
+        "clean_token": true
+      },
+      "tool_choice_auto_plain": {
+        "passed": true
+      }
+    },
+    "prefill": {
+      "prefill_8k_cold": {
+        "prompt_tokens": 5876,
+        "prefill_s": 2.907708875,
+        "tok_s": 2020.8
+      },
+      "prefill_8k_cached": {
+        "cached_tokens": 4096,
+        "ttft_s": 0.9256
+      },
+      "vision_scratch_arena": {
+        "turn1_ttft": 0.727,
+        "turn2_ttft": 3.7857,
+        "turn2_cached": 0
+      }
+    },
+    "decode": {
+      "decode_greedy": {
+        "tokens_per_second": 49.18049449901139,
+        "mtp_acceptance": 0.766
+      },
+      "decode_sampling": {
+        "tokens_per_second": 42.99225120291885
+      }
+    },
+    "concurrency": {
+      "concurrency_c1": {
+        "wall_s": 2.43,
+        "total_tokens": 128,
+        "aggregate_tok_s": 52.61
+      },
+      "concurrency_c2": {
+        "wall_s": 2.52,
+        "total_tokens": 256,
+        "aggregate_tok_s": 101.4
+      },
+      "concurrency_c4": {
+        "wall_s": 6.41,
+        "total_tokens": 512,
+        "aggregate_tok_s": 79.89
+      },
+      "cut_in_32k": {
+        "short_ttft_s": 1.5243,
+        "passed": true
+      }
+    },
+    "fault_and_storage": {
+      "cuda_graph_stability": {
+        "engine_healthy": true
+      },
+      "nvme_cold_storage": {
+        "imprint_active": false,
+        "snapshot_files": 0,
+        "total_mb": 0.0
+      }
+    }
+  },
+  "system_after": {
+    "time": "2026-12-15 13:36:12",
+    "engine_8888": {
+      "status": "ok",
+      "model": "DeepSeek-V4.1-Flash-1017-TF",
+      "model_ids": [
+        "DeepSeek-V4.1-Flash-1017-TF",
+        "DeepSeek-V4.1-Flash-TF",
+        "current"
+      ],
+      "max_batch_size": 8,
+      "warming": false,
+      "memory": {
+        "active": 113283042596,
+        "cache": 0,
+        "peak": 113283042596
+      },
+      "live": {
+        "connections": 1,
+        "waiting": 0,
+        "decode_tokens_per_second": 19.0,
+        "prefill_tokens_per_second": 2023.2
+      }
+    },
+    "proxy_8889": {
+      "status": "ok",
+      "model": "DeepSeek-V4.1-Flash-1017-TF",
+      "model_ids": [
+        "DeepSeek-V4.1-Flash-1017-TF",
+        "DeepSeek-V4.1-Flash-TF",
+        "current"
+      ],
+      "max_batch_size": 8,
+      "warming": false,
+      "memory": {
+        "active": 113283042596,
+        "cache": 0,
+        "peak": 113283042596
+      },
+      "live": {
+        "connections": 1,
+        "waiting": 0,
+        "decode_tokens_per_second": 19.0,
+        "prefill_tokens_per_second": 2023.2
+      }
+    }
+  },
+  "total_elapsed_seconds": 55.68
+}

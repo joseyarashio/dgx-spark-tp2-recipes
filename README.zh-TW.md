@@ -142,3 +142,24 @@ sudo journalctl -u spark-ms-dtc -f
 - 單一 LRU 程式碼題 95 → 91 tok/s，MTP 接受率 0.80 → 0.74。原因是輸出從第 89 字元起就不同了：自適應深度多猜了（350 → 377），猜中的數量卻不變（281 → 279）。這不是引擎退步，MTP 草稿路徑也不讀 Engram。
 
 **解碼門檻。** 不要只用一道題當門檻，單題速度跟著輸出內容走：9 道程式碼題的 greedy 在 79–96 tok/s、接受率在 0.64–0.80 之間。`benchmarks/run_decode_gate.py` 改取 9 題程式碼掃描的中位數，加上 C2/C4/C8 併發。測試走 8889、先等空檔，有外部流量的樣本直接剔除。達到 `benchmarks/gates/decode_gate_baseline.json` 的 95% 才算通過。目前基準（3 輪，每題波動 < 1 tok/s）是 greedy 中位數 88.10 tok/s、MTP 0.731、C2 117.3、C4 143.4、C8 157.1。只有在刻意的變更通過完整回歸後，才用 `--write-baseline` 重設基準。
+
+## 目前服務版本：DeepSeek-V4.1-Flash-1214（p21，2026-12-15）
+
+自 2026-12-15 起改服務 **DeepSeek-V4.1-Flash-1214**。引擎仍是 p20（`out.p20`，engine 0d2b0be1b），啟動參數不變，只換資料。
+
+- **權重：** [nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw) @ `307f7d7c`（exllamav3 1.7.4、`mul1`、2.90 bpw、43 個 shard）。tensor 名稱與 1017 EXL3 相同，p20 引擎與 `tf-dsv41-rank-cache` 不需修改。與 1017 版的差異：多 4 個 `attn.compressor.ape`（引擎忽略）、MTP dense 為 4 bpw（1017 版 6 bpw）、MTP `gate.bias` 為 F16。
+- **不用 Mia-AiLab v3 / LibertAIDAI 的原因：** 兩者把 `indexer.wk`、`engram.wkv`（Mia 另含 compressor）存成 F16，p20 預期 EXL3 trellis，載入時報 `MissingTensor`；Mia 的 74 個 patch 套不上 p20。
+- **Engram：** `deepseek-ai/DeepSeek-V4.1-Flash-1214` @ `1589ebaa` 的 shard 47、48（sha256 `d2f2b00b…`、`56f2a0e3…`，兩台一致）。1214 的 Engram 表與 1017 不同。
+- **Kit：** `~/dsv41-1214-kit` 以 symlink 共用 `dsv41-2m-kit` 的 kernel、RoPE、token map、`engram.json`；`vision/gate_bias_vl.safetensors` 是從 nixlab shard 抽出的 43 個 1214 `ffn.gate.bias_vl`。
+- **Chat template：** 線上 template 與 1214 `encoding/encoding.py` 在 32 種組合下逐字相同；tokenizer 與 1017 相同。檢查腳本：`scripts/dsv41-1214/template_parity_check.py`。
+- **Imprint：** 新目錄 `~/.cache/dsv41-nvme-imprint-1214`；1017 的快取保留供回退。
+- **啟動：** `~/start-dsv41.sh` 現在啟動 1214（rank 腳本在 `~/.cache/dsv41-1214-logs/`）。對外 id：`DeepSeek-V4.1-Flash-1214-TF`、`DeepSeek-V4.1-Flash-TF`、`current`，OpenCodex 不用改。回退：`~/start-dsv41-1017.sh`。
+
+### 1214 對 1017：ABBA 全量回歸
+
+2026-12-15 依 1017、1214、1214、1017 順序跑四輪，每輪從空 Imprint 起跑（OmniScenario-1h、decode gate reps 3、10 分鐘閒置）。差異超過 A/A 帶 max(|r1−r4|, |r2−r3|) 才算數。資料：`benchmarks/results/abba_1214_20261215_1332/`。
+
+- **1214 較好：** decode gate greedy 87.0 → 89.5 tok/s（+2.9%）、MTP 0.7309 → 0.7373、C2 +3.3%、C8 +1.4%；M2 依 effort 答對 22 → 24；主負載有效交付 +1.6%；S3a/S3b TTFT p50 −81% / −68%；S5 看圖 p95 −38%；負載中 ≥2350 MHz 時間 54% → 72%。
+- **持平：** 30 題庫四輪都 28/30（同兩題錯）、tokenmap 4/5、看圖 4/4、迴圈率、完成數、429、記憶體下限（無樣本低於 3.0 GiB）、無崩潰／重啟／OOM。
+- **較差或待觀察：** 需重算的 prefill +8.9%（1214 平行 tool call 較多，對話長得較快）。只在單一輪出現一次：1 次 DSML 外洩加 1 次 tool 參數無法解析（該回覆在 3000 token 截斷）、1 次單回覆 20 個 tool call、1 次 burst 中 P0 被拒。
+- **注意：** runner 的 `quiet()` 重用了迴圈變數 `i`，第 3 輪沿用了第 2 輪的 Imprint，D1–D4 與 revisit 等快取相關項目不納入判定。

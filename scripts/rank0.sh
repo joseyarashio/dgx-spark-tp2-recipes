@@ -15,12 +15,12 @@ if [ "${DROP_REASONING_HISTORY:-1}" = "1" ]; then
     DROP_REASONING_FLAG="--drop-reasoning-history --keep-last-n-reasoning 2"
 fi
 exec /home/joseyarashio/TensorFold-dsv41-zig/out.p20/native/bin/tensorfold-native serve \
-  /home/joseyarashio/models/DeepSeek-V4.1-Flash-1017-EXL3-2.9bpw \
-  --host 0.0.0.0 --port 8888 --name DeepSeek-V4.1-Flash-1017-TF \
+  /home/joseyarashio/models/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab \
+  --host 0.0.0.0 --port 8888 --name DeepSeek-V4.1-Flash-1214-TF \
   --alias DeepSeek-V4.1-Flash-TF \
   --alias current \
   --context 1048576 --parallel 8 --thinking --max-tokens 32768 --loop-guard \
   $DROP_REASONING_FLAG \
   --prompt-cache-gib 2.0 \
-  --learn --learn-dir /home/joseyarashio/.cache/dsv41-nvme-imprint --learn-gib 186.26 \
+  --learn --learn-dir /home/joseyarashio/.cache/dsv41-nvme-imprint-1214 --learn-gib 186.26 \
   --temperature 0.30 --top-p 0.95 --top-k 20 --backend cuda

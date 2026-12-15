@@ -7,13 +7,13 @@ PORT="8888"
 TF_PORT="29620"
 
 IMAGE="tensorfold-glm53:v0.6.0"
-MODEL_DIR="/home/joseyarashio/models/DeepSeek-V4.1-Flash-1017-EXL3-2.9bpw"
-ENGRAM_DIR="/home/joseyarashio/dsv41-engram-1017"
-KIT_DIR="/home/joseyarashio/dsv41-2m-kit"
+MODEL_DIR="/home/joseyarashio/models/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab"
+ENGRAM_DIR="/home/joseyarashio/dsv41-engram-1214"
+KIT_DIR="/home/joseyarashio/dsv41-1214-kit"
 TOKEN_MAP="/home/joseyarashio/.cache/dsv41-1017-rank-cache/dsv41_token_map.json"  # compressed Engram map (sha de40bcdd, matches kit engram.json); the kit file is identity
 
 if [ ! -f "$KIT_DIR/vision/gate_bias_vl.safetensors" ]; then
-  echo "ERROR: 1017 vision kit is not ready at $KIT_DIR"
+  echo "ERROR: 1214 vision kit is not ready at $KIT_DIR"
   exit 1
 fi
 # Engram hashes token ids through this map; it must be the one kit engram.json was built with
@@ -27,17 +27,17 @@ if got != want:
 print(f"token map ok: {got[:16]} matches engram.json")
 PY
 ssh -o BatchMode=yes joseyarashio@"$WORKER_IP" "python3 -c 'import hashlib,json,sys; w=json.load(open(\"$KIT_DIR/engram.json\"))[\"token_map_sha256\"]; g=hashlib.sha256(open(\"$TOKEN_MAP\",\"rb\").read()).hexdigest(); sys.exit(0 if g==w else \"ERROR: node2 token map \"+g[:16]+\" != \"+w[:16])'" || exit 1
-grep -q -- "--token-map $TOKEN_MAP " <(ssh -o BatchMode=yes joseyarashio@"$WORKER_IP" "tr '\n' ' ' < /home/joseyarashio/.cache/dsv41-1017-logs/rank1.sh") || { echo "ERROR: node2 rank1.sh --token-map is not $TOKEN_MAP"; exit 1; }
-CACHE_DIR="/home/joseyarashio/.cache/dsv41-plusten-rank-cache/tf-ds-rank"
-SERVED_NAME="DeepSeek-V4.1-Flash-1017-TF"
+grep -q -- "--token-map $TOKEN_MAP " <(ssh -o BatchMode=yes joseyarashio@"$WORKER_IP" "tr '\n' ' ' < /home/joseyarashio/.cache/dsv41-1214-logs/rank1.sh") || { echo "ERROR: node2 rank1.sh --token-map is not $TOKEN_MAP"; exit 1; }
+CACHE_DIR="/home/joseyarashio/.cache/dsv41-1214-rank-cache/tf-ds-rank"
+SERVED_NAME="DeepSeek-V4.1-Flash-1214-TF"
 
 SERVER_BIN="/home/joseyarashio/TensorFold-dsv41-zig/out/native/bin/tensorfold-native"
 LANES_BIN="/home/joseyarashio/TensorFold-dsv41-zig/out/bin/tf-dsv41-lanes"
 
-echo "=== Starting DeepSeek-V4.1-Flash-1017-TF (Native Zig TP=2) ==="
+echo "=== Starting DeepSeek-V4.1-Flash-1214-TF (Native Zig TP=2) ==="
 
 if [ ! -f "$MODEL_DIR/config.json" ] || [ ! -f "$MODEL_DIR/model.safetensors.index.json" ]; then
-  echo "ERROR: 1017 EXL3 checkpoint is not ready at $MODEL_DIR"
+  echo "ERROR: 1214 EXL3 checkpoint is not ready at $MODEL_DIR"
   exit 1
 fi
 python3 - "$MODEL_DIR" "$ENGRAM_DIR" << 'PY'
@@ -59,8 +59,8 @@ for name, size in need.items():
     if not os.path.isfile(path) or os.path.getsize(path) != size:
         bad.append(name)
 if missing or bad:
-    sys.exit("ERROR: 1017 weights incomplete: shards " + ",".join(missing[:8]) + " engram " + ",".join(bad))
-print(f"checkpoint ok: {len(set(idx['weight_map'].values()))} EXL3 shards, 1017 Engram 47+48")
+    sys.exit("ERROR: 1214 weights incomplete: shards " + ",".join(missing[:8]) + " engram " + ",".join(bad))
+print(f"checkpoint ok: {len(set(idx['weight_map'].values()))} EXL3 shards, 1214 Engram 47+48")
 PY
 
 # GID index for the served ring and NCCL, looked up per node: the RoCE v2 entry of each rail's IPv4 address.
@@ -120,7 +120,7 @@ ssh -o BatchMode=yes joseyarashio@"$WORKER_IP" "
     -e TF_RDMA_GID_INDEX=$GID_INDEX \
     --entrypoint /opt/nvidia/nvidia_entrypoint.sh \
     $IMAGE \
-    /bin/bash -lc /home/joseyarashio/.cache/dsv41-1017-logs/rank1.sh
+    /bin/bash -lc /home/joseyarashio/.cache/dsv41-1214-logs/rank1.sh
 "
 sleep 2
 
@@ -154,7 +154,7 @@ docker run -d --restart unless-stopped --name dsv41-rank0 \
   -e NCCL_SOCKET_IFNAME=enp1s0f0np0 \
   --entrypoint /opt/nvidia/nvidia_entrypoint.sh \
   $IMAGE \
-  /bin/bash -lc /home/joseyarashio/.cache/dsv41-1017-logs/rank0.sh
+  /bin/bash -lc /home/joseyarashio/.cache/dsv41-1214-logs/rank0.sh
 
 echo "[4/5] Waiting for server to become healthy on port $PORT..."
 COUNT=0

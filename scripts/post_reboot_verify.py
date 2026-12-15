@@ -17,12 +17,13 @@ STATE = f"{HOME}/.cache/spark-reboot-verify"
 ARM = f"{STATE}/armed.json"
 N2 = "10.100.184.1"
 ENGINE = f"{HOME}/TensorFold-dsv41-zig"
-LOGS = f"{HOME}/.cache/dsv41-1017-logs"
+LOGS = f"{HOME}/.cache/dsv41-1017-logs"  # watchdog log + roce_gid.py (shared by every revision)
+RANK_LOGS = f"{HOME}/.cache/dsv41-1214-logs"  # the served revision's rank0.sh / rank1.sh (1214 nixlab since 2026-12-15)
 # Decode is judged by benchmarks/run_decode_gate.py (9-prompt code sweep median + C2/C4/C8 vs the stored
 # baseline in benchmarks/gates/decode_gate_baseline.json). A single prompt's greedy tok/s / MTP follow that
 # prompt's text (the LRU prompt moved 95 -> 91 tok/s after the Engram token-map fix while pooled MTP rose).
 TOKEN_MAP = f"{HOME}/.cache/dsv41-1017-rank-cache/dsv41_token_map.json"
-KIT = f"{HOME}/dsv41-2m-kit"
+KIT = f"{HOME}/dsv41-1214-kit"
 HEALTH_WAIT_S = 25 * 60
 
 
@@ -54,6 +55,14 @@ def http(url, timeout=5):
         return 0, str(e)
 
 
+def rank0_bin():
+    # the binary the served rank0.sh execs (p20: out.p20), as generate_deployment_manifest.py hashes it
+    for line in open(f"{RANK_LOGS}/rank0.sh"):
+        if line.startswith("exec ") and "tensorfold-native" in line:
+            return line.split()[1]
+    return f"{ENGINE}/out/native/bin/tensorfold-native"
+
+
 def boot_ids():
     b1 = open("/proc/sys/kernel/random/boot_id").read().strip()
     _, b2 = n2("cat /proc/sys/kernel/random/boot_id")
@@ -71,7 +80,7 @@ def arm():
         "expect": {
             "native_sha256": m["engine_binaries"]["rank0_tensorfold_native_sha256"],
             "lanes_sha256": m["engine_binaries"]["rank1_tf_dsv41_lanes_sha256"],
-            "rank0_sh": sha(f"{LOGS}/rank0.sh"), "rank1_sh": sha(f"{LOGS}/rank1.sh"),
+            "rank0_sh": sha(f"{RANK_LOGS}/rank0.sh"), "rank1_sh": sha(f"{RANK_LOGS}/rank1.sh"),
             "start_sh": sha(f"{HOME}/start-dsv41.sh"),
             "proxy_sha256": m["cryptographic_hashes"]["proxy_sha256"],
             "fatbins_concat": fat2.split()[0] if fat2 else None,
@@ -132,10 +141,10 @@ def run(require_reboot=True):
     # 4. Binaries / scripts identical to the consolidated recipe
     if base:
         e = base["expect"]
-        add("rank0 tensorfold-native sha256", sha(f"{ENGINE}/out/native/bin/tensorfold-native") == e["native_sha256"])
+        add("rank0 tensorfold-native sha256", sha(rank0_bin()) == e["native_sha256"], rank0_bin())
         _, l2 = n2(f"sha256sum {ENGINE}/out/bin/tf-dsv41-lanes")
         add("rank1 tf-dsv41-lanes sha256（Node2）", l2.split()[0:1] == [e["lanes_sha256"]])
-        add("rank0.sh / rank1.sh / start-dsv41.sh 未變", sha(f"{LOGS}/rank0.sh") == e["rank0_sh"] and sha(f"{LOGS}/rank1.sh") == e["rank1_sh"] and sha(f"{HOME}/start-dsv41.sh") == e["start_sh"])
+        add("rank0.sh / rank1.sh / start-dsv41.sh 未變", sha(f"{RANK_LOGS}/rank0.sh") == e["rank0_sh"] and sha(f"{RANK_LOGS}/rank1.sh") == e["rank1_sh"] and sha(f"{HOME}/start-dsv41.sh") == e["start_sh"])
         if e.get("proxy_sha256"):
             add("8889 proxy.py sha256 = manifest", sha(f"{HOME}/spark-fastfail-proxy/proxy.py") == e["proxy_sha256"])
         _, f2 = n2(f"cd {ENGINE}/fatbins && cat *.fatbin | sha256sum")
@@ -177,7 +186,7 @@ def run(require_reboot=True):
     # 5b. Reasoning-loop handling (v2b2-p17): engine runs --loop-guard; a thinking request that loops is stopped by the
     #     engine (per-request loop_guard_stop, added by the proxy) and re-sent by the proxy at effort none.
     if code == 200:
-        _, r0 = sh(f"tr '\\n' ' ' < {LOGS}/rank0.sh")
+        _, r0 = sh(f"tr '\\n' ' ' < {RANK_LOGS}/rank0.sh")
         add("rank0 啟動參數含 --loop-guard", "--loop-guard " in r0 + " ")
         _, penv = sh("systemctl --user show spark-fastfail-proxy.service -p Environment --value")
         add("proxy 迴圈降級未被停用", "SPARK_PROXY_LOOP_FALLBACK=0" not in penv, penv[:120])

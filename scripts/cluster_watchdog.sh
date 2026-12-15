@@ -79,7 +79,7 @@ idle() {
 }
 probe() {
   [ "$(curl -s -m "$PROBE_S" -o /dev/null -w '%{http_code}' "$CHAT_URL" -H 'Content-Type: application/json' \
-    -d '{"model":"DeepSeek-V4.1-Flash-1017-TF","messages":[{"role":"user","content":"ok"}],"max_tokens":1,"temperature":0,"chat_template_kwargs":{"enable_thinking":false}}')" = 200 ]
+    -d '{"model":"current","messages":[{"role":"user","content":"ok"}],"max_tokens":1,"temperature":0,"chat_template_kwargs":{"enable_thinking":false}}')" = 200 ]
 }
 if idle; then
   probe && exit 0

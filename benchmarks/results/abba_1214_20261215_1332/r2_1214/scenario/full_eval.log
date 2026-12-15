@@ -1,0 +1,99 @@
+============================================================
+ Running Full Question Bank + Stress Test: omniscenario_20261215_1553
+============================================================
+
+=== PART A: 25-Item Question Bank (5 Domains) ===
+  [Math][math_1_mod] pass=False | 115.0 tok/s | ans='tep 5: Add them\n\\(49 + 9 = 58\\).\n\nSo remainder is \\(58\\).\n\n---\n\n\\[\n\\boxed{58}\n\\]'
+  [Math][math_2_comb] pass=True | 92.9 tok/s | ans='y increasing 5-digit number.\n\nThus the count is \\(126\\).\n\n---\n\n\\[\n\\boxed{126}\n\\]'
+  [Math][math_3_prob] pass=True | 106.4 tok/s | ans='18 = 27\n\\]\n\nSo there are 27 outcomes where the sum is 11.\n\n---\n\n\\[\n\\boxed{27}\n\\]'
+  [Math][math_4_alg] pass=True | 114.4 tok/s | ans='{x^4}\n\\]\nThus:\n\\[\nx^4 + \\frac{1}{x^4} = 529 - 2 = 527\n\\]\n\n---\n\n\\[\n\\boxed{527}\n\\]'
+  [Math][math_5_seq] pass=True | 128.3 tok/s | ans='- 1 = 3(122) - 1 = 366 - 1 = 365\n\\]\n\n---\n\nThe exact value is:\n\n\\[\n\\boxed{365}\n\\]'
+  [MMLU-Pro][mmlu_1_arch] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_2_algo] pass=True (picked='A', expected='A') | raw='A'
+  [MMLU-Pro][mmlu_3_chem] pass=True (picked='C', expected='C') | raw='C'
+  [MMLU-Pro][mmlu_4_phys] pass=True (picked='A', expected='A') | raw='A'
+  [MMLU-Pro][mmlu_5_net] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_6_calc_circuit] pass=False (picked='C', expected='B') | raw='C'
+  [MMLU-Pro][mmlu_7_calc_thermo] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_8_calc_cache] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_9_calc_prob] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_10_calc_linalg] pass=True (picked='B', expected='B') | raw='B'
+  [Code][code_1_dijkstra] pass=True | 122.1 tok/s | err=''
+  [Code][code_2_merge_intervals] pass=True | 117.8 tok/s | err=''
+  [Code][code_3_edit_distance] pass=True | 115.8 tok/s | err=''
+  [Code][code_4_eval_rpn] pass=True | 120.2 tok/s | err=''
+  [Code][code_5_lis] pass=True | 113.6 tok/s | err=''
+  [IFEval][ifeval_1_json_no_fence] pass=True | preview='{"cluster":"roce","nodes":[148,149],"roce_gbps":185}'
+  [IFEval][ifeval_2_exact_bullets] pass=True | preview='- RDMA bypasses the kernel and CPU, enabling direct memory-to-memory transfers t'
+  [IFEval][ifeval_3_forbidden_letter] pass=True | preview='A laptop runs programs via a solid CPU chip.'
+  [IFEval][ifeval_4_csv_strict] pass=True | preview='rank,ip,role\n1,192.168.1.10,gateway\n2,192.168.1.11,worker\n3,192.168.1.12,worker'
+  [IFEval][ifeval_5_end_phrase] pass=True | preview='KV cache quantization compresses the stored key and value tensors from higher pr'
+  [Agent/Vision][tool_1_governor] pass=True | tool_calls=[{'name': 'set_gpu_clock_governor', 'arguments': '{"node_ip":"192.168.10.148","min_clk_mhz":1800,"max_clk_mhz":2500,"zone_hi_c":84}'}]
+  [Agent/Vision][tool_2_roce] pass=True | tool_calls=[{'name': 'query_roce_counters', 'arguments': '{"interface":"rocep1s0f0","gid_index":3}'}]
+  [Agent/Vision][tool_3_followup] pass=True | ans='Here are the RoCEv2 RDMA counters for **rocep1s0f0** (GID index 3):\n\n| Counter |'
+  [Agent/Vision][vision_4_quadrants] pass=True | TTFT=5.1226s | log=[tensorfold] done chatcmpl-e6665d697ea84d3dc17133c33550f353 prompt=11225 cached=0 thinking=False effort=none tokens=42 sha=86d2c9fb117d finish=stop rounds=8 accepted=34/37
+  [Agent/Vision][vision_5_cache_resume] pass=True (cached_hit=True) | TTFT=0.7149s | log=[tensorfold] done chatcmpl-521cb70bbc57b77f7e89b2f168505db6 prompt=11290 cached=10240 thinking=False effort=none tokens=32 sha=5edb3483d87f finish=stop rounds=9 accepted=23/32
+  ==> Question Bank Overall: 28/30 (93.3%)
+
+=== PART B: Single-Stream Decode, Cold Prefill & Cut-In ===
+  [temp_0.30][code] 90.90 tok/s | accept: 0.743 | tpr: 3.66
+  [temp_0.30][prose] 73.73 tok/s | accept: 0.664 | tpr: 2.61
+  [temp_0.30][structured] 105.48 tok/s | accept: 0.820 | tpr: 4.86
+  [temp_0.0][code] 97.27 tok/s | accept: 0.770 | tpr: 4.04
+  [temp_0.0][prose] 68.11 tok/s | accept: 0.638 | tpr: 2.26
+  [temp_0.0][structured] 105.73 tok/s | accept: 0.806 | tpr: 4.86
+  [Cold Prefill 8k] tokens=15148 | prefill_s=7.00s | tok/s=2164.2
+  [Cold Prefill 32k] tokens=61308 | prefill_s=27.54s | tok/s=2226.2
+  [Cut-In] Long 32K TTFT=27.8182s | Short Prompt TTFT (+1.0s behind)=0.9315s
+
+=== PART C: Concurrency Scaling (C1 / C2 / C4 / C6) & Port 8889 Tiered 429 Stress Test ===
+  [Concurrency C1 via :8889] Wall=4.36s | Aggregate=88.01 tok/s | Per-stream mean=91.36 tok/s
+  [Concurrency C2 via :8889] Wall=7.94s | Aggregate=96.69 tok/s | Per-stream mean=58.39 tok/s
+  [Concurrency C4 via :8889] Wall=12.63s | Aggregate=121.62 tok/s | Per-stream mean=39.58 tok/s
+  [Concurrency C6 via :8889] Wall=26.49s | Aggregate=86.97 tok/s | Per-stream mean=18.97 tok/s
+  [Stress Test C14 Burst via :8889] Sending 16 concurrent requests (6 active + 8 queued + 2 immediate 429)...
+    -> Status counts: {200: 16}
+    -> Immediate 429 (queue_full, >8th req): []
+    -> Tiered timeout 429 (escaped standby queue): []
+    -> Completed 200 OK: [('worker_0', 17.8844), ('worker_1', 17.7007), ('worker_10', 10.1266), ('worker_11', 9.8158), ('worker_12', 13.5458), ('worker_13', 13.6145), ('worker_14', 17.1213), ('worker_15', 17.1012), ('worker_2', 17.8572), ('worker_3', 17.5589), ('worker_4', 16.7023), ('worker_5', 16.9549), ('worker_6', 3.2237), ('worker_7', 3.6362), ('worker_8', 6.4368), ('worker_9', 6.4972)]
+  [Stress Test C8 Heavy Stall via :8889] 4 long active requests (900 tokens) + 4 standby queue waiters (testing tiered timeout dropout)...
+    -> Heavy Stall Status counts: {200: 8}
+    -> Tiered timeout 429 dropouts: []
+
+============================================================
+ PART D: Multi-Agent Concurrency & Advanced Cache-Hit Benchmark
+============================================================
+Generated synthetic shared codebase: 105000 chars (~30000 tokens)
+
+  [D1: 4-Subagent Simultaneous Project Review (Burst Delay-Hit Scenario)]
+    -> Wall-clock total: 11.92s | Aggregate throughput: 85.90 tok/s
+    -> Leader (Worker 0) TTFT: 1.00s | Follower Mean TTFT: 2.91s
+    -> Delay-Hit Penalty Gap: +1.92s
+       worker_0: TTFT=1.00s, wall=11.91s, out_tok=256, cached=26624
+       worker_1: TTFT=1.97s, wall=11.08s, out_tok=256, cached=26624
+       worker_2: TTFT=2.92s, wall=10.35s, out_tok=256, cached=26624
+       worker_3: TTFT=3.86s, wall=11.81s, out_tok=256, cached=26624
+
+  [D2: Staggered In-Flight Arrival (Prefill Pipeline Overlap)]
+    -> Staggered batch wall-clock: 12.58s
+       worker_0 (offset +0s): TTFT=1.34s, wall=2.41s, cached=26624
+       worker_1 (offset +3s): TTFT=0.94s, wall=2.67s, cached=26624
+       worker_2 (offset +6s): TTFT=0.92s, wall=2.62s, cached=26624
+       worker_3 (offset +10s): TTFT=0.93s, wall=2.57s, cached=26624
+
+  [D3: 6-Turn Deep Autonomous Agent Tool Loop (Cache Growth & Retention)]
+    -> Turn 1: prompt_tok=220, cached_tok=0 (0.0%), TTFT=0.320s, out_speed=68.8 tok/s
+    -> Turn 2: prompt_tok=584, cached_tok=0 (0.0%), TTFT=0.501s, out_speed=71.6 tok/s
+    -> Turn 3: prompt_tok=1013, cached_tok=0 (0.0%), TTFT=0.675s, out_speed=76.4 tok/s
+    -> Turn 4: prompt_tok=1503, cached_tok=0 (0.0%), TTFT=1.088s, out_speed=66.7 tok/s
+    -> Turn 5: prompt_tok=2055, cached_tok=0 (0.0%), TTFT=1.112s, out_speed=65.2 tok/s
+    -> Turn 6: prompt_tok=2669, cached_tok=2048 (76.7%), TTFT=0.759s, out_speed=60.9 tok/s
+
+  [D4: Mixed Workload Priority Slicing (2 Background + 2 Foreground Interactive)]
+    -> Mixed workload total wall: 5.60s
+       bg_worker_1 (low, delay=0.0s): TTFT=0.97s, wall=5.47s, sc=200
+       bg_worker_2 (low, delay=0.2s): TTFT=1.76s, wall=5.39s, sc=200
+       fg_user_1 (high, delay=1.5s): TTFT=0.58s, wall=2.73s, sc=200
+       fg_user_2 (high, delay=2.5s): TTFT=0.18s, wall=2.27s, sc=200
+
+=== Saved full evaluation to /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/full_eval_omniscenario_20261215_1553.json ===
