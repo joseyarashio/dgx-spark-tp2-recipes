@@ -10,11 +10,11 @@
     "cpu_pinning": "5-9,15-19 (10x Cortex-X925 Super-Cores)"
   },
   "cryptographic_hashes": {
-    "recipe_commit": "9f6269d9a414ab02ad0ec2b8368721242a381816",
-    "engine_commit": "0d2b0be1b43622ad53e02ea6e768549123a9f069",
+    "recipe_commit": "c6637485584bc40519b75ff2d5b2409e9b332da3",
+    "engine_commit": "bd1802772ff0e4e38e56f8fb45f9fea0a7efff99",
     "patchset_sha256": "098469327386e3d54bcbf35fddb0f9aaa22accf1e5dcd03fbce840cc981547c7",
     "kernel_manifest_sha256": "23910cedc7772d855a3bbd9eccd4404c73a96f2ad4ec8cbe9865a267d7c47c33",
-    "launch_config_sha256": "80d5d2a677ad50803d2f6a71c6b7f3c6c38e65f1d5433566412b74f0c10c7c24",
+    "launch_config_sha256": "eb161a7ee652897f2715621664326a4cfb76142a2213d7791f3279e1a067146e",
     "proxy_sha256": "6003532d013978d1e010e723206dbe542fc2a5d494d2756a5e96bc03bf52b6e3"
   },
   "engine_binaries": {
@@ -24,15 +24,32 @@
     "node2_tf_dsv41_lanes_sha256": "c35d6a8342a80b3c836065f115df659f8858113f727ed2db7515ea7367290aed",
     "rank1_binary_synced": true
   },
+  "model_checkpoint": {
+    "served_name": "DeepSeek-V4.1-Flash-1214-TF",
+    "model_dir": "/home/joseyarashio/models/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab",
+    "rank1_engram_dir": "/home/joseyarashio/dsv41-engram-1214",
+    "rank1_kit": "/home/joseyarashio/dsv41-1214-kit",
+    "rank1_rank_cache_dir": "/home/joseyarashio/.cache/dsv41-1214-rank-cache/tf-ds-rank",
+    "source": "nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw@307f7d7c (base deepseek-ai/DeepSeek-V4.1-Flash-1214@1589ebaa)",
+    "engram_shards_sha256": {
+      "model-00047-of-00048.safetensors": "d2f2b00b1913d0c508acee1c04051c648ce9dcf4e0328702fc5f0ed4d14dc7bf",
+      "model-00048-of-00048.safetensors": "56f2a0e34e77d02ced3a9a25569283b1836dd0480faeb5c26811d9fdb70e9ead"
+    },
+    "vision_bias_sha256": "4745da4b5f24c67170ee24e2c95652e45ba13c0ca0abc2be3cc7a2a3545792d0",
+    "rank_cache_files": [
+      "rank0of2-274304f92f5400805bf9.bin",
+      "rank1of2-f4b9c7e9bd4f6316d1b4.bin"
+    ]
+  },
   "memory_audit_ledger": {
-    "measured_at": "2026-12-05 23:38:15 +0800",
-    "rank0_engine_active_gib": 106.12,
+    "measured_at": "2026-12-15 18:39:22 +0800",
+    "rank0_engine_active_gib": 105.67,
     "parallel_slots": 8,
     "kv_pool_allocated_tokens": 2097152,
     "host_prompt_cache_budget_gib": 2.0,
     "cuda_graph_lru_cap": 128,
-    "node1_available_memory_gib": 3.35,
-    "node2_available_memory_gib": 3.52,
+    "node1_available_memory_gib": 5.08,
+    "node2_available_memory_gib": 5.91,
     "engram_mode": "O_DIRECT Linux AIO from local NVMe (203 GB tables)"
   }
 }
