@@ -1,0 +1,54 @@
+== p50k tokens=99718 prefill_s=[23.54, 23.38] tok/s=[2118, 2133] coverage=99.7%
+  rank0 chunks=50 rows/chunk=1994 sum=469.0 ms/1K gather_a+m=10.6%
+   moe=245.4(52.3%)  attn=110.1(23.5%)  gather_m=26.8(5.7%)  gather_a=22.7(4.8%)  mix_ffn=21.8(4.7%)  mix_attn=21.0(4.5%)  engram=20.8(4.4%)  embed=0.2(0.0%)  head=0.0(0.0%)
+  rank1 chunks=50 rows/chunk=1994 sum=468.9 ms/1K gather_a+m=9.8%
+   moe=248.8(53.1%)  attn=109.8(23.4%)  gather_a=23.2(4.9%)  gather_m=22.7(4.8%)  mix_ffn=22.2(4.7%)  mix_attn=21.2(4.5%)  engram=20.8(4.4%)  embed=0.2(0.1%)  head=0.0(0.0%)
+== p100k tokens=199946 prefill_s=[47.97, 49.03] tok/s=[2084, 2039] coverage=99.7%
+  rank0 chunks=98 rows/chunk=2040 sum=483.7 ms/1K gather_a+m=10.7%
+   moe=243.7(50.4%)  attn=124.5(25.7%)  gather_m=27.4(5.7%)  gather_a=24.1(5.0%)  mix_ffn=21.9(4.5%)  mix_attn=21.2(4.4%)  engram=20.7(4.3%)  embed=0.2(0.0%)  head=0.0(0.0%)
+  rank1 chunks=98 rows/chunk=2040 sum=483.7 ms/1K gather_a+m=9.2%
+   moe=248.2(51.3%)  attn=126.2(26.1%)  gather_m=22.6(4.7%)  mix_ffn=22.1(4.6%)  gather_a=22.0(4.6%)  mix_attn=21.4(4.4%)  engram=20.8(4.3%)  embed=0.2(0.0%)  head=0.0(0.0%)
+== p50k_nsys tokens=49859 prefill_s=[23.46] tok/s=[2125] coverage=99.7%
+  rank0 chunks=25 rows/chunk=1994 sum=469.1 ms/1K gather_a+m=10.4%
+   moe=247.2(52.7%)  attn=109.5(23.4%)  gather_m=25.2(5.4%)  gather_a=23.4(5.0%)  mix_ffn=21.9(4.7%)  mix_attn=21.2(4.5%)  engram=20.4(4.4%)  embed=0.2(0.0%)  head=0.0(0.0%)
+  rank1 chunks=25 rows/chunk=1994 sum=469.1 ms/1K gather_a+m=9.9%
+   moe=248.4(53.0%)  attn=110.4(23.5%)  gather_m=24.3(5.2%)  gather_a=22.3(4.7%)  mix_ffn=22.0(4.7%)  mix_attn=21.1(4.5%)  engram=20.4(4.4%)  embed=0.2(0.0%)  head=0.0(0.0%)
+== p50k_nsys2 tokens=49859 prefill_s=[24.41] tok/s=[2043] coverage=99.7%
+  rank0 chunks=25 rows/chunk=1994 sum=488.2 ms/1K gather_a+m=10.2%
+   moe=259.4(53.1%)  attn=113.6(23.3%)  gather_m=26.5(5.4%)  gather_a=23.1(4.7%)  mix_ffn=22.6(4.6%)  mix_attn=21.9(4.5%)  engram=20.8(4.3%)  embed=0.2(0.0%)  head=0.0(0.0%)
+  rank1 chunks=25 rows/chunk=1994 sum=488.1 ms/1K gather_a+m=12.9%
+   moe=250.7(51.4%)  attn=109.8(22.5%)  gather_m=35.5(7.3%)  gather_a=27.6(5.7%)  mix_ffn=21.9(4.5%)  mix_attn=21.5(4.4%)  engram=20.9(4.3%)  embed=0.2(0.0%)  head=0.0(0.0%)
+== p50k_nsys3 tokens=49859 prefill_s=[23.77] tok/s=[2098] coverage=99.7%
+  rank0 chunks=25 rows/chunk=1994 sum=475.2 ms/1K gather_a+m=10.6%
+   moe=251.7(53.0%)  attn=109.2(23.0%)  gather_m=26.9(5.7%)  gather_a=23.5(4.9%)  mix_ffn=21.9(4.6%)  mix_attn=21.1(4.4%)  engram=20.5(4.3%)  embed=0.2(0.0%)  head=0.0(0.0%)
+  rank1 chunks=25 rows/chunk=1994 sum=475.1 ms/1K gather_a+m=10.6%
+   moe=250.6(52.7%)  attn=110.2(23.2%)  gather_m=27.9(5.9%)  gather_a=22.5(4.7%)  mix_ffn=22.1(4.6%)  mix_attn=21.2(4.5%)  engram=20.6(4.3%)  embed=0.2(0.0%)  head=0.0(0.0%)
+== nsys p50k rank0 kernel_total_ms=23375
+   233.3 ms/1K  49.8%  experts (routed+shared, exl3 grouped)
+    69.2 ms/1K  14.8%  dense linear (rot_in + unpack->fp16 + Triton _gemm)
+    60.6 ms/1K  12.9%  NCCL allGather (TP gathers + engram exchange)
+    45.2 ms/1K   9.6%  hyper-connection mixes (_hc_*)
+    43.9 ms/1K   9.4%  attention/indexer/topk/rope
+     7.9 ms/1K   1.7%  cuBLAS/cutlass f32 sgemm
+     7.3 ms/1K   1.6%  other
+     1.5 ms/1K   0.3%  engram
+   27.7%  129.7 ms/1K n=  520 avg= 12435.5us [experts (rou] void tf_exl3x::grouped_mma_kernel<(int)2, (int)2, (int)10, (bool)1, (int)4>(const __half *
+   13.8%   64.8 ms/1K n=  520 avg=  6214.5us [experts (rou] void tf_exl3x::grouped_rows_kernel<(int)2, (int)8, (int)4, (int)1, (int)2, (int)10, (int)2
+   12.9%   60.6 ms/1K n= 1093 avg=  2762.2us [NCCL allGath] ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<(unsigned long)4096>)
+   10.5%   49.2 ms/1K n= 4400 avg=   557.5us [dense linear] _gemm
+    6.8%   32.1 ms/1K n=  986 avg=  1621.1us [hyper-connec] _hc_mix_pf
+    6.2%   28.9 ms/1K n=  520 avg=  2775.7us [attention/in] _sparse_attn_part
+    3.6%   16.7 ms/1K n=  520 avg=  1600.6us [experts (rou] void <unnamed>::rot_in_kernel<__nv_bfloat16>(const T1 *, int, const int *, const __half *,
+    3.1%   14.5 ms/1K n=  520 avg=  1385.8us [experts (rou] <unnamed>::down_combine_kernel(const float *, const int *, const __half *, float *, const 
+    2.2%   10.4 ms/1K n= 4400 avg=   117.6us [dense linear] <unnamed>::rot_in_kernel(const void *, int, long long, const __half *, __half *, int)
+    2.2%   10.2 ms/1K n= 1065 avg=   479.4us [hyper-connec] _hc_finish
+    1.9%    9.1 ms/1K n= 4225 avg=   107.4us [dense linear] void <unnamed>::unpack_kernel<(int)10, (int)2>(const unsigned int *, __half *, int, long, 
+    1.9%    8.9 ms/1K n=  155 avg=  2868.0us [attention/in] _index_score_rows
+    1.6%    7.3 ms/1K n=  500 avg=   728.3us [cuBLAS/cutla] void cutlass::Kernel2<cutlass_80_simt_sgemm_128x256_8x4_tn_align1>(T1::Params)
+    1.5%    7.2 ms/1K n=  520 avg=   689.3us [experts (rou] <unnamed>::gateup_epilogue_kernel(const float *, const int *, const __half *, const __half
+    0.6%    2.9 ms/1K n=  144 avg=   992.9us [attention/in] tf_ds_topk_i64_kernel
+    0.6%    2.7 ms/1K n=  600 avg=   226.6us [other] tf_bf16_to_f32_kernel
+    0.5%    2.4 ms/1K n= 1120 avg=   107.9us [attention/in] _rope_heads
+    0.5%    2.2 ms/1K n=   50 avg=  2150.2us [other] tf_ds_add2_bf16_kernel
+    0.4%    1.8 ms/1K n=   79 avg=  1115.3us [hyper-connec] _hc_partial
+    0.3%    1.5 ms/1K n=   50 avg=  1459.3us [engram] _engram_gate

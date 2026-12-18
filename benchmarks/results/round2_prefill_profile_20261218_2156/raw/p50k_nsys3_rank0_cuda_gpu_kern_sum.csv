@@ -1,0 +1,61 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+27.7,6466479637,520,12435537.8,12905131.5,3460378,16513733,2034501.6,"void tf_exl3x::grouped_mma_kernel<(int)2, (int)2, (int)10, (bool)1, (int)4>(const __half *, const __half *, const long *, const long *, const int *, const int *, const int *, const int *, const int *, float *, int, int, int, int, int, int, int, int, const int *)"
+13.8,3231540357,520,6214500.7,6413365.0,1229887,8357715,1161058.4,"void tf_exl3x::grouped_rows_kernel<(int)2, (int)8, (int)4, (int)1, (int)2, (int)10, (int)2, (bool)0>(const __half *, const __half *, const long *, const long *, const int *, const int *, const int *, const int *, const int *, float *, int, int, int, int, int, int, int, const int *)"
+12.9,3019058685,1093,2762176.3,2222204.0,53120,11856717,1966651.3,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<(unsigned long)4096>)
+10.5,2452826281,4400,557460.5,270559.5,15808,5575831,593091.5,_gemm
+6.8,1598357106,986,1621051.8,1625293.0,129119,2921980,402563.1,_hc_mix_pf
+6.2,1443352058,520,2775677.0,3128171.0,212543,3878682,977540.9,_sparse_attn_part
+3.6,832289663,520,1600557.0,1648349.0,90912,2116605,388170.9,"void <unnamed>::rot_in_kernel<__nv_bfloat16>(const T1 *, int, const int *, const __half *, const __half *, __half *, __half *, int, int, int)"
+3.1,720594840,520,1385759.3,1445789.0,71200,1819773,324534.7,"<unnamed>::down_combine_kernel(const float *, const int *, const __half *, float *, const float *, const float *, float *, int, int, int, int, int, int)"
+2.2,517517357,4400,117617.6,129472.0,2176,252255,47216.5,"<unnamed>::rot_in_kernel(const void *, int, long long, const __half *, __half *, int)"
+2.2,510521289,1065,479362.7,506975.0,13088,640671,113078.2,_hc_finish
+1.9,453854226,4225,107421.1,51807.0,33664,1276606,110247.4,"void <unnamed>::unpack_kernel<(int)10, (int)2>(const unsigned int *, __half *, int, long, long)"
+1.9,444542831,155,2868018.3,3653371.0,223967,4206169,1188902.5,_index_score_rows
+1.6,364166979,500,728334.0,711487.0,261856,1301118,128458.9,void cutlass::Kernel2<cutlass_80_simt_sgemm_128x256_8x4_tn_align1>(T1::Params)
+1.5,358424976,520,689278.8,727711.0,38240,918014,160822.4,"<unnamed>::gateup_epilogue_kernel(const float *, const int *, const __half *, const __half *, const __half *, __half *, int, int, int, int, float, int)"
+0.6,142977056,144,992896.2,1137534.0,64288,1570429,374922.5,tf_ds_topk_i64_kernel
+0.6,135986446,600,226644.1,235456.0,9216,417183,60967.6,tf_bf16_to_f32_kernel
+0.5,120854527,1120,107905.8,88592.0,9120,279487,39082.4,_rope_heads
+0.5,107507604,50,2150152.1,2196268.0,721471,2356445,296369.6,tf_ds_add2_bf16_kernel
+0.4,88107117,79,1115280.0,1133246.0,87295,1608382,309087.6,_hc_partial
+0.3,72966667,50,1459333.3,1484301.5,489343,1621661,202132.6,_engram_gate
+0.2,55789894,54,1033146.2,1134222.5,42880,1231166,316343.2,_hc_post
+0.1,28775311,524,54914.7,52768.0,4384,118943,7703.3,tf_ds_f16_to_f32_kernel
+0.1,27076211,80,338452.6,360351.5,16864,568703,107687.8,void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_tn_align1>(T1::Params)
+0.1,22373568,520,43026.1,45952.0,4064,108320,12435.3,"<unnamed>::group_place_kernel(const int *, const int *, int *, int *, int *, int, int, int, int)"
+0.1,22357721,25,894308.8,849630.0,842687,1320894,108504.3,"void <unnamed>::unpack_kernel<(int)8, (int)2>(const unsigned int *, __half *, int, long, long)"
+0.1,21249790,521,40786.5,35776.0,8448,261888,23408.9,_rmsnorm
+0.1,14740741,523,28185.0,29472.0,2208,138623,8602.8,_kv_norm_rope
+0.1,14280202,65,219695.4,221728.0,120800,317183,67420.7,"void <unnamed>::glinear_kernel<(int)10, (int)2, (int)4>(<unnamed>::GArgs)"
+0.1,13283082,9,1475898.0,1185630.0,436864,2809243,1045390.4,_topk_sel
+0.0,11206447,25,448257.9,451647.0,145408,646879,75934.2,_embed_init
+0.0,7847321,80,98091.5,106624.0,4960,135904,28818.5,_fp4qd_p2
+0.0,7341175,520,14117.6,14240.0,4768,38592,2889.8,_route
+0.0,6485013,144,45034.8,40928.0,4576,103776,23787.7,_topk_finish
+0.0,5503161,20,275158.0,271695.0,267679,350399,17813.7,"void <unnamed>::glinear_kernel<(int)10, (int)2, (int)8>(<unnamed>::GArgs)"
+0.0,3634262,520,6989.0,6336.0,2496,42784,3382.7,"<unnamed>::group_count_kernel(const int *, int *, int)"
+0.0,3423547,88,38903.9,13632.0,2496,130943,46143.5,<unnamed>::rot_many_kernel(<unnamed>::RArgs)
+0.0,3364892,480,7010.2,6272.0,5312,46368,2878.0,tf_gather_rows_kernel
+0.0,3302138,50,66042.8,68032.0,35392,114976,30190.6,"void <unnamed>::unpack_kernel<(int)12, (int)2>(const unsigned int *, __half *, int, long, long)"
+0.0,3177436,520,6110.5,5376.0,3712,30048,2380.0,"<unnamed>::work_list_kernel(const int *, const int *, const int *, int, int *, int, int, int *, int, int, int)"
+0.0,3152668,16,197041.8,197344.0,189824,213024,5346.9,_bias
+0.0,1973662,6,328943.7,358479.5,135232,412319,97561.7,tf_ds_topk_indices_kernel
+0.0,1924766,670,2872.8,2336.0,1536,22976,1724.7,tf_ds_scatter_rows_kernel
+0.0,1916255,75,25550.1,25696.0,7296,44704,4609.0,tf_ds_compress2_kernel
+0.0,1805789,20,90289.4,86047.5,84384,135712,13392.5,void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_tn_align1>(T1::Params)
+0.0,1461021,200,7305.1,8736.0,3232,30848,3921.7,tf_ds_rms_norm_kernel
+0.0,1201886,200,6009.4,5664.0,3296,45888,4510.0,_fp4_store
+0.0,1118718,1,1118718.0,1118718.0,1118718,1118718,0.0,"void <unnamed>::glinear_kernel<(int)12, (int)2, (int)8>(<unnamed>::GArgs)"
+0.0,973214,2,486607.0,486607.0,133375,839839,499545.5,"void <unnamed>::glinear_kernel<(int)8, (int)2, (int)4>(<unnamed>::GArgs)"
+0.0,620691,200,3103.5,2479.5,1248,47072,4615.2,tf_ds_rope_kernel
+0.0,455487,100,4554.9,3584.0,2432,28736,2884.3,"void cublasLt::splitKreduce_kernel<(int)32, (int)16, int, float, float, float, float, (bool)0, float, float, float, (bool)1, (bool)0, (bool)0, (bool)0>(cublasLt::cublasSplitKParams<T6>, const T4 *, const T10 *, T9 *, T5 *, const T6 *, const T6 *, const T11 *, const T4 *, T11 *, void *, long, T6 *, int *, T6 *, T6 *, const T6 *, const T6 *, const T6 *, const T6 *, const T6 *)"
+0.0,452511,4,113127.8,111983.5,111008,117536,2982.8,tf_ds_apply_pool_kernel
+0.0,370048,105,3524.3,2560.0,1280,37184,3627.7,tf_ds_copy_rows16_kernel
+0.0,299231,100,2992.3,2272.0,2176,16928,1786.0,"void <unnamed>::unpack_kernel<(int)16, (int)2>(const unsigned int *, __half *, int, long, long)"
+0.0,197408,80,2467.6,2464.0,1088,6784,660.1,tf_ds_bf16_scale_kernel
+0.0,157184,12,13098.7,12992.0,10048,16416,2409.8,tf_strided_copy_kernel
+0.0,84608,3,28202.7,28160.0,27904,28544,322.1,_index_score
+0.0,71872,1,71872.0,71872.0,71872,71872,0.0,tf_ds_block_max_kernel
+0.0,50304,3,16768.0,16576.0,15776,17952,1100.6,tf_ds_hc_mean4_kernel
+0.0,33824,1,33824.0,33824.0,33824,33824,0.0,_collapse_norm
+0.0,12896,1,12896.0,12896.0,12896,12896,0.0,tf_ds_pool_pick_kernel
