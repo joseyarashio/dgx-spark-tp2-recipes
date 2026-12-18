@@ -1,0 +1,284 @@
+{
+  "label": "round3_mia_b1",
+  "time": "2026-12-19 03:21:01",
+  "sweep": [
+    {
+      "tps": 78.93284238089115,
+      "accepted": 256,
+      "drafted": 344,
+      "rounds": 127,
+      "tokens": 384,
+      "sha": "54845f524072",
+      "clk": [
+        2392,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 0,
+      "rep": 0
+    },
+    {
+      "tps": 67.6424355503267,
+      "accepted": 261,
+      "drafted": 338,
+      "rounds": 122,
+      "tokens": 384,
+      "sha": "7227280ce7dc",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 1,
+      "rep": 0
+    },
+    {
+      "tps": 76.32526762659955,
+      "accepted": 251,
+      "drafted": 346,
+      "rounds": 132,
+      "tokens": 384,
+      "sha": "b311115fbefa",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 2,
+      "rep": 0
+    },
+    {
+      "tps": 70.46427201868318,
+      "accepted": 263,
+      "drafted": 354,
+      "rounds": 120,
+      "tokens": 384,
+      "sha": "4bd6b1b94f0a",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 3,
+      "rep": 0
+    },
+    {
+      "tps": 71.3496401107666,
+      "accepted": 254,
+      "drafted": 348,
+      "rounds": 129,
+      "tokens": 384,
+      "sha": "2036a95ce84f",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 4,
+      "rep": 0
+    },
+    {
+      "tps": 66.48631740968412,
+      "accepted": 242,
+      "drafted": 360,
+      "rounds": 141,
+      "tokens": 384,
+      "sha": "e4155063b276",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 5,
+      "rep": 0
+    },
+    {
+      "tps": 74.43956411319661,
+      "accepted": 249,
+      "drafted": 352,
+      "rounds": 134,
+      "tokens": 384,
+      "sha": "30c4582da434",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 6,
+      "rep": 0
+    },
+    {
+      "tps": 81.56631556402829,
+      "accepted": 264,
+      "drafted": 348,
+      "rounds": 119,
+      "tokens": 384,
+      "sha": "f1a787ff7cbe",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 7,
+      "rep": 0
+    },
+    {
+      "tps": 79.65223829433185,
+      "accepted": 262,
+      "drafted": 373,
+      "rounds": 121,
+      "tokens": 384,
+      "sha": "2f256cfd5285",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 8,
+      "rep": 0
+    }
+  ],
+  "c2": [
+    {
+      "agg_tps": 108.43382301977461,
+      "wall": 7.082660913467407,
+      "tokens": [
+        384,
+        384
+      ],
+      "accept": 0.751412429378531,
+      "statuses": [
+        200,
+        200
+      ],
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true
+    }
+  ],
+  "c4": [
+    {
+      "agg_tps": 141.34557324014042,
+      "wall": 10.866983413696289,
+      "tokens": [
+        384,
+        384,
+        384,
+        384
+      ],
+      "accept": 0.7721804511278195,
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "clk": [
+        2476,
+        2379
+      ],
+      "external": 0,
+      "idle_before": true
+    }
+  ],
+  "c8": [
+    {
+      "agg_tps": 157.09588288851066,
+      "wall": 19.554936408996582,
+      "tokens": [
+        384,
+        384,
+        384,
+        384,
+        384,
+        384,
+        384,
+        384
+      ],
+      "accept": 0.7845414497396876,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "clk": [
+        2379,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true
+    }
+  ],
+  "summary": {
+    "sweep_prompts_clean": 9,
+    "sweep_greedy_tps": 74.44,
+    "sweep_mtp_accept": 0.7299,
+    "sweep_greedy_min": 66.49,
+    "sweep_greedy_max": 81.57,
+    "c2_agg": 108.43,
+    "c2_streams_ok": true,
+    "c4_agg": 141.35,
+    "c4_streams_ok": true,
+    "c8_agg": 157.1,
+    "c8_streams_ok": true
+  },
+  "checks": {
+    "sweep_greedy_tps": {
+      "value": 74.44,
+      "need": 85.101,
+      "baseline": 89.58,
+      "ok": false
+    },
+    "sweep_mtp_accept": {
+      "value": 0.7299,
+      "need": 0.7004,
+      "baseline": 0.7373,
+      "ok": true
+    },
+    "c2_agg": {
+      "value": 108.43,
+      "need": 111.359,
+      "baseline": 117.22,
+      "ok": false
+    },
+    "c4_agg": {
+      "value": 141.35,
+      "need": 142.3385,
+      "baseline": 149.83,
+      "ok": false
+    },
+    "c8_agg": {
+      "value": 157.1,
+      "need": 149.834,
+      "baseline": 157.72,
+      "ok": true
+    }
+  },
+  "verdict": "fail"
+}
