@@ -1,0 +1,9 @@
+[b_x3gm] 8K rep0: pt=7901 cached=0 pf_s=3.52099612 -> 2244.0 tok/s
+[b_x3gm] 8K rep1: pt=7898 cached=0 pf_s=3.263501046 -> 2420.1 tok/s
+[b_x3gm] 32K rep0: pt=31739 cached=0 pf_s=12.743647123 -> 2490.6 tok/s
+[b_x3gm] 32K rep1: pt=31735 cached=0 pf_s=12.730979435 -> 2492.7 tok/s
+[b_x3gm] 50K rep0: pt=50160 cached=0 pf_s=20.26810013 -> 2474.8 tok/s
+[b_x3gm] 50K rep1: pt=50159 cached=0 pf_s=20.181744403 -> 2485.4 tok/s
+[b_x3gm] 100K rep0: pt=101304 cached=0 pf_s=42.105764344 -> 2405.9 tok/s
+[b_x3gm] 100K rep1: pt=101307 cached=0 pf_s=42.99592386 -> 2356.2 tok/s
+SUMMARY {"8K": 2332.1, "32K": 2491.6, "50K": 2480.1, "100K": 2381.1}

@@ -1,0 +1,31 @@
+== needles_ctl: tok/s [2261.9] prefill_s [25.98] sha []
+   needles {}
+== needles_np_ctl: tok/s [2215.8, 2184.7] prefill_s [26.52, 57.7] sha ['52a43e9acee0', '47e0fb651a5c']
+   needles {'n50k': (3, 3, 'ALPHA_CODE: COBALT-e49bd002-4821\nBETA_CODE: QUARTZ-e49bd002-9137\nGAMMA_CODE: AMBER-e49bd002-2604<｜end▁of▁sentence｜>'), 'n100k': (2, 3, 'ALPHA_CODE: COBALT-f5c381c3-4821\nBETA_CODE: QUARTZ-f5c381c3-9137\nGAMMA_CODE: AMBER-f5c381c3')}
+== needles_np_x3gm: tok/s [2497.4, 2311.7] prefill_s [23.53, 54.53] sha ['52a43e9acee0', '47e0fb651a5c']
+   needles {'n50k': (3, 3, 'ALPHA_CODE: COBALT-e49bd002-4821\nBETA_CODE: QUARTZ-e49bd002-9137\nGAMMA_CODE: AMBER-e49bd002-2604<｜end▁of▁sentence｜>'), 'n100k': (2, 3, 'ALPHA_CODE: COBALT-f5c381c3-4821\nBETA_CODE: QUARTZ-f5c381c3-9137\nGAMMA_CODE: AMBER-f5c381c3')}
+== needles_x3gm: tok/s [2439.4] prefill_s [24.09] sha []
+   needles {}
+   x3gm log: (rank 0, TF_DS_X3GM v3): prompt chunks' routed experts through x3gm (48 SMs; CTAs an SM gate/up 2, down 2)
+== p100k_ctl: tok/s [2031.6, 2039.0] prefill_s [49.21, 49.03] sha ['00bebc5be79d', '00bebc5be79d']
+   rank0 sum 489.9 ms/1K  engram=20.9 mix_attn=21.2 attn=124.5 gather_a=25.1 mix_ffn=21.9 moe=244.9 gather_m=31.1
+   rank1 sum 489.7 ms/1K  engram=20.9 mix_attn=21.6 attn=126.3 gather_a=22.9 mix_ffn=22.3 moe=252.6 gather_m=23.0
+== p100k_x3gm: tok/s [2262.3, 2245.1] prefill_s [44.19, 44.53] sha ['00bebc5be79d', '00bebc5be79d']
+   rank0 sum 442.3 ms/1K  engram=20.9 mix_attn=21.5 attn=123.5 gather_a=24.6 mix_ffn=21.9 moe=205.7 gather_m=23.9
+   rank1 sum 442.2 ms/1K  engram=20.9 mix_attn=21.6 attn=124.5 gather_a=23.1 mix_ffn=22.1 moe=205.6 gather_m=24.2
+== p50k_ctl: tok/s [2117.2, 2125.3] prefill_s [23.55, 23.46] sha ['00bebc5be79d', '00bebc5be79d']
+   rank0 sum 470.0 ms/1K  engram=21.0 mix_attn=21.1 attn=109.8 gather_a=23.5 mix_ffn=21.7 moe=245.7 gather_m=27.0
+   rank1 sum 469.9 ms/1K  engram=21.0 mix_attn=21.4 attn=109.5 gather_a=23.3 mix_ffn=22.1 moe=248.6 gather_m=23.7
+== p50k_x3gm0: tok/s [2104.6, 2119.9] prefill_s [23.69, 23.52] sha ['00bebc5be79d', '00bebc5be79d']
+   rank0 sum 472.1 ms/1K  engram=21.0 mix_attn=21.3 attn=109.9 gather_a=24.7 mix_ffn=21.9 moe=246.5 gather_m=26.6
+   rank1 sum 471.6 ms/1K  engram=21.0 mix_attn=21.6 attn=110.7 gather_a=22.9 mix_ffn=22.2 moe=248.3 gather_m=24.7
+== p50k_x3gm2: tok/s [2305.1, 2315.8] prefill_s [21.63, 21.53] sha ['00bebc5be79d', '00bebc5be79d']
+   rank0 sum 431.3 ms/1K  engram=21.0 mix_attn=21.1 attn=108.6 gather_a=25.6 mix_ffn=21.7 moe=208.2 gather_m=24.9
+   rank1 sum 431.0 ms/1K  engram=21.0 mix_attn=21.4 attn=111.2 gather_a=22.3 mix_ffn=21.9 moe=210.0 gather_m=23.2
+== p50k_x3gm: tok/s [2308.3, 2324.4] prefill_s [21.6, 21.45] sha ['00bebc5be79d', '00bebc5be79d']
+   rank0 sum 430.3 ms/1K  engram=21.1 mix_attn=21.1 attn=109.6 gather_a=24.6 mix_ffn=21.6 moe=207.1 gather_m=25.0
+   rank1 sum 429.9 ms/1K  engram=21.1 mix_attn=21.6 attn=110.3 gather_a=23.1 mix_ffn=22.1 moe=208.3 gather_m=23.2
+-- p50k: p50k_x3gm0 vs p50k_ctl: moe 245.7 -> 246.5 (-0.3% speed), total 470.0 -> 472.1 ms/1K (-0.4% speed); tok/s [2117.2, 2125.3] -> [2104.6, 2119.9]
+-- p50k: p50k_x3gm vs p50k_ctl: moe 245.7 -> 207.1 (+18.6% speed), total 470.0 -> 430.3 ms/1K (+9.2% speed); tok/s [2117.2, 2125.3] -> [2308.3, 2324.4]
+-- p50k: p50k_x3gm2 vs p50k_ctl: moe 245.7 -> 208.2 (+18.0% speed), total 470.0 -> 431.3 ms/1K (+9.0% speed); tok/s [2117.2, 2125.3] -> [2305.1, 2315.8]
+-- p100k: p100k_x3gm vs p100k_ctl: moe 244.9 -> 205.7 (+19.1% speed), total 489.9 -> 442.3 ms/1K (+10.8% speed); tok/s [2031.6, 2039.0] -> [2262.3, 2245.1]

@@ -1,0 +1,9 @@
+[a_p20] 8K rep0: pt=7900 cached=0 pf_s=4.088710205 -> 1932.1 tok/s
+[a_p20] 8K rep1: pt=7903 cached=0 pf_s=3.577401948 -> 2209.1 tok/s
+[a_p20] 32K rep0: pt=31735 cached=0 pf_s=13.992784605 -> 2268.0 tok/s
+[a_p20] 32K rep1: pt=31739 cached=0 pf_s=14.116341847 -> 2248.4 tok/s
+[a_p20] 50K rep0: pt=50158 cached=0 pf_s=22.242405253 -> 2255.1 tok/s
+[a_p20] 50K rep1: pt=50158 cached=0 pf_s=22.451545892 -> 2234.1 tok/s
+[a_p20] 100K rep0: pt=101305 cached=0 pf_s=48.239515065 -> 2100.0 tok/s
+[a_p20] 100K rep1: pt=101300 cached=0 pf_s=48.193216764 -> 2102.0 tok/s
+SUMMARY {"8K": 2070.6, "32K": 2258.2, "50K": 2244.6, "100K": 2101.0}

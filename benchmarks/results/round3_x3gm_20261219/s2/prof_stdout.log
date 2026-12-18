@@ -1,0 +1,77 @@
+3eca0e78974c6b44ad956d3d7fb78a96  /home/joseyarashio/TensorFold-dsv41-zig/out.p20lanes/bin/tf-dsv41-lanes
+GID 3 arm ctl bin 3eca0e78
+5d68d5c9b05d61a8288ed4b687b999f955ae448c1bb57492820bc8489ce0fd18
+6d0b4013eaccaaf6794d1ce0abd3f966fa242ee91107d53ff7050993cb88a735
+started p50k ctl 04:15:36
+done p50k ctl 04:16:47
+p50k_r0 1 00bebc5be79d 47.01
+p50k_r1 1 00bebc5be79d 23.46
+b28e5e08b6857a9eba1b845131a8c0d2  /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/bin/tf-dsv41-lanes
+GID 3 arm x3gm0 bin b28e5e08
+cc17491f5767e300d5308981111b8eae1b54c8c160700b461e2fb1a8e5134ade
+d6434529349f6ac6932e35994169018aff692388d1cc8946bd0caecb2f07f243
+started p50k x3gm0 04:16:58
+done p50k x3gm0 04:18:08
+p50k_r0 1 00bebc5be79d 47.22
+p50k_r1 1 00bebc5be79d 23.52
+b28e5e08b6857a9eba1b845131a8c0d2  /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/bin/tf-dsv41-lanes
+GID 3 arm x3gm bin b28e5e08
+26500e92b07c1fdf309743f39c4ec54bf35ff38c6a4e9cbdcd109f96d3be3449
+960f1a02fe2bfc766ce9d1fb79b936323f036ffe1e561d7c3b3f6353be3b2ed3
+started p50k x3gm 04:18:18
+done p50k x3gm 04:19:24
+p50k_r0 1 00bebc5be79d 43.05
+p50k_r1 1 00bebc5be79d 21.45
+b28e5e08b6857a9eba1b845131a8c0d2  /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/bin/tf-dsv41-lanes
+GID 3 arm x3gm2 bin b28e5e08
+ca0a1519c72c772441e5c9ea0349f637415263fe3a989c2ea66e6203bbf9d659
+b6b533bad0a6277b99d11192506415f21b1d9f197e5aa7af5a86882c8456bc79
+started p50k x3gm2 04:19:34
+done p50k x3gm2 04:20:39
+p50k_r0 1 00bebc5be79d 43.16
+p50k_r1 1 00bebc5be79d 21.53
+b28e5e08b6857a9eba1b845131a8c0d2  /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/bin/tf-dsv41-lanes
+GID 3 arm x3gm bin b28e5e08
+b042c8ce1da7d915822dadb69d1033c4db37b887759702c898a60e350fdd4b1b
+f1fb87716030bd84510518f7975628a96398b1688b8d9fa327d95e79b7be6554
+started p100k x3gm 04:20:50
+done p100k x3gm 04:22:43
+p100k_r0 1 00bebc5be79d 88.72
+p100k_r1 1 00bebc5be79d 44.53
+3eca0e78974c6b44ad956d3d7fb78a96  /home/joseyarashio/TensorFold-dsv41-zig/out.p20lanes/bin/tf-dsv41-lanes
+GID 3 arm ctl bin 3eca0e78
+f62746e967e97b134103f73d5b64e4e48b48aba30a38a7e98bc63d7f9367ed9e
+9df4a8bf25c182133d8b3269ca35c6cb511242e6abb99923c42300249519c920
+started p100k ctl 04:22:54
+done p100k ctl 04:24:53
+p100k_r0 1 00bebc5be79d 98.23
+p100k_r1 1 00bebc5be79d 49.03
+b28e5e08b6857a9eba1b845131a8c0d2  /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/bin/tf-dsv41-lanes
+GID 3 arm x3gm bin b28e5e08
+bbd901e320a537ac510dc681ab7870383b7d3e765eb7251f608a347e6fab7d59
+605d32e3281b2c4c68a2eaacfb2d986d1f048121d090a2c0f545e23eab29a4cc
+started needles x3gm 04:25:03
+done needles x3gm 04:25:52
+(rank 0, TF_DS_X3GM v3): prompt chunks' routed experts through x3gm (48 SMs; CTAs an SM gate/up 2, down 2)
+3eca0e78974c6b44ad956d3d7fb78a96  /home/joseyarashio/TensorFold-dsv41-zig/out.p20lanes/bin/tf-dsv41-lanes
+GID 3 arm ctl bin 3eca0e78
+a1910fbfe3eafb22fa22e49c8f64973b1009cc9b73200e88d92719ffc7bb0d12
+01875d17690f73090988115c917d4b85322e360347dc9b2ee1f6a06a38b66cf6
+started needles ctl 04:26:02
+done needles ctl 04:26:51
+b28e5e08b6857a9eba1b845131a8c0d2  /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/bin/tf-dsv41-lanes
+GID 3 arm x3gm bin b28e5e08
+17ae70a648882be24097b4cbd40da0fd19e657a7ce9f7ef34b01cf47b9aff76a
+a91ec6a8887e93cf8ea6073d08a28c7aef5bd848565aa4141e714dea57e90897
+started needles_np x3gm 04:31:11
+done needles_np x3gm 04:32:55
+n50k 46 52a43e9acee0 23.99
+n100k 48 47e0fb651a5c 55.03
+3eca0e78974c6b44ad956d3d7fb78a96  /home/joseyarashio/TensorFold-dsv41-zig/out.p20lanes/bin/tf-dsv41-lanes
+GID 3 arm ctl bin 3eca0e78
+d1676ccdb94a6ef6a4a5e5803ea409962faa6f6a8e37c45845952e0a0e3aea97
+ad221cb1f50bd0215697d38afa8bd1451d6bd3f318f11bf8eb4bb81b16701f98
+started needles_np ctl 04:33:06
+done needles_np ctl 04:34:54
+n50k 46 52a43e9acee0 26.99
+n100k 48 47e0fb651a5c 58.2

@@ -1,0 +1,5 @@
+17c17,18
+< exec /home/joseyarashio/TensorFold-dsv41-zig/out.p20/native/bin/tensorfold-native serve \
+---
+> export TF_DS_X3GM=1  # round3 x3gm (TF_DS_X3GM: x3gm routed experts in prompt chunks)
+> exec /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/native/bin/tensorfold-native serve \

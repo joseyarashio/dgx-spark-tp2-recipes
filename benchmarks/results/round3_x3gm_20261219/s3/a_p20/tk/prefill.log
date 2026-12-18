@@ -1,0 +1,5 @@
+[50k_3needle] COLD: pt=61773 cached=0 pf_s=29.9023 wall_s=30.4458 prefill=2065.8 tok/s needles=3/3 (PASS)
+[50k_3needle] WARM: pt=61757 cached=61440 pf_s=0.4934 wall_s=0.6739 ok=True
+[103k_3needle] COLD: pt=125646 cached=0 pf_s=63.757 wall_s=64.4133 prefill=1970.7 tok/s needles=3/3 (PASS)
+[103k_3needle] WARM: pt=125630 cached=124928 pf_s=1.1496 wall_s=1.3867 ok=True
+SUMMARY [a_p20]: all_ok=True

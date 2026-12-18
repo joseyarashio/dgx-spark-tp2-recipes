@@ -1,0 +1,75 @@
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+NOTE: CUDA Forward Compatibility mode ENABLED.
+  Using CUDA 13.3 driver version 610.43.02 with kernel driver version 580.178.04.
+  See https://docs.nvidia.com/deploy/cuda-compatibility/ for details.
+
+{"sms": 48, "optin": 101376, "per_sm": {"gu2": 2, "dn2": 2, "gu3": 2, "dn3": 2}}
+{"layer": "layers.0", "experts": 385, "D": 5120, "I": 1152, "k2_gu": [6, 10], "k2_d": [6, 10], "k2_set_gu": 1088, "k2_set_d": 1088, "x3gm": "ok"}
+{"layer": "layers.0", "rows": 512, "mode": "served", "ms": 16.604, "deterministic": true}
+{"layer": "layers.0", "rows": 512, "mode": "x3gm_v2", "ms": 16.466, "speedup": 1.008, "max_abs": 2.780e-4, "max_rel": 6.181e1, "cos": 0.999999997, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.0", "rows": 512, "mode": "x3gm_v3", "ms": 16.641, "speedup": 0.998, "max_abs": 2.780e-4, "max_rel": 6.181e1, "cos": 0.999999997, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.0", "rows": 2048, "mode": "served", "ms": 24.341, "deterministic": true}
+{"layer": "layers.0", "rows": 2048, "mode": "x3gm_v2", "ms": 22.862, "speedup": 1.065, "max_abs": 3.026e-4, "max_rel": 1.130e2, "cos": 0.999999997, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.0", "rows": 2048, "mode": "x3gm_v3", "ms": 22.799, "speedup": 1.068, "max_abs": 3.026e-4, "max_rel": 1.130e2, "cos": 0.999999997, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.0", "rows": 4096, "mode": "served", "ms": 36.952, "deterministic": true}
+{"layer": "layers.0", "rows": 4096, "mode": "x3gm_v2", "ms": 31.294, "speedup": 1.181, "max_abs": 5.176e-4, "max_rel": 1.130e2, "cos": 0.999999997, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.0", "rows": 4096, "mode": "x3gm_v3", "ms": 31.524, "speedup": 1.172, "max_abs": 5.176e-4, "max_rel": 1.130e2, "cos": 0.999999997, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.18", "experts": 385, "D": 5120, "I": 1152, "k2_gu": [4, 8], "k2_d": [4, 8], "k2_set_gu": 272, "k2_set_d": 272, "x3gm": "ok"}
+{"layer": "layers.18", "rows": 512, "mode": "served", "ms": 13.770, "deterministic": true}
+{"layer": "layers.18", "rows": 512, "mode": "x3gm_v2", "ms": 11.894, "speedup": 1.158, "max_abs": 1.090e-4, "max_rel": 5.768e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.18", "rows": 512, "mode": "x3gm_v3", "ms": 11.875, "speedup": 1.160, "max_abs": 1.090e-4, "max_rel": 5.768e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.18", "rows": 2048, "mode": "served", "ms": 20.682, "deterministic": true}
+{"layer": "layers.18", "rows": 2048, "mode": "x3gm_v2", "ms": 18.310, "speedup": 1.130, "max_abs": 1.090e-4, "max_rel": 5.768e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.18", "rows": 2048, "mode": "x3gm_v3", "ms": 18.054, "speedup": 1.146, "max_abs": 1.090e-4, "max_rel": 5.768e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.18", "rows": 4096, "mode": "served", "ms": 34.917, "deterministic": true}
+{"layer": "layers.18", "rows": 4096, "mode": "x3gm_v2", "ms": 26.525, "speedup": 1.316, "max_abs": 1.116e-4, "max_rel": 5.768e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.18", "rows": 4096, "mode": "x3gm_v3", "ms": 26.508, "speedup": 1.317, "max_abs": 1.116e-4, "max_rel": 5.768e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.23", "experts": 385, "D": 5120, "I": 1152, "k2_gu": [6, 8], "k2_d": [6, 8], "k2_set_gu": 320, "k2_set_d": 320, "x3gm": "ok"}
+{"layer": "layers.23", "rows": 512, "mode": "served", "ms": 16.100, "deterministic": true}
+{"layer": "layers.23", "rows": 512, "mode": "x3gm_v2", "ms": 16.455, "speedup": 0.978, "max_abs": 1.339e-4, "max_rel": 1.716e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.23", "rows": 512, "mode": "x3gm_v3", "ms": 16.421, "speedup": 0.980, "max_abs": 1.339e-4, "max_rel": 1.716e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.23", "rows": 2048, "mode": "served", "ms": 23.738, "deterministic": true}
+{"layer": "layers.23", "rows": 2048, "mode": "x3gm_v2", "ms": 23.531, "speedup": 1.009, "max_abs": 1.339e-4, "max_rel": 3.557e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.23", "rows": 2048, "mode": "x3gm_v3", "ms": 22.588, "speedup": 1.051, "max_abs": 1.339e-4, "max_rel": 3.557e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.23", "rows": 4096, "mode": "served", "ms": 36.200, "deterministic": true}
+{"layer": "layers.23", "rows": 4096, "mode": "x3gm_v2", "ms": 31.381, "speedup": 1.154, "max_abs": 1.692e-4, "max_rel": 3.716e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "layers.23", "rows": 4096, "mode": "x3gm_v3", "ms": 31.262, "speedup": 1.158, "max_abs": 1.692e-4, "max_rel": 3.716e1, "cos": 0.999999996, "bad": 0, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "mtp.0", "experts": 129, "D": 5120, "I": 1152, "k2_gu": [8, 8], "k2_d": [8, 8], "k2_set_gu": 256, "k2_set_d": 256, "x3gm": "ok"}
+{"layer": "mtp.0", "rows": 512, "mode": "served", "ms": 6.545, "deterministic": true}
+{"layer": "mtp.0", "rows": 512, "mode": "x3gm_v2", "ms": 7.912, "speedup": 0.827, "max_abs": 4.616e-3, "max_rel": 6.691e1, "cos": 0.999999996, "bad": 901, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "mtp.0", "rows": 512, "mode": "x3gm_v3", "ms": 8.000, "speedup": 0.818, "max_abs": 4.616e-3, "max_rel": 6.691e1, "cos": 0.999999996, "bad": 901, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "mtp.0", "rows": 2048, "mode": "served", "ms": 11.286, "deterministic": true}
+{"layer": "mtp.0", "rows": 2048, "mode": "x3gm_v2", "ms": 11.480, "speedup": 0.983, "max_abs": 4.616e-3, "max_rel": 1.850e2, "cos": 0.999999996, "bad": 3579, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "mtp.0", "rows": 2048, "mode": "x3gm_v3", "ms": 11.500, "speedup": 0.981, "max_abs": 4.616e-3, "max_rel": 1.850e2, "cos": 0.999999996, "bad": 3579, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "mtp.0", "rows": 4096, "mode": "served", "ms": 19.266, "deterministic": true}
+{"layer": "mtp.0", "rows": 4096, "mode": "x3gm_v2", "ms": 16.458, "speedup": 1.171, "max_abs": 5.920e-3, "max_rel": 2.045e2, "cos": 0.999999996, "bad": 7332, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"layer": "mtp.0", "rows": 4096, "mode": "x3gm_v3", "ms": 16.993, "speedup": 1.134, "max_abs": 5.920e-3, "max_rel": 2.045e2, "cos": 0.999999996, "bad": 7332, "exact_frac": 0.0004, "nonfinite": 0, "deterministic": true, "ok": true}
+{"all_ok": true}
+exit 0 -> /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/round3_x3gm_20261219/s1/check.jsonl

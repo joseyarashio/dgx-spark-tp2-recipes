@@ -1,0 +1,23 @@
+2026-12-19 04:40:54 === round 3 x3gm start: mode 1; p20 f0bf180b/19b96878 vs x3gm 72f543f2/b28e5e08; live md5 f0bf180b/19b96878; watchdog timer stopped; n1 5.27 GiB, n2 6.45 GiB, swap n1 1.18 GiB, swap n2 0.85 GiB; rank0 0 rank1 0 ===
+QUIET 30s at 04:41:23
+2026-12-19 04:41:24 [a_p20] restart; n1 5.31 GiB, n2 6.39 GiB, swap n1 1.18 GiB, swap n2 0.85 GiB
+2026-12-19 04:42:12 [a_p20] start rc=0 in 48s; live md5 rank0 f0bf180b rank1 19b96878; === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+2026-12-19 04:42:22 [a_p20] ready; cool 50/50; n1 5.30 GiB, n2 6.47 GiB, swap n1 1.18 GiB, swap n2 0.85 GiB; rank0 0 rank1 0
+2026-12-19 04:45:19 [a_p20] cold prefill rc=0 SUMMARY {"8K": 2070.6, "32K": 2258.2, "50K": 2244.6, "100K": 2101.0}
+2026-12-19 04:49:17 [a_p20] toolkit: === Quality Gate: a_p20 -> PASS === | === SUMMARY (a_p20): INTEL_GATE=PASS -> /home/joseyarashio/dgx-spark-tp2-recipes | SUMMARY [a_p20]: all_ok=True | [100K COLD] 2113.7 tok/s (103043 tok in 48.75s) needles=(True,True,True) ALL_OK=True reply
+2026-12-19 04:53:11 [a_p20] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 88.52, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 81.43, "sweep_greedy_max": 97.11, "c2_agg": 119.43, "c2_streams_ok": true, "c4_agg": 145.94, "c4_streams_ok": true, "c8_agg": 158.86, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-19 04:53:12 [a_p20] crash lines 0; rank0 0 rank1 0
+QUIET 30s at 04:53:41
+2026-12-19 04:53:42 [b_x3gm] restart; n1 4.99 GiB, n2 6.06 GiB, swap n1 1.18 GiB, swap n2 0.85 GiB
+2026-12-19 04:54:32 [b_x3gm] start rc=0 in 50s; live md5 rank0 72f543f2 rank1 b28e5e08; === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+2026-12-19 04:54:32 [b_x3gm] x3gm on-lines rank0 1 rank1 1: info: x3gm: on (rank 0, TF_DS_X3GM v3): prompt chunks' routed experts through x3gm (48 SMs; CTAs an SM gate/up 2, down 2)
+2026-12-19 04:56:05 [b_x3gm] ready; cool 49/50; n1 5.71 GiB, n2 6.73 GiB, swap n1 1.18 GiB, swap n2 0.85 GiB; rank0 0 rank1 0
+2026-12-19 04:58:43 [b_x3gm] cold prefill rc=0 SUMMARY {"8K": 2332.1, "32K": 2491.6, "50K": 2480.1, "100K": 2381.1}
+2026-12-19 05:02:22 [b_x3gm] toolkit: === Quality Gate: b_x3gm -> PASS === | === SUMMARY (b_x3gm): INTEL_GATE=PASS -> /home/joseyarashio/dgx-spark-tp2-recipe | SUMMARY [b_x3gm]: all_ok=True | [100K COLD] 2379.4 tok/s (103043 tok in 43.307s) needles=(True,True,True) ALL_OK=True repl
+2026-12-19 05:55:03 [b_x3gm] scenario rc=0 ([05:55:02 + 52.7m] run_done {"elapsed_min": 52.7, "abort": []}); n1 3.46 GiB, n2 4.14 GiB, swap n1 1.19 GiB, swap n2 0.85 GiB
+2026-12-19 05:59:04 [b_x3gm] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 88.61, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 80.31, "sweep_greedy_max": 96.67, "c2_agg": 117.84, "c2_streams_ok": true, "c4_agg": 146.65, "c4_streams_ok": true, "c8_agg": 152.62, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-19 06:09:04 [b_x3gm] idle tail end: n1 3.48 GiB, n2 4.16 GiB, swap n1 1.19 GiB, swap n2 0.85 GiB
+2026-12-19 06:09:05 [b_x3gm] crash lines 0 rank1 0; rank0 0 rank1 0; OOM kills n1 0 n2 0
+2026-12-19 06:09:07 === round 3 done; x3gm left serving pending verdict (rollback: cp /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/round3_x3gm_20261219/s3/rank0.sh.p20 /home/joseyarashio/.cache/dsv41-1214-logs/rank0.sh; ssh N2 cp /home/joseyarashio/.cache/dsv41-1214-logs/rank1.sh.bak.before-round3x3gm /home/joseyarashio/.cache/dsv41-1214-logs/rank1.sh; start-dsv41.sh) ===
+2026-12-19 06:09:08 watchdog timer started; live md5 rank0 72f543f2 rank1 b28e5e08
+2026-12-19 06:09:08 === runner exit ===

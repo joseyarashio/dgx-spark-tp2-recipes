@@ -1,0 +1,18 @@
+{
+ "n50k": {
+  "tokens": 58764,
+  "needles": [
+   "COBALT-e49bd002-4821",
+   "QUARTZ-e49bd002-9137",
+   "AMBER-e49bd002-2604"
+  ]
+ },
+ "n100k": {
+  "tokens": 126055,
+  "needles": [
+   "COBALT-f5c381c3-4821",
+   "QUARTZ-f5c381c3-9137",
+   "AMBER-f5c381c3-2604"
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+[2026-12-19 03:33:48] === S1+S2 queued: waiting for stage0 DONE (/home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/stage0_prefill_profile_20261219/DONE) then prod LIVE + watchdog active 10 min (deadline 06:30)
+[2026-12-19 04:00:19] stage0 finished: 2026-12-19 03:59:50 / unit active
+[2026-12-19 04:09:50] prod stable 10 min; quiet window:
+QUIET 30s at 04:10:18
+[2026-12-19 04:10:18] watchdog timer stopped
+[2026-12-19 04:10:54] DOWNTIME_START prod stopped both nodes
+[2026-12-19 04:11:00] mem n1=116G n2=115G
+[2026-12-19 04:11:00] S1 start (temps 42)
+[2026-12-19 04:11:17] S1 check rc=0: exit 0 -> /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/round3_x3gm_20261219/s1/check.jsonl
+x3gm_v3 cases 12 gate False
+x3gm_v2 cases 12 gate False
+[2026-12-19 04:11:17] S1 gate -> mode 0 (1=v3, 2=v2, 0=both fail)
+[2026-12-19 04:11:17] S1 FAIL: both v3 and v2 fail the parity gate -> restore prod, stop
+[2026-12-19 04:11:18] restoring prod via unchanged start-dsv41.sh (rc so far 5)
+[2026-12-19 04:12:08] start-dsv41 rc=0 === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+[2026-12-19 04:12:14] DOWNTIME_END prod_up=1 rank0 md5 f0bf180bb6045309b6f6f1a026d82c66 rank1 md5 19b96878fefd0fb5a76457131adcb5cc chat8889 HTTP 200 watchdog active proxy active rank1state running_0_2026-12-18T20:11:26.557891652Z
+[2026-12-19 04:12:15] test containers n1: 0 n2: 0

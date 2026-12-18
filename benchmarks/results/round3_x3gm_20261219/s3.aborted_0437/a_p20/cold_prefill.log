@@ -1,0 +1,6 @@
+[a_p20] 8K rep0: pt=7901 cached=0 pf_s=3.843871331 -> 2055.5 tok/s
+[a_p20] 8K rep1: pt=7900 cached=0 pf_s=3.582714668 -> 2205.0 tok/s
+[a_p20] 32K rep0: pt=31738 cached=0 pf_s=14.10065738 -> 2250.8 tok/s
+[a_p20] 32K rep1: pt=31738 cached=0 pf_s=13.92193933 -> 2279.7 tok/s
+[a_p20] 50K rep0: pt=50163 cached=0 pf_s=22.423593624 -> 2237.1 tok/s
+[a_p20] 50K rep1: pt=50156 cached=0 pf_s=22.315713917 -> 2247.6 tok/s

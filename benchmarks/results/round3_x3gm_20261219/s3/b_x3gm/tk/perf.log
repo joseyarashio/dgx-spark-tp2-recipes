@@ -1,0 +1,13 @@
+=== BENCHMARK RUN: b_x3gm (DeepSeek-V4.1-Flash-1214-TF @ http://127.0.0.1:8888, perf_only=False) ===
+[PERF] greedy_prose: 66.72 tok/s (512 tok, ttft=0.141s, dup8=0.0)
+[PERF] prose_t1_ru:  74.07 tok/s (512 tok, ttft=0.192s)
+[PERF] code_new_t0:  105.16 tok/s (768 tok, ttft=0.166s)
+[PERF] history_edit: 117.33 tok/s (950 tok, ttft=0.628s)
+[PERF] pred_edit:    119.29 tok/s (733 tok, ttft=0.602s)
+[PERF] prefill_32k_cold: 2260.6 tok/s (50492 tok in 22.335s, needle=True)
+[PERF] prefill_32k_warm: ttft=1.414s (cached=49152/50516, ok=True)
+[INTEL] math_logic: 5/5 {'m1': True, 'm2': True, 'm3': True, 'm4': True, 'm5': True}
+[INTEL] code_exec:  PASS=True 
+[INTEL] tool_call:  PASS=True calls={'get_weather': {'city': 'Tokyo', 'unit': 'celsius'}, 'convert_currency': {'amount': 250, 'from_currency': 'USD', 'to_currency': 'EUR'}}
+
+=== SUMMARY (b_x3gm): INTEL_GATE=PASS -> /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/round3_x3gm_20261219/s3/b_x3gm/tk/bench_b_x3gm.json ===

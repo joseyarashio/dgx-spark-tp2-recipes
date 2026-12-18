@@ -1,0 +1,5 @@
+{"rank": 0, "loaded_s": 17.1, "pool": 2097152, "drafts": true, "arena_used": 4368503084, "arena_reserved": 4454354176}
+{"rank": 0, "request": 0, "name": "n50k", "prompt_tokens": 58764, "prefill_s": 25.98}
+{"rank": 0, "step": 1, "error": "CudaFailed"}
+t pass's scratch: 25 buffers of 2841 MiB in shared regions of 1212 MiB (TF_DS_PROMPT_ALIAS)
+error: cuEventSynchronize: CUDA_ERROR_INVALID_VALUE (1) invalid argument

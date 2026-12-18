@@ -1,0 +1,60 @@
+[2026-12-19 04:14:21] === S2 (second window; S1 done at 04:11, gate scoped to served-path layers -> s1/gate.txt)
+[2026-12-19 04:14:21] prod stable 10 min; quiet window:
+QUIET 30s at 04:14:49
+[2026-12-19 04:14:49] watchdog timer stopped
+[2026-12-19 04:15:25] DOWNTIME_START prod stopped both nodes
+[2026-12-19 04:15:31] mem n1=116G n2=115G
+[2026-12-19 04:15:31] S2 mode 1
+[2026-12-19 04:15:32] S2 run p50k ctl (temps 42/45)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:16:47]   rc=2 
+[2026-12-19 04:16:53] S2 run p50k x3gm0 (temps 56/57)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:18:08]   rc=2 
+[2026-12-19 04:18:14] S2 run p50k x3gm (temps 58/60)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:19:24]   rc=2 
+[2026-12-19 04:19:30] S2 run p50k x3gm2 (temps 59/60)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:20:39]   rc=2 
+[2026-12-19 04:20:45] S2 run p100k x3gm (temps 59/61)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:22:43]   rc=2 
+[2026-12-19 04:22:49] S2 run p100k ctl (temps 59/62)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:24:53]   rc=2 
+[2026-12-19 04:24:59] S2 run needles x3gm (temps 64/63)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:25:52]   rc=2 
+[2026-12-19 04:25:58] S2 run needles ctl (temps 56/59)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:26:51]   rc=2 
+[2026-12-19 04:26:57] S2 runs done
+[2026-12-19 04:26:57] restoring prod via unchanged start-dsv41.sh (rc so far 0)
+[2026-12-19 04:27:43] start-dsv41 rc=0 === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+[2026-12-19 04:27:49] DOWNTIME_END prod_up=1 rank0 md5 f0bf180bb6045309b6f6f1a026d82c66 rank1 md5 19b96878fefd0fb5a76457131adcb5cc chat8889 HTTP 200 watchdog active proxy active rank1state running_0_2026-12-18T20:27:06.282438243Z
+[2026-12-19 04:27:50] test containers n1: 0 n2: 0

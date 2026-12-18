@@ -1,0 +1,5 @@
+{"rank": 1, "loaded_s": 19.9, "pool": 2097152, "drafts": true, "arena_used": 4368567760, "arena_reserved": 4454354176}
+{"rank": 1, "followed": true}
+{"rank": 1, "follow_profile": {"rounds": 0, "enqueue_ms": 0.00, "forward_ms": 0.00, "prefill_engram_ms": {"calls": 100, "rows": 0.00, "upload": 0.25, "mm": 5.40, "exchange": 10.13, "gate": 3.66}, "engram_read_ms": 0.000, "engram_hash_ms": 0.000}}
+{"rank": 1, "prefill_phases_ms": {"start": 0.000, "embed": 0.470, "engram": 41.841, "mix_attn": 42.641, "attn": 221.724, "gather_a": 44.387, "mix_ffn": 43.589, "moe": 418.718, "gather_m": 46.205, "post": 0.000, "head": 0.052, "a_in": 0.000, "a_q": 0.000, "a_idx": 0.000, "a_core": 0.000, "a_woa": 0.000, "a_x": 0.000, "m_rt": 0.000, "m_gu": 0.000, "m_x": 0.000}, "chunks": 50}
+{"rank": 1, "prefill_phases_total_ms": {"start": 0.000, "embed": 23.488, "engram": 2092.057, "mix_attn": 2132.026, "attn": 11086.222, "gather_a": 2219.330, "mix_ffn": 2179.450, "moe": 20935.904, "gather_m": 2310.229, "post": 0.000, "head": 2.600, "a_in": 0.000, "a_q": 0.000, "a_idx": 0.000, "a_core": 0.000, "a_woa": 0.000, "a_x": 0.000, "m_rt": 0.000, "m_gu": 0.000, "m_x": 0.000}, "chunks": 50}

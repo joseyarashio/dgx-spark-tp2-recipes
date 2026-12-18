@@ -1,0 +1,5 @@
+5c5,6
+< exec /home/joseyarashio/TensorFold-dsv41-zig/out/bin/tf-dsv41-lanes \
+---
+> export TF_DS_X3GM=1  # round3 x3gm (rank1 runs prompt chunks too: same env on both ranks)
+> exec /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/bin/tf-dsv41-lanes \

@@ -1,0 +1,8 @@
+2026-12-19 04:37:18 === round 3 x3gm start: mode 1; p20 f0bf180b/19b96878 vs x3gm 72f543f2/b28e5e08; live md5 f0bf180b/19b96878; watchdog timer stopped; n1 5.60 GiB, n2 6.64 GiB, swap n1 1.18 GiB, swap n2 0.85 GiB; rank0 0 rank1 0 ===
+QUIET 30s at 04:37:47
+2026-12-19 04:37:47 [a_p20] restart; n1 5.58 GiB, n2 6.62 GiB, swap n1 1.18 GiB, swap n2 0.85 GiB
+2026-12-19 04:38:35 [a_p20] start rc=0 in 48s; live md5 rank0 f0bf180b rank1 19b96878; === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+2026-12-19 04:38:45 [a_p20] ready; cool 47/48; n1 5.63 GiB, n2 6.73 GiB, swap n1 1.18 GiB, swap n2 0.85 GiB; rank0 0 rank1 0
+終止
+2026-12-19 04:40:42 watchdog timer started; live md5 rank0 f0bf180b rank1 19b96878
+2026-12-19 04:40:42 === runner exit ===

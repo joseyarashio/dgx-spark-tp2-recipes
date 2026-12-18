@@ -1,0 +1,24 @@
+[2026-12-19 04:29:56] === S2 needles (third window): lanes without --profile (profile 2 fails at the first decode step, ctl too)
+[2026-12-19 04:29:56] prod stable 10 min; quiet window:
+QUIET 30s at 04:30:24
+[2026-12-19 04:30:24] watchdog timer stopped
+[2026-12-19 04:31:00] DOWNTIME_START prod stopped both nodes
+[2026-12-19 04:31:06] mem n1=116G n2=115G
+[2026-12-19 04:31:06] S2 mode 1
+[2026-12-19 04:31:07] S2 run needles_np x3gm (temps 43/47)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:32:55]   rc=0 
+[2026-12-19 04:33:01] S2 run needles_np ctl (temps 58/61)
+  File "<string>", line 2
+    print(" | ".join(f"{d[\"name\"]} sha {d[\"token_sha\"]} {d[\"seconds\"]}s" for d in map(json.loads,sys.stdin)))
+                           ^
+SyntaxError: unexpected character after line continuation character
+[2026-12-19 04:34:54]   rc=0 
+[2026-12-19 04:35:00] S2 runs done
+[2026-12-19 04:35:00] restoring prod via unchanged start-dsv41.sh (rc so far 0)
+[2026-12-19 04:35:45] start-dsv41 rc=0 === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+[2026-12-19 04:35:52] DOWNTIME_END prod_up=1 rank0 md5 f0bf180bb6045309b6f6f1a026d82c66 rank1 md5 19b96878fefd0fb5a76457131adcb5cc chat8889 HTTP 200 watchdog active proxy active rank1state running_0_2026-12-18T20:35:09.004977166Z
+[2026-12-19 04:35:52] test containers n1: 0 n2: 0

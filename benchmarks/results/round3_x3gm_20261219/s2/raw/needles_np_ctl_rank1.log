@@ -1,0 +1,5 @@
+{"rank": 1, "loaded_s": 19.9, "pool": 2097152, "drafts": true, "arena_used": 4368503084, "arena_reserved": 4454354176}
+{"rank": 1, "followed": true}
+eer 0 rail 0: gid_index=3 path_mtu=5
+RDMA rank 1 peer 0 rail 1: gid_index=3 path_mtu=5
+info: the prompt pass's scratch: 25 buffers of 2841 MiB in shared regions of 1212 MiB (TF_DS_PROMPT_ALIAS)

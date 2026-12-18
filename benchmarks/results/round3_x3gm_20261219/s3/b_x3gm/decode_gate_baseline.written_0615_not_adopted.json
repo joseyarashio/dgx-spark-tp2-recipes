@@ -1,0 +1,9 @@
+{
+  "label": "round3_x3gm_p22_baseline",
+  "time": "2026-12-19 06:15:33",
+  "sweep_greedy_tps": 86.98,
+  "sweep_mtp_accept": 0.7373,
+  "c2_agg": 113.68,
+  "c4_agg": 148.99,
+  "c8_agg": 152.41
+}
