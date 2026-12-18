@@ -1,0 +1,99 @@
+============================================================
+ Running Full Question Bank + Stress Test: round3_mia_b1_smoke
+============================================================
+
+=== PART A: 25-Item Question Bank (5 Domains) ===
+  [Math][math_1_mod] pass=False | 107.7 tok/s | ans='(yes)\n- 83 ≡ 3 mod 4 (no)\n\nSo \\(x \\equiv 58 \\pmod{100}\\).\n\n---\n\n\\[\n\\boxed{58}\n\\]'
+  [Math][math_2_comb] pass=True | 86.8 tok/s | ans='increasing 5-digit number.  \nThus, the count is \\(126\\).\n\n---\n\n\\[\n\\boxed{126}\n\\]'
+  [Math][math_3_prob] pass=True | 86.9 tok/s | ans='alid ones:\n\n\\[\n45 - 18 = 27\n\\]\n\nSo there are 27 outcomes.\n\n---\n\n\\[\n\\boxed{27}\n\\]'
+  [Math][math_4_alg] pass=True | 114.2 tok/s | ans='{x^4}\n\\]\nThus:\n\\[\nx^4 + \\frac{1}{x^4} = 529 - 2 = 527\n\\]\n\n---\n\n\\[\n\\boxed{527}\n\\]'
+  [Math][math_5_seq] pass=True | 116.5 tok/s | ans='2) - 1 = 366 - 1 = 365 \\)\n\n---\n\nThe exact value is \\( 365 \\).\n\n\\[\n\\boxed{365}\n\\]'
+  [MMLU-Pro][mmlu_1_arch] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_2_algo] pass=True (picked='A', expected='A') | raw='A'
+  [MMLU-Pro][mmlu_3_chem] pass=True (picked='C', expected='C') | raw='C'
+  [MMLU-Pro][mmlu_4_phys] pass=True (picked='A', expected='A') | raw='A'
+  [MMLU-Pro][mmlu_5_net] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_6_calc_circuit] pass=False (picked='C', expected='B') | raw='C'
+  [MMLU-Pro][mmlu_7_calc_thermo] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_8_calc_cache] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_9_calc_prob] pass=True (picked='B', expected='B') | raw='B'
+  [MMLU-Pro][mmlu_10_calc_linalg] pass=True (picked='B', expected='B') | raw='B'
+  [Code][code_1_dijkstra] pass=True | 115.2 tok/s | err=''
+  [Code][code_2_merge_intervals] pass=True | 113.1 tok/s | err=''
+  [Code][code_3_edit_distance] pass=True | 117.4 tok/s | err=''
+  [Code][code_4_eval_rpn] pass=True | 117.5 tok/s | err=''
+  [Code][code_5_lis] pass=True | 110.4 tok/s | err=''
+  [IFEval][ifeval_1_json_no_fence] pass=True | preview='{"cluster":"roce","nodes":[148,149],"roce_gbps":185}'
+  [IFEval][ifeval_2_exact_bullets] pass=True | preview='- RDMA enables direct memory-to-memory data transfer between hosts, bypassing th'
+  [IFEval][ifeval_3_forbidden_letter] pass=True | preview='A laptop runs programs and outputs data to a monitor.'
+  [IFEval][ifeval_4_csv_strict] pass=True | preview='rank,ip,role\n1,192.168.1.10,gateway\n2,192.168.1.20,server\n3,192.168.1.30,client'
+  [IFEval][ifeval_5_end_phrase] pass=True | preview='KV cache quantization compresses the stored key and value tensors from higher pr'
+  [Agent/Vision][tool_1_governor] pass=True | tool_calls=[{'name': 'set_gpu_clock_governor', 'arguments': '{"node_ip":"192.168.10.148","min_clk_mhz":1800,"max_clk_mhz":2500,"zone_hi_c":84}'}]
+  [Agent/Vision][tool_2_roce] pass=True | tool_calls=[{'name': 'query_roce_counters', 'arguments': '{"interface":"rocep1s0f0","gid_index":3}'}]
+  [Agent/Vision][tool_3_followup] pass=True | ans='Here are the RoCEv2 RDMA counters for **rocep1s0f0** (GID index 3):\n\n| Counter |'
+  [Agent/Vision][vision_4_quadrants] pass=True | TTFT=4.5925s | log=[tensorfold] done chatcmpl-f5abcbbe131aec6889672f423c82a322 prompt=11225 cached=0 thinking=False effort=none tokens=42 sha=abdd9126e9bf finish=stop rounds=9 accepted=33/39 ttft=4.592 decode=0.445 elapsed=5.036 queued=0.000 tok/s=92.2 cache=prompt_changed at=2 lost=2
+  [Agent/Vision][vision_5_cache_resume] pass=True (cached_hit=True) | TTFT=0.5884s | log=[tensorfold] done chatcmpl-dea623c047ba9fe995d2fafa79cc355f prompt=11290 cached=11216 thinking=False effort=none tokens=25 sha=0009dcb6c575 finish=stop rounds=8 accepted=17/21 ttft=0.588 decode=0.324 elapsed=0.911 queued=0.000 tok/s=74.2 cache=none
+  ==> Question Bank Overall: 28/30 (93.3%)
+
+=== PART B: Single-Stream Decode, Cold Prefill & Cut-In ===
+  [temp_0.30][code] 75.73 tok/s | accept: 0.740 | tpr: 2.89
+  [temp_0.30][prose] 66.24 tok/s | accept: 0.704 | tpr: 2.30
+  [temp_0.30][structured] 103.00 tok/s | accept: 0.717 | tpr: 5.05
+  [temp_0.0][code] 82.29 tok/s | accept: 0.747 | tpr: 3.28
+  [temp_0.0][prose] 60.60 tok/s | accept: 0.614 | tpr: 2.06
+  [temp_0.0][structured] 102.27 tok/s | accept: 0.703 | tpr: 5.05
+  [Cold Prefill 8k] tokens=14582 | prefill_s=5.61s | tok/s=2601.5
+  [Cold Prefill 32k] tokens=59018 | prefill_s=22.30s | tok/s=2646.5
+  [Cut-In] Long 32K TTFT=22.8852s | Short Prompt TTFT (+1.0s behind)=2.0946s
+
+=== PART C: Concurrency Scaling (C1 / C2 / C4 / C6) & Port 8889 Tiered 429 Stress Test ===
+  [Concurrency C1 via :8889] Wall=5.19s | Aggregate=73.98 tok/s | Per-stream mean=77.11 tok/s
+  [Concurrency C2 via :8889] Wall=8.48s | Aggregate=90.52 tok/s | Per-stream mean=51.83 tok/s
+  [Concurrency C4 via :8889] Wall=13.01s | Aggregate=118.08 tok/s | Per-stream mean=37.43 tok/s
+  [Concurrency C6 via :8889] Wall=17.48s | Aggregate=131.78 tok/s | Per-stream mean=26.73 tok/s
+  [Stress Test C14 Burst via :8889] Sending 16 concurrent requests (6 active + 8 queued + 2 immediate 429)...
+    -> Status counts: {200: 16}
+    -> Immediate 429 (queue_full, >8th req): []
+    -> Tiered timeout 429 (escaped standby queue): []
+    -> Completed 200 OK: [('worker_0', 18.4877), ('worker_1', 17.8644), ('worker_10', 10.3357), ('worker_11', 9.8003), ('worker_12', 13.5562), ('worker_13', 14.0646), ('worker_14', 17.4036), ('worker_15', 17.5816), ('worker_2', 18.5472), ('worker_3', 18.0959), ('worker_4', 18.2664), ('worker_5', 17.7764), ('worker_6', 3.5549), ('worker_7', 3.5342), ('worker_8', 6.5661), ('worker_9', 6.6224)]
+  [Stress Test C8 Heavy Stall via :8889] 4 long active requests (900 tokens) + 4 standby queue waiters (testing tiered timeout dropout)...
+    -> Heavy Stall Status counts: {200: 8}
+    -> Tiered timeout 429 dropouts: []
+
+============================================================
+ PART D: Multi-Agent Concurrency & Advanced Cache-Hit Benchmark
+============================================================
+Generated synthetic shared codebase: 105000 chars (~30000 tokens)
+
+  [D1: 4-Subagent Simultaneous Project Review (Burst Delay-Hit Scenario)]
+    -> Wall-clock total: 62.72s | Aggregate throughput: 16.33 tok/s
+    -> Leader (Worker 0) TTFT: 58.62s | Follower Mean TTFT: 27.41s
+    -> Delay-Hit Penalty Gap: -31.21s
+       worker_0: TTFT=58.62s, wall=62.70s, out_tok=256, cached=0
+       worker_1: TTFT=12.37s, wall=15.84s, out_tok=256, cached=0
+       worker_2: TTFT=42.57s, wall=47.35s, out_tok=256, cached=0
+       worker_3: TTFT=27.29s, wall=31.18s, out_tok=256, cached=0
+
+  [D2: Staggered In-Flight Arrival (Prefill Pipeline Overlap)]
+    -> Staggered batch wall-clock: 64.42s
+       worker_0 (offset +0s): TTFT=19.22s, wall=20.98s, cached=0
+       worker_1 (offset +3s): TTFT=29.18s, wall=30.83s, cached=0
+       worker_2 (offset +6s): TTFT=39.78s, wall=41.57s, cached=0
+       worker_3 (offset +10s): TTFT=52.45s, wall=54.41s, cached=0
+
+  [D3: 6-Turn Deep Autonomous Agent Tool Loop (Cache Growth & Retention)]
+    -> Turn 1: prompt_tok=220, cached_tok=0 (0.0%), TTFT=0.422s, out_speed=49.4 tok/s
+    -> Turn 2: prompt_tok=584, cached_tok=208 (35.6%), TTFT=0.440s, out_speed=66.0 tok/s
+    -> Turn 3: prompt_tok=1013, cached_tok=576 (56.9%), TTFT=0.966s, out_speed=58.2 tok/s
+    -> Turn 4: prompt_tok=1503, cached_tok=1008 (67.1%), TTFT=0.466s, out_speed=79.6 tok/s
+    -> Turn 5: prompt_tok=2055, cached_tok=1488 (72.4%), TTFT=0.503s, out_speed=108.5 tok/s
+    -> Turn 6: prompt_tok=2669, cached_tok=2048 (76.7%), TTFT=0.502s, out_speed=70.2 tok/s
+
+  [D4: Mixed Workload Priority Slicing (2 Background + 2 Foreground Interactive)]
+    -> Mixed workload total wall: 35.71s
+       bg_worker_1 (low, delay=0.0s): TTFT=18.43s, wall=20.59s, sc=200
+       bg_worker_2 (low, delay=0.2s): TTFT=33.63s, wall=35.50s, sc=200
+       fg_user_1 (high, delay=1.5s): TTFT=2.45s, wall=3.79s, sc=200
+       fg_user_2 (high, delay=2.5s): TTFT=1.66s, wall=2.79s, sc=200
+
+=== Saved full evaluation to /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/full_eval_round3_mia_b1_smoke.json ===

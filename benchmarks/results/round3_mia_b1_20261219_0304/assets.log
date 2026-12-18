@@ -1,0 +1,427 @@
+[generate_assets.sh] Generating engram-token-map.bin from /home/joseyarashio/models/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+NOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be
+   insufficient for PyTorch.  NVIDIA recommends the use of the following flags:
+   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...
+
+token map: 129280 raw ids -> 99092 keys, 2 layers, 517680 bytes written to /assets/engram-token-map.bin
+[generate_assets.sh] Fetching build-only Python reference tree (TensorFold c4646171 + 3 reference patches)
+[generate_assets.sh] Fetching Triton AOT & RoPE generator scripts (c2ff5c72)
+[generate_assets.sh] Generating rope.bin (1050624 rows for CONTEXT=1048576)
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+NOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be
+   insufficient for PyTorch.  NVIDIA recommends the use of the following flags:
+   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...
+
+/assets/rope.bin: 2 x [1050624, 64] fp32
+[generate_assets.sh] Generating Triton kernel signatures (sigs.json)
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+NOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be
+   insufficient for PyTorch.  NVIDIA recommends the use of the following flags:
+   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...
+
+{"kernels": 88, "out": "/assets/sigs.json"}
+[generate_assets.sh] Enumerating Triton AOT needs for rank 0 (CONTEXT=1048576, POOL_TOKENS=2097152, SLOTS=8, DRAFTS=1)
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+NOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be
+   insufficient for PyTorch.  NVIDIA recommends the use of the following flags:
+   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...
+
+aot-needs: limit 1048576, 8 slot(s), rows cap 64, prefill rows 2048, index budget 64 MiB, R1 true, drafts true, slot drafts true (group 8), world 2, pool on
+aot-needs: TF_DSV41_FLOAT_LINEAR, a second pass with every projection a pack may keep float
+aot-needs: decode 1 rows, 7969 programs, 20 variants
+aot-needs: decode 2 rows, 15169 programs, 23 variants
+aot-needs: decode 3 rows, 22369 programs, 23 variants
+aot-needs: decode 4 rows, 29569 programs, 23 variants
+aot-needs: decode 5 rows, 36769 programs, 23 variants
+aot-needs: decode 6 rows, 44737 programs, 29 variants
+aot-needs: decode 7 rows, 52705 programs, 29 variants
+aot-needs: decode 8 rows, 60673 programs, 29 variants
+aot-needs: decode 9 rows, 68641 programs, 29 variants
+aot-needs: decode 10 rows, 76609 programs, 29 variants
+aot-needs: decode 11 rows, 85345 programs, 29 variants
+aot-needs: decode 12 rows, 94081 programs, 29 variants
+aot-needs: decode 13 rows, 102817 programs, 29 variants
+aot-needs: decode 14 rows, 111553 programs, 29 variants
+aot-needs: decode 15 rows, 120289 programs, 29 variants
+aot-needs: decode 16 rows, 129025 programs, 32 variants
+aot-needs: row mode, 129569 programs, 68 variants
+aot-needs: prefill from 0, 132129 programs, 124 variants
+aot-needs: prefill from 2048, 134177 programs, 124 variants
+aot-needs: prefill from 4096, 136225 programs, 124 variants
+aot-needs: prefill from 6144, 138273 programs, 124 variants
+aot-needs: prefill from 8192, 140321 programs, 125 variants
+aot-needs: prefill from 20480, 142369 programs, 125 variants
+aot-needs: prefill from 28672, 144417 programs, 125 variants
+aot-needs: prefill from 32768, 146465 programs, 125 variants
+aot-needs: prefill from 34816, 148513 programs, 125 variants
+aot-needs: prefill from 36864, 150561 programs, 125 variants
+aot-needs: prefill from 38912, 152609 programs, 125 variants
+aot-needs: prefill from 43008, 154657 programs, 125 variants
+aot-needs: prefill from 491520, 156705 programs, 129 variants
+aot-needs: prefill from 524288, 158753 programs, 130 variants
+aot-needs: images (bias true), 205470 programs, 131 variants
+aot-needs: images, sampled image / text splits: 0 variants past the plan's
+aot-needs: CED decoder, 223526 programs, 131 variants
+aot-needs: DSpark chain (TF_DSV41_DRAFT_CHAIN), N 5, KP 128, 128 candidates, with and without the confidence head
+aot-needs: DSpark, 223802 programs, 134 variants
+aot-needs: decode 1 rows, 231771 programs, 134 variants
+aot-needs: decode 2 rows, 238971 programs, 134 variants
+aot-needs: decode 3 rows, 246171 programs, 134 variants
+aot-needs: decode 4 rows, 253371 programs, 134 variants
+aot-needs: decode 5 rows, 260571 programs, 134 variants
+aot-needs: decode 6 rows, 268539 programs, 134 variants
+aot-needs: decode 7 rows, 276507 programs, 134 variants
+aot-needs: decode 8 rows, 284475 programs, 134 variants
+aot-needs: decode 9 rows, 292443 programs, 134 variants
+aot-needs: decode 10 rows, 300411 programs, 134 variants
+aot-needs: decode 11 rows, 309147 programs, 134 variants
+aot-needs: decode 12 rows, 317883 programs, 134 variants
+aot-needs: decode 13 rows, 326619 programs, 134 variants
+aot-needs: decode 14 rows, 335355 programs, 134 variants
+aot-needs: decode 15 rows, 344091 programs, 134 variants
+aot-needs: decode 16 rows, 352827 programs, 134 variants
+aot-needs: row mode, 353371 programs, 134 variants
+aot-needs: prefill from 0, 355931 programs, 134 variants
+aot-needs: prefill from 2048, 357979 programs, 134 variants
+aot-needs: prefill from 4096, 360027 programs, 134 variants
+aot-needs: prefill from 6144, 362075 programs, 134 variants
+aot-needs: prefill from 8192, 364123 programs, 134 variants
+aot-needs: prefill from 20480, 366171 programs, 134 variants
+aot-needs: prefill from 28672, 368219 programs, 134 variants
+aot-needs: prefill from 32768, 370267 programs, 134 variants
+aot-needs: prefill from 34816, 372315 programs, 134 variants
+aot-needs: prefill from 36864, 374363 programs, 134 variants
+aot-needs: prefill from 38912, 376411 programs, 134 variants
+aot-needs: prefill from 43008, 378459 programs, 134 variants
+aot-needs: prefill from 491520, 380507 programs, 134 variants
+aot-needs: prefill from 524288, 382555 programs, 134 variants
+aot-needs: images (bias true), 429272 programs, 134 variants
+aot-needs: images, sampled image / text splits: 0 variants past the plan's
+aot-needs: CED decoder, 447328 programs, 134 variants
+aot-needs: DSpark chain (TF_DSV41_DRAFT_CHAIN), N 5, KP 128, 128 candidates, with and without the confidence head
+aot-needs: DSpark, 447604 programs, 134 variants
+aot-needs: 447604 programs, 134 variants -> /assets/needs-r0.json
+[generate_assets.sh] Compiling missing sm_121 Triton AOT cubins for rank 0
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+NOTE: CUDA Forward Compatibility mode ENABLED.
+  Using CUDA 13.3 driver version 610.43.02 with kernel driver version 580.178.04.
+  See https://docs.nvidia.com/deploy/cuda-compatibility/ for details.
+
+NOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be
+   insufficient for PyTorch.  NVIDIA recommends the use of the following flags:
+   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...
+
+{
+ "needs": 134,
+ "had": 0,
+ "compiled": 134,
+ "failed": []
+}
+[generate_assets.sh] Enumerating Triton AOT needs for rank 1 (CONTEXT=1048576, POOL_TOKENS=2097152, SLOTS=8, DRAFTS=1)
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+NOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be
+   insufficient for PyTorch.  NVIDIA recommends the use of the following flags:
+   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...
+
+aot-needs: limit 1048576, 8 slot(s), rows cap 64, prefill rows 2048, index budget 64 MiB, R1 true, drafts true, slot drafts true (group 8), world 2, pool on
+aot-needs: TF_DSV41_FLOAT_LINEAR, a second pass with every projection a pack may keep float
+aot-needs: decode 1 rows, 7969 programs, 20 variants
+aot-needs: decode 2 rows, 15169 programs, 23 variants
+aot-needs: decode 3 rows, 22369 programs, 23 variants
+aot-needs: decode 4 rows, 29569 programs, 23 variants
+aot-needs: decode 5 rows, 36769 programs, 23 variants
+aot-needs: decode 6 rows, 44737 programs, 29 variants
+aot-needs: decode 7 rows, 52705 programs, 29 variants
+aot-needs: decode 8 rows, 60673 programs, 29 variants
+aot-needs: decode 9 rows, 68641 programs, 29 variants
+aot-needs: decode 10 rows, 76609 programs, 29 variants
+aot-needs: decode 11 rows, 85345 programs, 29 variants
+aot-needs: decode 12 rows, 94081 programs, 29 variants
+aot-needs: decode 13 rows, 102817 programs, 29 variants
+aot-needs: decode 14 rows, 111553 programs, 29 variants
+aot-needs: decode 15 rows, 120289 programs, 29 variants
+aot-needs: decode 16 rows, 129025 programs, 32 variants
+aot-needs: row mode, 129569 programs, 68 variants
+aot-needs: prefill from 0, 132129 programs, 124 variants
+aot-needs: prefill from 2048, 134177 programs, 124 variants
+aot-needs: prefill from 4096, 136225 programs, 124 variants
+aot-needs: prefill from 6144, 138273 programs, 124 variants
+aot-needs: prefill from 8192, 140321 programs, 125 variants
+aot-needs: prefill from 20480, 142369 programs, 125 variants
+aot-needs: prefill from 28672, 144417 programs, 125 variants
+aot-needs: prefill from 32768, 146465 programs, 125 variants
+aot-needs: prefill from 34816, 148513 programs, 125 variants
+aot-needs: prefill from 36864, 150561 programs, 125 variants
+aot-needs: prefill from 38912, 152609 programs, 125 variants
+aot-needs: prefill from 43008, 154657 programs, 125 variants
+aot-needs: prefill from 491520, 156705 programs, 129 variants
+aot-needs: prefill from 524288, 158753 programs, 130 variants
+aot-needs: images (bias true), 205470 programs, 131 variants
+aot-needs: images, sampled image / text splits: 0 variants past the plan's
+aot-needs: CED decoder, 223526 programs, 131 variants
+aot-needs: DSpark chain (TF_DSV41_DRAFT_CHAIN), N 5, KP 128, 128 candidates, with and without the confidence head
+aot-needs: DSpark, 223802 programs, 134 variants
+aot-needs: decode 1 rows, 231771 programs, 134 variants
+aot-needs: decode 2 rows, 238971 programs, 134 variants
+aot-needs: decode 3 rows, 246171 programs, 134 variants
+aot-needs: decode 4 rows, 253371 programs, 134 variants
+aot-needs: decode 5 rows, 260571 programs, 134 variants
+aot-needs: decode 6 rows, 268539 programs, 134 variants
+aot-needs: decode 7 rows, 276507 programs, 134 variants
+aot-needs: decode 8 rows, 284475 programs, 134 variants
+aot-needs: decode 9 rows, 292443 programs, 134 variants
+aot-needs: decode 10 rows, 300411 programs, 134 variants
+aot-needs: decode 11 rows, 309147 programs, 134 variants
+aot-needs: decode 12 rows, 317883 programs, 134 variants
+aot-needs: decode 13 rows, 326619 programs, 134 variants
+aot-needs: decode 14 rows, 335355 programs, 134 variants
+aot-needs: decode 15 rows, 344091 programs, 134 variants
+aot-needs: decode 16 rows, 352827 programs, 134 variants
+aot-needs: row mode, 353371 programs, 134 variants
+aot-needs: prefill from 0, 355931 programs, 134 variants
+aot-needs: prefill from 2048, 357979 programs, 134 variants
+aot-needs: prefill from 4096, 360027 programs, 134 variants
+aot-needs: prefill from 6144, 362075 programs, 134 variants
+aot-needs: prefill from 8192, 364123 programs, 134 variants
+aot-needs: prefill from 20480, 366171 programs, 134 variants
+aot-needs: prefill from 28672, 368219 programs, 134 variants
+aot-needs: prefill from 32768, 370267 programs, 134 variants
+aot-needs: prefill from 34816, 372315 programs, 134 variants
+aot-needs: prefill from 36864, 374363 programs, 134 variants
+aot-needs: prefill from 38912, 376411 programs, 134 variants
+aot-needs: prefill from 43008, 378459 programs, 134 variants
+aot-needs: prefill from 491520, 380507 programs, 134 variants
+aot-needs: prefill from 524288, 382555 programs, 134 variants
+aot-needs: images (bias true), 429272 programs, 134 variants
+aot-needs: images, sampled image / text splits: 0 variants past the plan's
+aot-needs: CED decoder, 447328 programs, 134 variants
+aot-needs: DSpark chain (TF_DSV41_DRAFT_CHAIN), N 5, KP 128, 128 candidates, with and without the confidence head
+aot-needs: DSpark, 447604 programs, 134 variants
+aot-needs: 447604 programs, 134 variants -> /assets/needs-r1.json
+[generate_assets.sh] Compiling missing sm_121 Triton AOT cubins for rank 1
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+NOTE: CUDA Forward Compatibility mode ENABLED.
+  Using CUDA 13.3 driver version 610.43.02 with kernel driver version 580.178.04.
+  See https://docs.nvidia.com/deploy/cuda-compatibility/ for details.
+
+NOTE: The SHMEM allocation limit is set to the default of 64MB.  This may be
+   insufficient for PyTorch.  NVIDIA recommends the use of the following flags:
+   docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 ...
+
+{
+ "needs": 134,
+ "had": 134,
+ "compiled": 0,
+ "failed": []
+}
+[generate_assets.sh] Assets ready in /home/joseyarashio/mia-ab/cache/assets-DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab-ctx1048576 (527M)

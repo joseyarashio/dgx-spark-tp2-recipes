@@ -1,0 +1,220 @@
+local shards 43
+node2 shards 43
+watchdog timer stopped
+3
+3
+
+
+  TensorFold (ashhart/TensorFold @ 83b5b7f1) · DeepSeek-V4.1-Flash-1214-TF
+  DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab · 2 x DGX Spark · 8 slots · 1048576 ctx / 2097152 pool · EXL3 mul1 · port 8888
+
+[start.sh] Rail roceP2p1s0f0 <-> rocep1s0f1: 10.100.185.2 <-> 10.100.185.1 reaches the peer (MTU 9000): used
+[1/5] Setup: image, mul1 weights, packed Engram shards, and Triton AOT assets
+[start.sh] Ready: tensorfold-dsv41:dsv41-mul1-tp2-d65763efadaf, DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab, packed Engram shards, and assets
+[2/5] Checks: link, previous server, port, memory
+[start.sh] Link: rendezvous 10.100.184.2:29571
+[start.sh]   rank 0 (this node): RoCE rocep1s0f0,roceP2p1s0f0 (GID 3)
+[start.sh]   rank 1 (joseyarashio@10.100.184.1): RoCE roceP2p1s0f1,rocep1s0f1 (GID 3)
+[start.sh] Memory guard on: each rank's container is killed when the memory available stays under 2.0 GiB for 4 s, or falls under 1 GiB (log: memguard.log)
+[3/5] Launch: container dsv41-rank0, rank 1 on joseyarashio@10.100.184.1, then rank 0 here
+[start.sh] Vision sidecar: dsv41-vision on 127.0.0.1:18950 (up to 50 images/frames, 40000 max rows, warmup=0, cache_mib=0)
+[start.sh] Rank 1 on joseyarashio@10.100.184.1: tf-dsv41 follow /model /assets
+[start.sh] Rank 0 here: tensorfold-dsv41 serve /model --host 0.0.0.0 --port 8888 --name DeepSeek-V4.1-Flash-1214-TF --context 1048576 --parallel 8 --max-tokens 32768 --reasoning-effort high --loop-guard --alias DeepSeek-V4.1-Flash-TF --alias current --prompt-cache-gib 2.0 --temperature 0.30 --top-p 0.95 --top-k 20
+[4/5] Loading: ~99 GiB of EXL3 mul1 weights per Spark, Engram tables, and KV pool
+  │ 
+  │ =============
+  │ == PyTorch ==
+  │ =============
+  │ 
+  │ NVIDIA Release 26.07 (build 373437299)
+  │ PyTorch Version 2.13.0a0+9186a08
+  │ Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+  │ Copyright (c) 2014-2024 Facebook Inc.
+  │ Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+  │ Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+  │ Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+  │ Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+  │ Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+  │ Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+  │ Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+  │ Copyright (c) 2015      Google Inc.
+  │ Copyright (c) 2015      Yangqing Jia
+  │ Copyright (c) 2013-2016 The Caffe contributors
+  │ All rights reserved.
+  │ 
+  │ Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+  │ 
+  │ GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+  │ (found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+  │ and the Product-Specific Terms for NVIDIA AI Products
+  │ (found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+  │ 
+  │ NOTE: CUDA Forward Compatibility mode ENABLED.
+  │   Using CUDA 13.3 driver version 610.43.02 with kernel driver version 580.178.04.
+  │   See https://docs.nvidia.com/deploy/cuda-compatibility/ for details.
+  │ 
+  │ info: dsv41 kernel refused on this GPU (528 + 107520 B shared > 101376): _ZN10dsv41_x3gm9gm_kernelILi2ELi2ELi3ELi1ELi16ELi4ELi3ELi4EEEvNS_4ArgsE
+  │ info: dsv41 kernel refused on this GPU (528 + 110592 B shared > 101376): _ZN10dsv41_x3gm9gm_kernelILi2ELi2ELi4ELi1ELi16ELi4ELi3ELi4EEEvNS_4ArgsE
+  │ info: dsv41 kernel refused on this GPU (528 + 113664 B shared > 101376): _ZN10dsv41_x3gm9gm_kernelILi2ELi2ELi5ELi1ELi16ELi4ELi3ELi4EEEvNS_4ArgsE
+  │ info: dsv41 kernel refused on this GPU (528 + 116736 B shared > 101376): _ZN10dsv41_x3gm9gm_kernelILi2ELi2ELi6ELi1ELi16ELi4ELi3ELi4EEEvNS_4ArgsE
+  │ info: dsv41 kernel refused on this GPU (528 + 119808 B shared > 101376): _ZN10dsv41_x3gm9gm_kernelILi2ELi2ELi7ELi1ELi16ELi4ELi3ELi4EEEvNS_4ArgsE
+  │ info: dsv41 kernel refused on this GPU (528 + 122880 B shared > 101376): _ZN10dsv41_x3gm9gm_kernelILi2ELi2ELi8ELi1ELi16ELi4ELi3ELi4EEEvNS_4ArgsE
+  │ info: dsv41 kernel refused on this GPU (528 + 129024 B shared > 101376): _ZN10dsv41_x3gm9gm_kernelILi2ELi2ELi10ELi1ELi16ELi4ELi3ELi4EEEvNS_4ArgsE
+  │ info(dsv41): lin2: 17-32-row dense3 and linear.cu launches as two-tile variants (one pass over the weights)
+  │ info(dsv41): plain_blas: cuBLASLt BF16 Tensor Core GEMM enabled (4x8 MiB per-stream workspaces)
+  │ info: tp bootstrap: rank 0 listens on 10.100.184.2:29578 (TF_TP_LISTEN to change)
+  │ info: p2p: rank 0 of 2: NCCL's init log is at /tmp/tf-p2p-EbcCBZ/nccl.log until startup diagnostics finish; if this rank stops before then, that file holds NCCL's last lines
+  │ info: [tensorfold] tp roce: rocep1s0f0 GID 3 (10.100.184.2), MTU enum 5
+  │ info: [tensorfold] tp roce: roceP2p1s0f0 GID 3 (10.100.185.2), MTU enum 5
+  │ info: [tensorfold] tp roce: rank 0 registered region 0xe69d269cd000 len 4202496; HCA 0 lkey 0x177431 rkey 0x177431, peer region 0xffda0cecd000 rkey 0x1dc3ba; HCA 1 lkey 0x19c3c0 rkey 0x19c3c0, peer region 0xffda0cecd000 rkey 0x1bafad
+  │ info: p2p: rank 0 of 2: GPU 0 NVIDIA GB10 (0000000F:01:00.0); driver 580.178.04, CUDA driver API 13.3, NCCL 2.30.7
+  │ info: p2p: peer access: TensorFold enables none itself (no cuCtxEnablePeerAccess); NCCL sets up its own peers
+  │ info: p2p: NCCL transport (this rank's connections): rank 1 NET/IB (128 connections)
+  │ info: [tensorfold] tp: rank 0 of 2 up (roce, NCCL 23007, fail-fast on, roce fast on: 1 poller(s), stagger 150 ns)
+  │ info: engram wkv: output-column sharded across 2 ranks (TF_DSV41_ENGRAM_WKV_SHARD=1)
+  │ info: dsv41 load: weights 229735 ms (214144 ms images, 11385 ms upload + digest), 98.3 GiB; prepared /prepared/0e31447796b687e6447a9c44ec43e4c1b29a112e57a0fbd64c4c470ddb0a73ba/rank0: 0 read (0.0 GiB in 0 ms), 44 built, 44 written (76624 ms)
+  │ info: dspark: block width overridden to 5 (TF_DSV41_DSPARK_WIDTH)
+  │ info(dsv41): branches: the indexer / compressor on a side stream (priority highest), windows <= 64 rows
+  │ info(dsv41): mhc defer: R1's coefficient launches on their own stream, issued after their site, joined by the next mHC call
+  │ info(dsv41): mhc proj defer: 0059 ALL4 boundary + fused deferred proj_coef mode=14 min_rows=6 spin=2048
+  │ info(dsv41): mhc: prefill boundary sites in pieces of about 512 rows
+  │ info(dsv41): KV norm/store fusion: on
+  │ info(dsv41): router grouping/rotation fusion: on
+  │ info(dsv41): index bound: decode index scores stop at each row's own keys (_scores_b)
+  │ info(dsv41): short-context indexer skip: visible-prefix iota_vis when end <= ratio * index_topk (TF_DSV41_SHORT_IDX_SKIP)
+  │ info(dsv41): x3ld epilogues: gateup_epilogue / down_combine fused into the decode expert streamer (TF_DSV41_X3LD_EPI)
+  │ info(dsv41): stream top-k: 2 rows a program (_stream_rb2)
+  │ info(dsv41): serve knobs: pf_dense fused, prefill rows 2048, index budget 64 MiB, R1 on, prefetch ahead on, x3gm v2 one, prefill replay, mhc pfdec 0
+  │ info: kv: before the pool: rank 0 pool 2,097,152 tokens = 3.50 GiB (1790 B a token); predicted worst MemAvailable 5.41 GiB (hard floor 2.0); the boot's growth is measured at its end
+  │ info(dsv41): forms in place (TF_DSV41_FORMS_INPLACE): 363 dense forms over their trellis, 2.14 GiB not allocated
+  │ info(dsv41): l2pf: bulk, O=16.0/F=11.0/X=16.0/H=16.0 MiB (mask=7, ds_mask=15, ds_tables=8, f2=true, o_no_ix=false, engram_late=true, delay=0.0us), 128 tables (o 688.0 / f 425.2 / x 652.9 / h 16.0 MiB), paced at 150 GB/s on 2 CTAs, windows <= 16 rows
+  │ info(dsv41): draft graphs: graphs (candidates on the device, first 8 passes checked; markov anchor=2 parts=8 tail_k=512 full_req=2)
+  │ info(dsv41): slots: 8 live, row windows of up to 64 rows, sessions on (every slot)
+  │ info(dsv41): row graphs: on, buckets up to 64 rows, context buckets of 2048 (split after the head's layers)
+  │ info(dsv41): slot drafts: width portfolio enabled (W1=false W2=false narrow=3 wide=5 force_w=0 emit_j=0)
+  │ info(dsv41): draft graphs: graphs (candidates on the device, first 8 passes checked; markov anchor=2 parts=8 tail_k=512 full_req=2)
+  │ info(dsv41): draft full: enabled symmetrically across 2 ranks (TF_DSV41_MARKOV_FULL=2, draft_nuc=true, nuc_gamma=0.500, compact_w3j2=true)
+  │ info(dsv41): draft chain: native CUDA kernel enabled (direct gathered read, 0 layout 2D copies, Gumbel margins, EMC=false)
+  │ info(dsv41): draft capture: a device-started round over a pass size not yet graphed runs the regular path once (its graph captured there)
+  │ info(dsv41): slot drafts: 8 slots, DSpark passes of up to 8 slots (15 rows); chain on the device, ingests overlapped, main_proj on
+  │ info(dsv41): sampling: nucleus statistics split over every SM (2048 columns a CTA)
+  │ info: kv: rank 0: boot growth 2.26 GiB measured (MemAvailable 11.16 at the check - pool 3.50 - 5.41 now); worst serving point 3.41 GiB (post-boot reserve 0.00, TF_DSV41_POST_BOOT_GIB; dip 2.00, TF_DSV41_SERVE_DIP_GIB; hard floor 2.0)
+  │ warning: kv: memory: floor 3.41 GiB is under the 3.5 GiB target (TF_DSV41_FLOOR_GIB)
+  │ info: [tensorfold] tp: plan link rank 0 pinned to CPU 19
+  │ info(dsv41): x3gm v3: enabled (TF_DSV41_GM_V3=1, gu=4/1, dn=9)
+  │ info(dsv41): engram: layer 1 shard r0/2 opened (cap=524288, O_DIRECT=true)
+  │ info(dsv41): engram: layer 14 shard r0/2 opened (cap=524288, O_DIRECT=true)
+  │ info(dsv41): engram: NVMe keepalive on (interval=25 ms, active-only, O_DIRECT)
+  │ info(dsv41): engram: rows from /engram (io_uring on, 524288 records a layer cached)
+  │ info(dsv41): engram gate: on, 2 layers, windows <= 128 rows, 3072 columns a row on this rank, GPU wait <= 30 s
+  │ info: graph cache row graphs: captured, 1 held: MemAvailable 5.23 -> 5.23 GiB (0 MiB)
+  │ info(dsv41): row graphs: capture 1 (1 rows, context bucket 0, part 1), 0 replayed
+  │ info: graph cache row graphs: captured, 2 held: MemAvailable 5.23 -> 5.22 GiB (12 MiB)
+  │ info(dsv41): row graphs: capture 2 (1 rows, context bucket 0, part 2), 0 replayed
+  │ info(dsv41): sampling: first keyed call (one call a segment): GPU full-vocab Gumbel-Max (16 B/row RoCE), 64640 candidates a rank (top_k 0, top_p 1, T 1), device choice on
+  │ info: graph cache row graphs: captured, 3 held: MemAvailable 5.16 -> 5.16 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 4 held: MemAvailable 5.16 -> 5.14 GiB (21 MiB)
+  │ info(dsv41): row graphs: capture 4 (2 rows, context bucket 0, part 2), 136 replayed
+  │ info: graph cache row graphs: captured, 5 held: MemAvailable 5.14 -> 5.14 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 6 held: MemAvailable 5.14 -> 5.13 GiB (11 MiB)
+  │ info: graph cache row graphs: captured, 7 held: MemAvailable 5.13 -> 5.12 GiB (2 MiB)
+  │ info: graph cache row graphs: captured, 8 held: MemAvailable 5.12 -> 5.11 GiB (14 MiB)
+  │ info(dsv41): row graphs: capture 8 (4 rows, context bucket 0, part 2), 136 replayed
+  │ info: graph cache row graphs: captured, 9 held: MemAvailable 5.11 -> 5.11 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 10 held: MemAvailable 5.11 -> 5.15 GiB (-43 MiB)
+  │ info: graph cache row graphs: captured, 11 held: MemAvailable 5.14 -> 5.14 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 12 held: MemAvailable 5.14 -> 5.12 GiB (22 MiB)
+  │ info: graph cache row graphs: captured, 13 held: MemAvailable 5.12 -> 5.12 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 14 held: MemAvailable 5.12 -> 5.11 GiB (10 MiB)
+  │ info: graph cache row graphs: captured, 15 held: MemAvailable 5.09 -> 5.11 GiB (-14 MiB)
+  │ info: graph cache row graphs: captured, 16 held: MemAvailable 5.11 -> 5.09 GiB (14 MiB)
+  │ info(dsv41): row graphs: capture 16 (8 rows, context bucket 0, part 2), 136 replayed
+  │ info: graph cache row graphs: captured, 17 held: MemAvailable 5.10 -> 5.10 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 18 held: MemAvailable 5.10 -> 5.09 GiB (10 MiB)
+  │ info: graph cache row graphs: captured, 19 held: MemAvailable 5.09 -> 5.09 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 20 held: MemAvailable 5.09 -> 5.08 GiB (10 MiB)
+  │ info: graph cache row graphs: captured, 21 held: MemAvailable 5.07 -> 5.07 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 22 held: MemAvailable 5.07 -> 5.07 GiB (9 MiB)
+  │ info: graph cache row graphs: captured, 23 held: MemAvailable 5.05 -> 5.05 GiB (2 MiB)
+  │ info: graph cache row graphs: captured, 24 held: MemAvailable 5.04 -> 5.04 GiB (3 MiB)
+  │ info: graph cache row graphs: captured, 25 held: MemAvailable 5.04 -> 5.04 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 26 held: MemAvailable 5.04 -> 5.03 GiB (10 MiB)
+  │ info: graph cache row graphs: captured, 27 held: MemAvailable 5.01 -> 5.01 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 28 held: MemAvailable 5.01 -> 5.01 GiB (2 MiB)
+  │ info: graph cache row graphs: captured, 29 held: MemAvailable 4.99 -> 4.99 GiB (0 MiB)
+  │ info: graph cache row graphs: captured, 30 held: MemAvailable 4.99 -> 4.98 GiB (6 MiB)
+  │ info: graph cache row graphs: captured, 31 held: MemAvailable 4.97 -> 4.97 GiB (2 MiB)
+  │ info: graph cache row graphs: captured, 32 held: MemAvailable 4.97 -> 4.95 GiB (14 MiB)
+  │ info(dsv41): row graphs: capture 32 (64 rows, context bucket 0, part 2), 350 replayed
+  │ info(dsv41): draft graphs: 8 passes' device candidates equal the host's on every rank: graphs
+  │ info(dsv41): draft chain on the device: 40 check drafts, 0 differ from the host chain (fp32 order)
+  │ info: graph cache draft passes: captured, 1 held: MemAvailable 4.99 -> 4.99 GiB (0 MiB)
+  │ info(dsv41): draft full: first FULL W=3 J=3 P=3 alg=1 graphed two-rank full-vocab Markov-Gumbel pass (S=1, pos_off=3)
+  │ info: graph cache draft passes: captured, 2 held: MemAvailable 4.99 -> 4.98 GiB (2 MiB)
+  │ info(dsv41): draft full: first FULL W=3 J=3 P=3 alg=2 analytic K=64 draft-nucleus pass (S=1, pos_off=3)
+  │ info: graph cache draft passes: captured, 3 held: MemAvailable 4.98 -> 4.98 GiB (0 MiB)
+  │ info: graph cache draft passes: captured, 4 held: MemAvailable 4.98 -> 4.98 GiB (0 MiB)
+  │ info: graph cache draft passes: captured, 5 held: MemAvailable 4.98 -> 4.98 GiB (0 MiB)
+  │ info: graph cache draft passes: captured, 6 held: MemAvailable 4.98 -> 4.98 GiB (0 MiB)
+  │ info: graph cache draft passes: captured, 7 held: MemAvailable 4.98 -> 4.98 GiB (0 MiB)
+  │ info: graph cache draft passes: captured, 8 held: MemAvailable 4.98 -> 4.98 GiB (0 MiB)
+  │ info: graph cache draft passes: captured, 9 held: MemAvailable 4.98 -> 4.98 GiB (0 MiB)
+  │ info(dsv41): draft full: first COMPACT W=3 J=2 P=2 alg=1 pass (S=3, pos_off=9)
+  │ info: graph cache draft passes: captured, 10 held: MemAvailable 4.98 -> 4.98 GiB (1 MiB)
+  │ info: graph cache draft passes: captured, 11 held: MemAvailable 4.98 -> 4.98 GiB (0 MiB)
+  │ info: graph cache draft passes: captured, 12 held: MemAvailable 4.98 -> 4.98 GiB (0 MiB)
+  │ info: graph cache draft passes: captured, 13 held: MemAvailable 4.98 -> 4.98 GiB (2 MiB)
+  │ info(dsv41): sampling: first keyed call (one call a forward): GPU full-vocab Gumbel-Max (16 B/row RoCE), 64640 candidates a rank (top_k 0, top_p 1, T 1), device choice on
+  │ info(dsv41): dsv41 calib method (zig): table raw, median of 5 after 3 warm-up(s), rows 1-8 cycled, rows 1-8 rechecked, rows 9+ 5 runs; 4 slots, 206 timed runs, a 220-token text; rows 1-4 kept 22.963 / 28.935 / 32.219 / 36.308 ms (rank 0)
+  │ info(dsv41): dsv41 calibration (zig): draft 3.46 ms (W1=[0.00,0.00] W2=[0.00,0.00,0.00] W3=[3.46,4.16,4.79,5.01] W5=[4.04,5.81]), slot 6.16 ms, verify 1/2/4/6/8/16/24/32/48/64 rows 23.0, 28.9, 36.3, 42.0, 47.9, 66.2, 94.0, 115.4, 165.2, 211.3 ms, sampled V[S,R] S1(1/4/6)=24.4/37.0/43.4 S2(3/4/8)=34.2/39.4/55.6 S3(6/9/10)=48.1/59.0/64.6 S4(6/7/8/9/10/11/12)=47.8/52.2/55.6/58.3/62.4/66.2/74.3 ms, measured in 24.3 s (stored /cache/calib/calib-zig-3451420b4a8af682.json)
+  │ info: dsv41 draft costs: measured /cache/calib/calib-zig-3451420b4a8af682.json, verify 1 / 16 rows 22.963 / 66.240 ms, pass 3.464 ms
+  │ info: dsv41 depth: cost, cap 5, skip on, joint 2, drafts priced from the cost tables
+  │ info: dsv41 vision: sidecar 127.0.0.1:18950 (up to 50 images/frames, 40000 max visual tokens)
+  │ info: dsv41 rounds: prompts in pieces of 2048 rows between decode rounds (short 512, share 0.5, long > 32768 tokens 1 at a time)
+  │ info: dsv41 serve: pieces_floor=0(default) comm=roce(set) graphs=1(set) side_streams=1(set)
+  │ info: dsv41 lookup: Python's priced plan (min match 4, up to 16 rows, copy drafter, copy-first, prediction)
+  │ [tensorfold] chat template: the DeepSeek-V4.x encoder (encoding.py); the checkpoint's own chat template is not used, --chat-template FILE uses it
+  │ [tensorfold] warning: non-loopback server has no API key; requests are open
+  │ [tensorfold] prompt chunks of up to 16 tokens, cut at replies 256+ tokens apart
+  │ [tensorfold] profile: stable; registered overrides: TF_DSV41_NUCLEUS=64 (arithmetic, env); TF_DSV41_CONTEXT=1048576 (arithmetic, env); TF_DSV41_OWN_PREFILL=1 (experimental, env); TF_DSV41_PREFILL_PIECES=1 (experimental, env); TF_DSV41_SLOTS=8 (experimental, env); TF_DSV41_POOL_TOKENS=2097152 (arithmetic, env); TF_DSV41_KV_SPLIT=0 (arithmetic, env); TF_DSV41_MHC_DEFER=1 (experimental, env); TF_DSV41_DRAFTS=1 (experimental, env); TF_DSV41_SAMPLING=1 (experimental, env); TF_DSV41_IMAGES=native (experimental, env); TF_DSV41_BIAS_VL=1 (experimental, env); TF_DSV41_ENGRAM_DIR=<set> (experimental, env); TF_DSV41_SCHEMA_PROMPT=1 (experimental, env); TF_DSV41_ROWS_CAP=64 (arithmetic, env); TF_DSV41_COPY_DRAFTER=1 (experimental, env)
+  │ [tensorfold] serving DeepSeek-V4.1-Flash-1214-TF at http://0.0.0.0:8888/v1 (sampling: temperature 0.3, top_p 0.95, top_k 20; drafts: DSpark + copies, draft KV 448512 bytes, fp8_bf16, per stream; context: 1048576; loaded in 453.7s)
+  │ [tensorfold] request limits: images 50 per request, videos none; context 1048576 tokens; reply at most 1048575 tokens (32768 without max_tokens); tools accepted, tool_choice "required" too
+  │ [tensorfold] thinking on (the chat template's default): replies reason in reasoning_content before the answer in content, and max_tokens counts both. --no-thinking turns it off; a request can send chat_template_kwargs {"enable_thinking": false}
+  │ [tensorfold] 127.0.0.1 "GET /health HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /slots HTTP/1.1" 404 -
+  │ [tensorfold] 127.0.0.1 "GET /v1/models HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /v1/models HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /health HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /metrics HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /v1/models HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /health HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /metrics HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /v1/models HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /health HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /metrics HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /v1/models HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /v1/models HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /health HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /metrics HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /v1/models HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /health HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /metrics HTTP/1.1" 200 -
+  │ [tensorfold] 127.0.0.1 "GET /v1/models HTTP/1.1" 200 -
+[start.sh] Server answered after 458s
+[5/5] Smoke test: one chat completion through both ranks
+[start.sh] OK: '391', 2 tokens
+[start.sh] Memory after load: 5.0 GiB available here, 4.8 GiB on joseyarashio@10.100.184.1 (memguard floor: 2.0 GiB)
+
+  ✔ DeepSeek-V4.1-Flash-1214-TF is now LIVE! on port 8888
+
+    API      http://192.168.10.148:8888/v1   (model: DeepSeek-V4.1-Flash-1214-TF)
+    Engine   ashhart/TensorFold @ 83b5b7f18657 (dsv41-serve)
+    Weights  /home/joseyarashio/models/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab (EXL3 mul1)
+    Window   1048576 tokens · 8 slots · pool 2097152 · drafts on
+    Logs     docker logs -f dsv41-rank0   (rank 1: ssh joseyarashio@10.100.184.1 docker logs -f dsv41-rank0)
+    Restart  ./start.sh restart
+    Stop     ./stop.sh
+
+['DeepSeek-V4.1-Flash-1214-TF', 'DeepSeek-V4.1-Flash-TF', 'current']
+DeepSeek-V4.1-Flash-1214-TF {'connections': 0, 'waiting': 0, 'decode_tokens_per_second': 1.0, 'prefill_tokens_per_second': 107.3}
+Mia arm=nix up. Restart proxy to reset its state: systemctl --user restart spark-fastfail-proxy

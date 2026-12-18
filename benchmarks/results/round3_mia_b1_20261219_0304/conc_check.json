@@ -1,0 +1,130 @@
+[
+ {
+  "tag": "seq_t0.3",
+  "i": 0,
+  "finish": "stop",
+  "tokens": 157,
+  "sha": "2b20c3d25e4a",
+  "content": "one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty, twenty-o"
+ },
+ {
+  "tag": "seq_t0.3",
+  "i": 1,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "75f2ddb90350",
+  "content": "one"
+ },
+ {
+  "tag": "seq_t0.3",
+  "i": 2,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "9da4c946956a",
+  "content": "two"
+ },
+ {
+  "tag": "seq_t0.3",
+  "i": 3,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "a7afdd168846",
+  "content": "three"
+ },
+ {
+  "tag": "conc4_t0.3",
+  "i": 0,
+  "finish": "stop",
+  "tokens": 157,
+  "sha": "2b20c3d25e4a",
+  "content": "one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty, twenty-o"
+ },
+ {
+  "tag": "conc4_t0.3",
+  "i": 1,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "75f2ddb90350",
+  "content": "one"
+ },
+ {
+  "tag": "conc4_t0.3",
+  "i": 2,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "9da4c946956a",
+  "content": "two"
+ },
+ {
+  "tag": "conc4_t0.3",
+  "i": 3,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "a7afdd168846",
+  "content": "three"
+ },
+ {
+  "tag": "seq_t0",
+  "i": 0,
+  "finish": "stop",
+  "tokens": 157,
+  "sha": "2b20c3d25e4a",
+  "content": "one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty, twenty-o"
+ },
+ {
+  "tag": "seq_t0",
+  "i": 1,
+  "finish": "stop",
+  "tokens": 157,
+  "sha": "2b20c3d25e4a",
+  "content": "one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty, twenty-o"
+ },
+ {
+  "tag": "seq_t0",
+  "i": 2,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "9da4c946956a",
+  "content": "two"
+ },
+ {
+  "tag": "seq_t0",
+  "i": 3,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "a7afdd168846",
+  "content": "three"
+ },
+ {
+  "tag": "conc4_t0",
+  "i": 0,
+  "finish": "stop",
+  "tokens": 157,
+  "sha": "2b20c3d25e4a",
+  "content": "one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty, twenty-o"
+ },
+ {
+  "tag": "conc4_t0",
+  "i": 1,
+  "finish": "stop",
+  "tokens": 157,
+  "sha": "2b20c3d25e4a",
+  "content": "one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty, twenty-o"
+ },
+ {
+  "tag": "conc4_t0",
+  "i": 2,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "9da4c946956a",
+  "content": "two"
+ },
+ {
+  "tag": "conc4_t0",
+  "i": 3,
+  "finish": "stop",
+  "tokens": 2,
+  "sha": "a7afdd168846",
+  "content": "three"
+ }
+]

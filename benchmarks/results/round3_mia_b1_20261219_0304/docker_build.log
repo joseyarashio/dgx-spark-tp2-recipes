@@ -1,0 +1,2248 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 6.35kB done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/tensorfold-glm53:v0.6.0
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [ 1/10] FROM docker.io/library/tensorfold-glm53:v0.6.0@sha256:14b5072e8e9918f1080153f57321415a387bc7d78cf9c9b44a7aeae2d4399ccf
+#4 resolve docker.io/library/tensorfold-glm53:v0.6.0@sha256:14b5072e8e9918f1080153f57321415a387bc7d78cf9c9b44a7aeae2d4399ccf 0.0s done
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 2.10MB 0.0s done
+#5 DONE 0.1s
+
+#4 [ 1/10] FROM docker.io/library/tensorfold-glm53:v0.6.0@sha256:14b5072e8e9918f1080153f57321415a387bc7d78cf9c9b44a7aeae2d4399ccf
+#4 DONE 2.8s
+
+#6 [ 2/10] RUN apt-get update && apt-get install -y --no-install-recommends       cmake make libibverbs1 ibverbs-providers rdma-core ffmpeg     && pip install --no-cache-dir av     && rm -rf /var/lib/apt/lists/*
+#6 1.131 Get:1 http://ports.ubuntu.com/ubuntu-ports noble InRelease [256 kB]
+#6 2.314 Get:2 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease [126 kB]
+#6 2.604 Get:3 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease [126 kB]
+#6 2.896 Get:4 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease [126 kB]
+#6 3.189 Get:5 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 Packages [1776 kB]
+#6 3.878 Get:6 http://ports.ubuntu.com/ubuntu-ports noble/restricted arm64 Packages [113 kB]
+#6 3.886 Get:7 http://ports.ubuntu.com/ubuntu-ports noble/multiverse arm64 Packages [274 kB]
+#6 3.921 Get:8 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 Packages [19.0 MB]
+#6 4.620 Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse arm64 Packages [114 kB]
+#6 4.621 Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 Packages [2315 kB]
+#6 4.656 Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 Packages [3768 kB]
+#6 4.714 Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 Packages [1998 kB]
+#6 4.745 Get:13 http://ports.ubuntu.com/ubuntu-ports noble-backports/main arm64 Packages [49.0 kB]
+#6 4.745 Get:14 http://ports.ubuntu.com/ubuntu-ports noble-backports/universe arm64 Packages [36.3 kB]
+#6 4.746 Get:15 http://ports.ubuntu.com/ubuntu-ports noble-backports/multiverse arm64 Packages [669 B]
+#6 4.746 Get:16 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse arm64 Packages [122 kB]
+#6 4.748 Get:17 http://ports.ubuntu.com/ubuntu-ports noble-security/universe arm64 Packages [1755 kB]
+#6 5.079 Get:18 http://ports.ubuntu.com/ubuntu-ports noble-security/main arm64 Packages [1707 kB]
+#6 5.105 Get:19 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted arm64 Packages [3639 kB]
+#6 5.685 Fetched 37.3 MB in 5s (7011 kB/s)
+#6 5.685 Reading package lists...
+#6 6.187 Reading package lists...
+#6 6.671 Building dependency tree...
+#6 6.803 Reading state information...
+#6 6.939 make is already the newest version (4.3-4.1build2).
+#6 6.939 make set to manually installed.
+#6 6.939 libibverbs1 is already the newest version (63.0-1).
+#6 6.939 ibverbs-providers is already the newest version (63.0-1).
+#6 6.939 The following additional packages will be installed:
+#6 6.939   bsdutils cmake-data fontconfig fontconfig-config fonts-dejavu-core
+#6 6.939   fonts-dejavu-mono libaom3 libapparmor1 libarchive13t64 libargon2-1 libass9
+#6 6.939   libasyncns0 libavc1394-0 libavcodec60 libavdevice60 libavfilter9
+#6 6.939   libavformat60 libavutil58 libblkid1 libbluray2 libbs2b0 libcaca0
+#6 6.939   libcairo-gobject2 libcairo2 libcdio-cdda2t64 libcdio-paranoia2t64
+#6 6.939   libcdio19t64 libchromaprint1 libcjson1 libcodec2-1.2 libcryptsetup12
+#6 6.939   libdatrie1 libdav1d7 libdc1394-25 libdecor-0-0 libdeflate0
+#6 6.939   libdevmapper1.02.1 libdrm-amdgpu1 libdrm-common libdrm2 libfdisk1
+#6 6.939   libfftw3-double3 libflite1 libfontconfig1 libfreetype6 libfribidi0 libgbm1
+#6 6.939   libgdk-pixbuf-2.0-0 libgdk-pixbuf2.0-common libgl1 libgl1-mesa-dri libglvnd0
+#6 6.939   libglx-mesa0 libglx0 libgme0 libgraphite2-3 libharfbuzz0b libhwy1t64
+#6 6.939   libiec61883-0 libjack-jackd2-0 libjbig0 libjpeg-turbo8 libjpeg8 libjson-c5
+#6 6.939   libjsoncpp25 libjxl0.7 liblcms2-2 liblerc4 liblilv-0-0 libllvm20
+#6 6.939   libmbedcrypto7t64 libmount1 libmysofa1 libnorm1t64 libopenal-data libopenal1
+#6 6.939   libopenjp2-7 libopenmpt0t64 libpango-1.0-0 libpangocairo-1.0-0
+#6 6.939   libpangoft2-1.0-0 libpgm-5.3-0t64 libpixman-1-0 libplacebo338
+#6 6.939   libpocketsphinx3 libpostproc57 libpulse0 librabbitmq4 librav1e0
+#6 6.939   libraw1394-11 librhash0 librist4 librsvg2-2 librubberband2 libsamplerate0
+#6 6.939   libsdl2-2.0-0 libsensors-config libsensors5 libserd-0-0 libsharpyuv0
+#6 6.939   libshine3 libslang2 libsmartcols1 libsndio7.0 libsord-0-0 libsoxr0 libspeex1
+#6 6.939   libsphinxbase3t64 libsratom-0-0 libsrt1.5-gnutls libssh-4 libssh-gcrypt-4
+#6 6.939   libsvtav1enc1d1 libswresample4 libswscale7 libsystemd-shared libsystemd0
+#6 6.939   libthai-data libthai0 libtheora0 libtiff6 libtwolame0 libudev1 libudfread0
+#6 6.939   libunibreak5 libusb-1.0-0 libuuid1 libuv1t64 libva-drm2 libva-x11-2 libva2
+#6 6.939   libvdpau1 libvidstab1.1 libvpx9 libvulkan1 libwayland-client0
+#6 6.939   libwayland-cursor0 libwayland-egl1 libwebp7 libwebpmux3 libx11-6 libx11-data
+#6 6.939   libx11-xcb1 libx264-164 libx265-199 libxau6 libxcb-dri3-0 libxcb-glx0
+#6 6.939   libxcb-present0 libxcb-randr0 libxcb-render0 libxcb-shape0 libxcb-shm0
+#6 6.939   libxcb-sync1 libxcb-xfixes0 libxcb1 libxcursor1 libxdmcp6 libxext6
+#6 6.939   libxfixes3 libxi6 libxkbcommon0 libxrandr2 libxrender1 libxshmfence1 libxss1
+#6 6.939   libxv1 libxvidcore4 libxxf86vm1 libzimg2 libzix-0-0 libzmq5 libzvbi-common
+#6 6.940   libzvbi0t64 mesa-libgallium mount ocl-icd-libopencl1 shared-mime-info
+#6 6.940   systemd systemd-dev udev util-linux x11-common xkb-data
+#6 6.940 Suggested packages:
+#6 6.940   cmake-doc cmake-format elpa-cmake-mode ffmpeg-doc lrzip libcuda1 libnvcuvid1
+#6 6.940   libnvidia-encode1 libbluray-bdj libfftw3-bin libfftw3-dev jackd2
+#6 6.940   liblcms2-utils cryptsetup-bin libportaudio2 pulseaudio libraw1394-doc
+#6 6.940   librsvg2-bin xdg-utils lm-sensors serdi sndiod sordi speex nfs-common
+#6 6.940   opencl-icd systemd-container systemd-homed systemd-userdbd systemd-boot
+#6 6.940   libip4tc2 libqrencode4 libtss2-esys-3.0.2-0 libtss2-mu-4.0.1-0 libtss2-rc0
+#6 6.940   libtss2-tcti-device0 polkitd dosfstools kbd util-linux-extra
+#6 6.940   util-linux-locales
+#6 6.940 Recommended packages:
+#6 6.940   bsdextrautils libaacs0 default-libdecor-0-plugin-1 | libdecor-0-plugin-1
+#6 6.940   dmsetup libgdk-pixbuf2.0-bin pocketsphinx-en-us librsvg2-common uuid-runtime
+#6 6.940   va-driver-all | va-driver vdpau-driver-all | vdpau-driver
+#6 6.940   mesa-vulkan-drivers | vulkan-icd dmidecode ethtool iproute2
+#6 6.940   default-dbus-system-bus | dbus-system-bus networkd-dispatcher
+#6 6.940   systemd-timesyncd | time-daemon systemd-resolved systemd-hwe-hwdb
+#6 7.165 The following NEW packages will be installed:
+#6 7.165   cmake cmake-data ffmpeg fontconfig fontconfig-config fonts-dejavu-core
+#6 7.165   fonts-dejavu-mono libaom3 libapparmor1 libarchive13t64 libargon2-1 libass9
+#6 7.165   libasyncns0 libavc1394-0 libavcodec60 libavdevice60 libavfilter9
+#6 7.165   libavformat60 libavutil58 libbluray2 libbs2b0 libcaca0 libcairo-gobject2
+#6 7.165   libcairo2 libcdio-cdda2t64 libcdio-paranoia2t64 libcdio19t64 libchromaprint1
+#6 7.165   libcjson1 libcodec2-1.2 libcryptsetup12 libdatrie1 libdav1d7 libdc1394-25
+#6 7.165   libdecor-0-0 libdeflate0 libdevmapper1.02.1 libdrm-amdgpu1 libdrm-common
+#6 7.165   libdrm2 libfdisk1 libfftw3-double3 libflite1 libfontconfig1 libfreetype6
+#6 7.165   libfribidi0 libgbm1 libgdk-pixbuf-2.0-0 libgdk-pixbuf2.0-common libgl1
+#6 7.165   libgl1-mesa-dri libglvnd0 libglx-mesa0 libglx0 libgme0 libgraphite2-3
+#6 7.165   libharfbuzz0b libhwy1t64 libiec61883-0 libjack-jackd2-0 libjbig0
+#6 7.165   libjpeg-turbo8 libjpeg8 libjson-c5 libjsoncpp25 libjxl0.7 liblcms2-2
+#6 7.165   liblerc4 liblilv-0-0 libllvm20 libmbedcrypto7t64 libmysofa1 libnorm1t64
+#6 7.165   libopenal-data libopenal1 libopenjp2-7 libopenmpt0t64 libpango-1.0-0
+#6 7.165   libpangocairo-1.0-0 libpangoft2-1.0-0 libpgm-5.3-0t64 libpixman-1-0
+#6 7.165   libplacebo338 libpocketsphinx3 libpostproc57 libpulse0 librabbitmq4
+#6 7.165   librav1e0 libraw1394-11 librhash0 librist4 librsvg2-2 librubberband2
+#6 7.165   libsamplerate0 libsdl2-2.0-0 libsensors-config libsensors5 libserd-0-0
+#6 7.165   libsharpyuv0 libshine3 libslang2 libsndio7.0 libsord-0-0 libsoxr0 libspeex1
+#6 7.165   libsphinxbase3t64 libsratom-0-0 libsrt1.5-gnutls libssh-gcrypt-4
+#6 7.165   libsvtav1enc1d1 libswresample4 libswscale7 libsystemd-shared libthai-data
+#6 7.165   libthai0 libtheora0 libtiff6 libtwolame0 libudfread0 libunibreak5
+#6 7.165   libusb-1.0-0 libuv1t64 libva-drm2 libva-x11-2 libva2 libvdpau1 libvidstab1.1
+#6 7.165   libvpx9 libvulkan1 libwayland-client0 libwayland-cursor0 libwayland-egl1
+#6 7.165   libwebp7 libwebpmux3 libx11-6 libx11-data libx11-xcb1 libx264-164
+#6 7.165   libx265-199 libxau6 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0
+#6 7.165   libxcb-render0 libxcb-shape0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0 libxcb1
+#6 7.165   libxcursor1 libxdmcp6 libxext6 libxfixes3 libxi6 libxkbcommon0 libxrandr2
+#6 7.165   libxrender1 libxshmfence1 libxss1 libxv1 libxvidcore4 libxxf86vm1 libzimg2
+#6 7.165   libzix-0-0 libzmq5 libzvbi-common libzvbi0t64 mesa-libgallium
+#6 7.165   ocl-icd-libopencl1 rdma-core shared-mime-info systemd systemd-dev udev
+#6 7.165   x11-common xkb-data
+#6 7.166 The following packages will be upgraded:
+#6 7.166   bsdutils libblkid1 libmount1 libsmartcols1 libssh-4 libsystemd0 libudev1
+#6 7.166   libuuid1 mount util-linux
+#6 7.629 10 upgraded, 177 newly installed, 0 to remove and 149 not upgraded.
+#6 7.629 Need to get 132 MB of archives.
+#6 7.629 After this operation, 448 MB of additional disk space will be used.
+#6 7.629 Get:1 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 bsdutils arm64 1:2.39.3-9ubuntu6.7 [99.2 kB]
+#6 8.496 Get:2 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 util-linux arm64 2.39.3-9ubuntu6.7 [1116 kB]
+#6 9.313 Get:3 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 mount arm64 2.39.3-9ubuntu6.7 [116 kB]
+#6 9.341 Get:4 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libapparmor1 arm64 4.0.1really4.0.1-0ubuntu0.24.04.9 [51.9 kB]
+#6 9.355 Get:5 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libargon2-1 arm64 0~20190702+dfsg-4build1 [20.5 kB]
+#6 9.360 Get:6 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libblkid1 arm64 2.39.3-9ubuntu6.7 [124 kB]
+#6 9.392 Get:7 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libudev1 arm64 255.4-1ubuntu8.19 [177 kB]
+#6 9.429 Get:8 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libdevmapper1.02.1 arm64 2:1.02.185-3ubuntu3.2 [128 kB]
+#6 9.451 Get:9 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libjson-c5 arm64 0.17-1build1 [36.4 kB]
+#6 9.457 Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libuuid1 arm64 2.39.3-9ubuntu6.7 [36.9 kB]
+#6 9.463 Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libcryptsetup12 arm64 2:2.7.0-1ubuntu4.2 [261 kB]
+#6 9.525 Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libfdisk1 arm64 2.39.3-9ubuntu6.7 [142 kB]
+#6 9.736 Get:13 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libmount1 arm64 2.39.3-9ubuntu6.7 [134 kB]
+#6 9.746 Get:14 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libsystemd-shared arm64 255.4-1ubuntu8.19 [2022 kB]
+#6 9.890 Get:15 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libsystemd0 arm64 255.4-1ubuntu8.19 [428 kB]
+#6 9.968 Get:16 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 systemd-dev all 255.4-1ubuntu8.19 [108 kB]
+#6 9.975 Get:17 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 systemd arm64 255.4-1ubuntu8.19 [3408 kB]
+#6 10.18 Get:18 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 udev arm64 255.4-1ubuntu8.19 [1853 kB]
+#6 10.23 Get:19 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 rdma-core arm64 50.0-2ubuntu0.2 [63.2 kB]
+#6 10.24 Get:20 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libsmartcols1 arm64 2.39.3-9ubuntu6.7 [65.9 kB]
+#6 10.24 Get:21 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libfribidi0 arm64 1.0.13-3build1 [26.5 kB]
+#6 10.24 Get:22 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libslang2 arm64 2.3.3-3ubuntu0.1 [477 kB]
+#6 10.25 Get:23 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 shared-mime-info arm64 2.4-4 [472 kB]
+#6 10.27 Get:24 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 xkb-data all 2.41-2ubuntu1.1 [397 kB]
+#6 10.38 Get:25 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libdrm-common all 2.4.125-1ubuntu0.1~24.04.2 [9250 B]
+#6 10.38 Get:26 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libdrm2 arm64 2.4.125-1ubuntu0.1~24.04.2 [42.9 kB]
+#6 10.58 Get:27 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libsensors-config all 1:3.6.0-9build1 [5546 B]
+#6 10.59 Get:28 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libsensors5 arm64 1:3.6.0-9build1 [27.0 kB]
+#6 10.59 Get:29 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libusb-1.0-0 arm64 2:1.0.27-1 [54.1 kB]
+#6 10.59 Get:30 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libuv1t64 arm64 1.48.0-1.1build1 [95.3 kB]
+#6 10.59 Get:31 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxau6 arm64 1:1.0.9-1build6 [7264 B]
+#6 10.59 Get:32 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxdmcp6 arm64 1:1.1.3-0ubuntu6 [10.4 kB]
+#6 10.59 Get:33 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb1 arm64 1.15-1ubuntu2 [49.4 kB]
+#6 10.59 Get:34 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libx11-data all 2:1.8.7-1ubuntu0.1 [116 kB]
+#6 10.79 Get:35 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libx11-6 arm64 2:1.8.7-1ubuntu0.1 [651 kB]
+#6 10.80 Get:36 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxext6 arm64 2:1.3.4-1build2 [30.4 kB]
+#6 11.01 Get:37 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxkbcommon0 arm64 1.6.0-1build1 [122 kB]
+#6 11.01 Get:38 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libarchive13t64 arm64 3.7.2-2ubuntu0.10 [378 kB]
+#6 11.01 Get:39 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libjsoncpp25 arm64 1.9.5-6build1 [78.2 kB]
+#6 11.01 Get:40 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 librhash0 arm64 1.4.3-3build1 [126 kB]
+#6 11.02 Get:41 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 cmake-data all 3.28.3-1build7 [2155 kB]
+#6 11.05 Get:42 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 cmake arm64 3.28.3-1build7 [10.3 MB]
+#6 11.24 Get:43 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libaom3 arm64 3.8.2-2ubuntu0.2 [1620 kB]
+#6 11.26 Get:44 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 libva2 arm64 2.20.0-2ubuntu0.2 [66.7 kB]
+#6 11.26 Get:45 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 libva-drm2 arm64 2.20.0-2ubuntu0.2 [7076 B]
+#6 11.26 Get:46 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libx11-xcb1 arm64 2:1.8.7-1ubuntu0.1 [7870 B]
+#6 11.44 Get:47 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-dri3-0 arm64 1.15-1ubuntu2 [7196 B]
+#6 11.44 Get:48 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxfixes3 arm64 1:6.0.0-2build1 [11.2 kB]
+#6 11.44 Get:49 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 libva-x11-2 arm64 2.20.0-2ubuntu0.2 [12.1 kB]
+#6 11.44 Get:50 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libvdpau1 arm64 1.5-2build1 [26.4 kB]
+#6 11.44 Get:51 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 ocl-icd-libopencl1 arm64 2.3.2-1build1 [37.6 kB]
+#6 11.64 Get:52 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libavutil58 arm64 7:6.1.1-3ubuntu5 [388 kB]
+#6 11.65 Get:53 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libfreetype6 arm64 2.13.2+dfsg-1ubuntu0.2 [393 kB]
+#6 11.66 Get:54 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 fonts-dejavu-mono all 2.37-8 [502 kB]
+#6 11.66 Get:55 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 fonts-dejavu-core all 2.37-8 [835 kB]
+#6 11.68 Get:56 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 fontconfig-config arm64 2.15.0-1.1ubuntu2 [37.4 kB]
+#6 11.86 Get:57 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libfontconfig1 arm64 2.15.0-1.1ubuntu2 [142 kB]
+#6 11.86 Get:58 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libpixman-1-0 arm64 0.42.2-1build1 [204 kB]
+#6 11.87 Get:59 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-render0 arm64 1.15-1ubuntu2 [16.6 kB]
+#6 11.87 Get:60 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-shm0 arm64 1.15-1ubuntu2 [5876 B]
+#6 11.87 Get:61 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libxrender1 arm64 1:0.9.10-1.1ubuntu0.1 [18.9 kB]
+#6 12.08 Get:62 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libcairo2 arm64 1.18.0-3build1 [555 kB]
+#6 12.08 Get:63 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libcodec2-1.2 arm64 1.2.0-2build1 [8996 kB]
+#6 12.41 Get:64 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libdav1d7 arm64 1.4.1-1build1 [298 kB]
+#6 12.41 Get:65 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libhwy1t64 arm64 1.0.7-8.1build1 [437 kB]
+#6 12.51 Get:66 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 liblcms2-2 arm64 2.14-2ubuntu0.1 [161 kB]
+#6 12.51 Get:67 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 libjxl0.7 arm64 0.7.0-10.2ubuntu6.1 [690 kB]
+#6 12.51 Get:68 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libopenjp2-7 arm64 2.5.0-2ubuntu0.6 [171 kB]
+#6 12.51 Get:69 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 librav1e0 arm64 0.7.1-2 [760 kB]
+#6 12.52 Get:70 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libcairo-gobject2 arm64 1.18.0-3build1 [127 kB]
+#6 12.52 Get:71 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgdk-pixbuf2.0-common all 2.42.10+dfsg-3ubuntu3.4 [8414 B]
+#6 12.52 Get:72 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libjpeg-turbo8 arm64 2.1.5-2ubuntu2 [163 kB]
+#6 12.72 Get:73 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libjpeg8 arm64 8c-2ubuntu11 [2148 B]
+#6 12.72 Get:74 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libdeflate0 arm64 1.19-1build1.1 [43.5 kB]
+#6 12.93 Get:75 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libjbig0 arm64 2.1-6.1ubuntu2 [29.3 kB]
+#6 12.93 Get:76 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 liblerc4 arm64 4.0.0+ds-4ubuntu2 [154 kB]
+#6 12.93 Get:77 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libsharpyuv0 arm64 1.3.2-0.4build3 [14.5 kB]
+#6 12.94 Get:78 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwebp7 arm64 1.3.2-0.4build3 [191 kB]
+#6 12.94 Get:79 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libtiff6 arm64 4.5.1+git230720-4ubuntu2.7 [194 kB]
+#6 12.94 Get:80 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgdk-pixbuf-2.0-0 arm64 2.42.10+dfsg-3ubuntu3.4 [146 kB]
+#6 12.94 Get:81 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 fontconfig arm64 2.15.0-1.1ubuntu2 [190 kB]
+#6 12.95 Get:82 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgraphite2-3 arm64 1.3.14-2ubuntu0.24.04.1 [71.1 kB]
+#6 13.14 Get:83 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libharfbuzz0b arm64 8.3.0-2ubuntu0.1 [464 kB]
+#6 13.15 Get:84 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libthai-data all 0.1.29-2build1 [158 kB]
+#6 13.36 Get:85 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libdatrie1 arm64 0.2.13-3build1 [19.2 kB]
+#6 13.36 Get:86 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libthai0 arm64 0.1.29-2build1 [18.2 kB]
+#6 13.36 Get:87 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpango-1.0-0 arm64 1.52.1+ds-1ubuntu0.24.04.1 [228 kB]
+#6 13.36 Get:88 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpangoft2-1.0-0 arm64 1.52.1+ds-1ubuntu0.24.04.1 [41.9 kB]
+#6 13.36 Get:89 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpangocairo-1.0-0 arm64 1.52.1+ds-1ubuntu0.24.04.1 [27.4 kB]
+#6 13.36 Get:90 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 librsvg2-2 arm64 2.58.0+dfsg-1ubuntu0.1 [2037 kB]
+#6 13.39 Get:91 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libshine3 arm64 3.1.1-2build1 [25.8 kB]
+#6 13.39 Get:92 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libspeex1 arm64 1.2.1-2ubuntu2.24.04.2 [56.3 kB]
+#6 13.57 Get:93 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libsvtav1enc1d1 arm64 1.7.0+dfsg-2build1 [1276 kB]
+#6 13.59 Get:94 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libsoxr0 arm64 0.1.3-4build3 [56.4 kB]
+#6 13.78 Get:95 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libswresample4 arm64 7:6.1.1-3ubuntu5 [57.9 kB]
+#6 13.78 Get:96 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libtheora0 arm64 1.1.1+dfsg.1-16.1build3 [224 kB]
+#6 13.78 Get:97 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libtwolame0 arm64 0.4.0-2build3 [51.7 kB]
+#6 13.78 Get:98 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libvpx9 arm64 1.14.0-1ubuntu2.3 [1233 kB]
+#6 13.80 Get:99 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwebpmux3 arm64 1.3.2-0.4build3 [25.0 kB]
+#6 13.80 Get:100 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libx264-164 arm64 2:0.164.3108+git31e19f9-1 [542 kB]
+#6 13.81 Get:101 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libx265-199 arm64 3.5-2build1 [714 kB]
+#6 14.25 Get:102 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libxvidcore4 arm64 2:1.3.7-1build1 [180 kB]
+#6 15.28 Get:103 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libzvbi-common all 0.2.42-2 [42.4 kB]
+#6 15.31 Get:104 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libzvbi0t64 arm64 0.2.42-2 [259 kB]
+#6 15.58 Get:105 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libavcodec60 arm64 7:6.1.1-3ubuntu5 [5769 kB]
+#6 16.42 Get:106 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libraw1394-11 arm64 2.1.2-2build3 [26.9 kB]
+#6 16.42 Get:107 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libavc1394-0 arm64 0.5.4-5build3 [15.8 kB]
+#6 16.42 Get:108 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libunibreak5 arm64 5.1-2build1 [25.3 kB]
+#6 16.42 Get:109 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libass9 arm64 1:0.17.1-2build1 [91.7 kB]
+#6 16.43 Get:110 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libudfread0 arm64 1.1.2-1build1 [17.0 kB]
+#6 16.43 Get:111 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libbluray2 arm64 1:1.3.4-1build1 [149 kB]
+#6 16.43 Get:112 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libchromaprint1 arm64 1.5.1-5 [29.3 kB]
+#6 16.43 Get:113 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libgme0 arm64 0.6.3-7build1 [129 kB]
+#6 16.44 Get:114 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libopenmpt0t64 arm64 0.7.3-1.1build3 [618 kB]
+#6 16.63 Get:115 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 librabbitmq4 arm64 0.11.0-1ubuntu0.2 [38.9 kB]
+#6 16.84 Get:116 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libcjson1 arm64 1.7.17-1 [25.1 kB]
+#6 16.84 Get:117 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmbedcrypto7t64 arm64 2.28.8-1 [209 kB]
+#6 16.85 Get:118 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 librist4 arm64 0.2.10+dfsg-2 [76.2 kB]
+#6 16.85 Get:119 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libsrt1.5-gnutls arm64 1.5.3-1build2 [306 kB]
+#6 16.86 Get:120 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libssh-gcrypt-4 arm64 0.10.6-2ubuntu0.6 [228 kB]
+#6 16.86 Get:121 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libnorm1t64 arm64 1.5.9+dfsg-3.1build1 [150 kB]
+#6 16.86 Get:122 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libpgm-5.3-0t64 arm64 5.3.128~dfsg-2.1build1 [162 kB]
+#6 16.87 Get:123 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libzmq5 arm64 4.3.5-1build2 [247 kB]
+#6 16.87 Get:124 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libavformat60 arm64 7:6.1.1-3ubuntu5 [1188 kB]
+#6 17.05 Get:125 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libbs2b0 arm64 3.1.0+dfsg-7build1 [9976 B]
+#6 17.26 Get:126 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libflite1 arm64 2.2-6build3 [13.6 MB]
+#6 17.54 Get:127 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libserd-0-0 arm64 0.32.2-1 [42.9 kB]
+#6 17.54 Get:128 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libzix-0-0 arm64 0.4.2-2build1 [24.0 kB]
+#6 17.54 Get:129 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libsord-0-0 arm64 0.16.16-2build1 [15.7 kB]
+#6 17.54 Get:130 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libsratom-0-0 arm64 0.6.16-1build1 [15.8 kB]
+#6 17.54 Get:131 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 liblilv-0-0 arm64 0.24.22-1build1 [41.1 kB]
+#6 17.54 Get:132 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libmysofa1 arm64 1.3.2+dfsg-2ubuntu2 [1157 kB]
+#6 17.57 Get:133 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libvulkan1 arm64 1.3.275.0-1build1 [150 kB]
+#6 17.57 Get:134 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libplacebo338 arm64 6.338.2-2build1 [2570 kB]
+#6 17.62 Get:135 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libasyncns0 arm64 0.8-6build4 [11.2 kB]
+#6 17.75 Get:136 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libpulse0 arm64 1:16.1+dfsg1-2ubuntu10.1 [271 kB]
+#6 17.76 Get:137 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libsphinxbase3t64 arm64 0.8+5prealpha+1-17build2 [124 kB]
+#6 17.96 Get:138 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libpocketsphinx3 arm64 0.8.0+real5prealpha+1-15ubuntu5 [129 kB]
+#6 17.96 Get:139 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libpostproc57 arm64 7:6.1.1-3ubuntu5 [41.2 kB]
+#6 17.96 Get:140 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libfftw3-double3 arm64 3.3.10-1ubuntu3 [384 kB]
+#6 17.97 Get:141 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libsamplerate0 arm64 0.2.2-4build1 [1343 kB]
+#6 17.99 Get:142 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 librubberband2 arm64 3.3.0+dfsg-2build1 [120 kB]
+#6 17.99 Get:143 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libswscale7 arm64 7:6.1.1-3ubuntu5 [173 kB]
+#6 17.99 Get:144 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libvidstab1.1 arm64 1.1.0-2build1 [38.7 kB]
+#6 17.99 Get:145 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libzimg2 arm64 3.0.5+ds1-1build1 [119 kB]
+#6 18.17 Get:146 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libavfilter9 arm64 7:6.1.1-3ubuntu5 [4089 kB]
+#6 18.23 Get:147 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libcaca0 arm64 0.99.beta20-4ubuntu0.2 [206 kB]
+#6 18.38 Get:148 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libcdio19t64 arm64 2.1.0-4.1ubuntu1.2 [64.2 kB]
+#6 18.38 Get:149 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libcdio-cdda2t64 arm64 10.2+2.0.1-1.1build2 [16.2 kB]
+#6 18.38 Get:150 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libcdio-paranoia2t64 arm64 10.2+2.0.1-1.1build2 [15.8 kB]
+#6 18.38 Get:151 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libdc1394-25 arm64 2.2.6-4build1 [90.3 kB]
+#6 18.38 Get:152 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libglvnd0 arm64 1.7.0-1build1 [60.6 kB]
+#6 18.38 Get:153 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-glx0 arm64 1.15-1ubuntu2 [25.5 kB]
+#6 18.38 Get:154 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-present0 arm64 1.15-1ubuntu2 [5866 B]
+#6 18.38 Get:155 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-xfixes0 arm64 1.15-1ubuntu2 [10.6 kB]
+#6 18.58 Get:156 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxxf86vm1 arm64 1:1.1.4-1build4 [9130 B]
+#6 18.59 Get:157 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libdrm-amdgpu1 arm64 2.4.125-1ubuntu0.1~24.04.2 [21.9 kB]
+#6 18.80 Get:158 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libllvm20 arm64 1:20.1.2-0ubuntu1~24.04.3 [29.3 MB]
+#6 19.28 Get:159 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-randr0 arm64 1.15-1ubuntu2 [18.4 kB]
+#6 19.28 Get:160 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-sync1 arm64 1.15-1ubuntu2 [9682 B]
+#6 19.28 Get:161 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxshmfence1 arm64 1.3-1build5 [4938 B]
+#6 19.28 Get:162 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 mesa-libgallium arm64 25.2.8-0ubuntu0.24.04.5 [12.1 MB]
+#6 19.91 Get:163 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgbm1 arm64 25.2.8-0ubuntu0.24.04.5 [35.0 kB]
+#6 19.91 Get:164 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgl1-mesa-dri arm64 25.2.8-0ubuntu0.24.04.5 [36.9 kB]
+#6 19.91 Get:165 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libglx-mesa0 arm64 25.2.8-0ubuntu0.24.04.5 [111 kB]
+#6 19.91 Get:166 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libglx0 arm64 1.7.0-1build1 [33.2 kB]
+#6 19.91 Get:167 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libgl1 arm64 1.7.0-1build1 [106 kB]
+#6 19.91 Get:168 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libiec61883-0 arm64 1.2.0-6build1 [24.3 kB]
+#6 19.91 Get:169 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libjack-jackd2-0 arm64 1.9.21~dfsg-3ubuntu3 [285 kB]
+#6 19.91 Get:170 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libopenal-data all 1:1.23.1-4build1 [161 kB]
+#6 19.91 Get:171 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libsndio7.0 arm64 1.9.0-0.3build3 [29.0 kB]
+#6 20.13 Get:172 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libopenal1 arm64 1:1.23.1-4build1 [510 kB]
+#6 20.34 Get:173 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwayland-client0 arm64 1.22.0-2.1build1 [25.9 kB]
+#6 20.34 Get:174 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libdecor-0-0 arm64 0.2.2-1build2 [16.5 kB]
+#6 20.34 Get:175 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwayland-cursor0 arm64 1.22.0-2.1build1 [10.3 kB]
+#6 20.34 Get:176 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libwayland-egl1 arm64 1.22.0-2.1build1 [5622 B]
+#6 20.34 Get:177 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcursor1 arm64 1:1.2.1-1build1 [21.1 kB]
+#6 20.34 Get:178 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libxi6 arm64 2:1.8.1-1ubuntu0.2 [33.5 kB]
+#6 20.34 Get:179 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxrandr2 arm64 2:1.5.2-2build1 [19.6 kB]
+#6 20.34 Get:180 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 x11-common all 1:7.7+23ubuntu3 [21.7 kB]
+#6 20.34 Get:181 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxss1 arm64 1:1.2.3-1build3 [7244 B]
+#6 20.54 Get:182 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libsdl2-2.0-0 arm64 2.30.0+dfsg-1ubuntu3.1 [671 kB]
+#6 20.75 Get:183 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxcb-shape0 arm64 1.15-1ubuntu2 [6250 B]
+#6 20.75 Get:184 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libxv1 arm64 2:1.0.11-1.1build1 [10.7 kB]
+#6 20.75 Get:185 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 libavdevice60 arm64 7:6.1.1-3ubuntu5 [81.6 kB]
+#6 20.75 Get:186 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 ffmpeg arm64 7:6.1.1-3ubuntu5 [1880 kB]
+#6 20.78 Get:187 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libssh-4 arm64 0.10.6-2ubuntu0.6 [193 kB]
+#6 20.95 debconf: unable to initialize frontend: Dialog
+#6 20.95 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#6 20.95 debconf: falling back to frontend: Readline
+#6 20.96 debconf: unable to initialize frontend: Readline
+#6 20.96 debconf: (This frontend requires a controlling tty.)
+#6 20.96 debconf: falling back to frontend: Teletype
+#6 20.96 dpkg-preconfigure: unable to re-open stdin: 
+#6 21.00 Fetched 132 MB in 14s (9686 kB/s)
+#6 21.04 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 31160 files and directories currently installed.)
+#6 21.16 Preparing to unpack .../bsdutils_1%3a2.39.3-9ubuntu6.7_arm64.deb ...
+#6 21.18 Unpacking bsdutils (1:2.39.3-9ubuntu6.7) over (1:2.39.3-9ubuntu6.5) ...
+#6 21.31 Setting up bsdutils (1:2.39.3-9ubuntu6.7) ...
+#6 21.38 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 31160 files and directories currently installed.)
+#6 21.39 Preparing to unpack .../util-linux_2.39.3-9ubuntu6.7_arm64.deb ...
+#6 21.41 Unpacking util-linux (2.39.3-9ubuntu6.7) over (2.39.3-9ubuntu6.5) ...
+#6 22.07 Setting up util-linux (2.39.3-9ubuntu6.7) ...
+#6 22.25 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 31160 files and directories currently installed.)
+#6 22.26 Preparing to unpack .../mount_2.39.3-9ubuntu6.7_arm64.deb ...
+#6 22.28 Unpacking mount (2.39.3-9ubuntu6.7) over (2.39.3-9ubuntu6.5) ...
+#6 22.38 Selecting previously unselected package libapparmor1:arm64.
+#6 22.39 Preparing to unpack .../libapparmor1_4.0.1really4.0.1-0ubuntu0.24.04.9_arm64.deb ...
+#6 22.40 Unpacking libapparmor1:arm64 (4.0.1really4.0.1-0ubuntu0.24.04.9) ...
+#6 22.45 Selecting previously unselected package libargon2-1:arm64.
+#6 22.45 Preparing to unpack .../libargon2-1_0~20190702+dfsg-4build1_arm64.deb ...
+#6 22.46 Unpacking libargon2-1:arm64 (0~20190702+dfsg-4build1) ...
+#6 22.51 Preparing to unpack .../libblkid1_2.39.3-9ubuntu6.7_arm64.deb ...
+#6 22.53 Unpacking libblkid1:arm64 (2.39.3-9ubuntu6.7) over (2.39.3-9ubuntu6.5) ...
+#6 22.60 Setting up libblkid1:arm64 (2.39.3-9ubuntu6.7) ...
+#6 22.66 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 31169 files and directories currently installed.)
+#6 22.67 Preparing to unpack .../libudev1_255.4-1ubuntu8.19_arm64.deb ...
+#6 22.69 Unpacking libudev1:arm64 (255.4-1ubuntu8.19) over (255.4-1ubuntu8.16) ...
+#6 22.75 Setting up libudev1:arm64 (255.4-1ubuntu8.19) ...
+#6 22.81 Selecting previously unselected package libdevmapper1.02.1:arm64.
+#6 22.81 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 31169 files and directories currently installed.)
+#6 22.82 Preparing to unpack .../libdevmapper1.02.1_2%3a1.02.185-3ubuntu3.2_arm64.deb ...
+#6 22.83 Unpacking libdevmapper1.02.1:arm64 (2:1.02.185-3ubuntu3.2) ...
+#6 22.88 Selecting previously unselected package libjson-c5:arm64.
+#6 22.88 Preparing to unpack .../libjson-c5_0.17-1build1_arm64.deb ...
+#6 22.89 Unpacking libjson-c5:arm64 (0.17-1build1) ...
+#6 22.94 Preparing to unpack .../libuuid1_2.39.3-9ubuntu6.7_arm64.deb ...
+#6 22.96 Unpacking libuuid1:arm64 (2.39.3-9ubuntu6.7) over (2.39.3-9ubuntu6.5) ...
+#6 23.02 Setting up libuuid1:arm64 (2.39.3-9ubuntu6.7) ...
+#6 23.08 Selecting previously unselected package libcryptsetup12:arm64.
+#6 23.08 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 31180 files and directories currently installed.)
+#6 23.09 Preparing to unpack .../libcryptsetup12_2%3a2.7.0-1ubuntu4.2_arm64.deb ...
+#6 23.10 Unpacking libcryptsetup12:arm64 (2:2.7.0-1ubuntu4.2) ...
+#6 23.15 Selecting previously unselected package libfdisk1:arm64.
+#6 23.16 Preparing to unpack .../libfdisk1_2.39.3-9ubuntu6.7_arm64.deb ...
+#6 23.16 Unpacking libfdisk1:arm64 (2.39.3-9ubuntu6.7) ...
+#6 23.21 Preparing to unpack .../libmount1_2.39.3-9ubuntu6.7_arm64.deb ...
+#6 23.23 Unpacking libmount1:arm64 (2.39.3-9ubuntu6.7) over (2.39.3-9ubuntu6.5) ...
+#6 23.30 Setting up libmount1:arm64 (2.39.3-9ubuntu6.7) ...
+#6 23.35 Selecting previously unselected package libsystemd-shared:arm64.
+#6 23.35 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 31195 files and directories currently installed.)
+#6 23.36 Preparing to unpack .../libsystemd-shared_255.4-1ubuntu8.19_arm64.deb ...
+#6 23.37 Unpacking libsystemd-shared:arm64 (255.4-1ubuntu8.19) ...
+#6 23.44 Preparing to unpack .../libsystemd0_255.4-1ubuntu8.19_arm64.deb ...
+#6 23.46 Unpacking libsystemd0:arm64 (255.4-1ubuntu8.19) over (255.4-1ubuntu8.16) ...
+#6 23.53 Setting up libsystemd0:arm64 (255.4-1ubuntu8.19) ...
+#6 23.58 Selecting previously unselected package systemd-dev.
+#6 23.58 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 31203 files and directories currently installed.)
+#6 23.60 Preparing to unpack .../systemd-dev_255.4-1ubuntu8.19_all.deb ...
+#6 23.60 Unpacking systemd-dev (255.4-1ubuntu8.19) ...
+#6 23.67 Selecting previously unselected package systemd.
+#6 23.67 Preparing to unpack .../systemd_255.4-1ubuntu8.19_arm64.deb ...
+#6 23.69 Unpacking systemd (255.4-1ubuntu8.19) ...
+#6 23.87 Selecting previously unselected package udev.
+#6 23.87 Preparing to unpack .../udev_255.4-1ubuntu8.19_arm64.deb ...
+#6 23.88 Unpacking udev (255.4-1ubuntu8.19) ...
+#6 24.00 Selecting previously unselected package rdma-core.
+#6 24.00 Preparing to unpack .../rdma-core_50.0-2ubuntu0.2_arm64.deb ...
+#6 24.01 Unpacking rdma-core (50.0-2ubuntu0.2) ...
+#6 24.06 Preparing to unpack .../libsmartcols1_2.39.3-9ubuntu6.7_arm64.deb ...
+#6 24.08 Unpacking libsmartcols1:arm64 (2.39.3-9ubuntu6.7) over (2.39.3-9ubuntu6.5) ...
+#6 24.15 Setting up libsmartcols1:arm64 (2.39.3-9ubuntu6.7) ...
+#6 24.21 Selecting previously unselected package libfribidi0:arm64.
+#6 24.21 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 32357 files and directories currently installed.)
+#6 24.21 Preparing to unpack .../000-libfribidi0_1.0.13-3build1_arm64.deb ...
+#6 24.22 Unpacking libfribidi0:arm64 (1.0.13-3build1) ...
+#6 24.27 Selecting previously unselected package libslang2:arm64.
+#6 24.27 Preparing to unpack .../001-libslang2_2.3.3-3ubuntu0.1_arm64.deb ...
+#6 24.28 Unpacking libslang2:arm64 (2.3.3-3ubuntu0.1) ...
+#6 24.33 Selecting previously unselected package shared-mime-info.
+#6 24.33 Preparing to unpack .../002-shared-mime-info_2.4-4_arm64.deb ...
+#6 24.34 Unpacking shared-mime-info (2.4-4) ...
+#6 24.40 Selecting previously unselected package xkb-data.
+#6 24.41 Preparing to unpack .../003-xkb-data_2.41-2ubuntu1.1_all.deb ...
+#6 24.41 Unpacking xkb-data (2.41-2ubuntu1.1) ...
+#6 24.49 Selecting previously unselected package libdrm-common.
+#6 24.49 Preparing to unpack .../004-libdrm-common_2.4.125-1ubuntu0.1~24.04.2_all.deb ...
+#6 24.50 Unpacking libdrm-common (2.4.125-1ubuntu0.1~24.04.2) ...
+#6 24.55 Selecting previously unselected package libdrm2:arm64.
+#6 24.55 Preparing to unpack .../005-libdrm2_2.4.125-1ubuntu0.1~24.04.2_arm64.deb ...
+#6 24.56 Unpacking libdrm2:arm64 (2.4.125-1ubuntu0.1~24.04.2) ...
+#6 24.60 Selecting previously unselected package libsensors-config.
+#6 24.60 Preparing to unpack .../006-libsensors-config_1%3a3.6.0-9build1_all.deb ...
+#6 24.61 Unpacking libsensors-config (1:3.6.0-9build1) ...
+#6 24.66 Selecting previously unselected package libsensors5:arm64.
+#6 24.66 Preparing to unpack .../007-libsensors5_1%3a3.6.0-9build1_arm64.deb ...
+#6 24.67 Unpacking libsensors5:arm64 (1:3.6.0-9build1) ...
+#6 24.72 Selecting previously unselected package libusb-1.0-0:arm64.
+#6 24.72 Preparing to unpack .../008-libusb-1.0-0_2%3a1.0.27-1_arm64.deb ...
+#6 24.72 Unpacking libusb-1.0-0:arm64 (2:1.0.27-1) ...
+#6 24.77 Selecting previously unselected package libuv1t64:arm64.
+#6 24.77 Preparing to unpack .../009-libuv1t64_1.48.0-1.1build1_arm64.deb ...
+#6 24.78 Unpacking libuv1t64:arm64 (1.48.0-1.1build1) ...
+#6 24.83 Selecting previously unselected package libxau6:arm64.
+#6 24.83 Preparing to unpack .../010-libxau6_1%3a1.0.9-1build6_arm64.deb ...
+#6 24.83 Unpacking libxau6:arm64 (1:1.0.9-1build6) ...
+#6 24.88 Selecting previously unselected package libxdmcp6:arm64.
+#6 24.88 Preparing to unpack .../011-libxdmcp6_1%3a1.1.3-0ubuntu6_arm64.deb ...
+#6 24.88 Unpacking libxdmcp6:arm64 (1:1.1.3-0ubuntu6) ...
+#6 24.93 Selecting previously unselected package libxcb1:arm64.
+#6 24.94 Preparing to unpack .../012-libxcb1_1.15-1ubuntu2_arm64.deb ...
+#6 24.94 Unpacking libxcb1:arm64 (1.15-1ubuntu2) ...
+#6 24.98 Selecting previously unselected package libx11-data.
+#6 24.99 Preparing to unpack .../013-libx11-data_2%3a1.8.7-1ubuntu0.1_all.deb ...
+#6 24.99 Unpacking libx11-data (2:1.8.7-1ubuntu0.1) ...
+#6 25.07 Selecting previously unselected package libx11-6:arm64.
+#6 25.07 Preparing to unpack .../014-libx11-6_2%3a1.8.7-1ubuntu0.1_arm64.deb ...
+#6 25.08 Unpacking libx11-6:arm64 (2:1.8.7-1ubuntu0.1) ...
+#6 25.14 Selecting previously unselected package libxext6:arm64.
+#6 25.14 Preparing to unpack .../015-libxext6_2%3a1.3.4-1build2_arm64.deb ...
+#6 25.15 Unpacking libxext6:arm64 (2:1.3.4-1build2) ...
+#6 25.21 Selecting previously unselected package libxkbcommon0:arm64.
+#6 25.21 Preparing to unpack .../016-libxkbcommon0_1.6.0-1build1_arm64.deb ...
+#6 25.22 Unpacking libxkbcommon0:arm64 (1.6.0-1build1) ...
+#6 25.27 Selecting previously unselected package libarchive13t64:arm64.
+#6 25.27 Preparing to unpack .../017-libarchive13t64_3.7.2-2ubuntu0.10_arm64.deb ...
+#6 25.28 Unpacking libarchive13t64:arm64 (3.7.2-2ubuntu0.10) ...
+#6 25.33 Selecting previously unselected package libjsoncpp25:arm64.
+#6 25.33 Preparing to unpack .../018-libjsoncpp25_1.9.5-6build1_arm64.deb ...
+#6 25.33 Unpacking libjsoncpp25:arm64 (1.9.5-6build1) ...
+#6 25.38 Selecting previously unselected package librhash0:arm64.
+#6 25.38 Preparing to unpack .../019-librhash0_1.4.3-3build1_arm64.deb ...
+#6 25.39 Unpacking librhash0:arm64 (1.4.3-3build1) ...
+#6 25.44 Selecting previously unselected package cmake-data.
+#6 25.44 Preparing to unpack .../020-cmake-data_3.28.3-1build7_all.deb ...
+#6 25.46 Unpacking cmake-data (3.28.3-1build7) ...
+#6 25.65 Selecting previously unselected package cmake.
+#6 25.65 Preparing to unpack .../021-cmake_3.28.3-1build7_arm64.deb ...
+#6 25.66 Unpacking cmake (3.28.3-1build7) ...
+#6 25.84 Selecting previously unselected package libaom3:arm64.
+#6 25.84 Preparing to unpack .../022-libaom3_3.8.2-2ubuntu0.2_arm64.deb ...
+#6 25.85 Unpacking libaom3:arm64 (3.8.2-2ubuntu0.2) ...
+#6 25.91 Selecting previously unselected package libva2:arm64.
+#6 25.91 Preparing to unpack .../023-libva2_2.20.0-2ubuntu0.2_arm64.deb ...
+#6 25.92 Unpacking libva2:arm64 (2.20.0-2ubuntu0.2) ...
+#6 25.97 Selecting previously unselected package libva-drm2:arm64.
+#6 25.97 Preparing to unpack .../024-libva-drm2_2.20.0-2ubuntu0.2_arm64.deb ...
+#6 25.97 Unpacking libva-drm2:arm64 (2.20.0-2ubuntu0.2) ...
+#6 26.02 Selecting previously unselected package libx11-xcb1:arm64.
+#6 26.02 Preparing to unpack .../025-libx11-xcb1_2%3a1.8.7-1ubuntu0.1_arm64.deb ...
+#6 26.02 Unpacking libx11-xcb1:arm64 (2:1.8.7-1ubuntu0.1) ...
+#6 26.07 Selecting previously unselected package libxcb-dri3-0:arm64.
+#6 26.07 Preparing to unpack .../026-libxcb-dri3-0_1.15-1ubuntu2_arm64.deb ...
+#6 26.08 Unpacking libxcb-dri3-0:arm64 (1.15-1ubuntu2) ...
+#6 26.13 Selecting previously unselected package libxfixes3:arm64.
+#6 26.13 Preparing to unpack .../027-libxfixes3_1%3a6.0.0-2build1_arm64.deb ...
+#6 26.14 Unpacking libxfixes3:arm64 (1:6.0.0-2build1) ...
+#6 26.18 Selecting previously unselected package libva-x11-2:arm64.
+#6 26.18 Preparing to unpack .../028-libva-x11-2_2.20.0-2ubuntu0.2_arm64.deb ...
+#6 26.19 Unpacking libva-x11-2:arm64 (2.20.0-2ubuntu0.2) ...
+#6 26.24 Selecting previously unselected package libvdpau1:arm64.
+#6 26.25 Preparing to unpack .../029-libvdpau1_1.5-2build1_arm64.deb ...
+#6 26.25 Unpacking libvdpau1:arm64 (1.5-2build1) ...
+#6 26.30 Selecting previously unselected package ocl-icd-libopencl1:arm64.
+#6 26.30 Preparing to unpack .../030-ocl-icd-libopencl1_2.3.2-1build1_arm64.deb ...
+#6 26.31 Unpacking ocl-icd-libopencl1:arm64 (2.3.2-1build1) ...
+#6 26.36 Selecting previously unselected package libavutil58:arm64.
+#6 26.36 Preparing to unpack .../031-libavutil58_7%3a6.1.1-3ubuntu5_arm64.deb ...
+#6 26.37 Unpacking libavutil58:arm64 (7:6.1.1-3ubuntu5) ...
+#6 26.42 Selecting previously unselected package libfreetype6:arm64.
+#6 26.42 Preparing to unpack .../032-libfreetype6_2.13.2+dfsg-1ubuntu0.2_arm64.deb ...
+#6 26.43 Unpacking libfreetype6:arm64 (2.13.2+dfsg-1ubuntu0.2) ...
+#6 26.48 Selecting previously unselected package fonts-dejavu-mono.
+#6 26.48 Preparing to unpack .../033-fonts-dejavu-mono_2.37-8_all.deb ...
+#6 26.49 Unpacking fonts-dejavu-mono (2.37-8) ...
+#6 26.55 Selecting previously unselected package fonts-dejavu-core.
+#6 26.55 Preparing to unpack .../034-fonts-dejavu-core_2.37-8_all.deb ...
+#6 26.57 Unpacking fonts-dejavu-core (2.37-8) ...
+#6 26.64 Selecting previously unselected package fontconfig-config.
+#6 26.64 Preparing to unpack .../035-fontconfig-config_2.15.0-1.1ubuntu2_arm64.deb ...
+#6 26.78 Unpacking fontconfig-config (2.15.0-1.1ubuntu2) ...
+#6 26.84 Selecting previously unselected package libfontconfig1:arm64.
+#6 26.84 Preparing to unpack .../036-libfontconfig1_2.15.0-1.1ubuntu2_arm64.deb ...
+#6 26.85 Unpacking libfontconfig1:arm64 (2.15.0-1.1ubuntu2) ...
+#6 26.90 Selecting previously unselected package libpixman-1-0:arm64.
+#6 26.90 Preparing to unpack .../037-libpixman-1-0_0.42.2-1build1_arm64.deb ...
+#6 26.91 Unpacking libpixman-1-0:arm64 (0.42.2-1build1) ...
+#6 26.96 Selecting previously unselected package libxcb-render0:arm64.
+#6 26.96 Preparing to unpack .../038-libxcb-render0_1.15-1ubuntu2_arm64.deb ...
+#6 26.97 Unpacking libxcb-render0:arm64 (1.15-1ubuntu2) ...
+#6 27.01 Selecting previously unselected package libxcb-shm0:arm64.
+#6 27.01 Preparing to unpack .../039-libxcb-shm0_1.15-1ubuntu2_arm64.deb ...
+#6 27.02 Unpacking libxcb-shm0:arm64 (1.15-1ubuntu2) ...
+#6 27.07 Selecting previously unselected package libxrender1:arm64.
+#6 27.07 Preparing to unpack .../040-libxrender1_1%3a0.9.10-1.1ubuntu0.1_arm64.deb ...
+#6 27.08 Unpacking libxrender1:arm64 (1:0.9.10-1.1ubuntu0.1) ...
+#6 27.13 Selecting previously unselected package libcairo2:arm64.
+#6 27.13 Preparing to unpack .../041-libcairo2_1.18.0-3build1_arm64.deb ...
+#6 27.14 Unpacking libcairo2:arm64 (1.18.0-3build1) ...
+#6 27.20 Selecting previously unselected package libcodec2-1.2:arm64.
+#6 27.20 Preparing to unpack .../042-libcodec2-1.2_1.2.0-2build1_arm64.deb ...
+#6 27.21 Unpacking libcodec2-1.2:arm64 (1.2.0-2build1) ...
+#6 27.33 Selecting previously unselected package libdav1d7:arm64.
+#6 27.33 Preparing to unpack .../043-libdav1d7_1.4.1-1build1_arm64.deb ...
+#6 27.34 Unpacking libdav1d7:arm64 (1.4.1-1build1) ...
+#6 27.39 Selecting previously unselected package libhwy1t64:arm64.
+#6 27.39 Preparing to unpack .../044-libhwy1t64_1.0.7-8.1build1_arm64.deb ...
+#6 27.40 Unpacking libhwy1t64:arm64 (1.0.7-8.1build1) ...
+#6 27.47 Selecting previously unselected package liblcms2-2:arm64.
+#6 27.47 Preparing to unpack .../045-liblcms2-2_2.14-2ubuntu0.1_arm64.deb ...
+#6 27.47 Unpacking liblcms2-2:arm64 (2.14-2ubuntu0.1) ...
+#6 27.53 Selecting previously unselected package libjxl0.7:arm64.
+#6 27.53 Preparing to unpack .../046-libjxl0.7_0.7.0-10.2ubuntu6.1_arm64.deb ...
+#6 27.54 Unpacking libjxl0.7:arm64 (0.7.0-10.2ubuntu6.1) ...
+#6 27.60 Selecting previously unselected package libopenjp2-7:arm64.
+#6 27.60 Preparing to unpack .../047-libopenjp2-7_2.5.0-2ubuntu0.6_arm64.deb ...
+#6 27.61 Unpacking libopenjp2-7:arm64 (2.5.0-2ubuntu0.6) ...
+#6 27.66 Selecting previously unselected package librav1e0:arm64.
+#6 27.66 Preparing to unpack .../048-librav1e0_0.7.1-2_arm64.deb ...
+#6 27.67 Unpacking librav1e0:arm64 (0.7.1-2) ...
+#6 27.73 Selecting previously unselected package libcairo-gobject2:arm64.
+#6 27.73 Preparing to unpack .../049-libcairo-gobject2_1.18.0-3build1_arm64.deb ...
+#6 27.74 Unpacking libcairo-gobject2:arm64 (1.18.0-3build1) ...
+#6 27.78 Selecting previously unselected package libgdk-pixbuf2.0-common.
+#6 27.78 Preparing to unpack .../050-libgdk-pixbuf2.0-common_2.42.10+dfsg-3ubuntu3.4_all.deb ...
+#6 27.78 Unpacking libgdk-pixbuf2.0-common (2.42.10+dfsg-3ubuntu3.4) ...
+#6 27.83 Selecting previously unselected package libjpeg-turbo8:arm64.
+#6 27.84 Preparing to unpack .../051-libjpeg-turbo8_2.1.5-2ubuntu2_arm64.deb ...
+#6 27.84 Unpacking libjpeg-turbo8:arm64 (2.1.5-2ubuntu2) ...
+#6 27.89 Selecting previously unselected package libjpeg8:arm64.
+#6 27.89 Preparing to unpack .../052-libjpeg8_8c-2ubuntu11_arm64.deb ...
+#6 27.90 Unpacking libjpeg8:arm64 (8c-2ubuntu11) ...
+#6 27.95 Selecting previously unselected package libdeflate0:arm64.
+#6 27.96 Preparing to unpack .../053-libdeflate0_1.19-1build1.1_arm64.deb ...
+#6 27.96 Unpacking libdeflate0:arm64 (1.19-1build1.1) ...
+#6 28.01 Selecting previously unselected package libjbig0:arm64.
+#6 28.02 Preparing to unpack .../054-libjbig0_2.1-6.1ubuntu2_arm64.deb ...
+#6 28.02 Unpacking libjbig0:arm64 (2.1-6.1ubuntu2) ...
+#6 28.07 Selecting previously unselected package liblerc4:arm64.
+#6 28.08 Preparing to unpack .../055-liblerc4_4.0.0+ds-4ubuntu2_arm64.deb ...
+#6 28.08 Unpacking liblerc4:arm64 (4.0.0+ds-4ubuntu2) ...
+#6 28.13 Selecting previously unselected package libsharpyuv0:arm64.
+#6 28.13 Preparing to unpack .../056-libsharpyuv0_1.3.2-0.4build3_arm64.deb ...
+#6 28.14 Unpacking libsharpyuv0:arm64 (1.3.2-0.4build3) ...
+#6 28.18 Selecting previously unselected package libwebp7:arm64.
+#6 28.19 Preparing to unpack .../057-libwebp7_1.3.2-0.4build3_arm64.deb ...
+#6 28.19 Unpacking libwebp7:arm64 (1.3.2-0.4build3) ...
+#6 28.25 Selecting previously unselected package libtiff6:arm64.
+#6 28.25 Preparing to unpack .../058-libtiff6_4.5.1+git230720-4ubuntu2.7_arm64.deb ...
+#6 28.26 Unpacking libtiff6:arm64 (4.5.1+git230720-4ubuntu2.7) ...
+#6 28.32 Selecting previously unselected package libgdk-pixbuf-2.0-0:arm64.
+#6 28.32 Preparing to unpack .../059-libgdk-pixbuf-2.0-0_2.42.10+dfsg-3ubuntu3.4_arm64.deb ...
+#6 28.32 Unpacking libgdk-pixbuf-2.0-0:arm64 (2.42.10+dfsg-3ubuntu3.4) ...
+#6 28.39 Selecting previously unselected package fontconfig.
+#6 28.39 Preparing to unpack .../060-fontconfig_2.15.0-1.1ubuntu2_arm64.deb ...
+#6 28.40 Unpacking fontconfig (2.15.0-1.1ubuntu2) ...
+#6 28.45 Selecting previously unselected package libgraphite2-3:arm64.
+#6 28.45 Preparing to unpack .../061-libgraphite2-3_1.3.14-2ubuntu0.24.04.1_arm64.deb ...
+#6 28.46 Unpacking libgraphite2-3:arm64 (1.3.14-2ubuntu0.24.04.1) ...
+#6 28.51 Selecting previously unselected package libharfbuzz0b:arm64.
+#6 28.51 Preparing to unpack .../062-libharfbuzz0b_8.3.0-2ubuntu0.1_arm64.deb ...
+#6 28.52 Unpacking libharfbuzz0b:arm64 (8.3.0-2ubuntu0.1) ...
+#6 28.56 Selecting previously unselected package libthai-data.
+#6 28.56 Preparing to unpack .../063-libthai-data_0.1.29-2build1_all.deb ...
+#6 28.57 Unpacking libthai-data (0.1.29-2build1) ...
+#6 28.62 Selecting previously unselected package libdatrie1:arm64.
+#6 28.62 Preparing to unpack .../064-libdatrie1_0.2.13-3build1_arm64.deb ...
+#6 28.63 Unpacking libdatrie1:arm64 (0.2.13-3build1) ...
+#6 28.67 Selecting previously unselected package libthai0:arm64.
+#6 28.67 Preparing to unpack .../065-libthai0_0.1.29-2build1_arm64.deb ...
+#6 28.68 Unpacking libthai0:arm64 (0.1.29-2build1) ...
+#6 28.73 Selecting previously unselected package libpango-1.0-0:arm64.
+#6 28.73 Preparing to unpack .../066-libpango-1.0-0_1.52.1+ds-1ubuntu0.24.04.1_arm64.deb ...
+#6 28.73 Unpacking libpango-1.0-0:arm64 (1.52.1+ds-1ubuntu0.24.04.1) ...
+#6 28.78 Selecting previously unselected package libpangoft2-1.0-0:arm64.
+#6 28.78 Preparing to unpack .../067-libpangoft2-1.0-0_1.52.1+ds-1ubuntu0.24.04.1_arm64.deb ...
+#6 28.79 Unpacking libpangoft2-1.0-0:arm64 (1.52.1+ds-1ubuntu0.24.04.1) ...
+#6 28.83 Selecting previously unselected package libpangocairo-1.0-0:arm64.
+#6 28.84 Preparing to unpack .../068-libpangocairo-1.0-0_1.52.1+ds-1ubuntu0.24.04.1_arm64.deb ...
+#6 28.84 Unpacking libpangocairo-1.0-0:arm64 (1.52.1+ds-1ubuntu0.24.04.1) ...
+#6 28.89 Selecting previously unselected package librsvg2-2:arm64.
+#6 28.89 Preparing to unpack .../069-librsvg2-2_2.58.0+dfsg-1ubuntu0.1_arm64.deb ...
+#6 28.90 Unpacking librsvg2-2:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 28.97 Selecting previously unselected package libshine3:arm64.
+#6 28.97 Preparing to unpack .../070-libshine3_3.1.1-2build1_arm64.deb ...
+#6 28.97 Unpacking libshine3:arm64 (3.1.1-2build1) ...
+#6 29.02 Selecting previously unselected package libspeex1:arm64.
+#6 29.02 Preparing to unpack .../071-libspeex1_1.2.1-2ubuntu2.24.04.2_arm64.deb ...
+#6 29.03 Unpacking libspeex1:arm64 (1.2.1-2ubuntu2.24.04.2) ...
+#6 29.07 Selecting previously unselected package libsvtav1enc1d1:arm64.
+#6 29.08 Preparing to unpack .../072-libsvtav1enc1d1_1.7.0+dfsg-2build1_arm64.deb ...
+#6 29.08 Unpacking libsvtav1enc1d1:arm64 (1.7.0+dfsg-2build1) ...
+#6 29.14 Selecting previously unselected package libsoxr0:arm64.
+#6 29.14 Preparing to unpack .../073-libsoxr0_0.1.3-4build3_arm64.deb ...
+#6 29.15 Unpacking libsoxr0:arm64 (0.1.3-4build3) ...
+#6 29.20 Selecting previously unselected package libswresample4:arm64.
+#6 29.20 Preparing to unpack .../074-libswresample4_7%3a6.1.1-3ubuntu5_arm64.deb ...
+#6 29.20 Unpacking libswresample4:arm64 (7:6.1.1-3ubuntu5) ...
+#6 29.26 Selecting previously unselected package libtheora0:arm64.
+#6 29.26 Preparing to unpack .../075-libtheora0_1.1.1+dfsg.1-16.1build3_arm64.deb ...
+#6 29.26 Unpacking libtheora0:arm64 (1.1.1+dfsg.1-16.1build3) ...
+#6 29.32 Selecting previously unselected package libtwolame0:arm64.
+#6 29.32 Preparing to unpack .../076-libtwolame0_0.4.0-2build3_arm64.deb ...
+#6 29.33 Unpacking libtwolame0:arm64 (0.4.0-2build3) ...
+#6 29.38 Selecting previously unselected package libvpx9:arm64.
+#6 29.38 Preparing to unpack .../077-libvpx9_1.14.0-1ubuntu2.3_arm64.deb ...
+#6 29.38 Unpacking libvpx9:arm64 (1.14.0-1ubuntu2.3) ...
+#6 29.44 Selecting previously unselected package libwebpmux3:arm64.
+#6 29.44 Preparing to unpack .../078-libwebpmux3_1.3.2-0.4build3_arm64.deb ...
+#6 29.44 Unpacking libwebpmux3:arm64 (1.3.2-0.4build3) ...
+#6 29.49 Selecting previously unselected package libx264-164:arm64.
+#6 29.49 Preparing to unpack .../079-libx264-164_2%3a0.164.3108+git31e19f9-1_arm64.deb ...
+#6 29.50 Unpacking libx264-164:arm64 (2:0.164.3108+git31e19f9-1) ...
+#6 29.55 Selecting previously unselected package libx265-199:arm64.
+#6 29.55 Preparing to unpack .../080-libx265-199_3.5-2build1_arm64.deb ...
+#6 29.56 Unpacking libx265-199:arm64 (3.5-2build1) ...
+#6 29.62 Selecting previously unselected package libxvidcore4:arm64.
+#6 29.62 Preparing to unpack .../081-libxvidcore4_2%3a1.3.7-1build1_arm64.deb ...
+#6 29.63 Unpacking libxvidcore4:arm64 (2:1.3.7-1build1) ...
+#6 29.67 Selecting previously unselected package libzvbi-common.
+#6 29.67 Preparing to unpack .../082-libzvbi-common_0.2.42-2_all.deb ...
+#6 29.68 Unpacking libzvbi-common (0.2.42-2) ...
+#6 29.73 Selecting previously unselected package libzvbi0t64:arm64.
+#6 29.74 Preparing to unpack .../083-libzvbi0t64_0.2.42-2_arm64.deb ...
+#6 29.74 Unpacking libzvbi0t64:arm64 (0.2.42-2) ...
+#6 29.81 Selecting previously unselected package libavcodec60:arm64.
+#6 29.82 Preparing to unpack .../084-libavcodec60_7%3a6.1.1-3ubuntu5_arm64.deb ...
+#6 29.82 Unpacking libavcodec60:arm64 (7:6.1.1-3ubuntu5) ...
+#6 29.95 Selecting previously unselected package libraw1394-11:arm64.
+#6 29.95 Preparing to unpack .../085-libraw1394-11_2.1.2-2build3_arm64.deb ...
+#6 29.96 Unpacking libraw1394-11:arm64 (2.1.2-2build3) ...
+#6 30.01 Selecting previously unselected package libavc1394-0:arm64.
+#6 30.01 Preparing to unpack .../086-libavc1394-0_0.5.4-5build3_arm64.deb ...
+#6 30.02 Unpacking libavc1394-0:arm64 (0.5.4-5build3) ...
+#6 30.07 Selecting previously unselected package libunibreak5:arm64.
+#6 30.07 Preparing to unpack .../087-libunibreak5_5.1-2build1_arm64.deb ...
+#6 30.08 Unpacking libunibreak5:arm64 (5.1-2build1) ...
+#6 30.13 Selecting previously unselected package libass9:arm64.
+#6 30.13 Preparing to unpack .../088-libass9_1%3a0.17.1-2build1_arm64.deb ...
+#6 30.14 Unpacking libass9:arm64 (1:0.17.1-2build1) ...
+#6 30.19 Selecting previously unselected package libudfread0:arm64.
+#6 30.19 Preparing to unpack .../089-libudfread0_1.1.2-1build1_arm64.deb ...
+#6 30.20 Unpacking libudfread0:arm64 (1.1.2-1build1) ...
+#6 30.25 Selecting previously unselected package libbluray2:arm64.
+#6 30.26 Preparing to unpack .../090-libbluray2_1%3a1.3.4-1build1_arm64.deb ...
+#6 30.26 Unpacking libbluray2:arm64 (1:1.3.4-1build1) ...
+#6 30.32 Selecting previously unselected package libchromaprint1:arm64.
+#6 30.32 Preparing to unpack .../091-libchromaprint1_1.5.1-5_arm64.deb ...
+#6 30.33 Unpacking libchromaprint1:arm64 (1.5.1-5) ...
+#6 30.38 Selecting previously unselected package libgme0:arm64.
+#6 30.38 Preparing to unpack .../092-libgme0_0.6.3-7build1_arm64.deb ...
+#6 30.39 Unpacking libgme0:arm64 (0.6.3-7build1) ...
+#6 30.44 Selecting previously unselected package libopenmpt0t64:arm64.
+#6 30.44 Preparing to unpack .../093-libopenmpt0t64_0.7.3-1.1build3_arm64.deb ...
+#6 30.45 Unpacking libopenmpt0t64:arm64 (0.7.3-1.1build3) ...
+#6 30.51 Selecting previously unselected package librabbitmq4:arm64.
+#6 30.51 Preparing to unpack .../094-librabbitmq4_0.11.0-1ubuntu0.2_arm64.deb ...
+#6 30.52 Unpacking librabbitmq4:arm64 (0.11.0-1ubuntu0.2) ...
+#6 30.57 Selecting previously unselected package libcjson1:arm64.
+#6 30.57 Preparing to unpack .../095-libcjson1_1.7.17-1_arm64.deb ...
+#6 30.58 Unpacking libcjson1:arm64 (1.7.17-1) ...
+#6 30.63 Selecting previously unselected package libmbedcrypto7t64:arm64.
+#6 30.63 Preparing to unpack .../096-libmbedcrypto7t64_2.28.8-1_arm64.deb ...
+#6 30.64 Unpacking libmbedcrypto7t64:arm64 (2.28.8-1) ...
+#6 30.69 Selecting previously unselected package librist4:arm64.
+#6 30.69 Preparing to unpack .../097-librist4_0.2.10+dfsg-2_arm64.deb ...
+#6 30.70 Unpacking librist4:arm64 (0.2.10+dfsg-2) ...
+#6 30.75 Selecting previously unselected package libsrt1.5-gnutls:arm64.
+#6 30.75 Preparing to unpack .../098-libsrt1.5-gnutls_1.5.3-1build2_arm64.deb ...
+#6 30.76 Unpacking libsrt1.5-gnutls:arm64 (1.5.3-1build2) ...
+#6 30.81 Selecting previously unselected package libssh-gcrypt-4:arm64.
+#6 30.81 Preparing to unpack .../099-libssh-gcrypt-4_0.10.6-2ubuntu0.6_arm64.deb ...
+#6 30.82 Unpacking libssh-gcrypt-4:arm64 (0.10.6-2ubuntu0.6) ...
+#6 30.88 Selecting previously unselected package libnorm1t64:arm64.
+#6 30.88 Preparing to unpack .../100-libnorm1t64_1.5.9+dfsg-3.1build1_arm64.deb ...
+#6 30.88 Unpacking libnorm1t64:arm64 (1.5.9+dfsg-3.1build1) ...
+#6 30.94 Selecting previously unselected package libpgm-5.3-0t64:arm64.
+#6 30.94 Preparing to unpack .../101-libpgm-5.3-0t64_5.3.128~dfsg-2.1build1_arm64.deb ...
+#6 30.95 Unpacking libpgm-5.3-0t64:arm64 (5.3.128~dfsg-2.1build1) ...
+#6 31.00 Selecting previously unselected package libzmq5:arm64.
+#6 31.00 Preparing to unpack .../102-libzmq5_4.3.5-1build2_arm64.deb ...
+#6 31.01 Unpacking libzmq5:arm64 (4.3.5-1build2) ...
+#6 31.06 Selecting previously unselected package libavformat60:arm64.
+#6 31.06 Preparing to unpack .../103-libavformat60_7%3a6.1.1-3ubuntu5_arm64.deb ...
+#6 31.06 Unpacking libavformat60:arm64 (7:6.1.1-3ubuntu5) ...
+#6 31.12 Selecting previously unselected package libbs2b0:arm64.
+#6 31.12 Preparing to unpack .../104-libbs2b0_3.1.0+dfsg-7build1_arm64.deb ...
+#6 31.13 Unpacking libbs2b0:arm64 (3.1.0+dfsg-7build1) ...
+#6 31.19 Selecting previously unselected package libflite1:arm64.
+#6 31.19 Preparing to unpack .../105-libflite1_2.2-6build3_arm64.deb ...
+#6 31.20 Unpacking libflite1:arm64 (2.2-6build3) ...
+#6 31.37 Selecting previously unselected package libserd-0-0:arm64.
+#6 31.37 Preparing to unpack .../106-libserd-0-0_0.32.2-1_arm64.deb ...
+#6 31.38 Unpacking libserd-0-0:arm64 (0.32.2-1) ...
+#6 31.43 Selecting previously unselected package libzix-0-0:arm64.
+#6 31.43 Preparing to unpack .../107-libzix-0-0_0.4.2-2build1_arm64.deb ...
+#6 31.44 Unpacking libzix-0-0:arm64 (0.4.2-2build1) ...
+#6 31.50 Selecting previously unselected package libsord-0-0:arm64.
+#6 31.50 Preparing to unpack .../108-libsord-0-0_0.16.16-2build1_arm64.deb ...
+#6 31.51 Unpacking libsord-0-0:arm64 (0.16.16-2build1) ...
+#6 31.56 Selecting previously unselected package libsratom-0-0:arm64.
+#6 31.56 Preparing to unpack .../109-libsratom-0-0_0.6.16-1build1_arm64.deb ...
+#6 31.57 Unpacking libsratom-0-0:arm64 (0.6.16-1build1) ...
+#6 31.62 Selecting previously unselected package liblilv-0-0:arm64.
+#6 31.62 Preparing to unpack .../110-liblilv-0-0_0.24.22-1build1_arm64.deb ...
+#6 31.63 Unpacking liblilv-0-0:arm64 (0.24.22-1build1) ...
+#6 31.68 Selecting previously unselected package libmysofa1:arm64.
+#6 31.68 Preparing to unpack .../111-libmysofa1_1.3.2+dfsg-2ubuntu2_arm64.deb ...
+#6 31.69 Unpacking libmysofa1:arm64 (1.3.2+dfsg-2ubuntu2) ...
+#6 31.74 Selecting previously unselected package libvulkan1:arm64.
+#6 31.74 Preparing to unpack .../112-libvulkan1_1.3.275.0-1build1_arm64.deb ...
+#6 31.75 Unpacking libvulkan1:arm64 (1.3.275.0-1build1) ...
+#6 31.81 Selecting previously unselected package libplacebo338:arm64.
+#6 31.81 Preparing to unpack .../113-libplacebo338_6.338.2-2build1_arm64.deb ...
+#6 31.82 Unpacking libplacebo338:arm64 (6.338.2-2build1) ...
+#6 31.91 Selecting previously unselected package libasyncns0:arm64.
+#6 31.91 Preparing to unpack .../114-libasyncns0_0.8-6build4_arm64.deb ...
+#6 31.92 Unpacking libasyncns0:arm64 (0.8-6build4) ...
+#6 31.99 Selecting previously unselected package libpulse0:arm64.
+#6 31.99 Preparing to unpack .../115-libpulse0_1%3a16.1+dfsg1-2ubuntu10.1_arm64.deb ...
+#6 32.00 Unpacking libpulse0:arm64 (1:16.1+dfsg1-2ubuntu10.1) ...
+#6 32.06 Selecting previously unselected package libsphinxbase3t64:arm64.
+#6 32.06 Preparing to unpack .../116-libsphinxbase3t64_0.8+5prealpha+1-17build2_arm64.deb ...
+#6 32.07 Unpacking libsphinxbase3t64:arm64 (0.8+5prealpha+1-17build2) ...
+#6 32.12 Selecting previously unselected package libpocketsphinx3:arm64.
+#6 32.12 Preparing to unpack .../117-libpocketsphinx3_0.8.0+real5prealpha+1-15ubuntu5_arm64.deb ...
+#6 32.13 Unpacking libpocketsphinx3:arm64 (0.8.0+real5prealpha+1-15ubuntu5) ...
+#6 32.18 Selecting previously unselected package libpostproc57:arm64.
+#6 32.18 Preparing to unpack .../118-libpostproc57_7%3a6.1.1-3ubuntu5_arm64.deb ...
+#6 32.19 Unpacking libpostproc57:arm64 (7:6.1.1-3ubuntu5) ...
+#6 32.23 Selecting previously unselected package libfftw3-double3:arm64.
+#6 32.24 Preparing to unpack .../119-libfftw3-double3_3.3.10-1ubuntu3_arm64.deb ...
+#6 32.24 Unpacking libfftw3-double3:arm64 (3.3.10-1ubuntu3) ...
+#6 32.29 Selecting previously unselected package libsamplerate0:arm64.
+#6 32.30 Preparing to unpack .../120-libsamplerate0_0.2.2-4build1_arm64.deb ...
+#6 32.30 Unpacking libsamplerate0:arm64 (0.2.2-4build1) ...
+#6 32.35 Selecting previously unselected package librubberband2:arm64.
+#6 32.35 Preparing to unpack .../121-librubberband2_3.3.0+dfsg-2build1_arm64.deb ...
+#6 32.36 Unpacking librubberband2:arm64 (3.3.0+dfsg-2build1) ...
+#6 32.41 Selecting previously unselected package libswscale7:arm64.
+#6 32.41 Preparing to unpack .../122-libswscale7_7%3a6.1.1-3ubuntu5_arm64.deb ...
+#6 32.41 Unpacking libswscale7:arm64 (7:6.1.1-3ubuntu5) ...
+#6 32.46 Selecting previously unselected package libvidstab1.1:arm64.
+#6 32.46 Preparing to unpack .../123-libvidstab1.1_1.1.0-2build1_arm64.deb ...
+#6 32.47 Unpacking libvidstab1.1:arm64 (1.1.0-2build1) ...
+#6 32.52 Selecting previously unselected package libzimg2:arm64.
+#6 32.52 Preparing to unpack .../124-libzimg2_3.0.5+ds1-1build1_arm64.deb ...
+#6 32.53 Unpacking libzimg2:arm64 (3.0.5+ds1-1build1) ...
+#6 32.58 Selecting previously unselected package libavfilter9:arm64.
+#6 32.58 Preparing to unpack .../125-libavfilter9_7%3a6.1.1-3ubuntu5_arm64.deb ...
+#6 32.59 Unpacking libavfilter9:arm64 (7:6.1.1-3ubuntu5) ...
+#6 32.70 Selecting previously unselected package libcaca0:arm64.
+#6 32.70 Preparing to unpack .../126-libcaca0_0.99.beta20-4ubuntu0.2_arm64.deb ...
+#6 32.71 Unpacking libcaca0:arm64 (0.99.beta20-4ubuntu0.2) ...
+#6 32.76 Selecting previously unselected package libcdio19t64:arm64.
+#6 32.76 Preparing to unpack .../127-libcdio19t64_2.1.0-4.1ubuntu1.2_arm64.deb ...
+#6 32.77 Unpacking libcdio19t64:arm64 (2.1.0-4.1ubuntu1.2) ...
+#6 32.82 Selecting previously unselected package libcdio-cdda2t64:arm64.
+#6 32.82 Preparing to unpack .../128-libcdio-cdda2t64_10.2+2.0.1-1.1build2_arm64.deb ...
+#6 32.83 Unpacking libcdio-cdda2t64:arm64 (10.2+2.0.1-1.1build2) ...
+#6 32.88 Selecting previously unselected package libcdio-paranoia2t64:arm64.
+#6 32.88 Preparing to unpack .../129-libcdio-paranoia2t64_10.2+2.0.1-1.1build2_arm64.deb ...
+#6 32.89 Unpacking libcdio-paranoia2t64:arm64 (10.2+2.0.1-1.1build2) ...
+#6 32.95 Selecting previously unselected package libdc1394-25:arm64.
+#6 32.95 Preparing to unpack .../130-libdc1394-25_2.2.6-4build1_arm64.deb ...
+#6 32.96 Unpacking libdc1394-25:arm64 (2.2.6-4build1) ...
+#6 33.01 Selecting previously unselected package libglvnd0:arm64.
+#6 33.01 Preparing to unpack .../131-libglvnd0_1.7.0-1build1_arm64.deb ...
+#6 33.02 Unpacking libglvnd0:arm64 (1.7.0-1build1) ...
+#6 33.07 Selecting previously unselected package libxcb-glx0:arm64.
+#6 33.07 Preparing to unpack .../132-libxcb-glx0_1.15-1ubuntu2_arm64.deb ...
+#6 33.08 Unpacking libxcb-glx0:arm64 (1.15-1ubuntu2) ...
+#6 33.13 Selecting previously unselected package libxcb-present0:arm64.
+#6 33.13 Preparing to unpack .../133-libxcb-present0_1.15-1ubuntu2_arm64.deb ...
+#6 33.14 Unpacking libxcb-present0:arm64 (1.15-1ubuntu2) ...
+#6 33.18 Selecting previously unselected package libxcb-xfixes0:arm64.
+#6 33.18 Preparing to unpack .../134-libxcb-xfixes0_1.15-1ubuntu2_arm64.deb ...
+#6 33.19 Unpacking libxcb-xfixes0:arm64 (1.15-1ubuntu2) ...
+#6 33.23 Selecting previously unselected package libxxf86vm1:arm64.
+#6 33.23 Preparing to unpack .../135-libxxf86vm1_1%3a1.1.4-1build4_arm64.deb ...
+#6 33.24 Unpacking libxxf86vm1:arm64 (1:1.1.4-1build4) ...
+#6 33.28 Selecting previously unselected package libdrm-amdgpu1:arm64.
+#6 33.29 Preparing to unpack .../136-libdrm-amdgpu1_2.4.125-1ubuntu0.1~24.04.2_arm64.deb ...
+#6 33.29 Unpacking libdrm-amdgpu1:arm64 (2.4.125-1ubuntu0.1~24.04.2) ...
+#6 33.34 Selecting previously unselected package libllvm20:arm64.
+#6 33.34 Preparing to unpack .../137-libllvm20_1%3a20.1.2-0ubuntu1~24.04.3_arm64.deb ...
+#6 33.34 Unpacking libllvm20:arm64 (1:20.1.2-0ubuntu1~24.04.3) ...
+#6 33.90 Selecting previously unselected package libxcb-randr0:arm64.
+#6 33.90 Preparing to unpack .../138-libxcb-randr0_1.15-1ubuntu2_arm64.deb ...
+#6 33.91 Unpacking libxcb-randr0:arm64 (1.15-1ubuntu2) ...
+#6 33.96 Selecting previously unselected package libxcb-sync1:arm64.
+#6 33.96 Preparing to unpack .../139-libxcb-sync1_1.15-1ubuntu2_arm64.deb ...
+#6 33.97 Unpacking libxcb-sync1:arm64 (1.15-1ubuntu2) ...
+#6 34.02 Selecting previously unselected package libxshmfence1:arm64.
+#6 34.02 Preparing to unpack .../140-libxshmfence1_1.3-1build5_arm64.deb ...
+#6 34.03 Unpacking libxshmfence1:arm64 (1.3-1build5) ...
+#6 34.07 Selecting previously unselected package mesa-libgallium:arm64.
+#6 34.08 Preparing to unpack .../141-mesa-libgallium_25.2.8-0ubuntu0.24.04.5_arm64.deb ...
+#6 34.08 Unpacking mesa-libgallium:arm64 (25.2.8-0ubuntu0.24.04.5) ...
+#6 34.36 Selecting previously unselected package libgbm1:arm64.
+#6 34.36 Preparing to unpack .../142-libgbm1_25.2.8-0ubuntu0.24.04.5_arm64.deb ...
+#6 34.37 Unpacking libgbm1:arm64 (25.2.8-0ubuntu0.24.04.5) ...
+#6 34.42 Selecting previously unselected package libgl1-mesa-dri:arm64.
+#6 34.42 Preparing to unpack .../143-libgl1-mesa-dri_25.2.8-0ubuntu0.24.04.5_arm64.deb ...
+#6 34.43 Unpacking libgl1-mesa-dri:arm64 (25.2.8-0ubuntu0.24.04.5) ...
+#6 34.49 Selecting previously unselected package libglx-mesa0:arm64.
+#6 34.49 Preparing to unpack .../144-libglx-mesa0_25.2.8-0ubuntu0.24.04.5_arm64.deb ...
+#6 34.50 Unpacking libglx-mesa0:arm64 (25.2.8-0ubuntu0.24.04.5) ...
+#6 34.55 Selecting previously unselected package libglx0:arm64.
+#6 34.55 Preparing to unpack .../145-libglx0_1.7.0-1build1_arm64.deb ...
+#6 34.56 Unpacking libglx0:arm64 (1.7.0-1build1) ...
+#6 34.61 Selecting previously unselected package libgl1:arm64.
+#6 34.61 Preparing to unpack .../146-libgl1_1.7.0-1build1_arm64.deb ...
+#6 34.62 Unpacking libgl1:arm64 (1.7.0-1build1) ...
+#6 34.67 Selecting previously unselected package libiec61883-0:arm64.
+#6 34.67 Preparing to unpack .../147-libiec61883-0_1.2.0-6build1_arm64.deb ...
+#6 34.68 Unpacking libiec61883-0:arm64 (1.2.0-6build1) ...
+#6 34.73 Selecting previously unselected package libjack-jackd2-0:arm64.
+#6 34.73 Preparing to unpack .../148-libjack-jackd2-0_1.9.21~dfsg-3ubuntu3_arm64.deb ...
+#6 34.74 Unpacking libjack-jackd2-0:arm64 (1.9.21~dfsg-3ubuntu3) ...
+#6 34.78 Selecting previously unselected package libopenal-data.
+#6 34.79 Preparing to unpack .../149-libopenal-data_1%3a1.23.1-4build1_all.deb ...
+#6 34.79 Unpacking libopenal-data (1:1.23.1-4build1) ...
+#6 34.84 Selecting previously unselected package libsndio7.0:arm64.
+#6 34.84 Preparing to unpack .../150-libsndio7.0_1.9.0-0.3build3_arm64.deb ...
+#6 34.85 Unpacking libsndio7.0:arm64 (1.9.0-0.3build3) ...
+#6 34.90 Selecting previously unselected package libopenal1:arm64.
+#6 34.90 Preparing to unpack .../151-libopenal1_1%3a1.23.1-4build1_arm64.deb ...
+#6 34.90 Unpacking libopenal1:arm64 (1:1.23.1-4build1) ...
+#6 34.95 Selecting previously unselected package libwayland-client0:arm64.
+#6 34.96 Preparing to unpack .../152-libwayland-client0_1.22.0-2.1build1_arm64.deb ...
+#6 34.96 Unpacking libwayland-client0:arm64 (1.22.0-2.1build1) ...
+#6 35.01 Selecting previously unselected package libdecor-0-0:arm64.
+#6 35.01 Preparing to unpack .../153-libdecor-0-0_0.2.2-1build2_arm64.deb ...
+#6 35.02 Unpacking libdecor-0-0:arm64 (0.2.2-1build2) ...
+#6 35.06 Selecting previously unselected package libwayland-cursor0:arm64.
+#6 35.07 Preparing to unpack .../154-libwayland-cursor0_1.22.0-2.1build1_arm64.deb ...
+#6 35.07 Unpacking libwayland-cursor0:arm64 (1.22.0-2.1build1) ...
+#6 35.12 Selecting previously unselected package libwayland-egl1:arm64.
+#6 35.12 Preparing to unpack .../155-libwayland-egl1_1.22.0-2.1build1_arm64.deb ...
+#6 35.13 Unpacking libwayland-egl1:arm64 (1.22.0-2.1build1) ...
+#6 35.17 Selecting previously unselected package libxcursor1:arm64.
+#6 35.18 Preparing to unpack .../156-libxcursor1_1%3a1.2.1-1build1_arm64.deb ...
+#6 35.18 Unpacking libxcursor1:arm64 (1:1.2.1-1build1) ...
+#6 35.23 Selecting previously unselected package libxi6:arm64.
+#6 35.23 Preparing to unpack .../157-libxi6_2%3a1.8.1-1ubuntu0.2_arm64.deb ...
+#6 35.24 Unpacking libxi6:arm64 (2:1.8.1-1ubuntu0.2) ...
+#6 35.29 Selecting previously unselected package libxrandr2:arm64.
+#6 35.29 Preparing to unpack .../158-libxrandr2_2%3a1.5.2-2build1_arm64.deb ...
+#6 35.30 Unpacking libxrandr2:arm64 (2:1.5.2-2build1) ...
+#6 35.35 Selecting previously unselected package x11-common.
+#6 35.36 Preparing to unpack .../159-x11-common_1%3a7.7+23ubuntu3_all.deb ...
+#6 35.37 Unpacking x11-common (1:7.7+23ubuntu3) ...
+#6 35.42 Selecting previously unselected package libxss1:arm64.
+#6 35.42 Preparing to unpack .../160-libxss1_1%3a1.2.3-1build3_arm64.deb ...
+#6 35.43 Unpacking libxss1:arm64 (1:1.2.3-1build3) ...
+#6 35.48 Selecting previously unselected package libsdl2-2.0-0:arm64.
+#6 35.48 Preparing to unpack .../161-libsdl2-2.0-0_2.30.0+dfsg-1ubuntu3.1_arm64.deb ...
+#6 35.49 Unpacking libsdl2-2.0-0:arm64 (2.30.0+dfsg-1ubuntu3.1) ...
+#6 35.55 Selecting previously unselected package libxcb-shape0:arm64.
+#6 35.55 Preparing to unpack .../162-libxcb-shape0_1.15-1ubuntu2_arm64.deb ...
+#6 35.56 Unpacking libxcb-shape0:arm64 (1.15-1ubuntu2) ...
+#6 35.61 Selecting previously unselected package libxv1:arm64.
+#6 35.61 Preparing to unpack .../163-libxv1_2%3a1.0.11-1.1build1_arm64.deb ...
+#6 35.61 Unpacking libxv1:arm64 (2:1.0.11-1.1build1) ...
+#6 35.67 Selecting previously unselected package libavdevice60:arm64.
+#6 35.67 Preparing to unpack .../164-libavdevice60_7%3a6.1.1-3ubuntu5_arm64.deb ...
+#6 35.67 Unpacking libavdevice60:arm64 (7:6.1.1-3ubuntu5) ...
+#6 35.71 Selecting previously unselected package ffmpeg.
+#6 35.71 Preparing to unpack .../165-ffmpeg_7%3a6.1.1-3ubuntu5_arm64.deb ...
+#6 35.72 Unpacking ffmpeg (7:6.1.1-3ubuntu5) ...
+#6 35.78 Preparing to unpack .../166-libssh-4_0.10.6-2ubuntu0.6_arm64.deb ...
+#6 35.80 Unpacking libssh-4:arm64 (0.10.6-2ubuntu0.6) over (0.10.6-2ubuntu0.4) ...
+#6 35.89 Setting up libgme0:arm64 (0.6.3-7build1) ...
+#6 35.91 Setting up libchromaprint1:arm64 (1.5.1-5) ...
+#6 35.93 Setting up libssh-gcrypt-4:arm64 (0.10.6-2ubuntu0.6) ...
+#6 35.95 Setting up libhwy1t64:arm64 (1.0.7-8.1build1) ...
+#6 35.97 Setting up libgraphite2-3:arm64 (1.3.14-2ubuntu0.24.04.1) ...
+#6 35.99 Setting up liblcms2-2:arm64 (2.14-2ubuntu0.1) ...
+#6 36.00 Setting up libpixman-1-0:arm64 (0.42.2-1build1) ...
+#6 36.02 Setting up libudfread0:arm64 (1.1.2-1build1) ...
+#6 36.04 Setting up libnorm1t64:arm64 (1.5.9+dfsg-3.1build1) ...
+#6 36.06 Setting up libsharpyuv0:arm64 (1.3.2-0.4build3) ...
+#6 36.08 Setting up libaom3:arm64 (3.8.2-2ubuntu0.2) ...
+#6 36.09 Setting up librabbitmq4:arm64 (0.11.0-1ubuntu0.2) ...
+#6 36.11 Setting up libxau6:arm64 (1:1.0.9-1build6) ...
+#6 36.13 Setting up libxdmcp6:arm64 (1:1.1.3-0ubuntu6) ...
+#6 36.14 Setting up libraw1394-11:arm64 (2.1.2-2build3) ...
+#6 36.16 Setting up libapparmor1:arm64 (4.0.1really4.0.1-0ubuntu0.24.04.9) ...
+#6 36.18 Setting up libxcb1:arm64 (1.15-1ubuntu2) ...
+#6 36.20 Setting up libxcb-xfixes0:arm64 (1.15-1ubuntu2) ...
+#6 36.22 Setting up liblerc4:arm64 (4.0.0+ds-4ubuntu2) ...
+#6 36.24 Setting up libspeex1:arm64 (1.2.1-2ubuntu2.24.04.2) ...
+#6 36.26 Setting up libshine3:arm64 (3.1.1-2build1) ...
+#6 36.28 Setting up libx264-164:arm64 (2:0.164.3108+git31e19f9-1) ...
+#6 36.30 Setting up libtwolame0:arm64 (0.4.0-2build3) ...
+#6 36.32 Setting up libmbedcrypto7t64:arm64 (2.28.8-1) ...
+#6 36.34 Setting up libdatrie1:arm64 (0.2.13-3build1) ...
+#6 36.36 Setting up libxcb-render0:arm64 (1.15-1ubuntu2) ...
+#6 36.38 Setting up libsoxr0:arm64 (0.1.3-4build3) ...
+#6 36.40 Setting up libzix-0-0:arm64 (0.4.2-2build1) ...
+#6 36.42 Setting up libglvnd0:arm64 (1.7.0-1build1) ...
+#6 36.44 Setting up libcodec2-1.2:arm64 (1.2.0-2build1) ...
+#6 36.46 Setting up libargon2-1:arm64 (0~20190702+dfsg-4build1) ...
+#6 36.47 Setting up libxcb-glx0:arm64 (1.15-1ubuntu2) ...
+#6 36.49 Setting up libgdk-pixbuf2.0-common (2.42.10+dfsg-3ubuntu3.4) ...
+#6 36.51 Setting up libuv1t64:arm64 (1.48.0-1.1build1) ...
+#6 36.53 Setting up libmysofa1:arm64 (1.3.2+dfsg-2ubuntu2) ...
+#6 36.55 Setting up libxcb-shape0:arm64 (1.15-1ubuntu2) ...
+#6 36.57 Setting up x11-common (1:7.7+23ubuntu3) ...
+#6 36.71 debconf: unable to initialize frontend: Dialog
+#6 36.71 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#6 36.71 debconf: falling back to frontend: Readline
+#6 36.71 debconf: unable to initialize frontend: Readline
+#6 36.71 debconf: (This frontend requires a controlling tty.)
+#6 36.71 debconf: falling back to frontend: Teletype
+#6 36.73 invoke-rc.d: could not determine current runlevel
+#6 36.74 invoke-rc.d: policy-rc.d denied execution of start.
+#6 36.75 Setting up libsensors-config (1:3.6.0-9build1) ...
+#6 36.78 Setting up libcdio19t64:arm64 (2.1.0-4.1ubuntu1.2) ...
+#6 36.79 Setting up libdeflate0:arm64 (1.19-1build1.1) ...
+#6 36.81 Setting up xkb-data (2.41-2ubuntu1.1) ...
+#6 36.83 Setting up systemd-dev (255.4-1ubuntu8.19) ...
+#6 36.85 Setting up libsvtav1enc1d1:arm64 (1.7.0+dfsg-2build1) ...
+#6 36.87 Setting up libxcb-shm0:arm64 (1.15-1ubuntu2) ...
+#6 36.89 Setting up libcjson1:arm64 (1.7.17-1) ...
+#6 36.91 Setting up libxvidcore4:arm64 (2:1.3.7-1build1) ...
+#6 36.93 Setting up libjbig0:arm64 (2.1-6.1ubuntu2) ...
+#6 36.95 Setting up librav1e0:arm64 (0.7.1-2) ...
+#6 36.97 Setting up libcdio-cdda2t64:arm64 (10.2+2.0.1-1.1build2) ...
+#6 36.99 Setting up librist4:arm64 (0.2.10+dfsg-2) ...
+#6 37.01 Setting up libxcb-present0:arm64 (1.15-1ubuntu2) ...
+#6 37.03 Setting up libpgm-5.3-0t64:arm64 (5.3.128~dfsg-2.1build1) ...
+#6 37.05 Setting up libslang2:arm64 (2.3.3-3ubuntu0.1) ...
+#6 37.07 Setting up libva2:arm64 (2.20.0-2ubuntu0.2) ...
+#6 37.09 Setting up libfreetype6:arm64 (2.13.2+dfsg-1ubuntu0.2) ...
+#6 37.11 Setting up libx11-data (2:1.8.7-1ubuntu0.1) ...
+#6 37.13 Setting up libxcb-sync1:arm64 (1.15-1ubuntu2) ...
+#6 37.15 Setting up libfribidi0:arm64 (1.0.13-3build1) ...
+#6 37.17 Setting up shared-mime-info (2.4-4) ...
+#6 40.53 Setting up libcdio-paranoia2t64:arm64 (10.2+2.0.1-1.1build2) ...
+#6 40.55 Setting up fonts-dejavu-mono (2.37-8) ...
+#6 40.59 Setting up libsystemd-shared:arm64 (255.4-1ubuntu8.19) ...
+#6 40.61 Setting up libjsoncpp25:arm64 (1.9.5-6build1) ...
+#6 40.63 Setting up libunibreak5:arm64 (5.1-2build1) ...
+#6 40.65 Setting up libllvm20:arm64 (1:20.1.2-0ubuntu1~24.04.3) ...
+#6 40.67 Setting up fonts-dejavu-core (2.37-8) ...
+#6 40.76 Setting up libsensors5:arm64 (1:3.6.0-9build1) ...
+#6 40.78 Setting up libjxl0.7:arm64 (0.7.0-10.2ubuntu6.1) ...
+#6 40.80 Setting up libjpeg-turbo8:arm64 (2.1.5-2ubuntu2) ...
+#6 40.82 Setting up libfftw3-double3:arm64 (3.3.10-1ubuntu3) ...
+#6 40.84 Setting up libssh-4:arm64 (0.10.6-2ubuntu0.6) ...
+#6 40.86 Setting up libvulkan1:arm64 (1.3.275.0-1build1) ...
+#6 40.88 Setting up libx265-199:arm64 (3.5-2build1) ...
+#6 40.90 Setting up libwebp7:arm64 (1.3.2-0.4build3) ...
+#6 40.93 Setting up libfdisk1:arm64 (2.39.3-9ubuntu6.7) ...
+#6 40.95 Setting up libsndio7.0:arm64 (1.9.0-0.3build3) ...
+#6 40.96 Setting up libdevmapper1.02.1:arm64 (2:1.02.185-3ubuntu3.2) ...
+#6 40.98 Setting up libvidstab1.1:arm64 (1.1.0-2build1) ...
+#6 41.00 Setting up libvpx9:arm64 (1.14.0-1ubuntu2.3) ...
+#6 41.03 Setting up libsrt1.5-gnutls:arm64 (1.5.3-1build2) ...
+#6 41.04 Setting up libflite1:arm64 (2.2-6build3) ...
+#6 41.06 Setting up libdav1d7:arm64 (1.4.1-1build1) ...
+#6 41.08 Setting up mount (2.39.3-9ubuntu6.7) ...
+#6 41.10 Setting up ocl-icd-libopencl1:arm64 (2.3.2-1build1) ...
+#6 41.12 Setting up libasyncns0:arm64 (0.8-6build4) ...
+#6 41.14 Setting up libxshmfence1:arm64 (1.3-1build5) ...
+#6 41.16 Setting up librhash0:arm64 (1.4.3-3build1) ...
+#6 41.18 Setting up libbs2b0:arm64 (3.1.0+dfsg-7build1) ...
+#6 41.20 Setting up libxcb-randr0:arm64 (1.15-1ubuntu2) ...
+#6 41.22 Setting up libzimg2:arm64 (3.0.5+ds1-1build1) ...
+#6 41.24 Setting up libopenjp2-7:arm64 (2.5.0-2ubuntu0.6) ...
+#6 41.26 Setting up libx11-6:arm64 (2:1.8.7-1ubuntu0.1) ...
+#6 41.28 Setting up libharfbuzz0b:arm64 (8.3.0-2ubuntu0.1) ...
+#6 41.31 Setting up libopenal-data (1:1.23.1-4build1) ...
+#6 41.33 Setting up libthai-data (0.1.29-2build1) ...
+#6 41.35 Setting up cmake-data (3.28.3-1build7) ...
+#6 41.38 Setting up libwayland-egl1:arm64 (1.22.0-2.1build1) ...
+#6 41.40 Setting up libusb-1.0-0:arm64 (2:1.0.27-1) ...
+#6 41.42 Setting up libsamplerate0:arm64 (0.2.2-4build1) ...
+#6 41.44 Setting up libwebpmux3:arm64 (1.3.2-0.4build3) ...
+#6 41.46 Setting up libdrm-common (2.4.125-1ubuntu0.1~24.04.2) ...
+#6 41.48 Setting up libarchive13t64:arm64 (3.7.2-2ubuntu0.10) ...
+#6 41.50 Setting up libjson-c5:arm64 (0.17-1build1) ...
+#6 41.52 Setting up libopenmpt0t64:arm64 (0.7.3-1.1build3) ...
+#6 41.54 Setting up libzvbi-common (0.2.42-2) ...
+#6 41.56 Setting up libiec61883-0:arm64 (1.2.0-6build1) ...
+#6 41.58 Setting up libserd-0-0:arm64 (0.32.2-1) ...
+#6 41.60 Setting up libxkbcommon0:arm64 (1.6.0-1build1) ...
+#6 41.62 Setting up libwayland-client0:arm64 (1.22.0-2.1build1) ...
+#6 41.64 Setting up libjpeg8:arm64 (8c-2ubuntu11) ...
+#6 41.66 Setting up libavc1394-0:arm64 (0.5.4-5build3) ...
+#6 41.68 Setting up libxcb-dri3-0:arm64 (1.15-1ubuntu2) ...
+#6 41.70 Setting up libx11-xcb1:arm64 (2:1.8.7-1ubuntu0.1) ...
+#6 41.72 Setting up libzmq5:arm64 (4.3.5-1build2) ...
+#6 41.74 Setting up libcaca0:arm64 (0.99.beta20-4ubuntu0.2) ...
+#6 41.77 Setting up libzvbi0t64:arm64 (0.2.42-2) ...
+#6 41.79 Setting up libxrender1:arm64 (1:0.9.10-1.1ubuntu0.1) ...
+#6 41.81 Setting up libpulse0:arm64 (1:16.1+dfsg1-2ubuntu10.1) ...
+#6 41.85 Setting up fontconfig-config (2.15.0-1.1ubuntu2) ...
+#6 42.02 Setting up libxext6:arm64 (2:1.3.4-1build2) ...
+#6 42.04 Setting up libopenal1:arm64 (1:1.23.1-4build1) ...
+#6 42.06 Setting up libxxf86vm1:arm64 (1:1.1.4-1build4) ...
+#6 42.09 Setting up libsphinxbase3t64:arm64 (0.8+5prealpha+1-17build2) ...
+#6 42.11 Setting up libthai0:arm64 (0.1.29-2build1) ...
+#6 42.14 Setting up libplacebo338:arm64 (6.338.2-2build1) ...
+#6 42.16 Setting up libxfixes3:arm64 (1:6.0.0-2build1) ...
+#6 42.18 Setting up libdc1394-25:arm64 (2.2.6-4build1) ...
+#6 42.20 Setting up libxv1:arm64 (2:1.0.11-1.1build1) ...
+#6 42.22 Setting up libxrandr2:arm64 (2:1.5.2-2build1) ...
+#6 42.24 Setting up librubberband2:arm64 (3.3.0+dfsg-2build1) ...
+#6 42.30 Setting up libjack-jackd2-0:arm64 (1.9.21~dfsg-3ubuntu3) ...
+#6 42.36 Setting up libdrm2:arm64 (2.4.125-1ubuntu0.1~24.04.2) ...
+#6 42.43 Setting up libva-drm2:arm64 (2.20.0-2ubuntu0.2) ...
+#6 42.45 Setting up libvdpau1:arm64 (1.5-2build1) ...
+#6 42.48 Setting up libsord-0-0:arm64 (0.16.16-2build1) ...
+#6 42.50 Setting up libtiff6:arm64 (4.5.1+git230720-4ubuntu2.7) ...
+#6 42.52 Setting up libwayland-cursor0:arm64 (1.22.0-2.1build1) ...
+#6 42.54 Setting up libsratom-0-0:arm64 (0.6.16-1build1) ...
+#6 42.56 Setting up libdecor-0-0:arm64 (0.2.2-1build2) ...
+#6 42.59 Setting up cmake (3.28.3-1build7) ...
+#6 42.61 Setting up libcryptsetup12:arm64 (2:2.7.0-1ubuntu4.2) ...
+#6 42.63 Setting up libgdk-pixbuf-2.0-0:arm64 (2.42.10+dfsg-3ubuntu3.4) ...
+#6 42.67 Setting up libxss1:arm64 (1:1.2.3-1build3) ...
+#6 42.69 Setting up libfontconfig1:arm64 (2.15.0-1.1ubuntu2) ...
+#6 42.71 Setting up libbluray2:arm64 (1:1.3.4-1build1) ...
+#6 42.73 Setting up libva-x11-2:arm64 (2.20.0-2ubuntu0.2) ...
+#6 42.75 Setting up liblilv-0-0:arm64 (0.24.22-1build1) ...
+#6 42.77 Setting up libdrm-amdgpu1:arm64 (2.4.125-1ubuntu0.1~24.04.2) ...
+#6 42.79 Setting up mesa-libgallium:arm64 (25.2.8-0ubuntu0.24.04.5) ...
+#6 42.81 Setting up fontconfig (2.15.0-1.1ubuntu2) ...
+#6 42.82 Regenerating fonts cache... done.
+#6 44.84 Setting up libxi6:arm64 (2:1.8.1-1ubuntu0.2) ...
+#6 44.86 Setting up libgbm1:arm64 (25.2.8-0ubuntu0.24.04.5) ...
+#6 44.88 Setting up libxcursor1:arm64 (1:1.2.1-1build1) ...
+#6 44.90 Setting up libpango-1.0-0:arm64 (1.52.1+ds-1ubuntu0.24.04.1) ...
+#6 44.92 Setting up libgl1-mesa-dri:arm64 (25.2.8-0ubuntu0.24.04.5) ...
+#6 44.95 Setting up libavutil58:arm64 (7:6.1.1-3ubuntu5) ...
+#6 44.98 Setting up systemd (255.4-1ubuntu8.19) ...
+#6 45.05 Created symlink /etc/systemd/system/getty.target.wants/getty@tty1.service → /usr/lib/systemd/system/getty@.service.
+#6 45.05 Created symlink /etc/systemd/system/multi-user.target.wants/remote-fs.target → /usr/lib/systemd/system/remote-fs.target.
+#6 45.05 Created symlink /etc/systemd/system/sysinit.target.wants/systemd-pstore.service → /usr/lib/systemd/system/systemd-pstore.service.
+#6 45.06 Initializing machine ID from random generator.
+#6 45.07 /usr/lib/tmpfiles.d/static-nodes-permissions.conf:18: Failed to resolve group 'kvm': No such process
+#6 45.07 /usr/lib/tmpfiles.d/static-nodes-permissions.conf:19: Failed to resolve group 'kvm': No such process
+#6 45.07 /usr/lib/tmpfiles.d/static-nodes-permissions.conf:20: Failed to resolve group 'kvm': No such process
+#6 45.07 /usr/lib/tmpfiles.d/systemd-network.conf:10: Failed to resolve user 'systemd-network': No such process
+#6 45.07 /usr/lib/tmpfiles.d/systemd-network.conf:11: Failed to resolve user 'systemd-network': No such process
+#6 45.07 /usr/lib/tmpfiles.d/systemd-network.conf:12: Failed to resolve user 'systemd-network': No such process
+#6 45.07 /usr/lib/tmpfiles.d/systemd-network.conf:13: Failed to resolve user 'systemd-network': No such process
+#6 45.08 /usr/lib/tmpfiles.d/systemd.conf:22: Failed to resolve group 'systemd-journal': No such process
+#6 45.08 /usr/lib/tmpfiles.d/systemd.conf:23: Failed to resolve group 'systemd-journal': No such process
+#6 45.08 /usr/lib/tmpfiles.d/systemd.conf:28: Failed to resolve group 'systemd-journal': No such process
+#6 45.08 /usr/lib/tmpfiles.d/systemd.conf:29: Failed to resolve group 'systemd-journal': No such process
+#6 45.08 /usr/lib/tmpfiles.d/systemd.conf:30: Failed to resolve group 'systemd-journal': No such process
+#6 45.08 Creating group 'systemd-journal' with GID 999.
+#6 45.08 Creating group 'systemd-network' with GID 998.
+#6 45.08 Creating user 'systemd-network' (systemd Network Management) with UID 998 and GID 998.
+#6 45.13 Setting up libcairo2:arm64 (1.18.0-3build1) ...
+#6 45.15 Setting up libpocketsphinx3:arm64 (0.8.0+real5prealpha+1-15ubuntu5) ...
+#6 45.17 Setting up libass9:arm64 (1:0.17.1-2build1) ...
+#6 45.19 Setting up libswresample4:arm64 (7:6.1.1-3ubuntu5) ...
+#6 45.21 Setting up udev (255.4-1ubuntu8.19) ...
+#6 45.38 Creating group 'input' with GID 997.
+#6 45.38 Creating group 'sgx' with GID 996.
+#6 45.38 Creating group 'kvm' with GID 995.
+#6 45.38 Creating group 'render' with GID 994.
+#6 45.42 Setting up libpostproc57:arm64 (7:6.1.1-3ubuntu5) ...
+#6 45.44 Setting up libtheora0:arm64 (1.1.1+dfsg.1-16.1build3) ...
+#6 45.46 Setting up libcairo-gobject2:arm64 (1.18.0-3build1) ...
+#6 45.48 Setting up rdma-core (50.0-2ubuntu0.2) ...
+#6 45.57 invoke-rc.d: could not determine current runlevel
+#6 45.57 invoke-rc.d: policy-rc.d denied execution of start.
+#6 45.57 rocep1s0f0: Failed to write 'change' to '/sys/devices/pci0000:00/0000:00:00.0/0000:01:00.0/infiniband/rocep1s0f0/uevent': Read-only file system
+#6 45.58 eth0: Failed to write 'change' to '/sys/devices/virtual/net/eth0/uevent': Read-only file system
+#6 45.58 umad0: Failed to write 'change' to '/sys/devices/pci0000:00/0000:00:00.0/0000:01:00.0/infiniband_mad/umad0/uevent': Read-only file system
+#6 45.59 Setting up libpangoft2-1.0-0:arm64 (1.52.1+ds-1ubuntu0.24.04.1) ...
+#6 45.61 Setting up libsdl2-2.0-0:arm64 (2.30.0+dfsg-1ubuntu3.1) ...
+#6 45.63 Setting up libswscale7:arm64 (7:6.1.1-3ubuntu5) ...
+#6 45.65 Setting up libpangocairo-1.0-0:arm64 (1.52.1+ds-1ubuntu0.24.04.1) ...
+#6 45.67 Setting up libglx-mesa0:arm64 (25.2.8-0ubuntu0.24.04.5) ...
+#6 45.69 Setting up libglx0:arm64 (1.7.0-1build1) ...
+#6 45.71 Setting up librsvg2-2:arm64 (2.58.0+dfsg-1ubuntu0.1) ...
+#6 45.73 Setting up libgl1:arm64 (1.7.0-1build1) ...
+#6 45.75 Setting up libavcodec60:arm64 (7:6.1.1-3ubuntu5) ...
+#6 45.77 Setting up libavformat60:arm64 (7:6.1.1-3ubuntu5) ...
+#6 45.79 Setting up libavfilter9:arm64 (7:6.1.1-3ubuntu5) ...
+#6 45.81 Setting up libavdevice60:arm64 (7:6.1.1-3ubuntu5) ...
+#6 45.82 Setting up ffmpeg (7:6.1.1-3ubuntu5) ...
+#6 45.84 Processing triggers for libc-bin (2.39-0ubuntu8.7) ...
+#6 45.88 /sbin/ldconfig.real: /opt/hpcx/nccl_spectrum-x_plugin/lib/libdoca_gpunetio_host.so.2 is not a symbolic link
+#6 45.88 
+#6 46.30 Requirement already satisfied: av in /usr/local/lib/python3.12/dist-packages (18.1.0)
+#6 46.65 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#6 DONE 46.8s
+
+#7 [ 3/10] RUN ok=0;     for base in https://zig.linus.dev/zig "https://ziglang.org/download/0.17.0"; do       url="${base%/}/zig-aarch64-linux-0.17.0.tar.xz"; echo "zig: trying ${url}";       if curl --connect-timeout 20 --max-time 300 --retry 3 --retry-delay 5 --retry-max-time 600 -fsSL -o /tmp/zig.tar.xz "${url}" &&          echo "9e8d11661d4ae3bd57702a3832781e23ad151dde5798e16a5ccd503f65234ff8  /tmp/zig.tar.xz" | sha256sum -c -; then ok=1; break; fi;       rm -f /tmp/zig.tar.xz;     done;     [ "$ok" = 1 ] || { echo "zig 0.17.0: no source served the pinned sha256" >&2; exit 1; };     mkdir -p /opt/zig && tar -xJf /tmp/zig.tar.xz -C /opt/zig --strip-components=1 && rm /tmp/zig.tar.xz &&     /opt/zig/zig version
+#7 0.225 zig: trying https://zig.linus.dev/zig/zig-aarch64-linux-0.17.0.tar.xz
+#7 8.719 /tmp/zig.tar.xz: OK
+#7 10.89 0.17.0
+#7 DONE 11.1s
+
+#8 [ 4/10] RUN git init -q /tensorfold && cd /tensorfold && git remote add origin "https://github.com/ashhart/TensorFold.git" &&     git fetch -q --depth 1 origin "83b5b7f186570f74066f31454b43f499d54a8628" && git checkout -q --detach FETCH_HEAD &&     test "$(git rev-parse HEAD)" = "83b5b7f186570f74066f31454b43f499d54a8628"
+#8 DONE 11.7s
+
+#9 [ 5/10] COPY patches-upstream /opt/tf-patches-upstream
+#9 DONE 0.1s
+
+#10 [ 6/10] RUN cd /tensorfold &&     for p in /opt/tf-patches-upstream/*.patch; do [ -e "$p" ] || continue; echo "applying $p"; git apply --check "$p" && git apply "$p" || exit 1; done
+#10 0.181 applying /opt/tf-patches-upstream/0001-float-linear-engram-wkv.patch
+#10 0.187 applying /opt/tf-patches-upstream/0002-exl3-v2-markov-and-ape.patch
+#10 0.191 applying /opt/tf-patches-upstream/0003-gpu-gumbel-and-nucleus-sampling.patch
+#10 0.194 applying /opt/tf-patches-upstream/0004-wire-x3gm-v3.patch
+#10 0.197 applying /opt/tf-patches-upstream/0005-fast-plain-bf16-cublaslt.patch
+#10 0.202 applying /opt/tf-patches-upstream/0006-calib-cache-identity.patch
+#10 0.205 applying /opt/tf-patches-upstream/0007-fast-ds-cands-and-graph-cleanup.patch
+#10 0.209 applying /opt/tf-patches-upstream/0008-attn-split-thresholds.patch
+#10 0.214 applying /opt/tf-patches-upstream/0009-fast-sampling-and-draft-chain.patch
+#10 0.219 applying /opt/tf-patches-upstream/0010-gumbel-margin-calibration.patch
+#10 0.225 applying /opt/tf-patches-upstream/0011-shared-first-uids-ordering.patch
+#10 0.229 applying /opt/tf-patches-upstream/0012-fast-batched-gpu-nucleus-and-coalesced-chain-dtoh.patch
+#10 0.234 applying /opt/tf-patches-upstream/0013-r10-graph-bucket-and-stabilized-calib.patch
+#10 0.239 applying /opt/tf-patches-upstream/0014-adaptive-bypass-and-diag.patch
+#10 0.243 applying /opt/tf-patches-upstream/0015-reindex-bucket-nk-cap.patch
+#10 0.247 applying /opt/tf-patches-upstream/0016-x3ld-epi-expert-grouped-grid.patch
+#10 0.251 applying /opt/tf-patches-upstream/0017-generalized-bonus-counterfactual.patch
+#10 0.254 applying /opt/tf-patches-upstream/0018-dspark-r1-and-lanes-main-proj.patch
+#10 0.259 applying /opt/tf-patches-upstream/0019-pfdense-k10-wave-fill-and-nst2.patch
+#10 0.262 applying /opt/tf-patches-upstream/0020-attn-split-p2-80kb.patch
+#10 0.268 applying /opt/tf-patches-upstream/0021-dense3-gb10-splitk.patch
+#10 0.271 applying /opt/tf-patches-upstream/0022-gb10-l2pf-tuning-and-f2-stripes.patch
+#10 0.273 applying /opt/tf-patches-upstream/0023-proposal-markov-calibration.patch
+#10 0.277 applying /opt/tf-patches-upstream/0024-dspark-width-knob.patch
+#10 0.280 applying /opt/tf-patches-upstream/0025-roce-single-hca-32kb.patch
+#10 0.284 applying /opt/tf-patches-upstream/0026-pfdense-fp8-qmma-mul1.patch
+#10 0.288 applying /opt/tf-patches-upstream/0027-exact-maximal-coupling.patch
+#10 0.293 applying /opt/tf-patches-upstream/0028-revert-biased-exact-mc.patch
+#10 0.298 applying /opt/tf-patches-upstream/0029-roce-single-hca-4kb.patch
+#10 0.302 applying /opt/tf-patches-upstream/0030-dense3-gb10-k2-8-and-l2-discard.patch
+#10 0.307 applying /opt/tf-patches-upstream/0031-x3ld-epi-l2-discard-vec-rot-and-topp1.patch
+#10 0.310 applying /opt/tf-patches-upstream/0032-pfdense-fused-rot-quant-e4m3.patch
+#10 0.313 applying /opt/tf-patches-upstream/0033-dense3-woa-wob-rot-fusion.patch
+#10 0.317 applying /opt/tf-patches-upstream/0034-dspark-adaptive-two-width.patch
+#10 0.321 applying /opt/tf-patches-upstream/0035-engram-wkv-shard-per-site-l2pf-and-calib-id.patch
+#10 0.325 applying /opt/tf-patches-upstream/0036-dspark-direct-dsw-calibration.patch
+#10 0.328 applying /opt/tf-patches-upstream/0037-dsv41-exact-Tier-1-255-prefix-8-step-bitonic-merge-u.patch
+#10 0.331 applying /opt/tf-patches-upstream/0038-dsv41-attention-a.po-L2-discard-SWA-need-1-direct-SM.patch
+#10 0.336 applying /opt/tf-patches-upstream/0039-dsv41-L2PF-X-site-reorder-warming-critical-path-ix_w.patch
+#10 0.338 applying /opt/tf-patches-upstream/0040-dsv41-100-unbiased-GPU-Exact-Maximal-Coupling-TF_DSV.patch
+#10 0.342 applying /opt/tf-patches-upstream/0041-dsv41-first-position-6A-Markov-rescue-on-512-partiti.patch
+#10 0.345 applying /opt/tf-patches-upstream/0042-dsv41-register-v9-env-knobs-bump-calibConfigId-and-c.patch
+#10 0.349 applying /opt/tf-patches-upstream/0043-dsv41-Codex-R2-audit-fixes-EMC-SMEM-race-RNG-indepen.patch
+#10 0.353 applying /opt/tf-patches-upstream/0044-dsv41-full-vocab-Pos-0-Markov-scoring-all-position-w.patch
+#10 0.358 applying /opt/tf-patches-upstream/0045-dsv41-exact-nucleus-certification-ordering-before-de.patch
+#10 0.361 applying /opt/tf-patches-upstream/0046-dsv41-Engram-bounded-bulk-admission-demand-first-que.patch
+#10 0.364 applying /opt/tf-patches-upstream/0047-dsv41-graphed-two-rank-full-vocab-keyed-Markov-Gumbe.patch
+#10 0.370 applying /opt/tf-patches-upstream/0048-fix-engram-dspark-512-entry-io_uring-reapReady-split.patch
+#10 0.376 applying /opt/tf-patches-upstream/0049-dsv41-interleaved-burst-immune-sampled-D-S-W-V-S-R-c.patch
+#10 0.380 applying /opt/tf-patches-upstream/0050-dsv41-0050-short-context-indexer-skip-dsv41_iota_vis.patch
+#10 0.387 applying /opt/tf-patches-upstream/0051-dsv41-0051-zero-tombstone-backward-shift-Engram-Reco.patch
+#10 0.389 applying /opt/tf-patches-upstream/0052-dsv41-0052-width-indexed-DSpark-portfolio-W1-W2-W3-W.patch
+#10 0.398 applying /opt/tf-patches-upstream/0053-dsv41-0053-DSpark-paced-L2PF-O-F-X-HEAD-with-Runner..patch
+#10 0.403 applying /opt/tf-patches-upstream/0054-dsv41-0054-selective-DSpark-EXPERT_TOPP-with-anchor-.patch
+#10 0.409 applying /opt/tf-patches-upstream/0055-dsv41-analytic-K-64-short-prefix-draft-nucleus-in-FU.patch
+#10 0.416 applying /opt/tf-patches-upstream/0056-dsv41-0056-bucket-aware-verify-pricing-direct-V-9-V-.patch
+#10 0.419 applying /opt/tf-patches-upstream/0057-dsv41-0057-active-inference-only-NVMe-APST-keepalive.patch
+#10 0.423 applying /opt/tf-patches-upstream/0058-dsv41-0058-bit-exact-post-final-attention-W-3-J-2-ro.patch
+#10 0.434 applying /opt/tf-patches-upstream/0059-dsv41-0059-ALL4-mHC-boundary-single-fused-deferred-p.patch
+#10 0.441 applying /opt/tf-patches-upstream/0060-dsv41-0060-lossless-272-B-row-BF16-u16-target-nucleu.patch
+#10 0.447 applying /opt/tf-patches-upstream/0061-dsv41-0061-paired-gate-up-expert-rot_in-4-warp-CTA-s.patch
+#10 0.450 applying /opt/tf-patches-upstream/0062-dsv41-0062-fuse-target-head-EXL3-BF16-kit-logit-roun.patch
+#10 0.455 applying /opt/tf-patches-upstream/0063-dsv41-0063-exact-physical-R-9-verify-graph-bucket-an.patch
+#10 0.461 applying /opt/tf-patches-upstream/0064-dsv41-0064-dedicated-narrow-only-router-RT-9-10-12-s.patch
+#10 0.466 applying /opt/tf-patches-upstream/0065-dsv41-0065-dense3-single-pass-epilogue-for-M-9.12-MI.patch
+#10 0.469 applying /opt/tf-patches-upstream/0066-dsv41-0066-analytic-K-64-soft-nucleus-survival-fallb.patch
+#10 0.476 applying /opt/tf-patches-upstream/0067-dsv41-0067-backbone-only-min-rows-gating-for-0059-an.patch
+#10 0.480 applying /opt/tf-patches-upstream/0068-dsv41-0068-codex-r2-fixes-nuc64_merge_v2-ABI-inside-.patch
+#10 0.486 applying /opt/tf-patches-upstream/0069-dsv41-0069-refresh-CUDA-contract-records-for-0059-00.patch
+#10 0.494 applying /opt/tf-patches-upstream/0070-dsv41-0070-FP8-E4M3-UE8M0-Markov-W2-for-FULL3-FULL5-.patch
+#10 0.499 applying /opt/tf-patches-upstream/0071-dsv41-0071-wire-TF_DSV41_COPY_FIRST-to-skip-DSpark-p.patch
+#10 0.502 applying /opt/tf-patches-upstream/0072-dsv41-0072-OpenAI-prediction-field-copy-drafting-TF_.patch
+#10 0.508 applying /opt/tf-patches-upstream/0073-dsv41-0073-1214-tokenize_prompt-grounding-markers-un.patch
+#10 0.511 applying /opt/tf-patches-upstream/0074-dsv41-0074-CUDA-vision-hooks-sidecar-bridge-for-up-t.patch
+#10 0.520 applying /opt/tf-patches-upstream/0075-lanes-0075-skip-shared-re-probe-when-family-trim-pol.patch
+#10 0.523 applying /opt/tf-patches-upstream/0076-dsv41-0076-resume-and-save-text-prefix-before-first-.patch
+#10 0.526 applying /opt/tf-patches-upstream/0077-dsv41-0077-adaptive-prefill-chunking-admission-fairn.patch
+#10 0.530 applying /opt/tf-patches-upstream/0078-server-0078-TCP_NODELAY-on-HTTP-sockets-and-bounded-.patch
+#10 0.534 applying /opt/tf-patches-upstream/0079-dsv41-0079-fix-ced-encoder-deferred-mhc-await-and-plain-blas-ws.patch
+#10 0.537 applying /opt/tf-patches-upstream/0080-dsv41-0080-bound-host-program-caches.patch
+#10 0.542 applying /opt/tf-patches-upstream/0081-dsv41-0081-native-CUDA-image-routing.patch
+#10 0.546 applying /opt/tf-patches-upstream/0082-dsv41-0082-video-frame-budget.patch
+#10 0.548 applying /opt/tf-patches-upstream/0083-dsv41-0083-roce-boot-barrier-and-agreement-check.patch
+#10 0.550 applying /opt/tf-patches-upstream/0084-dsv41-0084-TP-transport-failures.patch
+#10 0.552 applying /opt/tf-patches-upstream/0085-anthropic-budget-default.patch
+#10 0.554 applying /opt/tf-patches-upstream/0086-dsv41-0086-whole-reply-withholds-unparseable-cut-call.patch
+#10 0.560 applying /opt/tf-patches-upstream/0087-dsv41-0087-bounded-vision-sidecar-health.patch
+#10 0.563 applying /opt/tf-patches-upstream/0088-dsv41-0088-image-prompt-cache.patch
+#10 0.566 applying /opt/tf-patches-upstream/0090-session-marks.patch
+#10 0.571 applying /opt/tf-patches-upstream/0091-prefill-pieces-on-marks.patch
+#10 0.573 applying /opt/tf-patches-upstream/0092-marcas-nos-pedacos.patch
+#10 0.577 applying /opt/tf-patches-upstream/0093-dsv41-0093-codex-v142-review-fixes.patch
+#10 0.580 applying /opt/tf-patches-upstream/0094-dsv41-0094-open-engram-before-check.patch
+#10 0.582 applying /opt/tf-patches-upstream/0095-dsv41-0095-per-stream-pfd-fp8-scratch.patch
+#10 0.586 applying /opt/tf-patches-upstream/0096-dsv41-0096-vision-retry-connect-after-missed-probe.patch
+#10 0.589 applying /opt/tf-patches-upstream/0097-server-0097-pace-live-deepseek-text.patch
+#10 0.593 applying /opt/tf-patches-upstream/0098-dsv41-0098-publish-prediction-capability.patch
+#10 0.596 applying /opt/tf-patches-upstream/0099-dsv41-0099-prefill-oldest-share.patch
+#10 0.600 applying /opt/tf-patches-upstream/0100-server-0100-dsml-malformed-param-recovery.patch
+#10 0.604 applying /opt/tf-patches-upstream/0101-dsv41-0101-session-marks-media.patch
+#10 0.607 applying /opt/tf-patches-upstream/0102-dsv41-0102-vision-marks-decode-budget-test.patch
+#10 0.610 applying /opt/tf-patches-upstream/0103-dsv41-0103-host-bf16-fixtures.patch
+#10 0.614 applying /opt/tf-patches-upstream/0104-dsv41-0104-host-1214-launch-contracts.patch
+#10 0.618 applying /opt/tf-patches-upstream/0105-sessions-0105-idle-recency.patch
+#10 0.622 applying /opt/tf-patches-upstream/0106-server-0106-effort-budgets.patch
+#10 0.627 applying /opt/tf-patches-upstream/0107-dsv41-0107-short-shared-prefix-fallback.patch
+#10 0.629 applying /opt/tf-patches-upstream/0108-server-0108-hide-dsml-opener-at-token-limit.patch
+#10 0.632 applying /opt/tf-patches-upstream/0109-dsv41-0109-topk-max-ept-45.patch
+#10 0.638 applying /opt/tf-patches-upstream/0110-dsv41-0110-exl3-l2-evict-hints.patch
+#10 DONE 0.7s
+
+#11 [ 7/10] RUN cd /tensorfold &&     mkdir -p /opt/tensorfold/share /opt/tensorfold/lib /opt/tensorfold/share/doc/tensorfold &&     /usr/local/cuda/bin/nvcc -fatbin -O3 -std=c++17 -gencode=arch=compute_121,code=sm_121       -o /opt/tensorfold/share/tp_mailbox.fatbin zig/src/fabric/tp/mailbox.cu &&     /opt/zig/zig build dsv41-serve       -Dnvcc=/usr/local/cuda/bin/nvcc -Ddsv41-nvcc=/usr/local/cuda/bin/nvcc       -Dtp-fatbin=/opt/tensorfold/share/tp_mailbox.fatbin -Dsm=121       -Doptimize=ReleaseFast --prefix /opt/tensorfold -j4 &&     /opt/zig/zig build dsv41-assets dsv41-engram-pack       -Doptimize=ReleaseFast --prefix /opt/tensorfold -j4 &&     test -x /opt/tensorfold/bin/tensorfold-dsv41 &&     test -x /opt/tensorfold/bin/tf-dsv41 &&     test -x /opt/tensorfold/bin/tf-dsv41-token-map &&     test -x /opt/tensorfold/bin/tf-dsv41-assets &&     test -x /opt/tensorfold/bin/tf-dsv41-engram-pack
+#11 88.56 dsv41-serve
+#11 88.56 +- install tf-dsv41
+#11 88.56    +- compile exe tf-dsv41 fast native
+#11 88.56       +- run /usr/local/cuda/bin/nvcc (glm_mm.fatbin) w
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=16, BM=64, WM=2, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=16, BM=32, WM=1, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=16, BM=16, WM=1, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=8, BM=128, WM=2, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=8, BM=64, WM=2, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=8, BM=32, WM=1, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=8, BM=16, WM=1, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=6, BM=128, WM=2, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=6, BM=64, WM=2, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=6, BM=32, WM=1, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=6, BM=16, WM=1, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=4, BM=128, WM=2, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=4, BM=64, WM=2, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=4, BM=32, WM=1, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=4, BM=16, WM=1, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 ./zig/kernels/cuda/glm_mm.cu(85): warning #177-D: member "<unnamed>::Tile<BITS, BM, WM, STAGES>::SMEM [with BITS=16, BM=128, WM=2, STAGES=3]" was declared but never referenced
+#11 88.56       static constexpr int SMEM = STAGES * STAGE;
+#11 88.56                            ^
+#11 88.56 
+#11 88.56 
+#11 98.23 dsv41-serve
+#11 98.23 +- install tf-dsv41
+#11 98.23    +- compile exe tf-dsv41 fast native
+#11 98.23       +- run /usr/local/cuda/bin/nvcc (fp8_experts.fatbin) w
+#11 98.23 ./zig/kernels/cuda/fp8_experts.cu(143): warning #177-D: variable "RW" was declared but never referenced
+#11 98.23     constexpr int RW = PromptCfg<M, RT, CW>::RW;
+#11 98.23                   ^
+#11 98.23 
+#11 98.23 Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+#11 98.23 
+#11 98.23 
+#11 118.9 dsv41-serve
+#11 118.9 +- install tf-dsv41
+#11 118.9    +- compile exe tf-dsv41 fast native
+#11 118.9       +- run /usr/local/cuda/bin/nvcc (drama3_fp8.fatbin) w
+#11 118.9 ./zig/kernels/cuda/drama3_fp8.cu(179): warning #177-D: variable "RW" was declared but never referenced
+#11 118.9     constexpr int RW = PromptCfg<M, RT, CW>::RW;
+#11 118.9                   ^
+#11 118.9 
+#11 118.9 Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+#11 118.9 
+#11 118.9 
+#11 122.0 dsv41-serve
+#11 122.0 +- install tf-dsv41
+#11 122.0    +- compile exe tf-dsv41 fast native
+#11 122.0       +- run /usr/local/cuda/bin/nvcc (exl3_linear.fatbin) w
+#11 122.0 ./zig/kernels/cuda/exl3_linear_wc.cuh(179): warning #128-D: loop is not reachable
+#11 122.0       for (int idx = threadIdx.x; idx < rows * 32; idx += NTH) {
+#11 122.0       ^
+#11 122.0           detected during instantiation of "void tf_exl3::linear_wc_body<K2,MT,KS,NS,FOLD>(const tf_exl3::WcArgs &) [with K2=8, MT=2, KS=2, NS=4, FOLD=true]" at line 215
+#11 122.0 
+#11 122.0 Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+#11 122.0 
+#11 122.0 ./zig/kernels/cuda/exl3_linear_wc.cuh(179): warning #128-D: loop is not reachable
+#11 122.0       for (int idx = threadIdx.x; idx < rows * 32; idx += NTH) {
+#11 122.0       ^
+#11 122.0           detected during instantiation of "void tf_exl3::linear_wc_body<K2,MT,KS,NS,FOLD>(const tf_exl3::WcArgs &) [with K2=8, MT=2, KS=4, NS=4, FOLD=true]" at line 215
+#11 122.0 
+#11 122.0 ./zig/kernels/cuda/exl3_linear_wc.cuh(179): warning #128-D: loop is not reachable
+#11 122.0       for (int idx = threadIdx.x; idx < rows * 32; idx += NTH) {
+#11 122.0       ^
+#11 122.0           detected during instantiation of "void tf_exl3::linear_wc_body<K2,MT,KS,NS,FOLD>(const tf_exl3::WcArgs &) [with K2=8, MT=4, KS=2, NS=4, FOLD=true]" at line 215
+#11 122.0 
+#11 122.0 ./zig/kernels/cuda/exl3_linear_wc.cuh(179): warning #128-D: loop is not reachable
+#11 122.0       for (int idx = threadIdx.x; idx < rows * 32; idx += NTH) {
+#11 122.0       ^
+#11 122.0           detected during instantiation of "void tf_exl3::linear_wc_body<K2,MT,KS,NS,FOLD>(const tf_exl3::WcArgs &) [with K2=8, MT=4, KS=4, NS=4, FOLD=true]" at line 215
+#11 122.0 
+#11 122.0 ./zig/kernels/cuda/exl3_linear_wc.cuh(179): warning #128-D: loop is not reachable
+#11 122.0       for (int idx = threadIdx.x; idx < rows * 32; idx += NTH) {
+#11 122.0       ^
+#11 122.0           detected during instantiation of "void tf_exl3::linear_wc_body<K2,MT,KS,NS,FOLD>(const tf_exl3::WcArgs &) [with K2=12, MT=2, KS=2, NS=4, FOLD=true]" at line 215
+#11 122.0 
+#11 122.0 ./zig/kernels/cuda/exl3_linear_wc.cuh(179): warning #128-D: loop is not reachable
+#11 122.0       for (int idx = threadIdx.x; idx < rows * 32; idx += NTH) {
+#11 122.0       ^
+#11 122.0           detected during instantiation of "void tf_exl3::linear_wc_body<K2,MT,KS,NS,FOLD>(const tf_exl3::WcArgs &) [with K2=12, MT=2, KS=4, NS=4, FOLD=true]" at line 215
+#11 122.0 
+#11 122.0 ./zig/kernels/cuda/exl3_linear_wc.cuh(179): warning #128-D: loop is not reachable
+#11 122.0       for (int idx = threadIdx.x; idx < rows * 32; idx += NTH) {
+#11 122.0       ^
+#11 122.0           detected during instantiation of "void tf_exl3::linear_wc_body<K2,MT,KS,NS,FOLD>(const tf_exl3::WcArgs &) [with K2=12, MT=4, KS=2, NS=4, FOLD=true]" at line 215
+#11 122.0 
+#11 122.0 ./zig/kernels/cuda/exl3_linear_wc.cuh(179): warning #128-D: loop is not reachable
+#11 122.0       for (int idx = threadIdx.x; idx < rows * 32; idx += NTH) {
+#11 122.0       ^
+#11 122.0           detected during instantiation of "void tf_exl3::linear_wc_body<K2,MT,KS,NS,FOLD>(const tf_exl3::WcArgs &) [with K2=12, MT=4, KS=4, NS=4, FOLD=true]" at line 215
+#11 122.0 
+#11 122.0 
+#11 286.4 dsv41-serve
+#11 286.4 +- install tf-dsv41
+#11 286.4    +- compile exe tf-dsv41 fast native
+#11 286.4       +- run /usr/local/cuda/bin/nvcc (qwen35_draft.fatbin) w
+#11 286.4 ./zig/kernels/cuda/qwen35_draft_lilicorr.cuh(260): warning #177-D: variable "v_offset" was declared but never referenced
+#11 286.4           const int v_offset = t;
+#11 286.4                     ^
+#11 286.4 
+#11 286.4 Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+#11 286.4 
+#11 286.4 
+#11 330.2 dsv41-serve
+#11 330.2 +- install tf-dsv41
+#11 330.2    +- compile exe tf-dsv41 fast native
+#11 330.2       +- run /usr/local/cuda/bin/nvcc (qmmf.fatbin) w
+#11 330.2 ./zig/kernels/cuda/qmmf_body.cuh(13): warning #1556-D: name linkage conflicts with previous declaration of variable "tf_qmmf::buf" (declared at line 13)
+#11 330.2       extern __attribute__((shared)) __attribute__((aligned(128))) unsigned char buf[];
+#11 330.2                                                                                  ^
+#11 330.2 
+#11 330.2 Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+#11 330.2 
+#11 330.2 ./zig/kernels/cuda/qmmf.cu(103): warning #177-D: variable "npad" was declared but never referenced
+#11 330.2       const int N = selected->n, npad = selected->npad;
+#11 330.2                                  ^
+#11 330.2 
+#11 330.2 
+#11 330.9 dsv41-serve
+#11 330.9 +- install tf-dsv41
+#11 330.9    +- compile exe tf-dsv41 fast native
+#11 330.9       +- run /usr/local/cuda/bin/nvcc (flashnext_fact.fatbin) w
+#11 330.9 ./zig/kernels/cuda/flashnext_fact.cu(175): warning #128-D: loop is not reachable
+#11 330.9               for (int kt = 0; kt < GS / 16; ++kt) {
+#11 330.9               ^
+#11 330.9           detected during instantiation of "void fact::fact_kernel<BM,BN,WM,WN,STAGES,GPS,DBUF,MINB,FOLD,OUT16,BLOCKED>(const __nv_bfloat16 *, const float *, const uint32_t *, const __nv_bfloat16 *, const __nv_bfloat16 *, void *, float *, int, int, int, int, int, int, int) [with BM=64, BN=128, WM=2, WN=4, STAGES=3, GPS=2, DBUF=false, MINB=2, FOLD=true, OUT16=true, BLOCKED=true]" at line 264
+#11 330.9 
+#11 330.9 Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+#11 330.9 
+#11 330.9 
+#11 440.6 dsv41-serve
+#11 440.6 +- install tf-dsv41
+#11 440.6    +- compile exe tf-dsv41 fast native
+#11 440.6       +- run /usr/local/cuda/bin/nvcc (flashnext_attn.fatbin) w
+#11 440.6 ./zig/kernels/cuda/flashnext_attn.cu(437): warning #128-D: loop is not reachable
+#11 440.6       for (int h = 0; h < 2; ++h) {
+#11 440.6       ^
+#11 440.6           detected during instantiation of "void attn_chunks<NB,ONE,FUSE,PAGED>(const __nv_bfloat16 *, const __nv_bfloat16 *, const __nv_bfloat16 *, const int *, float *, float *, float *, const int *, const int *, const int *, int, int, int, int, int, float, int, int, fn_attn::Pg) [with NB=1, ONE=true, FUSE=true, PAGED=false]" at line 484
+#11 440.6 
+#11 440.6 Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+#11 440.6 
+#11 440.6 ./zig/kernels/cuda/flashnext_attn.cu(437): warning #128-D: loop is not reachable
+#11 440.6       for (int h = 0; h < 2; ++h) {
+#11 440.6       ^
+#11 440.6           detected during instantiation of "void attn_chunks<NB,ONE,FUSE,PAGED>(const __nv_bfloat16 *, const __nv_bfloat16 *, const __nv_bfloat16 *, const int *, float *, float *, float *, const int *, const int *, const int *, int, int, int, int, int, float, int, int, fn_attn::Pg) [with NB=1, ONE=true, FUSE=true, PAGED=true]" at line 513
+#11 440.6 
+#11 440.6 
+#11 DONE 811.7s
+
+#12 [ 8/10] RUN git clone -q --depth 1 --branch "v0.2.8" --recurse-submodules --shallow-submodules       https://github.com/mlc-ai/xgrammar /deps/xgrammar &&     test "$(git -C /deps/xgrammar rev-parse HEAD)" = "97787376faee5ed8466cfad57c99855e4ce2f6aa" &&     cd /tensorfold &&     /opt/zig/zig build grammar -Dxgrammar=/deps/xgrammar -Doptimize=ReleaseFast --prefix /grammar -j4 &&     cp /grammar/native/lib/libtfgrammar.so /opt/tensorfold/lib/ &&     for f in LICENSE NOTICE THIRD_PARTY_NOTICES.md LICENSES; do       if [ -e "/tensorfold/$f" ]; then cp -a "/tensorfold/$f" /opt/tensorfold/share/doc/tensorfold/ || exit 1; fi; done &&     rm -rf /tensorfold /deps /grammar /root/.cache/zig
+#12 1.506 Note: switching to '97787376faee5ed8466cfad57c99855e4ce2f6aa'.
+#12 1.506 
+#12 1.506 You are in 'detached HEAD' state. You can look around, make experimental
+#12 1.506 changes and commit them, and you can discard any commits you make in this
+#12 1.506 state without impacting any branches by switching back to a branch.
+#12 1.506 
+#12 1.506 If you want to create a new branch to retain commits you create, you may
+#12 1.506 do so (now or later) by using -c with the switch command. Example:
+#12 1.506 
+#12 1.506   git switch -c <new-branch-name>
+#12 1.506 
+#12 1.506 Or undo this operation with:
+#12 1.506 
+#12 1.506   git switch -
+#12 1.506 
+#12 1.506 Turn off this advice by setting config variable advice.detachedHead to false
+#12 1.506 
+#12 DONE 34.8s
+
+#13 [ 9/10] RUN mkdir -p /codecs && cd /codecs &&     curl -fsSL -o jpeg.tar.gz "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.1.4.1/libjpeg-turbo-3.1.4.1.tar.gz" &&     echo "ecae8008e2cc9ade2f2c1bb9d5e6d4fb73e7c433866a056bd82980741571a022  jpeg.tar.gz" | sha256sum -c - && tar -xzf jpeg.tar.gz &&     cmake -S "libjpeg-turbo-3.1.4.1" -B jpeg-build -DCMAKE_BUILD_TYPE=Release       -DCMAKE_INSTALL_PREFIX=/codecs/jpeg-turbo -DCMAKE_INSTALL_LIBDIR=lib -DENABLE_STATIC=OFF &&     cmake --build jpeg-build -j4 --target install &&     curl -fsSL -o webp.tar.gz "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz" &&     echo "e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564  webp.tar.gz" | sha256sum -c - && tar -xzf webp.tar.gz &&     cmake -S "libwebp-1.6.0" -B webp-build -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON       -DCMAKE_INSTALL_PREFIX=/codecs/webp -DCMAKE_INSTALL_LIBDIR=lib -DWEBP_BUILD_ANIM_UTILS=OFF       -DWEBP_BUILD_CWEBP=OFF -DWEBP_BUILD_DWEBP=OFF -DWEBP_BUILD_GIF2WEBP=OFF -DWEBP_BUILD_IMG2WEBP=OFF       -DWEBP_BUILD_VWEBP=OFF -DWEBP_BUILD_WEBPINFO=OFF -DWEBP_BUILD_WEBPMUX=OFF -DWEBP_BUILD_EXTRAS=OFF &&     cmake --build webp-build -j4 --target install &&     cp -P /codecs/jpeg-turbo/lib/libturbojpeg.so.0* /codecs/webp/lib/libwebpdecoder.so.3* /opt/tensorfold/lib/ &&     rm -rf /codecs
+#13 1.071 jpeg.tar.gz: OK
+#13 1.405 -- The C compiler identification is GNU 13.3.0
+#13 1.415 -- Detecting C compiler ABI info
+#13 1.522 -- Detecting C compiler ABI info - done
+#13 1.530 -- Check for working C compiler: /usr/bin/cc - skipped
+#13 1.531 -- Detecting C compile features
+#13 1.532 -- Detecting C compile features - done
+#13 1.539 -- CMAKE_BUILD_TYPE = Release
+#13 1.539 -- VERSION = 3.1.4.1, BUILD = 20261218
+#13 1.539 -- 64-bit build (arm64)
+#13 1.539 -- CMAKE_INSTALL_PREFIX = /codecs/jpeg-turbo
+#13 1.541 -- CMAKE_INSTALL_BINDIR = bin (/codecs/jpeg-turbo/bin)
+#13 1.541 -- CMAKE_INSTALL_DATAROOTDIR = share (/codecs/jpeg-turbo/share)
+#13 1.541 -- CMAKE_INSTALL_DOCDIR = share/doc/libjpeg-turbo (/codecs/jpeg-turbo/share/doc/libjpeg-turbo)
+#13 1.541 -- CMAKE_INSTALL_INCLUDEDIR = include (/codecs/jpeg-turbo/include)
+#13 1.541 -- CMAKE_INSTALL_LIBDIR = lib (/codecs/jpeg-turbo/lib)
+#13 1.541 -- CMAKE_INSTALL_MANDIR = share/man (/codecs/jpeg-turbo/share/man)
+#13 1.541 -- Shared libraries enabled (ENABLE_SHARED = 1)
+#13 1.541 -- Static libraries disabled (ENABLE_STATIC = 0)
+#13 1.541 -- Arithmetic decoding support enabled (WITH_ARITH_DEC = 1)
+#13 1.541 -- Arithmetic encoding support enabled (WITH_ARITH_ENC = 1)
+#13 1.541 -- TurboJPEG API library enabled (WITH_TURBOJPEG = 1)
+#13 1.541 -- TurboJPEG Java API disabled (WITH_JAVA = 0)
+#13 1.542 -- Command-line tools enabled (WITH_TOOLS = 1)
+#13 1.542 -- Regression tests enabled (WITH_TESTS = 1)
+#13 1.542 -- Emulating libjpeg API/ABI v6.2 (WITH_JPEG7 = 0, WITH_JPEG8 = 0)
+#13 1.542 -- libjpeg API shared library version = 62.4.0
+#13 1.542 -- Compiler flags =  -O3 -DNDEBUG
+#13 1.542 -- Linker flags =  
+#13 1.544 -- Looking for sys/types.h
+#13 1.659 -- Looking for sys/types.h - found
+#13 1.659 -- Looking for stdint.h
+#13 1.758 -- Looking for stdint.h - found
+#13 1.758 -- Looking for stddef.h
+#13 1.870 -- Looking for stddef.h - found
+#13 1.870 -- Check size of size_t
+#13 1.970 -- Check size of size_t - done
+#13 1.970 -- Check size of unsigned long
+#13 2.068 -- Check size of unsigned long - done
+#13 2.068 -- Performing Test HAVE_BUILTIN_CTZL
+#13 2.168 -- Performing Test HAVE_BUILTIN_CTZL - Success
+#13 2.169 -- Performing Test RIGHT_SHIFT_IS_UNSIGNED
+#13 2.281 -- Performing Test RIGHT_SHIFT_IS_UNSIGNED - Failed
+#13 2.281 -- Performing Test HIDDEN_WORKS
+#13 2.388 -- Performing Test HIDDEN_WORKS - Success
+#13 2.388 -- HIDDEN = __attribute__((visibility("hidden")))
+#13 2.388 -- Performing Test INLINE_WORKS
+#13 2.499 -- Performing Test INLINE_WORKS - Success
+#13 2.499 -- INLINE = __inline__ __attribute__((always_inline)) (FORCE_INLINE = 1)
+#13 2.500 -- Performing Test HAVE_THREAD_LOCAL
+#13 2.597 -- Performing Test HAVE_THREAD_LOCAL - Success
+#13 2.597 -- THREAD_LOCAL = __thread
+#13 2.597 -- Performing Test HAVE_VERSION_SCRIPT
+#13 2.705 -- Performing Test HAVE_VERSION_SCRIPT - Success
+#13 2.705 -- Linker supports GNU-style version scripts
+#13 2.706 -- CMAKE_EXECUTABLE_SUFFIX = 
+#13 2.707 -- Performing Test HAVE_VLD1_S16_X3
+#13 2.927 -- Performing Test HAVE_VLD1_S16_X3 - Success
+#13 2.927 -- Performing Test HAVE_VLD1_U16_X2
+#13 3.146 -- Performing Test HAVE_VLD1_U16_X2 - Success
+#13 3.146 -- Performing Test HAVE_VLD1Q_U8_X4
+#13 3.359 -- Performing Test HAVE_VLD1Q_U8_X4 - Success
+#13 3.359 -- Use full Neon SIMD intrinsics implementation (NEON_INTRINSICS = ON)
+#13 3.361 -- SIMD extensions: arm64 (WITH_SIMD = 1)
+#13 3.363 -- Looking for fmemopen
+#13 3.461 -- Looking for fmemopen - found
+#13 3.462 -- FLOATTEST8 = fp-contract
+#13 3.462 -- FLOATTEST12 = fp-contract
+#13 3.467 -- RPM architecture = aarch64, DEB architecture = arm64
+#13 3.469 -- Configuring done (2.2s)
+#13 3.500 -- Generating done (0.0s)
+#13 3.500 -- Build files have been written to: /codecs/jpeg-build
+#13 3.638 [  1%] Building C object CMakeFiles/strtest.dir/src/strtest.c.o
+#13 3.638 [  1%] Building C object CMakeFiles/wrjpgcom.dir/src/wrjpgcom.c.o
+#13 3.639 [  1%] Building C object CMakeFiles/rdjpgcom.dir/src/rdjpgcom.c.o
+#13 3.641 [  2%] Building C object simd/CMakeFiles/simd.dir/arm/jcgray-neon.c.o
+#13 3.717 [  2%] Linking C executable strtest
+#13 3.738 [  2%] Linking C executable rdjpgcom
+#13 3.747 [  3%] Linking C executable wrjpgcom
+#13 3.759 [  3%] Built target strtest
+#13 3.787 [  3%] Built target rdjpgcom
+#13 3.787 [  3%] Built target wrjpgcom
+#13 3.820 [  3%] Building C object simd/CMakeFiles/simd.dir/arm/jcphuff-neon.c.o
+#13 3.822 [  4%] Building C object src/md5/CMakeFiles/md5cmp.dir/md5cmp.c.o
+#13 3.853 [  4%] Building C object src/md5/CMakeFiles/md5sum.dir/md5sum.c.o
+#13 3.869 [  4%] Building C object src/md5/CMakeFiles/md5cmp.dir/md5.c.o
+#13 3.912 [  4%] Building C object src/md5/CMakeFiles/md5cmp.dir/md5hl.c.o
+#13 3.930 [  4%] Building C object src/md5/CMakeFiles/md5sum.dir/md5.c.o
+#13 3.990 [  4%] Building C object src/md5/CMakeFiles/md5sum.dir/md5hl.c.o
+#13 4.013 [  5%] Linking C executable ../../test/md5cmp
+#13 4.037 [  5%] Building C object simd/CMakeFiles/simd.dir/arm/jcsample-neon.c.o
+#13 4.042 [  6%] Building C object simd/CMakeFiles/simd.dir/arm/jdmerge-neon.c.o
+#13 4.093 [  6%] Built target md5cmp
+#13 4.104 [  7%] Linking C executable ../../test/md5sum
+#13 4.125 [  7%] Building C object simd/CMakeFiles/simd.dir/arm/jdsample-neon.c.o
+#13 4.178 [  7%] Built target md5sum
+#13 4.211 [  7%] Building C object simd/CMakeFiles/simd.dir/arm/jfdctfst-neon.c.o
+#13 4.213 [  8%] Building C object simd/CMakeFiles/simd.dir/arm/jidctred-neon.c.o
+#13 4.336 [  8%] Building C object simd/CMakeFiles/simd.dir/arm/jquanti-neon.c.o
+#13 4.378 [  8%] Building C object simd/CMakeFiles/simd.dir/arm/jccolor-neon.c.o
+#13 4.407 [  9%] Building C object simd/CMakeFiles/simd.dir/arm/jidctint-neon.c.o
+#13 4.416 [  9%] Building C object simd/CMakeFiles/simd.dir/arm/jidctfst-neon.c.o
+#13 4.534 [  9%] Building C object simd/CMakeFiles/simd.dir/arm/aarch64/jchuff-neon.c.o
+#13 4.598 [ 10%] Building C object simd/CMakeFiles/simd.dir/arm/jdcolor-neon.c.o
+#13 4.604 [ 10%] Building C object simd/CMakeFiles/simd.dir/arm/jfdctint-neon.c.o
+#13 4.678 [ 10%] Building C object simd/CMakeFiles/simd.dir/arm/aarch64/jsimd.c.o
+#13 4.876 [ 10%] Built target simd
+#13 4.938 [ 11%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcapistd-12.c.o
+#13 4.941 [ 11%] Building C object CMakeFiles/turbojpeg.dir/src/jcapimin.c.o
+#13 4.943 [ 11%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcapistd-8.c.o
+#13 4.948 [ 12%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jcapimin.c.o
+#13 4.997 [ 12%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcapistd-16.c.o
+#13 5.001 [ 12%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jccoefct-8.c.o
+#13 5.025 [ 13%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jccoefct-12.c.o
+#13 5.043 [ 13%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcapistd-8.c.o
+#13 5.050 [ 13%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jccolor-8.c.o
+#13 5.108 [ 13%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jccolor-12.c.o
+#13 5.132 [ 14%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jccolor-16.c.o
+#13 5.145 [ 14%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcapistd-12.c.o
+#13 5.230 [ 15%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcapistd-16.c.o
+#13 5.286 [ 15%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcdctmgr-8.c.o
+#13 5.309 [ 15%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jccoefct-8.c.o
+#13 5.325 [ 15%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcdctmgr-12.c.o
+#13 5.345 [ 15%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jccoefct-12.c.o
+#13 5.421 [ 16%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcdiffct-8.c.o
+#13 5.446 [ 16%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcdiffct-12.c.o
+#13 5.452 [ 17%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jccolor-8.c.o
+#13 5.467 [ 17%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jccolor-12.c.o
+#13 5.499 [ 17%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcdiffct-16.c.o
+#13 5.537 [ 17%] Building C object CMakeFiles/turbojpeg.dir/src/jchuff.c.o
+#13 5.582 [ 18%] Building C object CMakeFiles/turbojpeg.dir/src/jcicc.c.o
+#13 5.633 [ 18%] Building C object CMakeFiles/turbojpeg.dir/src/jcinit.c.o
+#13 5.686 [ 18%] Building C object CMakeFiles/turbojpeg.dir/src/jclhuff.c.o
+#13 5.721 [ 19%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jclossls-8.c.o
+#13 5.759 [ 19%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jccolor-16.c.o
+#13 5.795 [ 19%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jclossls-12.c.o
+#13 5.810 [ 19%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jclossls-16.c.o
+#13 5.895 [ 20%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcmainct-8.c.o
+#13 5.900 [ 20%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcmainct-12.c.o
+#13 5.953 [ 20%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcmainct-16.c.o
+#13 5.956 [ 20%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcdctmgr-8.c.o
+#13 5.960 [ 21%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcdctmgr-12.c.o
+#13 6.012 [ 22%] Building C object CMakeFiles/turbojpeg.dir/src/jcmarker.c.o
+#13 6.096 [ 22%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcdiffct-8.c.o
+#13 6.126 [ 22%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcdiffct-12.c.o
+#13 6.170 [ 23%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcdiffct-16.c.o
+#13 6.206 [ 23%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jchuff.c.o
+#13 6.233 [ 23%] Building C object CMakeFiles/turbojpeg.dir/src/jcmaster.c.o
+#13 6.295 [ 23%] Building C object CMakeFiles/turbojpeg.dir/src/jcomapi.c.o
+#13 6.345 [ 24%] Building C object CMakeFiles/turbojpeg.dir/src/jcparam.c.o
+#13 6.364 [ 24%] Building C object CMakeFiles/turbojpeg.dir/src/jcphuff.c.o
+#13 6.448 [ 24%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcprepct-8.c.o
+#13 6.518 [ 25%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcprepct-12.c.o
+#13 6.546 [ 25%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcprepct-16.c.o
+#13 6.612 [ 25%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcsample-8.c.o
+#13 6.629 [ 26%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcsample-12.c.o
+#13 6.740 [ 26%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jcsample-16.c.o
+#13 6.776 [ 26%] Building C object CMakeFiles/turbojpeg.dir/src/jctrans.c.o
+#13 6.876 [ 27%] Building C object CMakeFiles/turbojpeg.dir/src/jdapimin.c.o
+#13 6.877 [ 27%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdapistd-8.c.o
+#13 6.942 [ 27%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdapistd-12.c.o
+#13 7.005 [ 28%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdapistd-16.c.o
+#13 7.037 [ 28%] Building C object CMakeFiles/turbojpeg.dir/src/jdatadst.c.o
+#13 7.055 [ 28%] Building C object CMakeFiles/turbojpeg.dir/src/jdatasrc.c.o
+#13 7.076 [ 29%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdcoefct-8.c.o
+#13 7.096 [ 29%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdcoefct-12.c.o
+#13 7.110 [ 29%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdcolor-8.c.o
+#13 7.282 [ 30%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdcolor-12.c.o
+#13 7.284 [ 30%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdcolor-16.c.o
+#13 7.457 [ 30%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jddctmgr-8.c.o
+#13 7.534 [ 31%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jddctmgr-12.c.o
+#13 7.540 [ 31%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jddiffct-8.c.o
+#13 7.616 [ 31%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jddiffct-12.c.o
+#13 7.620 [ 32%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jddiffct-16.c.o
+#13 7.625 [ 32%] Building C object CMakeFiles/turbojpeg.dir/src/jdhuff.c.o
+#13 7.691 [ 32%] Building C object CMakeFiles/turbojpeg.dir/src/jdicc.c.o
+#13 7.721 [ 33%] Building C object CMakeFiles/turbojpeg.dir/src/jdinput.c.o
+#13 7.768 [ 33%] Building C object CMakeFiles/turbojpeg.dir/src/jdlhuff.c.o
+#13 7.816 [ 33%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdlossls-8.c.o
+#13 7.817 [ 34%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdlossls-12.c.o
+#13 7.855 [ 34%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdlossls-16.c.o
+#13 7.900 [ 35%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jcinit.c.o
+#13 7.900 [ 35%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jcicc.c.o
+#13 7.910 [ 35%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdmainct-8.c.o
+#13 7.933 [ 36%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdmainct-12.c.o
+#13 7.987 [ 36%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jclhuff.c.o
+#13 8.000 [ 36%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jclossls-8.c.o
+#13 8.002 [ 36%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdmainct-16.c.o
+#13 8.018 [ 36%] Building C object CMakeFiles/turbojpeg.dir/src/jdmarker.c.o
+#13 8.088 [ 37%] Building C object CMakeFiles/turbojpeg.dir/src/jdmaster.c.o
+#13 8.120 [ 37%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdmerge-8.c.o
+#13 8.122 [ 38%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jclossls-12.c.o
+#13 8.192 [ 38%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jclossls-16.c.o
+#13 8.212 [ 38%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdmerge-12.c.o
+#13 8.257 [ 38%] Building C object CMakeFiles/turbojpeg.dir/src/jdphuff.c.o
+#13 8.304 [ 38%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcmainct-8.c.o
+#13 8.322 [ 39%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdpostct-8.c.o
+#13 8.379 [ 39%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdpostct-12.c.o
+#13 8.384 [ 40%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcmainct-12.c.o
+#13 8.387 [ 40%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdpostct-16.c.o
+#13 8.427 [ 41%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdsample-8.c.o
+#13 8.442 [ 41%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdsample-12.c.o
+#13 8.448 [ 41%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jdsample-16.c.o
+#13 8.465 [ 41%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcmainct-16.c.o
+#13 8.532 [ 42%] Building C object CMakeFiles/turbojpeg.dir/src/jdtrans.c.o
+#13 8.558 [ 42%] Building C object CMakeFiles/turbojpeg.dir/src/jerror.c.o
+#13 8.568 [ 42%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jcmarker.c.o
+#13 8.573 [ 42%] Building C object CMakeFiles/turbojpeg.dir/src/jfdctflt.c.o
+#13 8.585 [ 43%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jfdctfst-8.c.o
+#13 8.610 [ 43%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jfdctfst-12.c.o
+#13 8.639 [ 43%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jfdctint-8.c.o
+#13 8.645 [ 44%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jcmaster.c.o
+#13 8.682 [ 45%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jfdctint-12.c.o
+#13 8.700 [ 45%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jidctflt-8.c.o
+#13 8.758 [ 45%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jidctflt-12.c.o
+#13 8.761 [ 46%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jidctfst-8.c.o
+#13 8.767 [ 46%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jidctfst-12.c.o
+#13 8.811 [ 46%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jcomapi.c.o
+#13 8.816 [ 46%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jidctint-8.c.o
+#13 8.841 [ 46%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jidctred-8.c.o
+#13 8.844 [ 47%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jidctint-12.c.o
+#13 8.891 [ 47%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jcparam.c.o
+#13 8.928 [ 47%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jidctred-12.c.o
+#13 9.015 [ 48%] Building C object CMakeFiles/turbojpeg.dir/src/jmemmgr.c.o
+#13 9.017 [ 49%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jcphuff.c.o
+#13 9.139 [ 49%] Building C object CMakeFiles/turbojpeg.dir/src/jmemnobs.c.o
+#13 9.202 [ 49%] Building C object CMakeFiles/turbojpeg.dir/src/jpeg_nbits.c.o
+#13 9.207 [ 49%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcprepct-8.c.o
+#13 9.245 [ 50%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jquant1-8.c.o
+#13 9.331 [ 50%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcprepct-12.c.o
+#13 9.390 [ 50%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jquant1-12.c.o
+#13 9.437 [ 50%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jquant2-8.c.o
+#13 9.443 [ 51%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcprepct-16.c.o
+#13 9.472 [ 52%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jquant2-12.c.o
+#13 9.518 [ 52%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jutils-8.c.o
+#13 9.553 [ 52%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcsample-8.c.o
+#13 9.571 [ 52%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jutils-12.c.o
+#13 9.620 [ 53%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/jutils-16.c.o
+#13 9.656 [ 53%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcsample-12.c.o
+#13 9.680 [ 53%] Building C object CMakeFiles/turbojpeg.dir/src/jaricom.c.o
+#13 9.687 [ 54%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jcsample-16.c.o
+#13 9.719 [ 54%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jctrans.c.o
+#13 9.735 [ 54%] Building C object CMakeFiles/turbojpeg.dir/src/jcarith.c.o
+#13 9.829 [ 54%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdapimin.c.o
+#13 9.846 [ 55%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdapistd-8.c.o
+#13 9.871 [ 55%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdapistd-12.c.o
+#13 9.909 [ 56%] Building C object CMakeFiles/turbojpeg.dir/src/jdarith.c.o
+#13 9.927 [ 56%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdapistd-16.c.o
+#13 9.979 [ 57%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdatadst.c.o
+#13 10.01 [ 57%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdatasrc.c.o
+#13 10.03 [ 57%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdcoefct-8.c.o
+#13 10.03 [ 57%] Building C object CMakeFiles/turbojpeg.dir/src/turbojpeg.c.o
+#13 10.06 [ 58%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdcoefct-12.c.o
+#13 10.11 [ 58%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdcolor-8.c.o
+#13 10.24 [ 58%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdcolor-12.c.o
+#13 10.27 [ 59%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdcolor-16.c.o
+#13 10.50 [ 59%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jddctmgr-8.c.o
+#13 10.54 [ 59%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jddctmgr-12.c.o
+#13 10.61 [ 60%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jddiffct-8.c.o
+#13 10.63 [ 60%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jddiffct-12.c.o
+#13 10.67 [ 60%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jddiffct-16.c.o
+#13 10.73 [ 61%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdhuff.c.o
+#13 10.74 [ 61%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdicc.c.o
+#13 10.79 [ 61%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdinput.c.o
+#13 10.81 [ 61%] Building C object CMakeFiles/turbojpeg.dir/src/transupp.c.o
+#13 10.84 [ 62%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdlhuff.c.o
+#13 10.90 [ 62%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdlossls-8.c.o
+#13 10.94 [ 62%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdlossls-12.c.o
+#13 10.94 [ 63%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdlossls-16.c.o
+#13 11.03 [ 63%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdmainct-8.c.o
+#13 11.05 [ 63%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdmainct-12.c.o
+#13 11.07 [ 63%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdmainct-16.c.o
+#13 11.14 [ 64%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdmarker.c.o
+#13 11.17 [ 64%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdmaster.c.o
+#13 11.20 [ 64%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdmerge-8.c.o
+#13 11.30 [ 65%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdmerge-12.c.o
+#13 11.32 [ 66%] Building C object CMakeFiles/turbojpeg.dir/src/jdatadst-tj.c.o
+#13 11.36 [ 66%] Building C object CMakeFiles/turbojpeg.dir/src/jdatasrc-tj.c.o
+#13 11.38 [ 66%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdphuff.c.o
+#13 11.43 [ 66%] Building C object CMakeFiles/turbojpeg.dir/src/rdbmp.c.o
+#13 11.44 [ 66%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdpostct-8.c.o
+#13 11.54 [ 67%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdpostct-12.c.o
+#13 11.55 [ 67%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdpostct-16.c.o
+#13 11.55 [ 68%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/rdppm-8.c.o
+#13 11.55 [ 68%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdsample-8.c.o
+#13 11.64 [ 68%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdsample-16.c.o
+#13 11.64 [ 69%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jdsample-12.c.o
+#13 11.69 [ 69%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdtrans.c.o
+#13 11.75 [ 69%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/rdppm-12.c.o
+#13 11.77 [ 69%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/rdppm-16.c.o
+#13 11.78 [ 70%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jerror.c.o
+#13 11.80 [ 71%] Building C object CMakeFiles/turbojpeg.dir/src/wrbmp.c.o
+#13 11.86 [ 71%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jfdctflt.c.o
+#13 11.93 [ 71%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/wrppm-8.c.o
+#13 11.94 [ 71%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/wrppm-12.c.o
+#13 11.95 [ 71%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jfdctfst-8.c.o
+#13 11.95 [ 72%] Building C object CMakeFiles/turbojpeg.dir/src/wrapper/wrppm-16.c.o
+#13 12.02 [ 73%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jfdctfst-12.c.o
+#13 12.03 [ 73%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jfdctint-8.c.o
+#13 12.04 [ 73%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jfdctint-12.c.o
+#13 12.06 [ 73%] Linking C shared library libturbojpeg.so
+#13 12.10 [ 74%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jidctflt-8.c.o
+#13 12.12 [ 74%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jidctflt-12.c.o
+#13 12.14 [ 74%] Built target turbojpeg
+#13 12.15 [ 74%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jidctfst-8.c.o
+#13 12.17 [ 75%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jidctfst-12.c.o
+#13 12.19 [ 75%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jidctint-8.c.o
+#13 12.21 [ 75%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jidctint-12.c.o
+#13 12.26 [ 76%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jidctred-8.c.o
+#13 12.28 [ 76%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jidctred-12.c.o
+#13 12.36 [ 76%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jmemmgr.c.o
+#13 12.40 [ 77%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jmemnobs.c.o
+#13 12.48 [ 77%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jpeg_nbits.c.o
+#13 12.52 [ 77%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jquant1-8.c.o
+#13 12.55 [ 78%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jquant1-12.c.o
+#13 12.72 [ 78%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jquant2-8.c.o
+#13 12.74 [ 78%] Building C object CMakeFiles/tjunittest.dir/src/tjunittest.c.o
+#13 12.84 [ 78%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jquant2-12.c.o
+#13 12.88 [ 79%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jutils-8.c.o
+#13 12.97 [ 79%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jutils-12.c.o
+#13 12.97 [ 79%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/wrapper/jutils-16.c.o
+#13 13.05 [ 80%] Building C object CMakeFiles/tjunittest.dir/src/tjutil.c.o
+#13 13.05 [ 80%] Building C object CMakeFiles/tjunittest.dir/src/md5/md5.c.o
+#13 13.09 [ 80%] Building C object CMakeFiles/tjunittest.dir/src/md5/md5hl.c.o
+#13 13.10 [ 81%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jaricom.c.o
+#13 13.17 [ 81%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jcarith.c.o
+#13 13.18 [ 81%] Building C object CMakeFiles/tjcomp.dir/src/tjcomp.c.o
+#13 13.21 [ 81%] Building C object CMakeFiles/tjdecomp.dir/src/tjdecomp.c.o
+#13 13.28 [ 82%] Linking C executable tjcomp
+#13 13.29 [ 83%] Linking C executable tjunittest
+#13 13.32 [ 83%] Built target tjcomp
+#13 13.33 [ 83%] Linking C executable tjdecomp
+#13 13.33 [ 83%] Built target tjunittest
+#13 13.37 [ 83%] Built target tjdecomp
+#13 13.38 [ 83%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/src/jdarith.c.o
+#13 13.39 [ 84%] Building C object CMakeFiles/tjtran.dir/src/tjtran.c.o
+#13 13.40 [ 85%] Building C object CMakeFiles/tjbench.dir/src/tjutil.c.o
+#13 13.40 [ 85%] Building C object CMakeFiles/tjbench.dir/src/tjbench.c.o
+#13 13.51 [ 85%] Linking C executable tjtran
+#13 13.53 [ 86%] Linking C shared library ../libjpeg.so
+#13 13.55 [ 86%] Built target tjtran
+#13 13.64 [ 86%] Built target jpeg
+#13 13.70 [ 87%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/src/cjpeg.c.o
+#13 13.71 [ 87%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/djpeg.c.o
+#13 13.71 [ 87%] Building C object sharedlib/CMakeFiles/jpegtran.dir/__/src/jpegtran.c.o
+#13 13.85 [ 87%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/src/cdjpeg.c.o
+#13 13.85 [ 87%] Building C object sharedlib/CMakeFiles/jpegtran.dir/__/src/cdjpeg.c.o
+#13 13.88 [ 87%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/cdjpeg.c.o
+#13 13.93 [ 87%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/src/rdbmp.c.o
+#13 13.96 [ 88%] Building C object sharedlib/CMakeFiles/jpegtran.dir/__/src/rdswitch.c.o
+#13 13.98 [ 89%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/wrapper/rdcolmap-8.c.o
+#13 14.00 [ 89%] Linking C executable tjbench
+#13 14.05 [ 89%] Built target tjbench
+#13 14.07 [ 89%] Building C object sharedlib/CMakeFiles/jpegtran.dir/__/src/transupp.c.o
+#13 14.09 [ 89%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/wrapper/rdcolmap-12.c.o
+#13 14.11 [ 90%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/src/rdgif.c.o
+#13 14.11 [ 90%] Building C object sharedlib/CMakeFiles/example.dir/__/src/example.c.o
+#13 14.21 [ 90%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/rdswitch.c.o
+#13 14.24 [ 91%] Linking C executable ../example
+#13 14.26 [ 91%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/src/wrapper/rdppm-8.c.o
+#13 14.32 [ 91%] Built target example
+#13 14.32 [ 92%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/wrbmp.c.o
+#13 14.38 [ 92%] Building C object sharedlib/CMakeFiles/jcstest.dir/__/src/jcstest.c.o
+#13 14.47 [ 92%] Linking C executable ../jcstest
+#13 14.49 [ 92%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/src/wrapper/rdppm-12.c.o
+#13 14.52 [ 92%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/wrapper/wrgif-8.c.o
+#13 14.55 [ 92%] Built target jcstest
+#13 14.62 [ 92%] Linking C executable ../jpegtran
+#13 14.62 [ 92%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/bmpsizetest.c.o
+#13 14.64 [ 92%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/wrapper/wrgif-12.c.o
+#13 14.69 [ 92%] Built target jpegtran
+#13 14.71 [ 93%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/src/wrapper/rdppm-16.c.o
+#13 14.73 [ 94%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/wrapper/wrppm-8.c.o
+#13 14.79 [ 94%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/wrapper/wrppm-12.c.o
+#13 14.82 [ 94%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/rdbmp.c.o
+#13 14.86 [ 94%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/wrapper/wrppm-16.c.o
+#13 14.91 [ 95%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/src/wrtarga.c.o
+#13 14.93 [ 95%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/src/rdswitch.c.o
+#13 14.97 [ 95%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/src/rdtarga.c.o
+#13 14.97 [ 95%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrbmp.c.o
+#13 15.03 [ 95%] Linking C executable ../djpeg
+#13 15.04 [ 96%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/rdgif.c.o
+#13 15.09 [ 97%] Linking C executable ../cjpeg
+#13 15.10 [ 97%] Built target djpeg
+#13 15.14 [ 97%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrapper/wrgif-8.c.o
+#13 15.14 [ 97%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrapper/wrgif-12.c.o
+#13 15.17 [ 97%] Built target cjpeg
+#13 15.21 [ 97%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrapper/rdppm-12.c.o
+#13 15.21 [ 98%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrapper/rdppm-8.c.o
+#13 15.26 [ 98%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrapper/rdppm-16.c.o
+#13 15.28 [ 99%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrapper/wrppm-8.c.o
+#13 15.42 [ 99%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrapper/wrppm-12.c.o
+#13 15.42 [ 99%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrapper/wrppm-16.c.o
+#13 15.43 [100%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/rdtarga.c.o
+#13 15.47 [100%] Building C object sharedlib/CMakeFiles/bmpsizetest.dir/__/src/wrtarga.c.o
+#13 15.58 [100%] Linking C executable ../bmpsizetest
+#13 15.65 [100%] Built target bmpsizetest
+#13 15.70 Install the project...
+#13 15.70 -- Install configuration: "Release"
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/libjpeg.so.62.4.0
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/libjpeg.so.62
+#13 15.70 -- Set non-toolchain portion of runtime path of "/codecs/jpeg-turbo/lib/libjpeg.so.62.4.0" to "/codecs/jpeg-turbo/lib"
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/libjpeg.so
+#13 15.70 -- Installing: /codecs/jpeg-turbo/bin/cjpeg
+#13 15.70 -- Set non-toolchain portion of runtime path of "/codecs/jpeg-turbo/bin/cjpeg" to "/codecs/jpeg-turbo/lib"
+#13 15.70 -- Installing: /codecs/jpeg-turbo/bin/djpeg
+#13 15.70 -- Set non-toolchain portion of runtime path of "/codecs/jpeg-turbo/bin/djpeg" to "/codecs/jpeg-turbo/lib"
+#13 15.70 -- Installing: /codecs/jpeg-turbo/bin/jpegtran
+#13 15.70 -- Set non-toolchain portion of runtime path of "/codecs/jpeg-turbo/bin/jpegtran" to "/codecs/jpeg-turbo/lib"
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/libturbojpeg.so.0.4.0
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/libturbojpeg.so.0
+#13 15.70 -- Set non-toolchain portion of runtime path of "/codecs/jpeg-turbo/lib/libturbojpeg.so.0.4.0" to "/codecs/jpeg-turbo/lib"
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/libturbojpeg.so
+#13 15.70 -- Installing: /codecs/jpeg-turbo/bin/tjbench
+#13 15.70 -- Set non-toolchain portion of runtime path of "/codecs/jpeg-turbo/bin/tjbench" to "/codecs/jpeg-turbo/lib"
+#13 15.70 -- Installing: /codecs/jpeg-turbo/include/turbojpeg.h
+#13 15.70 -- Installing: /codecs/jpeg-turbo/bin/rdjpgcom
+#13 15.70 -- Set non-toolchain portion of runtime path of "/codecs/jpeg-turbo/bin/rdjpgcom" to "/codecs/jpeg-turbo/lib"
+#13 15.70 -- Installing: /codecs/jpeg-turbo/bin/wrjpgcom
+#13 15.70 -- Set non-toolchain portion of runtime path of "/codecs/jpeg-turbo/bin/wrjpgcom" to "/codecs/jpeg-turbo/lib"
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/README.ijg
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/README.md
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/example.c
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/libjpeg.txt
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/structure.txt
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/usage.txt
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/wizard.txt
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/LICENSE.md
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/tjcomp.c
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/tjdecomp.c
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/doc/libjpeg-turbo/tjtran.c
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/man/man1/cjpeg.1
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/man/man1/djpeg.1
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/man/man1/jpegtran.1
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/man/man1/rdjpgcom.1
+#13 15.70 -- Installing: /codecs/jpeg-turbo/share/man/man1/wrjpgcom.1
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/pkgconfig/libjpeg.pc
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/pkgconfig/libturbojpeg.pc
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/cmake/libjpeg-turbo/libjpeg-turboConfig.cmake
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/cmake/libjpeg-turbo/libjpeg-turboConfigVersion.cmake
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/cmake/libjpeg-turbo/libjpeg-turboTargets.cmake
+#13 15.70 -- Installing: /codecs/jpeg-turbo/lib/cmake/libjpeg-turbo/libjpeg-turboTargets-release.cmake
+#13 15.70 -- Installing: /codecs/jpeg-turbo/include/jconfig.h
+#13 15.70 -- Installing: /codecs/jpeg-turbo/include/jerror.h
+#13 15.70 -- Installing: /codecs/jpeg-turbo/include/jmorecfg.h
+#13 15.70 -- Installing: /codecs/jpeg-turbo/include/jpeglib.h
+#13 15.89 webp.tar.gz: OK
+#13 16.03 -- The C compiler identification is GNU 13.3.0
+#13 16.03 -- Detecting C compiler ABI info
+#13 16.12 -- Detecting C compiler ABI info - done
+#13 16.13 -- Check for working C compiler: /usr/bin/cc - skipped
+#13 16.13 -- Detecting C compile features
+#13 16.13 -- Detecting C compile features - done
+#13 16.13 -- Performing Test HAVE_BUILTIN_BSWAP16
+#13 16.23 -- Performing Test HAVE_BUILTIN_BSWAP16 - Success
+#13 16.23 -- Performing Test HAVE_BUILTIN_BSWAP32
+#13 16.34 -- Performing Test HAVE_BUILTIN_BSWAP32 - Success
+#13 16.34 -- Performing Test HAVE_BUILTIN_BSWAP64
+#13 16.46 -- Performing Test HAVE_BUILTIN_BSWAP64 - Success
+#13 16.46 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+#13 16.58 -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+#13 16.58 -- Found Threads: TRUE
+#13 16.60 -- Could NOT find OpenGL (missing: OPENGL_opengl_LIBRARY OPENGL_glx_LIBRARY OPENGL_INCLUDE_DIR) 
+#13 16.60 -- Performing Test HAVE_MATH_LIBRARY
+#13 16.73 -- Performing Test HAVE_MATH_LIBRARY - Failed
+#13 16.73 -- Adding -lm flag.
+#13 16.73 -- Looking for include file GLUT/glut.h
+#13 16.78 -- Looking for include file GLUT/glut.h - not found
+#13 16.78 -- Looking for include file GL/glut.h
+#13 16.84 -- Looking for include file GL/glut.h - not found
+#13 16.84 -- Looking for include file OpenGL/glut.h
+#13 16.91 -- Looking for include file OpenGL/glut.h - not found
+#13 16.91 -- Looking for include file shlwapi.h
+#13 16.96 -- Looking for include file shlwapi.h - not found
+#13 16.96 -- Looking for include file unistd.h
+#13 17.07 -- Looking for include file unistd.h - found
+#13 17.07 -- Looking for include file wincodec.h
+#13 17.14 -- Looking for include file wincodec.h - not found
+#13 17.14 -- Looking for include file windows.h
+#13 17.19 -- Looking for include file windows.h - not found
+#13 17.19 -- Performing Test WEBP_HAVE_FLAG_AVX2
+#13 17.24 -- Performing Test WEBP_HAVE_FLAG_AVX2 - Failed
+#13 17.24 -- Performing Test WEBP_HAVE_FLAG_AVX2
+#13 17.29 -- Performing Test WEBP_HAVE_FLAG_AVX2 - Failed
+#13 17.29 -- Performing Test HAS_COMPILE_FLAG
+#13 17.34 -- Performing Test HAS_COMPILE_FLAG - Failed
+#13 17.34 -- Performing Test WEBP_HAVE_FLAG_SSE41
+#13 17.40 -- Performing Test WEBP_HAVE_FLAG_SSE41 - Failed
+#13 17.40 -- Performing Test WEBP_HAVE_FLAG_SSE41
+#13 17.45 -- Performing Test WEBP_HAVE_FLAG_SSE41 - Failed
+#13 17.45 -- Performing Test HAS_COMPILE_FLAG
+#13 17.50 -- Performing Test HAS_COMPILE_FLAG - Failed
+#13 17.50 -- Performing Test WEBP_HAVE_FLAG_SSE2
+#13 17.56 -- Performing Test WEBP_HAVE_FLAG_SSE2 - Failed
+#13 17.56 -- Performing Test WEBP_HAVE_FLAG_SSE2
+#13 17.61 -- Performing Test WEBP_HAVE_FLAG_SSE2 - Failed
+#13 17.61 -- Performing Test HAS_COMPILE_FLAG
+#13 17.64 -- Performing Test HAS_COMPILE_FLAG - Failed
+#13 17.65 -- Performing Test WEBP_HAVE_FLAG_MIPS32
+#13 17.70 -- Performing Test WEBP_HAVE_FLAG_MIPS32 - Failed
+#13 17.70 -- Performing Test WEBP_HAVE_FLAG_MIPS32
+#13 17.75 -- Performing Test WEBP_HAVE_FLAG_MIPS32 - Failed
+#13 17.75 -- Performing Test WEBP_HAVE_FLAG_MIPS_DSP_R2
+#13 17.81 -- Performing Test WEBP_HAVE_FLAG_MIPS_DSP_R2 - Failed
+#13 17.81 -- Performing Test WEBP_HAVE_FLAG_MIPS_DSP_R2
+#13 17.86 -- Performing Test WEBP_HAVE_FLAG_MIPS_DSP_R2 - Failed
+#13 17.86 -- Performing Test HAS_COMPILE_FLAG
+#13 17.91 -- Performing Test HAS_COMPILE_FLAG - Failed
+#13 17.91 -- Performing Test WEBP_HAVE_FLAG_NEON
+#13 18.01 -- Performing Test WEBP_HAVE_FLAG_NEON - Success
+#13 18.01 -- Performing Test WEBP_HAVE_FLAG_MSA
+#13 18.07 -- Performing Test WEBP_HAVE_FLAG_MSA - Failed
+#13 18.07 -- Performing Test WEBP_HAVE_FLAG_MSA
+#13 18.13 -- Performing Test WEBP_HAVE_FLAG_MSA - Failed
+#13 18.13 -- Performing Test HAS_COMPILE_FLAG
+#13 18.18 -- Performing Test HAS_COMPILE_FLAG - Failed
+#13 18.19 -- Configuring done (2.2s)
+#13 18.23 -- Generating done (0.0s)
+#13 18.23 -- Build files have been written to: /codecs/webp-build
+#13 18.36 [  1%] Building C object CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_sse2.c.o
+#13 18.36 [  2%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/bit_reader_utils.c.o
+#13 18.37 [  3%] Building C object CMakeFiles/webpdecode.dir/src/dec/alpha_dec.c.o
+#13 18.37 [  3%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/alpha_processing.c.o
+#13 18.41 [  3%] Building C object CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_neon.c.o
+#13 18.43 [  3%] Building C object CMakeFiles/webpdecode.dir/src/dec/buffer_dec.c.o
+#13 18.44 [  3%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/color_cache_utils.c.o
+#13 18.48 [  4%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/cpu.c.o
+#13 18.49 [  5%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/filters_utils.c.o
+#13 18.52 [  5%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/dec.c.o
+#13 18.53 [  6%] Building C object CMakeFiles/webpdecode.dir/src/dec/frame_dec.c.o
+#13 18.55 [  6%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/huffman_utils.c.o
+#13 18.60 [  7%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/dec_clip_tables.c.o
+#13 18.60 [  8%] Building C object CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_cpu.c.o
+#13 18.65 [  8%] Building C object CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_csp.c.o
+#13 18.66 [  8%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/filters.c.o
+#13 18.67 [  9%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/palette.c.o
+#13 18.70 [  9%] Building C object CMakeFiles/webpdecode.dir/src/dec/idec_dec.c.o
+#13 18.71 [ 10%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/lossless.c.o
+#13 18.71 [ 11%] Building C object CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_dsp.c.o
+#13 18.77 [ 11%] Building C object CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_gamma.c.o
+#13 18.79 [ 11%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/quant_levels_dec_utils.c.o
+#13 18.84 [ 12%] Building C object CMakeFiles/webpdecode.dir/src/dec/io_dec.c.o
+#13 18.87 [ 13%] Building C object CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv.c.o
+#13 18.92 [ 14%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/rescaler_utils.c.o
+#13 18.94 [ 14%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/rescaler.c.o
+#13 18.97 [ 14%] Building C object CMakeFiles/webpdecode.dir/src/dec/quant_dec.c.o
+#13 18.99 [ 14%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/random_utils.c.o
+#13 19.03 [ 15%] Building C object CMakeFiles/webpdecode.dir/src/dec/tree_dec.c.o
+#13 19.03 [ 16%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/thread_utils.c.o
+#13 19.08 [ 17%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/upsampling.c.o
+#13 19.11 [ 18%] Linking C shared library libsharpyuv.so
+#13 19.11 [ 19%] Building C object CMakeFiles/webputilsdecode.dir/src/utils/utils.c.o
+#13 19.15 [ 19%] Building C object CMakeFiles/webpdecode.dir/src/dec/vp8_dec.c.o
+#13 19.16 [ 19%] Built target sharpyuv
+#13 19.16 [ 19%] Built target webputilsdecode
+#13 19.20 [ 20%] Building C object CMakeFiles/webpdecode.dir/src/dec/vp8l_dec.c.o
+#13 19.20 [ 21%] Building C object CMakeFiles/webpdecode.dir/src/dec/webp_dec.c.o
+#13 19.24 [ 21%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/yuv.c.o
+#13 19.31 [ 22%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/lossless_avx2.c.o
+#13 19.35 [ 23%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/alpha_processing_sse41.c.o
+#13 19.35 [ 23%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/dec_sse41.c.o
+#13 19.40 [ 24%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/lossless_sse41.c.o
+#13 19.44 [ 24%] Building C object CMakeFiles/webpencode.dir/src/enc/alpha_enc.c.o
+#13 19.44 [ 24%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/upsampling_sse41.c.o
+#13 19.48 [ 24%] Built target webpdecode
+#13 19.49 [ 25%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/yuv_sse41.c.o
+#13 19.53 [ 25%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/alpha_processing_sse2.c.o
+#13 19.54 [ 26%] Building C object CMakeFiles/webpencode.dir/src/enc/analysis_enc.c.o
+#13 19.55 [ 26%] Building C object CMakeFiles/webpdsp.dir/src/dsp/alpha_processing.c.o
+#13 19.57 [ 27%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/dec_sse2.c.o
+#13 19.58 [ 28%] Building C object CMakeFiles/webpdsp.dir/src/dsp/cpu.c.o
+#13 19.63 [ 28%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/filters_sse2.c.o
+#13 19.64 [ 28%] Building C object CMakeFiles/webpdsp.dir/src/dsp/dec.c.o
+#13 19.66 [ 29%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/lossless_sse2.c.o
+#13 19.67 [ 29%] Building C object CMakeFiles/webpencode.dir/src/enc/backward_references_cost_enc.c.o
+#13 19.67 [ 30%] Building C object CMakeFiles/webpdsp.dir/src/dsp/dec_clip_tables.c.o
+#13 19.71 [ 30%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/rescaler_sse2.c.o
+#13 19.72 [ 31%] Building C object CMakeFiles/webpencode.dir/src/enc/backward_references_enc.c.o
+#13 19.74 [ 31%] Building C object CMakeFiles/webpdsp.dir/src/dsp/filters.c.o
+#13 19.75 [ 32%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/upsampling_sse2.c.o
+#13 19.79 [ 33%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/yuv_sse2.c.o
+#13 19.81 [ 34%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless.c.o
+#13 19.84 [ 34%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/alpha_processing_neon.c.o
+#13 19.86 [ 34%] Building C object CMakeFiles/webpencode.dir/src/enc/config_enc.c.o
+#13 19.91 [ 35%] Building C object CMakeFiles/webpencode.dir/src/enc/cost_enc.c.o
+#13 19.93 [ 35%] Building C object CMakeFiles/webpencode.dir/src/enc/filter_enc.c.o
+#13 20.00 [ 36%] Building C object CMakeFiles/webpencode.dir/src/enc/frame_enc.c.o
+#13 20.01 [ 37%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/dec_neon.c.o
+#13 20.03 [ 37%] Building C object CMakeFiles/webpencode.dir/src/enc/histogram_enc.c.o
+#13 20.04 [ 38%] Building C object CMakeFiles/webpdsp.dir/src/dsp/rescaler.c.o
+#13 20.17 [ 38%] Building C object CMakeFiles/webpdsp.dir/src/dsp/upsampling.c.o
+#13 20.18 [ 39%] Building C object CMakeFiles/webpencode.dir/src/enc/iterator_enc.c.o
+#13 20.30 [ 39%] Building C object CMakeFiles/webpencode.dir/src/enc/near_lossless_enc.c.o
+#13 20.33 [ 40%] Building C object CMakeFiles/webpencode.dir/src/enc/picture_enc.c.o
+#13 20.34 [ 41%] Building C object CMakeFiles/webpdsp.dir/src/dsp/yuv.c.o
+#13 20.38 [ 41%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/filters_neon.c.o
+#13 20.39 [ 42%] Building C object CMakeFiles/webpencode.dir/src/enc/picture_csp_enc.c.o
+#13 20.40 [ 42%] Building C object CMakeFiles/webpencode.dir/src/enc/picture_psnr_enc.c.o
+#13 20.52 [ 43%] Building C object CMakeFiles/webpencode.dir/src/enc/picture_rescale_enc.c.o
+#13 20.60 [ 44%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/lossless_neon.c.o
+#13 20.63 [ 44%] Building C object CMakeFiles/webpencode.dir/src/enc/picture_tools_enc.c.o
+#13 20.68 [ 45%] Building C object CMakeFiles/webpencode.dir/src/enc/predictor_enc.c.o
+#13 20.68 [ 45%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_avx2.c.o
+#13 20.73 [ 46%] Building C object CMakeFiles/webpdsp.dir/src/dsp/alpha_processing_sse41.c.o
+#13 20.74 [ 46%] Building C object CMakeFiles/webpencode.dir/src/enc/quant_enc.c.o
+#13 20.77 [ 46%] Building C object CMakeFiles/webpdsp.dir/src/dsp/dec_sse41.c.o
+#13 20.82 [ 46%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/rescaler_neon.c.o
+#13 20.82 [ 47%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_sse41.c.o
+#13 20.86 [ 47%] Building C object CMakeFiles/webpdsp.dir/src/dsp/upsampling_sse41.c.o
+#13 20.90 [ 48%] Building C object CMakeFiles/webpdsp.dir/src/dsp/yuv_sse41.c.o
+#13 20.94 [ 48%] Building C object CMakeFiles/webpdsp.dir/src/dsp/alpha_processing_sse2.c.o
+#13 20.95 [ 49%] Building C object CMakeFiles/webpencode.dir/src/enc/syntax_enc.c.o
+#13 20.98 [ 50%] Building C object CMakeFiles/webpdsp.dir/src/dsp/dec_sse2.c.o
+#13 21.01 [ 51%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/upsampling_neon.c.o
+#13 21.02 [ 52%] Building C object CMakeFiles/webpdsp.dir/src/dsp/filters_sse2.c.o
+#13 21.02 [ 52%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_sse2.c.o
+#13 21.06 [ 52%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/yuv_neon.c.o
+#13 21.07 [ 53%] Building C object CMakeFiles/webpdsp.dir/src/dsp/rescaler_sse2.c.o
+#13 21.12 [ 53%] Building C object CMakeFiles/webpdsp.dir/src/dsp/upsampling_sse2.c.o
+#13 21.17 [ 54%] Building C object CMakeFiles/webpdsp.dir/src/dsp/yuv_sse2.c.o
+#13 21.22 [ 54%] Building C object CMakeFiles/webpdsp.dir/src/dsp/alpha_processing_neon.c.o
+#13 21.25 [ 55%] Building C object CMakeFiles/webpdsp.dir/src/dsp/dec_neon.c.o
+#13 21.30 [ 55%] Building C object CMakeFiles/webpencode.dir/src/enc/token_enc.c.o
+#13 21.39 [ 56%] Building C object CMakeFiles/webpencode.dir/src/enc/tree_enc.c.o
+#13 21.41 [ 56%] Building C object CMakeFiles/webpdsp.dir/src/dsp/filters_neon.c.o
+#13 21.47 [ 56%] Building C object CMakeFiles/webpencode.dir/src/enc/vp8l_enc.c.o
+#13 21.61 [ 57%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_neon.c.o
+#13 21.64 [ 57%] Building C object CMakeFiles/webpdsp.dir/src/dsp/rescaler_neon.c.o
+#13 21.65 [ 58%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/dec_msa.c.o
+#13 21.70 [ 58%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/filters_msa.c.o
+#13 21.76 [ 59%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/lossless_msa.c.o
+#13 21.78 [ 60%] Building C object CMakeFiles/webpencode.dir/src/enc/webp_enc.c.o
+#13 21.81 [ 61%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/rescaler_msa.c.o
+#13 21.83 [ 62%] Building C object CMakeFiles/webpdsp.dir/src/dsp/upsampling_neon.c.o
+#13 21.83 [ 62%] Building C object CMakeFiles/webpdsp.dir/src/dsp/yuv_neon.c.o
+#13 21.86 [ 62%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/upsampling_msa.c.o
+#13 21.86 [ 62%] Built target webpencode
+#13 21.89 [ 63%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/dec_mips32.c.o
+#13 21.94 [ 63%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/rescaler_mips32.c.o
+#13 21.94 [ 64%] Building C object CMakeFiles/webputils.dir/src/utils/bit_reader_utils.c.o
+#13 21.98 [ 65%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/yuv_mips32.c.o
+#13 22.01 [ 66%] Building C object CMakeFiles/webpdsp.dir/src/dsp/dec_msa.c.o
+#13 22.02 [ 66%] Building C object CMakeFiles/webputils.dir/src/utils/color_cache_utils.c.o
+#13 22.03 [ 66%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/alpha_processing_mips_dsp_r2.c.o
+#13 22.07 [ 67%] Building C object CMakeFiles/webputils.dir/src/utils/filters_utils.c.o
+#13 22.08 [ 68%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/dec_mips_dsp_r2.c.o
+#13 22.08 [ 68%] Building C object CMakeFiles/webputils.dir/src/utils/huffman_utils.c.o
+#13 22.12 [ 68%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/filters_mips_dsp_r2.c.o
+#13 22.15 [ 69%] Building C object CMakeFiles/webputils.dir/src/utils/palette.c.o
+#13 22.16 [ 70%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/lossless_mips_dsp_r2.c.o
+#13 22.19 [ 70%] Building C object CMakeFiles/webputils.dir/src/utils/quant_levels_dec_utils.c.o
+#13 22.20 [ 70%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/rescaler_mips_dsp_r2.c.o
+#13 22.24 [ 71%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/upsampling_mips_dsp_r2.c.o
+#13 22.28 [ 72%] Building C object CMakeFiles/webpdspdecode.dir/src/dsp/yuv_mips_dsp_r2.c.o
+#13 22.29 [ 73%] Building C object CMakeFiles/webputils.dir/src/utils/rescaler_utils.c.o
+#13 22.30 [ 73%] Building C object CMakeFiles/webputils.dir/src/utils/random_utils.c.o
+#13 22.33 [ 73%] Built target webpdspdecode
+#13 22.35 [ 74%] Building C object CMakeFiles/webputils.dir/src/utils/thread_utils.c.o
+#13 22.35 [ 75%] Building C object CMakeFiles/webpdsp.dir/src/dsp/filters_msa.c.o
+#13 22.39 [ 75%] Linking C shared library libwebpdecoder.so
+#13 22.41 [ 75%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_msa.c.o
+#13 22.43 [ 75%] Building C object CMakeFiles/webputils.dir/src/utils/utils.c.o
+#13 22.45 [ 75%] Built target webpdecoder
+#13 22.46 [ 76%] Building C object CMakeFiles/webpdsp.dir/src/dsp/rescaler_msa.c.o
+#13 22.48 [ 76%] Building C object CMakeFiles/webpdsp.dir/src/dsp/upsampling_msa.c.o
+#13 22.48 [ 77%] Building C object CMakeFiles/webputils.dir/src/utils/bit_writer_utils.c.o
+#13 22.49 [ 78%] Building C object CMakeFiles/webpdsp.dir/src/dsp/dec_mips32.c.o
+#13 22.50 [ 78%] Building C object CMakeFiles/webpdsp.dir/src/dsp/rescaler_mips32.c.o
+#13 22.52 [ 79%] Building C object CMakeFiles/webpdsp.dir/src/dsp/yuv_mips32.c.o
+#13 22.53 [ 79%] Building C object CMakeFiles/webpdsp.dir/src/dsp/alpha_processing_mips_dsp_r2.c.o
+#13 22.55 [ 80%] Building C object CMakeFiles/webpdsp.dir/src/dsp/dec_mips_dsp_r2.c.o
+#13 22.57 [ 80%] Building C object CMakeFiles/webpdsp.dir/src/dsp/filters_mips_dsp_r2.c.o
+#13 22.58 [ 81%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_mips_dsp_r2.c.o
+#13 22.59 [ 82%] Building C object CMakeFiles/webpdsp.dir/src/dsp/rescaler_mips_dsp_r2.c.o
+#13 22.61 [ 83%] Building C object CMakeFiles/webputils.dir/src/utils/huffman_encode_utils.c.o
+#13 22.62 [ 83%] Building C object CMakeFiles/webpdsp.dir/src/dsp/upsampling_mips_dsp_r2.c.o
+#13 22.63 [ 84%] Building C object CMakeFiles/webpdsp.dir/src/dsp/yuv_mips_dsp_r2.c.o
+#13 22.63 [ 84%] Building C object CMakeFiles/webpdsp.dir/src/dsp/cost.c.o
+#13 22.66 [ 85%] Building C object CMakeFiles/webpdsp.dir/src/dsp/enc.c.o
+#13 22.67 [ 85%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_enc.c.o
+#13 22.69 [ 86%] Building C object CMakeFiles/webpdsp.dir/src/dsp/ssim.c.o
+#13 22.73 [ 86%] Building C object CMakeFiles/webputils.dir/src/utils/quant_levels_utils.c.o
+#13 22.78 [ 86%] Building C object CMakeFiles/webpdsp.dir/src/dsp/cost_sse2.c.o
+#13 22.80 [ 87%] Building C object CMakeFiles/webpdsp.dir/src/dsp/enc_sse2.c.o
+#13 22.81 [ 87%] Built target webputils
+#13 22.84 [ 87%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_enc_sse2.c.o
+#13 22.84 [ 88%] Building C object CMakeFiles/webpdsp.dir/src/dsp/ssim_sse2.c.o
+#13 22.85 [ 89%] Building C object CMakeFiles/webpdsp.dir/src/dsp/enc_sse41.c.o
+#13 22.86 [ 89%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_enc_sse41.c.o
+#13 22.89 [ 90%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_enc_avx2.c.o
+#13 22.89 [ 90%] Building C object CMakeFiles/webpdsp.dir/src/dsp/cost_neon.c.o
+#13 22.89 [ 91%] Building C object CMakeFiles/webpdsp.dir/src/dsp/enc_neon.c.o
+#13 22.90 [ 91%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_enc_neon.c.o
+#13 22.93 [ 92%] Building C object CMakeFiles/webpdsp.dir/src/dsp/enc_msa.c.o
+#13 22.98 [ 92%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_enc_msa.c.o
+#13 23.02 [ 93%] Building C object CMakeFiles/webpdsp.dir/src/dsp/cost_mips32.c.o
+#13 23.05 [ 94%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_enc_mips32.c.o
+#13 23.05 [ 94%] Building C object CMakeFiles/webpdsp.dir/src/dsp/enc_mips32.c.o
+#13 23.05 [ 95%] Building C object CMakeFiles/webpdsp.dir/src/dsp/cost_mips_dsp_r2.c.o
+#13 23.10 [ 95%] Building C object CMakeFiles/webpdsp.dir/src/dsp/enc_mips_dsp_r2.c.o
+#13 23.11 [ 96%] Building C object CMakeFiles/webpdsp.dir/src/dsp/lossless_enc_mips_dsp_r2.c.o
+#13 23.15 [ 96%] Built target webpdsp
+#13 23.22 [ 96%] Linking C shared library libwebp.so
+#13 23.28 [ 96%] Built target webp
+#13 23.33 [ 97%] Building C object CMakeFiles/webpdemux.dir/src/demux/anim_decode.c.o
+#13 23.33 [ 97%] Building C object CMakeFiles/webpdemux.dir/src/demux/demux.c.o
+#13 23.34 [ 97%] Building C object CMakeFiles/libwebpmux.dir/src/mux/anim_encode.c.o
+#13 23.34 [ 98%] Building C object CMakeFiles/libwebpmux.dir/src/mux/muxedit.c.o
+#13 23.44 [ 98%] Building C object CMakeFiles/libwebpmux.dir/src/mux/muxinternal.c.o
+#13 23.46 [ 99%] Building C object CMakeFiles/libwebpmux.dir/src/mux/muxread.c.o
+#13 23.48 [100%] Linking C shared library libwebpdemux.so
+#13 23.52 [100%] Built target webpdemux
+#13 23.57 [100%] Linking C shared library libwebpmux.so
+#13 23.61 [100%] Built target libwebpmux
+#13 23.64 Install the project...
+#13 23.65 -- Install configuration: "Release"
+#13 23.65 -- Installing: /codecs/webp/lib/pkgconfig/libsharpyuv.pc
+#13 23.65 -- Installing: /codecs/webp/lib/libsharpyuv.so.0.1.2
+#13 23.65 -- Installing: /codecs/webp/lib/libsharpyuv.so.0
+#13 23.65 -- Set non-toolchain portion of runtime path of "/codecs/webp/lib/libsharpyuv.so.0.1.2" to "/codecs/webp/lib"
+#13 23.65 -- Installing: /codecs/webp/lib/libsharpyuv.so
+#13 23.65 -- Installing: /codecs/webp/include/webp/sharpyuv/sharpyuv.h
+#13 23.65 -- Installing: /codecs/webp/include/webp/sharpyuv/sharpyuv_csp.h
+#13 23.65 -- Installing: /codecs/webp/lib/pkgconfig/libwebpdecoder.pc
+#13 23.65 -- Installing: /codecs/webp/lib/pkgconfig/libwebp.pc
+#13 23.65 -- Installing: /codecs/webp/lib/pkgconfig/libwebpdemux.pc
+#13 23.65 -- Installing: /codecs/webp/lib/pkgconfig/libwebpmux.pc
+#13 23.65 -- Installing: /codecs/webp/lib/libwebpdecoder.so.3.2.0
+#13 23.65 -- Installing: /codecs/webp/lib/libwebpdecoder.so.3
+#13 23.65 -- Set non-toolchain portion of runtime path of "/codecs/webp/lib/libwebpdecoder.so.3.2.0" to "/codecs/webp/lib"
+#13 23.65 -- Installing: /codecs/webp/lib/libwebpdecoder.so
+#13 23.65 -- Installing: /codecs/webp/include/webp/decode.h
+#13 23.65 -- Installing: /codecs/webp/include/webp/types.h
+#13 23.65 -- Installing: /codecs/webp/lib/libwebp.so.7.2.0
+#13 23.65 -- Installing: /codecs/webp/lib/libwebp.so.7
+#13 23.65 -- Set non-toolchain portion of runtime path of "/codecs/webp/lib/libwebp.so.7.2.0" to "/codecs/webp/lib"
+#13 23.65 -- Installing: /codecs/webp/lib/libwebp.so
+#13 23.65 -- Up-to-date: /codecs/webp/include/webp/decode.h
+#13 23.65 -- Installing: /codecs/webp/include/webp/encode.h
+#13 23.65 -- Up-to-date: /codecs/webp/include/webp/types.h
+#13 23.65 -- Installing: /codecs/webp/lib/libwebpdemux.so.2.0.17
+#13 23.65 -- Installing: /codecs/webp/lib/libwebpdemux.so.2
+#13 23.65 -- Set non-toolchain portion of runtime path of "/codecs/webp/lib/libwebpdemux.so.2.0.17" to "/codecs/webp/lib"
+#13 23.65 -- Installing: /codecs/webp/lib/libwebpdemux.so
+#13 23.65 -- Up-to-date: /codecs/webp/include/webp/decode.h
+#13 23.65 -- Installing: /codecs/webp/include/webp/demux.h
+#13 23.65 -- Installing: /codecs/webp/include/webp/mux_types.h
+#13 23.65 -- Up-to-date: /codecs/webp/include/webp/types.h
+#13 23.65 -- Installing: /codecs/webp/lib/libwebpmux.so.3.1.2
+#13 23.65 -- Installing: /codecs/webp/lib/libwebpmux.so.3
+#13 23.65 -- Set non-toolchain portion of runtime path of "/codecs/webp/lib/libwebpmux.so.3.1.2" to "/codecs/webp/lib"
+#13 23.65 -- Installing: /codecs/webp/lib/libwebpmux.so
+#13 23.65 -- Installing: /codecs/webp/include/webp/mux.h
+#13 23.65 -- Up-to-date: /codecs/webp/include/webp/mux_types.h
+#13 23.65 -- Up-to-date: /codecs/webp/include/webp/types.h
+#13 23.65 -- Installing: /codecs/webp/share/WebP/cmake/WebPTargets.cmake
+#13 23.65 -- Installing: /codecs/webp/share/WebP/cmake/WebPTargets-release.cmake
+#13 23.65 -- Installing: /codecs/webp/share/WebP/cmake/WebPConfigVersion.cmake
+#13 23.65 -- Installing: /codecs/webp/share/WebP/cmake/WebPConfig.cmake
+#13 DONE 23.7s
+
+#14 [10/10] WORKDIR /workspace
+#14 DONE 0.0s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 32.8s done
+#15 exporting manifest sha256:a0ddc6b6d925ae6954eab72e133a0b4a6707d121f82fcc4568a5623e53b0f3b2 0.0s done
+#15 exporting config sha256:03d812161e6dcc175fe8927c4c3bd12608cbc33be3deee198d3177fd84f3c94c 0.0s done
+#15 exporting attestation manifest sha256:aab154df6c3190a228b24d17240ebd10c2daca2b9060f2b71beaa824a34cf51b 0.0s done
+#15 exporting manifest list sha256:46ed4d82e8e4cc1bd702c26f4751c237a9ffddf38cc5cf4f6388b7d11d9f71b2
+#15 exporting manifest list sha256:46ed4d82e8e4cc1bd702c26f4751c237a9ffddf38cc5cf4f6388b7d11d9f71b2 0.0s done
+#15 naming to docker.io/library/tensorfold-dsv41:dsv41-mul1-tp2-d65763efadaf done
+#15 unpacking to docker.io/library/tensorfold-dsv41:dsv41-mul1-tp2-d65763efadaf
+#15 unpacking to docker.io/library/tensorfold-dsv41:dsv41-mul1-tp2-d65763efadaf 11.5s done
+#15 DONE 44.5s
+BUILD rc=0

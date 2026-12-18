@@ -1,0 +1,20 @@
+== 2026-12-19 03:24:54 prod verification
+f0bf180bb6045309b6f6f1a026d82c66  /home/joseyarashio/TensorFold-dsv41-zig/out.p20/native/bin/tensorfold-native
+19b96878fefd0fb5a76457131adcb5cc  /home/joseyarashio/TensorFold-dsv41-zig/out/bin/tf-dsv41-lanes
+chat via 8889 HTTP 200
+health DeepSeek-V4.1-Flash-1214-TF {'connections': 0, 'waiting': 0, 'decode_tokens_per_second': 0.5, 'prefill_tokens_per_second': 98.2}
+active
+active
+running_0_2026-12-18T19:22:57.358729698Z
+prod md5 before==after
+f0bf180bb6045309b6f6f1a026d82c66  /home/joseyarashio/TensorFold-dsv41-zig/out.p20/native/bin/tensorfold-native
+7365022c3b3ce74f5d967bb8e593bca0  /home/joseyarashio/.cache/dsv41-1214-logs/rank0.sh
+d6a3dcbb069224a207cb6d57602088e1  /home/joseyarashio/start-dsv41.sh
+19b96878fefd0fb5a76457131adcb5cc  /home/joseyarashio/TensorFold-dsv41-zig/out/bin/tf-dsv41-lanes
+e1ca7ef9dd0cf80c3a75704040553e0b  /home/joseyarashio/.cache/dsv41-1214-logs/rank1.sh
+n1 containers:
+dsv41-rank0 tensorfold-glm53:v0.6.0 Up About a minute
+p20-rank0-20261219_025504 tensorfold-glm53:v0.6.0 Exited (0) 2 hours ago
+n2 containers:
+dsv41-rank1 tensorfold-glm53:v0.6.0 Up About a minute
+p20-rank1-20261219_025504 tensorfold-glm53:v0.6.0 Exited (137) 2 hours ago

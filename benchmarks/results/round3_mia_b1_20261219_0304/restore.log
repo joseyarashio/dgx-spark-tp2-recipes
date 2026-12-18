@@ -1,0 +1,24 @@
+[stop.sh] Stopping dsv41-rank0 on both Sparks (up to 30s)
+[stop.sh] Stopped and removed rank 0 here; its log: /home/joseyarashio/mia-ab/cache/logs/20261219-032245-rank0.log.gz
+[stop.sh] Stopped and removed rank 1 on joseyarashio@10.100.184.1; its log there: /home/joseyarashio/.cache/dsv41-tensorfold/logs/20261219-032246-rank1.log.gz
+[stop.sh] Stopped and removed dsv41-rank0 on both Sparks; its GPU memory is free again
+MemAvailable n1=116G n2=115G
+token map ok: de40bcdd71f24430 matches engram.json
+=== Starting DeepSeek-V4.1-Flash-1214-TF (Native Zig TP=2) ===
+checkpoint ok: 43 EXL3 shards, 1214 Engram 47+48
+RoCE v2 GID index: head 3, worker 3
+[1/5] Stopping any running GLM-5.3 or previous DeepSeek...
+[stop.sh] No container named glm53-flash-tf on either Spark: nothing to stop
+[2/5] Launching Rank 1 on Worker (10.100.184.1)...
+76ba3474bae62aced472075f5ecb77fd3e27f0851eddc94b716896b818974777
+[3/5] Launching Rank 0 on Head (10.100.184.2)...
+4d04747a03d727a06e9b2ff509054fe129097e21efe2af736a61b14cc87a66a2
+[4/5] Waiting for server to become healthy on port 8888...
+.......
+[5/5] Updating OpenCodex provider dgx_spark...
+Provider edit: provider configuration saved.
+Catalog committed with degraded provider observations.
+Subagent roster: dgx_spark/DeepSeek-V4.1-Flash-TF
+=== DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+p20 back: DeepSeek-V4.1-Flash-1214-TF ['DeepSeek-V4.1-Flash-1214-TF', 'DeepSeek-V4.1-Flash-TF', 'current']
+restore done: watchdog timer on, proxy restarted

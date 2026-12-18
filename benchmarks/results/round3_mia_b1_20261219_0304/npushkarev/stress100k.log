@@ -1,0 +1,2 @@
+[100K COLD] 2558.1 tok/s (103043 tok in 40.281s) needles=(True,True,True) ALL_OK=True reply='ALPHA-3141-CYGNUS, BETA-2718-LYRA, GAMMA-1618-VEGA'
+[100K WARM] ttft=0.493s cached=103040/103088 warm_ok=True reply='BETA-2718-LYRA'
