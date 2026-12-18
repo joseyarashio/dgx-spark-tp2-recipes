@@ -1,0 +1,20 @@
+2026-12-18 20:05:40 === round 1 start: p20 f0bf180b vs p21pred 701e6eff; live md5 f0bf180b; watchdog timer stopped; n1 4.50 GiB, n2 3.21 GiB, swap n1 3.91 GiB, swap n2 0.76 GiB; rank0 0 rank1 0 ===
+2026-12-18 20:06:11 [a_p20] restart; n1 4.53 GiB, n2 3.24 GiB, swap n1 3.91 GiB, swap n2 0.76 GiB
+2026-12-18 20:07:04 [a_p20] start rc=0 in 53s; live md5 f0bf180b; === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+2026-12-18 20:07:15 [a_p20] ready; cool 47/47; n1 5.22 GiB, n2 6.58 GiB, swap n1 1.17 GiB, swap n2 0.76 GiB; rank0 0 rank1 0
+2026-12-18 20:14:17 [a_p20] prediction probe rc=0 SUMMARY {"label": "a_p20", "time": "2026-12-18 20:07:15", "exact_all_same_sha": true, "base_tps_mean_of_medians": 113.27, "exact_tps_mean_of_medians": 113.08, "half_tps_mean_of_medians": 113.18, "nodraft_tps_mean_of_medians": 46.78}
+2026-12-18 20:18:08 [a_p20] toolkit: === Quality Gate: a_p20 -> PASS === | === SUMMARY (a_p20): INTEL_GATE=PASS -> /home/joseyarashio/dgx-spark-tp2-recipes | SUMMARY [a_p20]: all_ok=True | [100K COLD] 2105.5 tok/s (103043 tok in 48.941s) needles=(True,True,True) ALL_OK=True repl
+2026-12-18 20:22:02 [a_p20] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.17, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.05, "sweep_greedy_max": 96.93, "c2_agg": 118.6, "c2_streams_ok": true, "c4_agg": 150.93, "c4_streams_ok": true, "c8_agg": 159.17, "c8_streams_ok": true, "checks": {"sweep_greed)
+2026-12-18 20:22:03 [a_p20] crash lines 0; rank0 0 rank1 0
+2026-12-18 20:22:33 [b_p21] restart; n1 5.06 GiB, n2 6.00 GiB, swap n1 1.17 GiB, swap n2 0.76 GiB
+2026-12-18 20:23:21 [b_p21] start rc=0 in 48s; live md5 701e6eff; === DeepSeek-V4.1-Flash-1214-TF is LIVE on port 8888! ===
+2026-12-18 20:24:13 [b_p21] ready; cool 50/50; n1 5.81 GiB, n2 6.71 GiB, swap n1 1.17 GiB, swap n2 0.76 GiB; rank0 0 rank1 0
+2026-12-18 20:31:06 [b_p21] prediction probe rc=0 SUMMARY {"label": "b_p21", "time": "2026-12-18 20:24:13", "exact_all_same_sha": true, "base_tps_mean_of_medians": 113.28, "exact_tps_mean_of_medians": 131.13, "half_tps_mean_of_medians": 113.19, "nodraft_tps_mean_of_medians": 46.63}
+2026-12-18 20:34:57 [b_p21] toolkit: === Quality Gate: b_p21 -> PASS === | === SUMMARY (b_p21): INTEL_GATE=PASS -> /home/joseyarashio/dgx-spark-tp2-recipes | SUMMARY [b_p21]: all_ok=True | [100K COLD] 2115.4 tok/s (103043 tok in 48.712s) needles=(True,True,True) ALL_OK=True repl
+2026-12-18 21:24:45 [b_p21] scenario rc=0 ([21:24:44 + 49.8m] run_done {"elapsed_min": 49.8, "abort": []}); n1 3.56 GiB, n2 3.94 GiB, swap n1 1.17 GiB, swap n2 0.76 GiB
+2026-12-18 21:28:44 [b_p21] decode gate rc=1 ({"verdict": "fail", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.53, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.77, "sweep_greedy_max": 97.13, "c2_agg": 117.85, "c2_streams_ok": true, "c4_agg": 140.03, "c4_streams_ok": true, "c8_agg": 159.23, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-18 21:38:44 [b_p21] idle tail end: n1 3.57 GiB, n2 3.99 GiB, swap n1 1.17 GiB, swap n2 0.76 GiB
+2026-12-18 21:38:45 [b_p21] crash lines 0; rank0 0 rank1 0; OOM kills 0
+2026-12-18 21:38:47 === round 1 done; p21pred left serving (rollback: cp /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/round1_p21pred_20261218_2005/rank0.sh.p20 /home/joseyarashio/.cache/dsv41-1214-logs/rank0.sh && start-dsv41.sh) ===
+2026-12-18 21:38:47 watchdog timer restarted; live md5 701e6eff
+2026-12-18 21:38:47 === runner exit ===
