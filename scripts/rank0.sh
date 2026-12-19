@@ -14,7 +14,8 @@ DROP_REASONING_FLAG=""
 if [ "${DROP_REASONING_HISTORY:-1}" = "1" ]; then
     DROP_REASONING_FLAG="--drop-reasoning-history --keep-last-n-reasoning 2"
 fi
-exec /home/joseyarashio/TensorFold-dsv41-zig/out.p20/native/bin/tensorfold-native serve \
+export TF_DS_X3GM=1  # round3 x3gm (TF_DS_X3GM: x3gm routed experts in prompt chunks)
+exec /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/native/bin/tensorfold-native serve \
   /home/joseyarashio/models/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab \
   --host 0.0.0.0 --port 8888 --name DeepSeek-V4.1-Flash-1214-TF \
   --alias DeepSeek-V4.1-Flash-TF \

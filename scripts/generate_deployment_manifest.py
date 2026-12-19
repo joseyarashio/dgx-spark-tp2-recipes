@@ -54,6 +54,11 @@ def generate():
     import re, urllib.request
     rank0 = open("/home/joseyarashio/.cache/dsv41-1214-logs/rank0.sh").read()
     rank1 = open("/home/joseyarashio/.cache/dsv41-1214-logs/rank1.sh").read()
+    # rank1 binary = the exec line of rank1.sh (p22-x3gm runs out.p21x3gm); Node1's copy must equal Node2's live one
+    rank1_bin = os.path.join(engine_dir, "out/bin/tf-dsv41-lanes")
+    for line in rank1.splitlines():
+        if line.startswith("exec ") and "tf-dsv41-lanes" in line:
+            rank1_bin = line.split()[1]
     pool = int(re.search(r"--pool (\d+)", rank1).group(1))
     prompt_cache = float(re.search(r"--prompt-cache-gib ([0-9.]+)", rank0).group(1))
     parallel = int(re.search(r"--parallel (\d+)", rank0).group(1))
@@ -65,9 +70,10 @@ def generate():
     binaries = {
         "rank0_binary_path": rank0_bin,
         "rank0_tensorfold_native_sha256": sha256_file(rank0_bin),
-        "rank1_tf_dsv41_lanes_sha256": sha256_file(os.path.join(engine_dir, "out/bin/tf-dsv41-lanes")),
+        "rank1_binary_path": rank1_bin,
+        "rank1_tf_dsv41_lanes_sha256": sha256_file(rank1_bin),
     }
-    node2_lanes = subprocess.run(["ssh", "-o", "BatchMode=yes", "10.100.184.1", "sha256sum", os.path.join(engine_dir, "out/bin/tf-dsv41-lanes")], capture_output=True, text=True).stdout.split()
+    node2_lanes = subprocess.run(["ssh", "-o", "BatchMode=yes", "10.100.184.1", "sha256sum", rank1_bin], capture_output=True, text=True).stdout.split()
     binaries["node2_tf_dsv41_lanes_sha256"] = node2_lanes[0] if node2_lanes else None
     binaries["rank1_binary_synced"] = binaries["node2_tf_dsv41_lanes_sha256"] == binaries["rank1_tf_dsv41_lanes_sha256"]
 

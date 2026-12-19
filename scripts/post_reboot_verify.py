@@ -63,6 +63,15 @@ def rank0_bin():
     return f"{ENGINE}/out/native/bin/tensorfold-native"
 
 
+def rank1_bin():
+    # the binary Node2's rank1.sh execs (p22-x3gm: out.p21x3gm), so the check follows the served lanes build
+    _, txt = n2(f"cat {RANK_LOGS}/rank1.sh")
+    for line in txt.splitlines():
+        if line.startswith("exec ") and "tf-dsv41-lanes" in line:
+            return line.split()[1]
+    return f"{ENGINE}/out/bin/tf-dsv41-lanes"
+
+
 def boot_ids():
     b1 = open("/proc/sys/kernel/random/boot_id").read().strip()
     _, b2 = n2("cat /proc/sys/kernel/random/boot_id")
@@ -142,8 +151,9 @@ def run(require_reboot=True):
     if base:
         e = base["expect"]
         add("rank0 tensorfold-native sha256", sha(rank0_bin()) == e["native_sha256"], rank0_bin())
-        _, l2 = n2(f"sha256sum {ENGINE}/out/bin/tf-dsv41-lanes")
-        add("rank1 tf-dsv41-lanes sha256（Node2）", l2.split()[0:1] == [e["lanes_sha256"]])
+        r1 = rank1_bin()
+        _, l2 = n2(f"sha256sum {r1}")
+        add("rank1 tf-dsv41-lanes sha256（Node2）", l2.split()[0:1] == [e["lanes_sha256"]], r1)
         add("rank0.sh / rank1.sh / start-dsv41.sh 未變", sha(f"{RANK_LOGS}/rank0.sh") == e["rank0_sh"] and sha(f"{RANK_LOGS}/rank1.sh") == e["rank1_sh"] and sha(f"{HOME}/start-dsv41.sh") == e["start_sh"])
         if e.get("proxy_sha256"):
             add("8889 proxy.py sha256 = manifest", sha(f"{HOME}/spark-fastfail-proxy/proxy.py") == e["proxy_sha256"])

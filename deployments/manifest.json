@@ -10,11 +10,11 @@
     "cpu_pinning": "5-9,15-19 (10x Cortex-X925 Super-Cores)"
   },
   "cryptographic_hashes": {
-    "recipe_commit": "c6637485584bc40519b75ff2d5b2409e9b332da3",
+    "recipe_commit": "b69b1929133b73f25f07735f97600ff1158d647d",
     "engine_commit": "4e437af779 (TensorFold-p20 branch p21-x3gm, tag v2b2-p22-x3gm; binaries built from 8f2f60b009)",
-    "patchset_sha256": "098469327386e3d54bcbf35fddb0f9aaa22accf1e5dcd03fbce840cc981547c7",
+    "patchset_sha256": "4a33c4cb07a1a01be75362f246f4661f2b81958cd57e2bb6bdf06bf92768c4cd",
     "kernel_manifest_sha256": "23910cedc7772d855a3bbd9eccd4404c73a96f2ad4ec8cbe9865a267d7c47c33",
-    "launch_config_sha256": "eb161a7ee652897f2715621664326a4cfb76142a2213d7791f3279e1a067146e",
+    "launch_config_sha256": "6366d1af5a3273c2f2ab9dd1209fcb4e4225023d479d60b69a1204eea48a0aaa",
     "proxy_sha256": "6003532d013978d1e010e723206dbe542fc2a5d494d2756a5e96bc03bf52b6e3"
   },
   "engine_binaries": {
@@ -31,7 +31,7 @@
     "previous_p20": {
       "rank0_sha256": "1f5b5ca051db18883606993f0b4889d1552f60bfefe43d052c7cf59ce4212c8f",
       "rank1_sha256": "c35d6a8342a80b3c836065f115df659f8858113f727ed2db7515ea7367290aed",
-      "rollback": "cp benchmarks/results/round3_x3gm_20261219/s3/rank0.sh.p20 ~/.cache/dsv41-1214-logs/rank0.sh; on Node2 cp ~/.cache/dsv41-1214-logs/rank1.sh.bak.before-round3x3gm ~/.cache/dsv41-1214-logs/rank1.sh; ~/start-dsv41.sh"
+      "rollback": "cp ~/.cache/dsv41-1214-logs/rank0.sh.bak.before-round3x3gm ~/.cache/dsv41-1214-logs/rank0.sh; on Node2 cp ~/.cache/dsv41-1214-logs/rank1.sh.bak.before-round3x3gm ~/.cache/dsv41-1214-logs/rank1.sh (and copy it to Node1's rank1.sh); (setsid ~/start-dsv41.sh > /tmp/start_rollback_p20.log 2>&1 &)"
     }
   },
   "model_checkpoint": {
