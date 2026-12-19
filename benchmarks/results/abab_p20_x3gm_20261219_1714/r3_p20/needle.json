@@ -1,0 +1,12 @@
+{
+ "status": 200,
+ "found": true,
+ "code": "ZEBRA-040639",
+ "content": "ZEBRA-040639",
+ "ttft": 135.291,
+ "wall": 135.403,
+ "prompt_tokens": 252214,
+ "cached": 0,
+ "min_n1_mem": 4.23,
+ "min_n2_mem": 5.46
+}

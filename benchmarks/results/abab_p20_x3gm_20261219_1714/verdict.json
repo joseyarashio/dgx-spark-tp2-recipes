@@ -1,0 +1,170 @@
+{
+ "r1_p20": {
+  "kind": "p20",
+  "c2": 117.6,
+  "c4": 143.01,
+  "c8": 157.31,
+  "greedy": 89.23,
+  "mtp": 0.7373,
+  "gate": "pass",
+  "c4_reps": [
+   143.3,
+   143.0,
+   142.1
+  ],
+  "c8_reps": [
+   156.9,
+   157.9,
+   157.3
+  ],
+  "dsml": 0,
+  "probe_ok": 120,
+  "probe_n": 120,
+  "dsml_by_cond": {
+   "imprint_old": [
+    0,
+    48,
+    48
+   ],
+   "own_arm": [
+    0,
+    48,
+    48
+   ],
+   "cold": [
+    0,
+    24,
+    0
+   ]
+  },
+  "needle": true,
+  "needle_ttft": 128.189,
+  "needle_min_n1": 4.23
+ },
+ "r3_p20": {
+  "kind": "p20",
+  "c2": 116.84,
+  "c4": 148.99,
+  "c8": 158.18,
+  "greedy": 88.9,
+  "mtp": 0.7373,
+  "gate": "pass",
+  "c4_reps": [
+   147.9,
+   150.1,
+   149.0
+  ],
+  "c8_reps": [
+   158.8,
+   158.2,
+   155.9
+  ],
+  "dsml": 0,
+  "probe_ok": 120,
+  "probe_n": 120,
+  "dsml_by_cond": {
+   "imprint_old": [
+    0,
+    48,
+    48
+   ],
+   "own_arm": [
+    0,
+    48,
+    48
+   ],
+   "cold": [
+    0,
+    24,
+    0
+   ]
+  },
+  "needle": true,
+  "needle_ttft": 135.291,
+  "needle_min_n1": 4.23
+ },
+ "r2_x3gm": {
+  "kind": "x3gm",
+  "c2": 119.71,
+  "c4": 146.13,
+  "c8": 158.19,
+  "greedy": 89.14,
+  "mtp": 0.7373,
+  "gate": "pass",
+  "c4_reps": [
+   146.1,
+   143.4,
+   148.2
+  ],
+  "c8_reps": [
+   158.2,
+   160.3,
+   156.2
+  ],
+  "dsml": 0,
+  "probe_ok": 120,
+  "probe_n": 120,
+  "dsml_by_cond": {
+   "imprint_old": [
+    0,
+    48,
+    48
+   ],
+   "own_arm": [
+    0,
+    48,
+    48
+   ],
+   "cold": [
+    0,
+    24,
+    0
+   ]
+  },
+  "needle": true,
+  "needle_ttft": 119.663,
+  "needle_min_n1": 4.24
+ },
+ "r4_x3gm": {
+  "kind": "x3gm",
+  "c2": 116.28,
+  "c4": 148.34,
+  "c8": 157.57,
+  "greedy": 89.45,
+  "mtp": 0.7373,
+  "gate": "pass",
+  "c4_reps": [
+   151.6,
+   148.2,
+   148.3
+  ],
+  "c8_reps": [
+   157.6,
+   159.6,
+   157.0
+  ],
+  "dsml": 0,
+  "probe_ok": 120,
+  "probe_n": 120,
+  "dsml_by_cond": {
+   "imprint_old": [
+    0,
+    48,
+    48
+   ],
+   "own_arm": [
+    0,
+    48,
+    48
+   ],
+   "cold": [
+    0,
+    24,
+    0
+   ]
+  },
+  "needle": true,
+  "needle_ttft": 120.194,
+  "needle_min_n1": 4.24
+ }
+}

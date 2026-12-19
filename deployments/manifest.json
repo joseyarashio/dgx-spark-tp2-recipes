@@ -10,29 +10,20 @@
     "cpu_pinning": "5-9,15-19 (10x Cortex-X925 Super-Cores)"
   },
   "cryptographic_hashes": {
-    "recipe_commit": "b69b1929133b73f25f07735f97600ff1158d647d",
-    "engine_commit": "4e437af779 (TensorFold-p20 branch p21-x3gm, tag v2b2-p22-x3gm; binaries built from 8f2f60b009)",
+    "recipe_commit": "7d0ce95698c6c656a1a5c9780b823140f8aa3321",
+    "engine_commit": "5ac7943105c2808331b2f8fc21308bb16d415af9",
     "patchset_sha256": "4a33c4cb07a1a01be75362f246f4661f2b81958cd57e2bb6bdf06bf92768c4cd",
     "kernel_manifest_sha256": "23910cedc7772d855a3bbd9eccd4404c73a96f2ad4ec8cbe9865a267d7c47c33",
-    "launch_config_sha256": "6366d1af5a3273c2f2ab9dd1209fcb4e4225023d479d60b69a1204eea48a0aaa",
+    "launch_config_sha256": "c356500fcf3c5954b23abb087b11ece85d20db153cea7e227d7fd943ff488870",
     "proxy_sha256": "6003532d013978d1e010e723206dbe542fc2a5d494d2756a5e96bc03bf52b6e3"
   },
   "engine_binaries": {
-    "rank0_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/native/bin/tensorfold-native",
-    "rank0_tensorfold_native_sha256": "fafc2eaeb27eb992a4251769651a2166c394ab5e38544f66795b47521a9bf31c",
-    "rank1_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/bin/tf-dsv41-lanes",
-    "rank1_tf_dsv41_lanes_sha256": "8b94e00871f5f1fab4312d1564e078106850193de0335c747188a7136198c63e",
-    "node2_tf_dsv41_lanes_sha256": "8b94e00871f5f1fab4312d1564e078106850193de0335c747188a7136198c63e",
-    "rank1_binary_synced": true,
-    "x3gm_fatbin_sha256": "0d28fa210f2a9abc6ec3142c88f28ca8fcff723ae5c38f889a61d321264c0a4f",
-    "env_both_ranks": {
-      "TF_DS_X3GM": "1"
-    },
-    "previous_p20": {
-      "rank0_sha256": "1f5b5ca051db18883606993f0b4889d1552f60bfefe43d052c7cf59ce4212c8f",
-      "rank1_sha256": "c35d6a8342a80b3c836065f115df659f8858113f727ed2db7515ea7367290aed",
-      "rollback": "cp ~/.cache/dsv41-1214-logs/rank0.sh.bak.before-round3x3gm ~/.cache/dsv41-1214-logs/rank0.sh; on Node2 cp ~/.cache/dsv41-1214-logs/rank1.sh.bak.before-round3x3gm ~/.cache/dsv41-1214-logs/rank1.sh (and copy it to Node1's rank1.sh); (setsid ~/start-dsv41.sh > /tmp/start_rollback_p20.log 2>&1 &)"
-    }
+    "rank0_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p23recallfix/native/bin/tensorfold-native",
+    "rank0_tensorfold_native_sha256": "ae4abbd18ffe780006eaf1c96cfec92b3273b221f6df0a7796662d52a414f310",
+    "rank1_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p23recallfix/bin/tf-dsv41-lanes",
+    "rank1_tf_dsv41_lanes_sha256": "0fada6028a387fce9e1dbf7504ce1f472720688f833e62b4c2d8d6f5540fa857",
+    "node2_tf_dsv41_lanes_sha256": "0fada6028a387fce9e1dbf7504ce1f472720688f833e62b4c2d8d6f5540fa857",
+    "rank1_binary_synced": true
   },
   "model_checkpoint": {
     "served_name": "DeepSeek-V4.1-Flash-1214-TF",
@@ -52,14 +43,14 @@
     ]
   },
   "memory_audit_ledger": {
-    "measured_at": "2026-12-19 06:25 +0800",
-    "rank0_engine_active_gib": 106.16,
+    "measured_at": "2026-12-20 03:16:45 +0800",
+    "rank0_engine_active_gib": 105.97,
     "parallel_slots": 8,
     "kv_pool_allocated_tokens": 2097152,
     "host_prompt_cache_budget_gib": 2.0,
     "cuda_graph_lru_cap": 128,
-    "node1_available_memory_gib": 3.48,
-    "node2_available_memory_gib": 4.16,
+    "node1_available_memory_gib": 3.68,
+    "node2_available_memory_gib": 5.06,
     "engram_mode": "O_DIRECT Linux AIO from local NVMe (203 GB tables)"
   }
 }

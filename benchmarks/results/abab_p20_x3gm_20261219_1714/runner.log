@@ -1,0 +1,70 @@
+2026-12-19 17:14:23 === ABAB p20/x3gm start; live md5 72f543f2/b28e5e08; imprint-1214 states 2498; watchdog timer stopped; n1 3.64 GiB, n2 4.08 GiB; rank0 0 rank1 0 ===
+QUIET 30s at 17:14:53
+2026-12-19 17:14:53 [r1_p20] restart (p20); n1 3.63 GiB, n2 4.16 GiB
+2026-12-19 17:15:56 [r1_p20] start rc=0 in 63s; live md5 f0bf180b/19b96878 (expect f0bf180b/19b96878)
+2026-12-19 17:15:57 [r1_p20] x3gm on-lines rank0 0 rank1 0
+2026-12-19 17:15:58 [r1_p20] ready; cool 46/47; n1 5.29 GiB, n2 6.62 GiB; rank0 0 rank1 0
+QUIET 30s at 17:16:26
+2026-12-19 17:20:22 [r1_p20] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.23, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.48, "sweep_greedy_max": 96.91, "c2_agg": 117.6, "c2_streams_ok": true, "c4_agg": 143.01, "c4_streams_ok": true, "c8_agg": 157.31, "c8_st)
+QUIET 30s at 17:20:50
+2026-12-19 17:30:42 [r1_p20] s4 probe rc=0 SUMMARY r1_p20 {"imprint_old": [0, 48, 48], "own_arm": [0, 48, 48], "cold": [0, 24, 0], "total": [0, 120, null]}
+QUIET 30s at 17:31:10
+2026-12-19 17:33:19 [r1_p20] needle rc=0 {"status": 200, "found": true, "code": "ZEBRA-040639", "content": "ZEBRA-040639", "ttft": 128.189, "wall": 128.338, "prompt_tokens": 252336, "cached": 0, "min_n1_mem": 4.23, "min_n2_mem": 5.35}
+2026-12-19 17:33:20 [r1_p20] crash lines rank0 0 rank1 0; rank0 0 rank1 0; n1 4.23 GiB, n2 5.43 GiB
+QUIET 30s at 17:33:50
+2026-12-19 17:33:50 [r2_x3gm] restart (x3gm); n1 4.28 GiB, n2 5.49 GiB
+2026-12-19 17:34:48 [r2_x3gm] start rc=0 in 58s; live md5 72f543f2/b28e5e08 (expect 72f543f2/b28e5e08)
+2026-12-19 17:34:49 [r2_x3gm] x3gm on-lines rank0 1 rank1 1
+2026-12-19 17:36:13 [r2_x3gm] ready; cool 49/50; n1 5.55 GiB, n2 6.66 GiB; rank0 0 rank1 0
+QUIET 30s at 17:36:42
+2026-12-19 17:40:35 [r2_x3gm] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.14, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 81.82, "sweep_greedy_max": 97.37, "c2_agg": 119.71, "c2_streams_ok": true, "c4_agg": 146.13, "c4_streams_ok": true, "c8_agg": 158.19, "c8_s)
+QUIET 30s at 17:41:04
+2026-12-19 17:50:46 [r2_x3gm] s4 probe rc=0 SUMMARY r2_x3gm {"imprint_old": [0, 48, 48], "own_arm": [0, 48, 48], "cold": [0, 24, 0], "total": [0, 120, null]}
+QUIET 30s at 17:51:15
+2026-12-19 17:53:15 [r2_x3gm] needle rc=0 {"status": 200, "found": true, "code": "ZEBRA-040639", "content": "ZEBRA-040639", "ttft": 119.663, "wall": 119.779, "prompt_tokens": 252216, "cached": 0, "min_n1_mem": 4.24, "min_n2_mem": 5.42}
+2026-12-19 17:53:16 [r2_x3gm] crash lines rank0 0 rank1 0; rank0 0 rank1 0; n1 4.36 GiB, n2 5.51 GiB
+QUIET 30s at 17:53:46
+2026-12-19 17:53:46 [r3_p20] restart (p20); n1 4.27 GiB, n2 5.53 GiB
+2026-12-19 17:54:44 [r3_p20] start rc=0 in 58s; live md5 f0bf180b/19b96878 (expect f0bf180b/19b96878)
+2026-12-19 17:54:45 [r3_p20] x3gm on-lines rank0 0 rank1 0
+2026-12-19 17:55:59 [r3_p20] ready; cool 49/50; n1 5.57 GiB, n2 6.72 GiB; rank0 0 rank1 0
+QUIET 30s at 17:56:27
+2026-12-19 18:00:21 [r3_p20] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 88.9, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.16, "sweep_greedy_max": 97.08, "c2_agg": 116.84, "c2_streams_ok": true, "c4_agg": 148.99, "c4_streams_ok": true, "c8_agg": 158.18, "c8_st)
+QUIET 30s at 18:00:50
+2026-12-19 18:10:50 [r3_p20] s4 probe rc=0 SUMMARY r3_p20 {"imprint_old": [0, 48, 48], "own_arm": [0, 48, 48], "cold": [0, 24, 0], "total": [0, 120, null]}
+QUIET 30s at 18:11:19
+2026-12-19 18:13:35 [r3_p20] needle rc=0 {"status": 200, "found": true, "code": "ZEBRA-040639", "content": "ZEBRA-040639", "ttft": 135.291, "wall": 135.403, "prompt_tokens": 252214, "cached": 0, "min_n1_mem": 4.23, "min_n2_mem": 5.46}
+2026-12-19 18:13:36 [r3_p20] crash lines rank0 0 rank1 0; rank0 0 rank1 0; n1 4.36 GiB, n2 5.56 GiB
+QUIET 30s at 18:14:05
+2026-12-19 18:14:05 [r4_x3gm] restart (x3gm); n1 4.33 GiB, n2 5.48 GiB
+2026-12-19 18:15:07 [r4_x3gm] start rc=0 in 62s; live md5 72f543f2/b28e5e08 (expect 72f543f2/b28e5e08)
+2026-12-19 18:15:07 [r4_x3gm] x3gm on-lines rank0 1 rank1 1
+2026-12-19 18:15:40 [r4_x3gm] ready; cool 50/50; n1 5.56 GiB, n2 6.71 GiB; rank0 0 rank1 0
+QUIET 30s at 18:16:08
+2026-12-19 18:20:02 [r4_x3gm] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.45, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.3, "sweep_greedy_max": 97.36, "c2_agg": 116.28, "c2_streams_ok": true, "c4_agg": 148.34, "c4_streams_ok": true, "c8_agg": 157.57, "c8_st)
+QUIET 30s at 18:20:30
+2026-12-19 18:30:18 [r4_x3gm] s4 probe rc=0 SUMMARY r4_x3gm {"imprint_old": [0, 48, 48], "own_arm": [0, 48, 48], "cold": [0, 24, 0], "total": [0, 120, null]}
+QUIET 30s at 18:30:47
+2026-12-19 18:32:48 [r4_x3gm] needle rc=0 {"status": 200, "found": true, "code": "ZEBRA-040639", "content": "ZEBRA-040639", "ttft": 120.194, "wall": 120.307, "prompt_tokens": 252337, "cached": 0, "min_n1_mem": 4.24, "min_n2_mem": 5.1}
+2026-12-19 18:32:49 [r4_x3gm] crash lines rank0 0 rank1 0; rank0 0 rank1 0; n1 4.36 GiB, n2 5.36 GiB
+2026-12-19 18:32:49 verdict: VERDICT KEEP x3gm
+2026-12-19 18:32:49 x3gm (r4) left serving
+{
+  "armed_at": "2026-12-19 18:32:49 +0800",
+  "boot_id_node1": "93f47229-7aa6-4a30-814b-e9b3a3963af0",
+  "boot_id_node2": "e6a7ef73-a14c-4044-ace4-232b93f3d73b",
+  "expect": {
+    "native_sha256": "fafc2eaeb27eb992a4251769651a2166c394ab5e38544f66795b47521a9bf31c",
+    "lanes_sha256": "8b94e00871f5f1fab4312d1564e078106850193de0335c747188a7136198c63e",
+    "rank0_sh": "ca284e3b658063e35c777faf67c9ebf64f23f4c7500d3a3ec8a426c5d68f5654",
+    "rank1_sh": "a86998eec7a26583c9e8dcab76e56cdf7d5008c626d8b492bb40f95c6a3ca738",
+    "start_sh": "56128a18912447bc621c6e797e5386d46408d87d3da572581b1521c2bf268d05",
+    "proxy_sha256": "6003532d013978d1e010e723206dbe542fc2a5d494d2756a5e96bc03bf52b6e3",
+    "fatbins_concat": "6dc69eae563e3a0e8d6c3c9b3b39b8877e8b355c0d59dfa25108e4e439421b0a"
+  }
+}
+2026-12-19 18:32:50 watchdog timer started; live md5 rank0 72f543f2 rank1 b28e5e08; rank0 0 rank1 0
+2026-12-19 18:32:50 === runner exit ===
+Triggered job: ABAB p20 vs p22-x3gm 結論 (21a0a9e9a69a)
+  Next run: 2026-12-19T21:13:48.582227+08:00
+  Ran now: succeeded.

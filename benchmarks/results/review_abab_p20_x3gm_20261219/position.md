@@ -1,0 +1,6 @@
+# Operator position (challenge it)
+A1. Release-relevant decode question is settled: same-session ABAB with reps 3 per arm shows x3gm C4 146.13/148.34 vs p20 143.01/148.99 and C8 158.19/157.57 vs 157.31/158.18; greedy and MTP identical. The earlier "C8 always below p20" came from one p20 sample (158.86) and does not hold. The earlier C4 in-run fail (141.97) is inside the observed per-rep spread (p20 r1 reps 142.1-143.3).
+A2. 220K needle: x3gm 119.7/120.2 s vs p20 128.2/135.3 s TTFT (cold, 252K tokens), consistent with the round3 A/B cold-prefill gain (+10-13%).
+A3. The predeclared DSML rule passed only vacuously (0 vs 0). The probe did not reproduce the no-tools DSML leak on either binary, so the ABAB says nothing about whether x3gm raises the leak rate (28/134 vs 10/220 in OmniScenario S4). The leak question is still open.
+A4. Clock share >=2350 MHz varied 51-78% by arm with no binary pattern (r4 x3gm lowest share but highest C4), so the clock-share drop is not x3gm.
+A5. Proposed next step: build a reproducer that matches OmniScenario S4 conditions (streaming, no seed, concurrent tools-bearing S1/S3b traffic, N=7), run it ABAB, and only then decide release. Until then: keep x3gm serving (no revert), no release/README update.

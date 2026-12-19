@@ -1,0 +1,37 @@
+sweep 0 0 97.2 288/373 ext 0
+sweep 0 1 94.8 282/356 ext 0
+sweep 0 2 93.3 280/367 ext 0
+sweep 0 3 89.5 275/373 ext 0
+sweep 0 4 82.3 265/401 ext 0
+sweep 0 5 91.5 278/355 ext 0
+sweep 0 6 87.2 274/390 ext 0
+sweep 0 7 83.0 262/366 ext 0
+sweep 0 8 82.6 264/389 ext 0
+sweep 1 0 97.4 288/375 ext 0
+sweep 1 1 95.4 282/356 ext 0
+sweep 1 2 93.0 280/367 ext 0
+sweep 1 3 89.5 275/373 ext 0
+sweep 1 4 82.5 265/401 ext 0
+sweep 1 5 91.1 278/355 ext 0
+sweep 1 6 86.8 274/390 ext 0
+sweep 1 7 82.6 262/366 ext 0
+sweep 1 8 82.4 264/389 ext 0
+sweep 2 0 97.4 288/375 ext 0
+sweep 2 1 94.8 282/356 ext 0
+sweep 2 2 92.3 280/367 ext 0
+sweep 2 3 88.9 275/373 ext 0
+sweep 2 4 82.0 265/401 ext 0
+sweep 2 5 90.8 278/355 ext 0
+sweep 2 6 86.1 274/390 ext 0
+sweep 2 7 82.2 262/366 ext 0
+sweep 2 8 82.1 264/389 ext 0
+c2 0 116.3 2/2 streams ok ext 0
+c4 0 151.6 4/4 streams ok ext 0
+c8 0 157.6 8/8 streams ok ext 0
+c2 1 118.3 2/2 streams ok ext 0
+c4 1 148.2 4/4 streams ok ext 0
+c8 1 159.6 8/8 streams ok ext 0
+c2 2 116.3 2/2 streams ok ext 0
+c4 2 148.3 4/4 streams ok ext 0
+c8 2 157.0 8/8 streams ok ext 0
+{"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.45, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.3, "sweep_greedy_max": 97.36, "c2_agg": 116.28, "c2_streams_ok": true, "c4_agg": 148.34, "c4_streams_ok": true, "c8_agg": 157.57, "c8_streams_ok": true, "checks": {"sweep_greedy_tps": {"value": 89.45, "need": 85.101, "baseline": 89.58, "ok": true}, "sweep_mtp_accept": {"value": 0.7373, "need": 0.7004, "baseline": 0.7373, "ok": true}, "c2_agg": {"value": 116.28, "need": 111.359, "baseline": 117.22, "ok": true}, "c4_agg": {"value": 148.34, "need": 142.3385, "baseline": 149.83, "ok": true}, "c8_agg": {"value": 157.57, "need": 149.834, "baseline": 157.72, "ok": true}}}

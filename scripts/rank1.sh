@@ -3,7 +3,7 @@ set -euo pipefail
 export TF_DS_PROMPT_ALIAS=1
 export TF_DS_STREAMS=8
 export TF_DS_X3GM=1  # round3 x3gm (rank1 runs prompt chunks too: same env on both ranks)
-exec /home/joseyarashio/TensorFold-dsv41-zig/out.p21x3gm/bin/tf-dsv41-lanes \
+exec /home/joseyarashio/TensorFold-dsv41-zig/out.p23recallfix/bin/tf-dsv41-lanes \
   /home/joseyarashio/models/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw-nixlab \
   /home/joseyarashio/.cache/dsv41-1214-rank-cache/tf-ds-rank \
   1 2 10.100.184.2 29620 \
