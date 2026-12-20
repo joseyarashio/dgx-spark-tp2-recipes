@@ -1,0 +1,25 @@
+[01:19:36 +  0.0m] swap_baseline {"n1_mib": 1226.1, "n2_mib": 867.9}
+[01:19:38 +  0.1m] main_load_start {"minutes": 20.0}
+[01:21:32 +  1.9m] mark_revisit_A_fire {}
+[01:21:48 +  2.2m] burst1_fire {}
+[01:21:48 +  2.2m] burst1_start {"px_active": 7, "px_wait": 0}
+[01:22:10 +  2.6m] burst1_done {"status_by_prio": {"p2:200": 6, "p2:429": 10, "p0:200": 2}, "reject_wall_s": [0.005, 0.006, 0.007, 0.008, 0.008, 0.009, 0.009, 0.009, 0.009, 0.01], "p0_rejected": 0}
+[01:22:21 +  2.8m] mark_revisit_B_fire {}
+[01:23:25 +  3.8m] needle_fire {}
+[01:23:25 +  3.8m] needle_start {"est_tokens": 216126, "long_inflight": 2}
+[01:27:01 +  7.4m] needle_done {"found": true, "ttft": 212.32, "prompt_tokens": 252335, "min_n1_mem": 3.588428497314453, "min_n2_mem": 5.287864685058594}
+[01:28:17 +  8.7m] cancel100k_20_fire {}
+[01:29:47 + 10.2m] cancel100k_done {"after": 20.0, "cancelled": "prefill", "status": 200, "eng_conn_at_cancel": 8, "bad_lines": 0}
+[01:29:54 + 10.3m] cancel100k_40_fire {}
+[01:30:45 + 11.2m] cancel100k_done {"after": 40.0, "cancelled": "prefill", "status": 200, "eng_conn_at_cancel": 7, "bad_lines": 0}
+[01:32:37 + 13.0m] revisit_A_fire {}
+[01:33:01 + 13.4m] revisit_done {"session": "sess0_30k", "idle_s": 663, "prompt": 42178, "cached": 36864, "ttft": 5.901, "disk_reads": [[783.8, 36864], [804.3, 2048]]}
+[01:33:42 + 14.1m] burst2_fire {}
+[01:33:42 + 14.1m] burst2_start {"px_active": 7, "px_wait": 0}
+[01:33:55 + 14.3m] burst2_done {"status_by_prio": {"p0:200": 5, "p0:429": 1, "p1:429": 3, "p1:200": 3, "p2:200": 1, "p2:429": 5}, "reject_wall_s": [0.002, 0.003, 0.003, 0.003, 0.007, 0.008, 0.008, 0.009, 0.011], "p0_rejected": 1}
+[01:36:56 + 17.4m] revisit_B_fire {}
+[01:37:16 + 17.7m] revisit_done {"session": "sess1_50k", "idle_s": 882, "prompt": 63164, "cached": 61440, "ttft": 5.843, "disk_reads": [[1046.2, 61440], [1051.1, 2048]]}
+[01:39:38 + 20.1m] main_load_stop_admit {}
+[01:41:03 + 21.5m] main_load_done {}
+[01:41:51 + 22.3m] final_checks {"close_wait_8888_8889": 0, "probes": [0.094, 0.083, 0.086, 0.083, 0.088], "cutin_short_ttft": 1.444, "n1_mem": 3.360950469970703, "n1_swap": 1226.046875, "n2_mem": 4.886920928955078, "n2_swap": 867.8515625, "imprint_files": 4533}
+[01:41:51 + 22.3m] run_done {"elapsed_min": 22.3, "abort": []}

@@ -1,0 +1,12 @@
+2026-12-21 01:12:57 === P0 / restore time start; live a044c5b4/1693ce9e; tf 694a2c416a ===
+QUIET 30s at 01:13:26
+2026-12-21 01:14:16 serving stopped for the native build
+2026-12-21 01:15:36 native build rc=0 (80.25 s 3226424 KB)
+2026-12-21 01:16:34 live 16a8c79b/d1564bf1 (expect 16a8c79b/d1564bf1)
+2026-12-21 01:41:51 scenario rc=0 ([01:41:51 + 22.3m] run_done {"elapsed_min": 22.3, "abort": []})
+2026-12-21 01:42:21 restore times: {"in place": {"rank0_us": {"n": 62, "p50": 143, "p90": 154, "max": 178}, "follower_wait_us": {"n": 62, "p50": 1137, "p90": 2921, "max": 4666}, "tokens_max": 155648}, "copied": {"rank0_us": {"n": 14, "p50": 286, "p90": 368, "max": 370}, "follower_wait_us": {"n": 14, "p50": 1235, "p90": 2620, "max": 2731}, "tokens_max": 155648}, "recalled": {"rank0_us": {"n": 19, "p50": 1111, "p90": 1681, "max": 6052}, "follower_wait_us": {"n": 19, "p50": 12, "p90": 19, "max": 2484}, "tokens_max": 61440}}
+2026-12-21 01:42:22 P0: {"arm": "r1_p24rt", "recalls": 19, "p0_all": {"n": 22, "p50": 0.22, "p90": 4.67}, "p0_near_recall": {"n": 2, "p50": 3.43, "p90": 4.83}, "p0_no_recall": {"n": 20, "p50": 0.21, "p90": 4.67}}
+2026-12-21 01:42:22 verdict: recalled restores {'n': 19, 'p50': 12, 'p90': 19, 'max': 2484} ; P0 near {'n': 2, 'p50': 3.43, 'p90': 4.83} vs no-recall {'n': 20, 'p50': 0.21, 'p90': 4.67};P0_OK;
+2026-12-21 01:42:22 restore served p24
+2026-12-21 01:43:20 final live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e)
+2026-12-21 01:43:20 === runner exit ===

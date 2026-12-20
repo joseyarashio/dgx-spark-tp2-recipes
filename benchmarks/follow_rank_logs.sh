@@ -3,7 +3,7 @@
 # Runs until $1/DONE exists. Output: $1/ts_rank0.log, $1/ts_rank1.log (filtered to recall/restore/cache lines).
 D=$1
 W=joseyarashio@10.100.184.1
-F='from disk|tokens to disk|prompt cache: [0-9]+ tokens, resumed|follower could not|rank1_held|follow_refused|kept state'
+F='restore [0-9]+ tokens|from disk|tokens to disk|prompt cache: [0-9]+ tokens, resumed|follower could not|rank1_held|follow_refused|kept state'
 ( while [ ! -e "$D/DONE" ]; do docker logs -f -t --since "$(date -u +%Y-%m-%dT%H:%M:%S)" dsv41-rank0 2>&1 | grep --line-buffered -E "$F" >> "$D/ts_rank0.log"; sleep 2; done ) &
 ( while [ ! -e "$D/DONE" ]; do ssh -o BatchMode=yes $W "docker logs -f -t --since \$(date -u +%Y-%m-%dT%H:%M:%S) dsv41-rank1 2>&1" < /dev/null | grep --line-buffered -E "$F" >> "$D/ts_rank1.log"; sleep 2; done ) &
 while [ ! -e "$D/DONE" ]; do sleep 20; done
