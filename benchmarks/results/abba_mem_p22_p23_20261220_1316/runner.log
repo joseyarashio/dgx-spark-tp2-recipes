@@ -1,0 +1,32 @@
+2026-12-20 13:16:26 === ABBA memory p22/p23 start; live md5 3a2389a5/b510cad7; n1 4.65 GiB swap 2.15 GiB, n2 4.46 GiB ===
+QUIET 30s at 13:16:56
+2026-12-20 13:16:56 [r1_p22] restart (p22); n1 4.67 GiB swap 2.15 GiB, n2 4.49 GiB
+2026-12-20 13:18:01 [r1_p22] live md5 72f543f2/b28e5e08 (expect 72f543f2/b28e5e08)
+2026-12-20 13:21:02 [r1_p22] idle 3 min done; n1 5.39 GiB swap 1.16 GiB, n2 6.68 GiB; imprint 3507
+2026-12-20 13:42:24 [r1_p22] scenario rc=0 ([13:42:23 + 21.4m] run_done {"elapsed_min": 21.4, "abort": []}); n1 3.47 GiB swap 1.16 GiB, n2 4.81 GiB
+2026-12-20 13:43:24 [r1_p22] learned-to-disk 127 from-disk 14 crash 0; imprint 3634
+QUIET 30s at 13:43:54
+2026-12-20 13:43:54 [r2_p23] restart (p23); n1 3.49 GiB swap 1.16 GiB, n2 4.91 GiB
+2026-12-20 13:44:52 [r2_p23] live md5 3a2389a5/b510cad7 (expect 3a2389a5/b510cad7)
+2026-12-20 13:47:53 [r2_p23] idle 3 min done; n1 5.42 GiB swap 1.16 GiB, n2 6.71 GiB; imprint 3634
+2026-12-20 14:12:15 [r2_p23] scenario rc=0 ([14:12:14 + 24.4m] run_done {"elapsed_min": 24.4, "abort": []}); n1 3.45 GiB swap 1.16 GiB, n2 4.69 GiB
+2026-12-20 14:13:15 [r2_p23] learned-to-disk 126 from-disk 16 crash 0; imprint 3760
+QUIET 30s at 14:13:45
+2026-12-20 14:13:45 [r3_p23] restart (p23); n1 3.54 GiB swap 1.16 GiB, n2 4.70 GiB
+2026-12-20 14:14:45 [r3_p23] live md5 3a2389a5/b510cad7 (expect 3a2389a5/b510cad7)
+2026-12-20 14:17:46 [r3_p23] idle 3 min done; n1 5.36 GiB swap 1.16 GiB, n2 6.69 GiB; imprint 3760
+2026-12-20 14:39:30 [r3_p23] scenario rc=0 ([14:39:29 + 21.7m] run_done {"elapsed_min": 21.7, "abort": []}); n1 3.27 GiB swap 1.16 GiB, n2 4.54 GiB
+2026-12-20 14:40:30 [r3_p23] learned-to-disk 125 from-disk 22 crash 0; imprint 3885
+QUIET 30s at 14:41:00
+2026-12-20 14:41:00 [r4_p22] restart (p22); n1 3.36 GiB swap 1.16 GiB, n2 4.61 GiB
+2026-12-20 14:42:00 [r4_p22] live md5 72f543f2/b28e5e08 (expect 72f543f2/b28e5e08)
+2026-12-20 14:45:00 [r4_p22] idle 3 min done; n1 5.37 GiB swap 1.16 GiB, n2 6.74 GiB; imprint 3885
+2026-12-20 15:06:18 [r4_p22] scenario rc=0 ([15:06:17 + 21.3m] run_done {"elapsed_min": 21.3, "abort": []}); n1 3.41 GiB swap 1.16 GiB, n2 4.74 GiB
+2026-12-20 15:07:19 [r4_p22] learned-to-disk 118 from-disk 21 crash 0; imprint 4003
+2026-12-20 15:07:19 verdict: VERDICT NO_BINARY_EFFECT memory differences within the A/A band (drift/state, not the fix)
+2026-12-20 15:08:18 p23 restored for service: live md5 3a2389a5/b510cad7
+2026-12-20 15:08:18 watchdog timer started; live md5 3a2389a5/b510cad7
+2026-12-20 15:08:18 === runner exit ===
+Triggered job: ABBA 記憶體對照 p22 vs p23 結論 (2c47a13180d0)
+  Next run: 2026-12-20T16:16:20.462243+08:00
+  Ran now: succeeded.

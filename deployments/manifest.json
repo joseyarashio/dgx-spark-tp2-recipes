@@ -10,19 +10,19 @@
     "cpu_pinning": "5-9,15-19 (10x Cortex-X925 Super-Cores)"
   },
   "cryptographic_hashes": {
-    "recipe_commit": "7d0ce95698c6c656a1a5c9780b823140f8aa3321",
-    "engine_commit": "5ac7943105c2808331b2f8fc21308bb16d415af9",
+    "recipe_commit": "6b3152d83635480a7ec81640dce54c17b8f7107c",
+    "engine_commit": "d420189a9977ffcc7a90fd007f651b633f282973",
     "patchset_sha256": "4a33c4cb07a1a01be75362f246f4661f2b81958cd57e2bb6bdf06bf92768c4cd",
     "kernel_manifest_sha256": "23910cedc7772d855a3bbd9eccd4404c73a96f2ad4ec8cbe9865a267d7c47c33",
-    "launch_config_sha256": "c356500fcf3c5954b23abb087b11ece85d20db153cea7e227d7fd943ff488870",
+    "launch_config_sha256": "33b6c06ff88ba32cbf1bb63c0d1a9667301d04c213e879b9497c703a1e276530",
     "proxy_sha256": "6003532d013978d1e010e723206dbe542fc2a5d494d2756a5e96bc03bf52b6e3"
   },
   "engine_binaries": {
-    "rank0_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p23recallfix/native/bin/tensorfold-native",
-    "rank0_tensorfold_native_sha256": "ae4abbd18ffe780006eaf1c96cfec92b3273b221f6df0a7796662d52a414f310",
-    "rank1_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p23recallfix/bin/tf-dsv41-lanes",
-    "rank1_tf_dsv41_lanes_sha256": "0fada6028a387fce9e1dbf7504ce1f472720688f833e62b4c2d8d6f5540fa857",
-    "node2_tf_dsv41_lanes_sha256": "0fada6028a387fce9e1dbf7504ce1f472720688f833e62b4c2d8d6f5540fa857",
+    "rank0_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p24ack/native/bin/tensorfold-native",
+    "rank0_tensorfold_native_sha256": "62ac2ec71d1bce47be036d1c2ed591aac908f1b0ba1ba1b98d089fa4fdc160f0",
+    "rank1_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p24ack/bin/tf-dsv41-lanes",
+    "rank1_tf_dsv41_lanes_sha256": "44f2cf617c7442d10f7542c9fff9c38ccce407f5c8cfeda26b40cbd01abb4db7",
+    "node2_tf_dsv41_lanes_sha256": "44f2cf617c7442d10f7542c9fff9c38ccce407f5c8cfeda26b40cbd01abb4db7",
     "rank1_binary_synced": true
   },
   "model_checkpoint": {
@@ -43,14 +43,14 @@
     ]
   },
   "memory_audit_ledger": {
-    "measured_at": "2026-12-20 03:16:45 +0800",
-    "rank0_engine_active_gib": 105.97,
+    "measured_at": "2026-12-20 21:06:21 +0800",
+    "rank0_engine_active_gib": 105.95,
     "parallel_slots": 8,
     "kv_pool_allocated_tokens": 2097152,
     "host_prompt_cache_budget_gib": 2.0,
     "cuda_graph_lru_cap": 128,
-    "node1_available_memory_gib": 3.68,
-    "node2_available_memory_gib": 5.06,
+    "node1_available_memory_gib": 3.25,
+    "node2_available_memory_gib": 4.95,
     "engram_mode": "O_DIRECT Linux AIO from local NVMe (203 GB tables)"
   }
 }

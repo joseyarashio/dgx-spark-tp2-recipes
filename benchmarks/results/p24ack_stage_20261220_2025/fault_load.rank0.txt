@@ -1,0 +1,2 @@
+warning: dsv41: a follower could not read back the learned 24576 tokens; the prompt runs from 0
+info: prompt cache: read 24576 learned tokens from disk

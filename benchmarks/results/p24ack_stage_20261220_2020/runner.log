@@ -1,0 +1,15 @@
+2026-12-20 20:20:33 === p24-ack stage start; live 3a2389a5/b510cad7; tf d420189a99 ===
+QUIET 30s at 20:21:02
+2026-12-20 20:21:11 serving stopped; n1 116.31 GiB
+2026-12-20 20:22:32 native build rc=0 (80.81 s 3226004 KB)
+2026-12-20 20:22:34 built rank0 a044c5b4 rank1 1693ce9e
+2026-12-20 20:23:30 [base] live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e); rank0 restarts 0, rank1 0
+2026-12-20 20:23:40 repro 1 rc=0 (GREEN)
+2026-12-20 20:23:50 repro 2 rc=2 (PRECONDITION NOT MET)
+2026-12-20 20:23:50 FAIL: repro 2 rc=2 -> restore p23
+2026-12-20 20:24:48 restore live md5 3a2389a5/b510cad7 (expect 3a2389a5/b510cad7)
+2026-12-20 20:24:49 timer started; live md5 3a2389a5/b510cad7
+2026-12-20 20:24:49 === runner exit ===
+Triggered job: p24-ack 階段驗證結論 (62254e8989ae)
+  Next run: 2026-12-20T21:35:29.414397+08:00
+  Ran now: succeeded.

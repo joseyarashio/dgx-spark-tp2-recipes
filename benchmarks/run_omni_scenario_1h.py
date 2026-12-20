@@ -37,7 +37,8 @@ args = ap.parse_args()
 OUT = os.path.abspath(args.out)
 os.makedirs(OUT, exist_ok=True)
 PILOT = args.pilot
-ML_MIN = 4.0 if PILOT else 37.0          # main-load minutes
+ML_MIN = 4.0 if PILOT else float(os.environ.get("SCN_ML_MIN", "37"))  # main-load minutes (SCN_ML_MIN: shorter A/B arms)
+MAIN_ONLY = os.environ.get("SCN_MAIN_ONLY") == "1"  # skip preflight/standard/M blocks: main load only (memory A/B arms)
 DRAIN_MIN = 1.0 if PILOT else 3.0
 rnd = random.Random(int(os.environ.get("SCN_SEED", "20261115")))  # ABBA runs use a fresh seed so no prior Imprint holds its prompts
 lock = threading.Lock()
@@ -1129,18 +1130,19 @@ def main():
     time.sleep(3)
     summary = {"env": env}
     try:
-        summary["preflight"] = preflight()
-        pf = summary["preflight"]
-        if not (pf["int_effort_400"] and pf["xhigh_200"] and pf["malformed_json_4xx"]) or bad_lines:
-            event("preflight_failed")
-        if not ABORT.is_set():
+        if not MAIN_ONLY:
+            summary["preflight"] = preflight()
+            pf = summary["preflight"]
+            if not (pf["int_effort_400"] and pf["xhigh_200"] and pf["malformed_json_4xx"]) or bad_lines:
+                event("preflight_failed")
+        if not ABORT.is_set() and not MAIN_ONLY:
             summary["standard"] = standard_front()
         for name, fn in (("M1", m1_entry), ("M3", m3_rewrite), ("M6", m6_loop)):
-            if ABORT.is_set():
+            if ABORT.is_set() or MAIN_ONLY:
                 break
             event(f"{name}_start")
             fn()
-        if not ABORT.is_set():
+        if not ABORT.is_set() and not MAIN_ONLY:
             # M2 (levels), M4 (tool choice / budget) and M5 (10-turn history) overlap
             event("M245_start")
             ths = [threading.Thread(target=f, daemon=True) for f in (m2_levels, m4_toolchoice, m5_history)]

@@ -1,0 +1,2 @@
+info: prompt cache: read 24576 learned tokens from disk
+warning: dsv41: a follower could not restore a kept state of 24576 tokens; the prompt runs from 0

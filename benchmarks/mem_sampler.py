@@ -15,6 +15,7 @@ os.makedirs(OUT, exist_ok=True)
 F = ["MemAvailable", "MemFree", "Cached", "Buffers", "AnonPages", "Shmem", "SUnreclaim", "SReclaimable", "Mlocked",
      "PageTables", "VmallocUsed", "SwapTotal", "SwapFree", "Unevictable"]
 n2 = {}
+VMSTAT = {"pswpin", "pswpout", "pgscan_kswapd", "pgsteal_kswapd", "pgscan_direct", "allocstall_normal", "compact_stall", "pgmajfault", "workingset_refault_file", "workingset_refault_anon"}
 
 
 def meminfo(text):
@@ -80,6 +81,12 @@ def main():
         while time.time() - t0 < DUR and not os.path.exists(os.path.join(OUT, "STOP")):
             t = time.time()
             row = {"ts": round(t, 1), "t": round(t - t0, 1), "n1": meminfo(open("/proc/meminfo").read())}
+            vm = {}
+            for l in open("/proc/vmstat"):
+                k, _, v = l.partition(" ")
+                if k in VMSTAT:
+                    vm[k] = int(v)
+            row["vm"] = vm  # cumulative counters: diff consecutive rows (swap-out, kswapd/direct reclaim, compaction)
             if pid:
                 row["rank0"] = proc_status(pid)
             try:

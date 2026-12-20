@@ -1,0 +1,29 @@
+2026-12-20 20:25:58 === p24-ack stage start; live 3a2389a5/b510cad7; tf d420189a99 ===
+QUIET 30s at 20:26:27
+2026-12-20 20:26:27 native build skipped (SKIP_BUILD=1, built from d420189a99)
+2026-12-20 20:26:28 built rank0 a044c5b4 rank1 1693ce9e
+2026-12-20 20:27:27 [base1] live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e); rank0 restarts 0, rank1 0
+2026-12-20 20:27:37 repro 1 rc=0 (GREEN)
+2026-12-20 20:28:38 [base2] live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e); rank0 restarts 0, rank1 0
+2026-12-20 20:28:49 repro 2 rc=0 (GREEN)
+2026-12-20 20:29:47 [base3] live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e); rank0 restarts 0, rank1 0
+2026-12-20 20:29:58 repro 3 rc=0 (GREEN)
+2026-12-20 20:30:56 [fault_load] live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e); rank0 restarts 0, rank1 0
+1
+2026-12-20 20:31:18 [fault_load] repro rc=0 (GREEN)
+2026-12-20 20:31:18 [fault_load] rank1 refused:       1 follow_refused": "InjectedFault" ; rank0: 1 fail-closed lines, 1 recalls
+2026-12-20 20:31:19 [fault_load] health 1, answers correct 1, restarts rank0 0 rank1 0
+2026-12-20 20:32:18 [fault_restore] live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e); rank0 restarts 0, rank1 0
+1
+2026-12-20 20:32:39 [fault_restore] repro rc=0 (GREEN)
+2026-12-20 20:32:39 [fault_restore] rank1 refused:       1 follow_refused": "InjectedFault" ; rank0: 1 fail-closed lines, 1 recalls
+2026-12-20 20:32:40 [fault_restore] health 1, answers correct 1, restarts rank0 0 rank1 0
+2026-12-20 20:33:41 [main] live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e); rank0 restarts 0, rank1 0
+2026-12-20 20:58:29 [main] scenario rc=0 ([20:58:29 + 21.8m] run_done {"elapsed_min": 21.8, "abort": []})
+2026-12-20 20:59:31 [main] {"abort": [], "main_valid": [298, 341], "s4_dsml": [0, 33], "n1_min": 3.229, "n1_lt30_s": 0, "swap_growth": -0.001, "learned": 127, "recalled": 23, "fail_closed": 0, "rank1_refused": 0, "crash": 0}; restarts rank0 0 rank1 0
+2026-12-20 20:59:31 PASS: p24-ack stays serving (a044c5b4/1693ce9e)
+2026-12-20 20:59:31 timer started; live md5 a044c5b4/1693ce9e
+2026-12-20 20:59:31 === runner exit ===
+Triggered job: p24-ack 階段驗證結論 (62254e8989ae)
+  Next run: 2026-12-20T21:35:29.414397+08:00
+  Ran now: succeeded.

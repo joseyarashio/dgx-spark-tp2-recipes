@@ -1,0 +1,29 @@
+From ada76757910e87cf3c5bcc4e3f1eff4b2231b28a Mon Sep 17 00:00:00 2001
+From: Johnny Lee <6802342+joseyarashio@users.noreply.github.com>
+Date: Sun, 20 Dec 2026 20:05:45 +0800
+Subject: [PATCH] dsv41 lanes: deinit frees a recalled state's staged parts
+ (its device buffer is unset until fillOpen places it)
+
+---
+ zig/src/families/dsv41/lanes.zig | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+diff --git a/zig/src/families/dsv41/lanes.zig b/zig/src/families/dsv41/lanes.zig
+index e2299c6adc..b415e84ba1 100644
+--- a/zig/src/families/dsv41/lanes.zig
++++ b/zig/src/families/dsv41/lanes.zig
+@@ -363,7 +363,10 @@ pub const Lanes = struct {
+     /// Tells rank 1 to stop, then frees the host state (the model is the caller's).
+     pub fn deinit(self: *Lanes) void {
+         for (self.snaps.items) |sn| {
+-            sn.buf.free();
++            // a state read back from disk and never placed has its parts on the host (its device buffer is unset)
++            if (sn.staged_a) |a| self.gpa.free(a);
++            if (sn.staged_b) |b| self.gpa.free(b);
++            if (sn.staged_a == null) sn.buf.free();
+             self.gpa.destroy(sn);
+         }
+         self.snaps.deinit(self.gpa);
+-- 
+2.43.0
+
