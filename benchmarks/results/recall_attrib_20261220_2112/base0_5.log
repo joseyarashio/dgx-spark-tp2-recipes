@@ -1,0 +1,29 @@
+{
+ "A": "clobberA_1797773584074247239",
+ "truth_A": "983",
+ "truth_B": "434",
+ "1_A_cold": [
+  0,
+  "983"
+ ],
+ "2_A_warm": [
+  12288,
+  "983"
+ ],
+ "3_B": [
+  24576,
+  "434"
+ ],
+ "disk_reads": [
+  "info: prompt cache: read 24576 learned tokens from disk"
+ ],
+ "4_A_warm": [
+  12288,
+  "434"
+ ],
+ "5_B_warm": [
+  24576,
+  "434"
+ ]
+}
+RED

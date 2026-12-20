@@ -1,0 +1,6 @@
+p20 {'RED': 5}
+p20fix {'GREEN': 5}
+base0 {'RED': 5}
+nostate {'GREEN': 5}
+p24 {'GREEN': 5}
+ATTRIB_OK
