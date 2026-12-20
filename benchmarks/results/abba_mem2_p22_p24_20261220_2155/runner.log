@@ -1,0 +1,32 @@
+2026-12-20 22:40:39 === ABBA mem2 p22/p24 start; live a044c5b4/1693ce9e; n1 4.93 GiB, n2 6.57 GiB ===
+QUIET 30s at 22:41:08
+2026-12-20 22:41:09 [r1_p22] restart (p22); n1 5.06 GiB, n2 6.69 GiB
+2026-12-20 22:42:07 [r1_p22] live md5 72f543f2/b28e5e08 (expect 72f543f2/b28e5e08)
+2026-12-20 22:45:07 [r1_p22] idle 3 min done; n1 5.34 GiB, n2 6.85 GiB
+2026-12-20 23:07:23 [r1_p22] scenario rc=0 ([23:07:23 + 22.3m] run_done {"elapsed_min": 22.3, "abort": []}); n1 3.45 GiB, n2 4.88 GiB
+2026-12-20 23:08:24 [r1_p22] learned 112 recalled 21; rank1_held lines 0, last 
+QUIET 30s at 23:08:53
+2026-12-20 23:08:54 [r2_p24] restart (p24); n1 3.53 GiB, n2 4.83 GiB
+2026-12-20 23:09:54 [r2_p24] live md5 a044c5b4/0abd0126 (expect a044c5b4/0abd0126)
+2026-12-20 23:12:55 [r2_p24] idle 3 min done; n1 5.41 GiB, n2 6.82 GiB
+2026-12-20 23:36:46 [r2_p24] scenario rc=0 ([23:36:45 + 23.8m] run_done {"elapsed_min": 23.8, "abort": []}); n1 3.45 GiB, n2 5.09 GiB
+2026-12-20 23:37:47 [r2_p24] learned 113 recalled 21; rank1_held lines 2, last {"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+QUIET 30s at 23:38:16
+2026-12-20 23:38:17 [r3_p24] restart (p24); n1 3.51 GiB, n2 4.99 GiB
+2026-12-20 23:39:15 [r3_p24] live md5 a044c5b4/0abd0126 (expect a044c5b4/0abd0126)
+2026-12-20 23:42:15 [r3_p24] idle 3 min done; n1 5.40 GiB, n2 6.83 GiB
+2026-12-21 00:03:43 [r3_p24] scenario rc=0 ([00:03:43 + 21.5m] run_done {"elapsed_min": 21.5, "abort": []}); n1 3.59 GiB, n2 4.97 GiB
+2026-12-21 00:04:44 [r3_p24] learned 115 recalled 23; rank1_held lines 4, last {"rank1_held": {"kept": 64, "kept_mib": 408, "staged": 0, "staged_mib": 0}}
+QUIET 30s at 00:05:13
+2026-12-21 00:05:14 [r4_p22] restart (p22); n1 3.54 GiB, n2 4.80 GiB
+2026-12-21 00:06:12 [r4_p22] live md5 72f543f2/b28e5e08 (expect 72f543f2/b28e5e08)
+2026-12-21 00:09:12 [r4_p22] idle 3 min done; n1 5.40 GiB, n2 6.79 GiB
+2026-12-21 00:30:58 [r4_p22] scenario rc=0 ([00:30:58 + 21.8m] run_done {"elapsed_min": 21.8, "abort": []}); n1 3.41 GiB, n2 5.06 GiB
+2026-12-21 00:32:00 [r4_p22] learned 107 recalled 21; rank1_held lines 0, last 
+2026-12-21 00:32:00 verdict: VERDICT n1 NO_BINARY_EFFECT effect min -0.255 GiB, median +0.059 GiB (p22 - p24); A/A spread of min 0.377 GiB;VERDICT n2 NO_BINARY_EFFECT effect min -0.030 GiB, median +0.065 GiB (p22 - p24); A/A spread of min 0.106 GiB;LEAK_SUSPECT;
+2026-12-21 00:32:00 restore served p24
+2026-12-21 00:32:59 final live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e)
+2026-12-21 00:32:59 === runner exit ===
+Triggered job: 第 4 項：雙節點記憶體 ABBA p22 vs p24 結論 (b913094c2750)
+  Next run: 2026-12-21T01:25:33.692605+08:00
+  Ran now: succeeded.

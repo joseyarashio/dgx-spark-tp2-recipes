@@ -1,0 +1,26 @@
+{
+ "env": {
+  "pilot": false,
+  "start": "2026-12-20 21:52:53",
+  "proxy_sha": "6003532d",
+  "imprint_files": 4082
+ },
+ "final": {
+  "close_wait_8888_8889": 0,
+  "probes": [
+   0.093,
+   0.084,
+   0.085,
+   0.084,
+   0.092
+  ],
+  "cutin_short_ttft": 0.652,
+  "n1_mem": 3.471729278564453,
+  "n1_swap": 1221.91796875,
+  "n2_mem": 4.8738555908203125,
+  "n2_swap": 867.8515625,
+  "imprint_files": 4140
+ },
+ "abort": [],
+ "elapsed_min": 21.5
+}

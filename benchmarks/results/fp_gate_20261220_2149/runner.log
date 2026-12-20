@@ -1,0 +1,16 @@
+2026-12-20 21:49:25 === fp gate start; live a044c5b4/1693ce9e ===
+QUIET 30s at 21:49:54
+2026-12-20 21:50:53 [ctl_base0] live 9d66561e/6180e0b8
+2026-12-20 22:14:25 [ctl_base0] scenario rc=0 ([22:14:25 + 21.5m] run_done {"elapsed_min": 21.5, "abort": []})
+2026-12-20 22:14:25 [ctl_base0] {'s8_n': 32, 's8_fail': 2, 'by': {'cold|cold|ok': 6, 'warm|cold|ok': 9, 'warm|warm|ok': 15, 'warm|warm|FAIL': 2}, 's4_dsml': [0, 24], 'recalled': 12, 'learned': 115, 'abort': []}
+QUIET 30s at 22:14:53
+2026-12-20 22:15:53 [p24] live a044c5b4/1693ce9e
+2026-12-20 22:39:38 [p24] scenario rc=0 ([22:39:38 + 21.7m] run_done {"elapsed_min": 21.7, "abort": []})
+2026-12-20 22:39:38 [p24] {'s8_n': 31, 's8_fail': 0, 'by': {'cold|cold|ok': 6, 'warm|warm|ok': 25}, 's4_dsml': [0, 29], 'recalled': 28, 'learned': 116, 'abort': []}
+2026-12-20 22:39:38 verdict: GATE_VALID;P24_CLEAN;
+2026-12-20 22:39:38 restore p24
+2026-12-20 22:40:36 final live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e)
+2026-12-20 22:40:36 === runner exit ===
+Triggered job: 第 3 項：指紋污染閘門結論 (f47353ef6839)
+  Next run: 2026-12-20T23:04:22.066741+08:00
+  Ran now: succeeded.

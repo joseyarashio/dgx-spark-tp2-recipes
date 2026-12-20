@@ -40,7 +40,8 @@ PILOT = args.pilot
 ML_MIN = 4.0 if PILOT else float(os.environ.get("SCN_ML_MIN", "37"))  # main-load minutes (SCN_ML_MIN: shorter A/B arms)
 MAIN_ONLY = os.environ.get("SCN_MAIN_ONLY") == "1"  # skip preflight/standard/M blocks: main load only (memory A/B arms)
 DRAIN_MIN = 1.0 if PILOT else 3.0
-rnd = random.Random(int(os.environ.get("SCN_SEED", "20261115")))  # ABBA runs use a fresh seed so no prior Imprint holds its prompts
+SEED = int(os.environ.get("SCN_SEED", "20261115"))
+rnd = random.Random(SEED)  # ABBA runs use a fresh seed so no prior Imprint holds its prompts
 lock = threading.Lock()
 ABORT = threading.Event()
 STOP_ADMIT = threading.Event()
@@ -917,7 +918,52 @@ def s7():
     return record(r, cancel_stage=stage, proxy_release_s=rel)
 
 
-SCEN = [(s1, 40), (s2, 15), (s3a, 8), (s3b, 7), (s4, 10), (s5, 5), (s7, 10)]  # S6 runs on its own worker
+# ---------------------------------------------------------------- S8: per-request context fingerprint (contamination gate)
+# Review item 3 (p23-recallfix dual review): a DSML leak is only one symptom of a request resumed from another one's
+# state. S8 asks a question whose answer lives only in this request's own corpus: the default cap of class k, read off
+# the corpus itself (truth computed here). A warm resume from the wrong rows answers with another corpus's value. Corpora
+# are a few fixed ones (warm hits, disk recalls after eviction) at 2K-22K tokens, plus per-request fresh ones (cold).
+FP_CORPORA = {}
+
+
+def fp_corpus(name, tokens):
+    if name not in FP_CORPORA:
+        FP_CORPORA[name] = code_corpus(tokens, name)
+    return FP_CORPORA[name]
+
+
+def fp_truth(corpus, k):
+    m = re.findall(r"class (Svc_\S+?_(\d+)):\n    def __init__\(self, cap: int = (\d+)\)", corpus)
+    for _, i, cap in m:
+        if int(i) == k:
+            return cap
+    return None
+
+
+def s8():
+    if rnd.random() < 0.7:
+        tier = rnd.choice([2000, 12000, 22000])
+        name = f"fp_{SEED}_{tier}_{rnd.randint(0, 2)}"  # 9 shared corpora: warm hits and recalls
+        tag = "warm"
+    else:
+        tier = rnd.choice([2000, 12000])
+        name = f"fpc_{time.time_ns()}"
+        tag = "cold"
+    corpus = fp_corpus(name, tier) if tag == "warm" else code_corpus(tier, name)
+    n = corpus.count("class ")
+    k = rnd.randint(0, max(0, min(n - 1, 8)))  # an early class: its rows lie in every resumed prefix
+    truth = fp_truth(corpus, k)
+    body = {"messages": [{"role": "system", "content": "You are a senior systems engineer reviewing clustered code."},
+                         {"role": "user", "content": f"Codebase:\n```python\n{corpus}\n```\nQuestion: What is the default cap of class Svc_{name}_{k}? Number only."}],
+            "max_tokens": 16, "reasoning_effort": "none", "temperature": 0, "stream": False}
+    r = chat(body, priority=rnd.choice([1, 2]), scenario="S8", tag=tag)
+    got = re.findall(r"\d+", r["content"] or "")
+    cached = ((r.get("usage") or {}).get("prompt_tokens_details") or {}).get("cached_tokens") or 0
+    return record(r, valid=r["status"] == 200, fp_truth=truth, fp_got=got[0] if got else None, fp_ok=bool(got) and got[0] == truth,
+                  fp_cached=cached, fp_name=name, fp_k=k)
+
+
+SCEN = [(s1, 40), (s2, 15), (s3a, 8), (s3b, 7), (s4, 10), (s5, 5), (s7, 10)] + ([(s8, 10)] if os.environ.get("SCN_FP", "1") == "1" else [])  # S6 runs on its own worker; S8 fingerprint (SCN_FP=0 off)
 
 
 def worker(i, t_end):
