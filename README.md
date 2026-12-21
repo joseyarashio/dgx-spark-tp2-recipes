@@ -194,7 +194,7 @@ Four runs on 2026-12-15 (1017, 1214, 1214, 1017), each from an empty Imprint: Om
 - Fingerprint gate (`results/fp_gate_20261220_2149`): the positive control (placement undone) answers 2 of 32 wrong from cached state; the fix 0 of 31.
 - p26 stage (`results/p26_stage_20261221_1414`), serving configuration: repro GREEN; four injected faults (rank 1 load, restore, partial restore; rank 0 partial restore) all answer correctly from 0 with no restart; 20 min main load S8 fingerprints 0/22 wrong (11 cached), S4 0/23; ownership by id 171/171 events matched, final 61/61; Node 1 MemAvailable min 3.347 GiB, no swap growth; link-loss drill: rank 1 killed, the watchdog restored the pair in 359 s.
 
-**Known limits:** the in-flight request at a rank loss is dropped; link loss is detected only by the watchdog's 5 min tick (no receive deadline on the lane link); rank 0's own exit path after a rank 1 kill was not captured. Count-based ownership checks failed twice for rule reasons before the id-based check (`benchmarks/g3_ids.py`) replaced them. Imprint states learned before p25 are relearned on use.
+**Known limits:** the in-flight request at a rank loss is dropped; link loss is detected only by the watchdog's 5 min tick (no receive deadline on the lane link); rank 0's own exit path after a rank 1 kill was not captured. Count-based ownership checks failed twice for rule reasons before the id-based check (`benchmarks/g3_ids.py`) replaced them. Imprint states learned before p25 are relearned on use. Responses served by p20–p23 before the fix may have used another request's cached rows; per the owner's decision (2026-12-21) they are not retroactively investigated.
 
 ## Host services (P16 consolidated, 2026-11-09)
 
