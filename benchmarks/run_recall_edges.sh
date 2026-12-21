@@ -21,8 +21,10 @@ rc0() { docker inspect -f '{{.RestartCount}}' dsv41-rank0; }
 rc1() { $SSH $W "docker inspect -f '{{.RestartCount}}' dsv41-rank1" < /dev/null; }
 cp -p "$R0" "$TOP/rank0.sh.served"; $SSH $W "cat $R1" < /dev/null > "$TOP/rank1.sh.served"
 OUTD=$(grep -o 'out\.[a-z0-9]*' "$TOP/rank0.sh.served" | head -1)
-sed 's#^exec #export TF_DS_RECALL_VERIFY=1\nexec #' "$TOP/rank1.sh.served" > "$TOP/rank1.sh.cand"; cp "$TOP/rank0.sh.served" "$TOP/rank0.sh.cand"
-sed "s#$OUTD#out.p25ablate#; s#^exec #export TF_DS_RECALL_ABLATE=base0\nexec #" "$TOP/rank0.sh.served" > "$TOP/rank0.sh.base0"
+sed 's#^exec #export TF_DS_RECALL_VERIFY=1\nexec #' "$TOP/rank1.sh.served" > "$TOP/rank1.sh.cand"
+grep -q -- "--learn-dir" "$TOP/rank0.sh.served" || { echo "no --learn-dir in rank0.sh"; exit 1; }; cp "$TOP/rank0.sh.served" "$TOP/rank0.sh.cand"
+mkdir -p $H/.cache/dsv41-imprint-scratch-ablate
+sed "s#$OUTD#out.p25ablate#; s#--learn-dir [^ ]*#--learn-dir $H/.cache/dsv41-imprint-scratch-ablate#; s#^exec #export TF_DS_RECALL_ABLATE=base0\nexec #" "$TOP/rank0.sh.served" > "$TOP/rank0.sh.base0"
 sed "s#$OUTD#out.p25ablate#; s#^exec #export TF_DS_RECALL_ABLATE=base0\nexec #" "$TOP/rank1.sh.served" > "$TOP/rank1.sh.base0"
 put() { cp "$TOP/rank0.sh.$1" "$R0"; cat "$TOP/rank1.sh.$1" | $SSH $W "cat > $R1"; cp "$TOP/rank1.sh.$1" "$R1"; bash -n "$R0" && $SSH $W "bash -n $R1" < /dev/null; }
 restart() {

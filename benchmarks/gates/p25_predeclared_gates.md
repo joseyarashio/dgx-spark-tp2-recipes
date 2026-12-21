@@ -1,4 +1,5 @@
-# Predeclared gates (committed before any p25 run; reviewers Fable 5.2 + Astra 6.3 asked for rules fixed in advance)
+# Predeclared gates for p25 (first version febab91 committed before the first p25 run; amendments below are dated and
+# committed before the run they apply to; reviewers Fable 5.2 + Astra 6.3)
 
 Applies to every run from p25 on. Thresholds are relative to the run's own measurements or to the engine's own
 state counts; no slot counts.
@@ -16,7 +17,7 @@ state counts; no slot counts.
 - Sensitivity: the same test on the nostate ablation must produce at least one same=false (else the check is blind
   and G2 is reported as UNVERIFIED, not PASS).
 
-## G3 ownership / leak (hard) — amended 2026-12-21 11:45, before the p25 main rerun
+## G3 ownership / leak (hard) — amendment 1 (af3f045, 11:40), superseded by amendment 2 below
 Original rule (first p25 stage, p25_stage_20261221_1052): every rank1_held line <= max rank 0 state count within
 +-5 s. It FAILED there (7 lines) and that result stands for that run. Why the rule was wrong: rank 0 evicts several
 states in one pass and logs its count once after; rank 1 logs at every single drop, so the first lines of a drop burst
@@ -37,3 +38,27 @@ Amended rule (applies to the rerun and later):
 ## G5 latency (reported)
 - Restore and recall waits from the log-only timing lines: p50 / p90 / max per kind.
 - P0 probes and burst P0 rejections reported separately; a burst P0 429 is listed, not hidden by probe counts.
+
+## Amendment 2 (2026-12-21, after review_p25_g3_20261221, before the p25 main rerun) — applies to the rerun and later
+- G3 is scored by benchmarks/g3_score.py (counter-aligned, not clock-aligned):
+  (a) rank 1 drops == rank 0's final evicted counter + rank 0's failed-recall drops;
+  (b) the k-th drop vs the first rank 0 line with evicted E >= k: rank 1's count after that pass's remaining drops lies in
+      [states - added_in_pass, states];
+  (c) at passes that only dropped, that count equals rank 0's states exactly, and MiB within 1 at the pass's last drop;
+      >= 10 such points;
+  (d) a final rank1_held line after the load drains (a final probe request forces one eviction) satisfying (b)/(c),
+      staged 0;
+  (e) self-test: the same logs with rank 1 +1 from the middle drop must FAIL.
+  Any missing comparison -> UNVERIFIED (not PASS). Rescored on p25_stage_20261221_1052 (post hoc): 0 violations, 24
+  equality points, (d) UNVERIFIED (no final probe), self-test FAIL as required.
+- G1 repro: run after a restart before the main load. If the first repro right after a DSKV version change or a learn-dir
+  purge returns rc=2 (nothing on disk yet: precondition), a second repro after a restart must be GREEN; any rc=1 fails.
+- G2 is carried from p25_stage_20261221_1052 (same binaries 9ea34149/4a6ef180: 78/78 same; nostate 2/8 differ). The
+  main load runs WITHOUT TF_DS_RECALL_VERIFY and without any TF_DS_RECALL_* variable (serving configuration); G5 latency
+  from this rerun is the serving number.
+- Serving env: after the rerun, `docker inspect` env of both containers must hold no TF_DS_RECALL_* variable.
+- Ablation builds use a scratch learn dir (~/.cache/dsv41-imprint-scratch-ablate), never the serving one. Two v2 files the
+  nostate arm wrote into the serving dir (d28c0653593e565d, 1c4c12d43f918271, 03:09/03:10 UTC) were deleted on both nodes.
+- G6 link-loss drill (hard): with the cluster watchdog timer on, kill rank 1's container during a request. Pass: the pair
+  serves again within 10 min with no manual action, both containers run the p25 md5s, and a repro after recovery is GREEN
+  (rc=2 allowance as in G1). Reported: whether rank 0 logged the linkLost line or exited another way, the restart path.
