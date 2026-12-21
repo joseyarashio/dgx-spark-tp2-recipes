@@ -1,0 +1,9 @@
+r1_p24 {'c2_agg': 113.25, 'c4_agg': 147.04, 'c8_agg': 156.26, 'sweep_greedy_tps': 89.39, 'c2_need': 111.359}
+r2_p23 {'c2_agg': 115.74, 'c4_agg': 145.02, 'c8_agg': 157.73, 'sweep_greedy_tps': 89.14, 'c2_need': 111.359}
+r3_p24 {'c2_agg': 118.76, 'c4_agg': 147.69, 'c8_agg': 157.0, 'sweep_greedy_tps': 88.85, 'c2_need': 111.359}
+r4_p23 {'c2_agg': 116.94, 'c4_agg': 145.48, 'c8_agg': 156.83, 'sweep_greedy_tps': 89.18, 'c2_need': 111.359}
+c2_agg: p24 [113.25, 118.76] p23 [115.74, 116.94] -> no binary order
+c4_agg: p24 [147.04, 147.69] p23 [145.02, 145.48] -> no binary order
+c8_agg: p24 [156.26, 157.0] p23 [157.73, 156.83] -> no binary order
+sweep_greedy_tps: p24 [89.39, 88.85] p23 [89.14, 89.18] -> no binary order
+VERDICT NO_BINARY_EFFECT

@@ -1,0 +1,11 @@
+2026-12-21 01:50:34 === p24-ack full regression start; model DeepSeek-V4.1-Flash-1214-TF; live md5 a044c5b4 (expect a044c5b4); X3GM env rank0=1 rank1=1; imprint-1214 states 4533; n1 5.31 GiB, n2 6.73 GiB, swap n1 1.20 GiB, swap n2 0.85 GiB; rank0 0 rank1 0 ===
+2026-12-21 02:40:17 scenario rc=0 ([02:40:16 + 49.7m] run_done {"elapsed_min": 49.7, "abort": []}); n1 3.25 GiB, n2 4.14 GiB, swap n1 1.20 GiB, swap n2 0.85 GiB
+2026-12-21 02:40:17 summary rc=0
+2026-12-21 02:44:18 decode gate rc=1 ({"verdict": "fail", "sweep_prompts_clean": 9, "sweep_greedy_tps": 88.61, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 81.56, "sweep_greedy_max": 96.84, "c2_agg": 109.92, "c2_streams_ok": true, "c4_agg": 144.69, "c4_streams_ok": true, "c8_agg": 154.68, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-21 02:54:19 idle tail end: n1 3.28 GiB, n2 4.20 GiB, swap n1 1.20 GiB, swap n2 0.85 GiB
+2026-12-21 02:54:20 crash lines since start: rank0 0 rank1 0; rank0 0 rank1 0; OOM kills n1 0 n2 0
+2026-12-21 02:54:21 === done; p24-ack left serving ===
+2026-12-21 02:54:21 === runner exit ===
+Triggered job: p24-ack 乾淨完整回歸結論 (c39621929165)
+  Next run: 2026-12-21T03:24:11.550341+08:00
+  Ran now: succeeded.

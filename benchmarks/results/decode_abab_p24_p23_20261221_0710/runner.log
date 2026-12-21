@@ -1,0 +1,17 @@
+2026-12-21 07:10:14 === decode ABAB p24/p23 start; live a044c5b4/1693ce9e ===
+QUIET 30s at 07:10:43
+2026-12-21 07:11:42 [r1_p24] live a044c5b4/1693ce9e; cool 44/44 C
+2026-12-21 07:15:37 [r1_p24] gate rc=0; "sweep_greedy_tps":  "c2_agg":  "c4_agg":  "c8_agg":  ; c2 reps 113.2/122.0/109.7/; n1 >=2350 MHz 100.0%
+QUIET 30s at 07:16:06
+2026-12-21 07:17:05 [r2_p23] live 3a2389a5/b510cad7; cool 49/50 C
+2026-12-21 07:21:00 [r2_p23] gate rc=0; "sweep_greedy_tps":  "c2_agg":  "c4_agg":  "c8_agg":  ; c2 reps 116.3/115.7/114.8/; n1 >=2350 MHz 100.0%
+QUIET 30s at 07:21:29
+2026-12-21 07:22:27 [r3_p24] live a044c5b4/1693ce9e; cool 50/50 C
+2026-12-21 07:26:22 [r3_p24] gate rc=0; "sweep_greedy_tps":  "c2_agg":  "c4_agg":  "c8_agg":  ; c2 reps 113.4/118.8/118.8/; n1 >=2350 MHz 70.1%
+QUIET 30s at 07:26:51
+2026-12-21 07:27:50 [r4_p23] live 3a2389a5/b510cad7; cool 49/50 C
+2026-12-21 07:31:45 [r4_p23] gate rc=0; "sweep_greedy_tps":  "c2_agg":  "c4_agg":  "c8_agg":  ; c2 reps 116.9/117.9/114.6/; n1 >=2350 MHz 88.1%
+2026-12-21 07:31:45 verdict: VERDICT NO_BINARY_EFFECT
+2026-12-21 07:31:45 restore p24
+2026-12-21 07:32:43 final live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e)
+2026-12-21 07:32:43 === runner exit ===
