@@ -176,7 +176,7 @@ Four runs on 2026-12-15 (1017, 1214, 1214, 1017), each from an empty Imprint: Om
 
 ## Imprint recall fix: p20 → p26 (2026-12-20/21)
 
-**Status:** p26 serves since 2026-12-21 14:58 (rank 0 `out.p26` md5 `2534a882`, rank 1 `79a3e243`; engine fork branch `p23-recallfix` @ `5e2053e74a`). Release tag pending the final external review (Fable 5.2 + Astra 6.3) and the capacity A/B.
+**Status:** p26 serves since 2026-12-21 14:58 (rank 0 `out.p26` md5 `2534a882`, rank 1 `79a3e243`; engine fork branch `p23-recallfix` @ `5e2053e74a`). Binaries: fork pre-release [`dgx-spark-tp2-p26-recallfix-rc1`](https://github.com/joseyarashio/TensorFold/releases/tag/dgx-spark-tp2-p26-recallfix-rc1) (sha256 native `355bf51f…`, lanes `725e765a…`). Final release tag pending the external review (Fable 5.2 + Astra 6.3) and the capacity A/B.
 
 **The bug (present since the NVMe Imprint port, fork commit `262249bf38`, i.e. p20 and later; not in upstream TensorFold, which has no `families/dsv41`).** A prompt state read back from disk (`snapReadFn`) was placed at pool base 0 on rank 0, and its compressed rows were imported over whatever kept state already held those rows; rank 1 imported its half at a placeholder base on `snap_load` and never restored its own state part. A later request resuming the overwritten state answered from another request's rows. Deterministic repro (`benchmarks/repro_recall_clobber.py`): p20 RED 5/5.
 
