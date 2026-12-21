@@ -1,0 +1,17 @@
+2026-12-21 10:19:47 === state-part test start; N=3; live a044c5b4/1693ce9e ===
+2026-12-21 10:22:36 [p24 1] live a044c5b4/1693ce9e seed rc=0 check rc=0 SAME
+2026-12-21 10:25:25 [p24 2] live a044c5b4/1693ce9e seed rc=0 check rc=0 SAME
+2026-12-21 10:28:13 [p24 3] live a044c5b4/1693ce9e seed rc=0 check rc=0 SAME
+2026-12-21 10:31:02 [nostate 1] live 9d66561e/6180e0b8 seed rc=0 check rc=0 SAME
+2026-12-21 10:33:51 [nostate 2] live 9d66561e/6180e0b8 seed rc=0 check rc=0 SAME
+2026-12-21 10:36:39 [nostate 3] live 9d66561e/6180e0b8 seed rc=0 check rc=0 SAME
+2026-12-21 10:39:27 [base0 1] live 9d66561e/6180e0b8 seed rc=0 check rc=0 SAME
+2026-12-21 10:42:15 [base0 2] live 9d66561e/6180e0b8 seed rc=0 check rc=0 SAME
+2026-12-21 10:45:01 [base0 3] live 9d66561e/6180e0b8 seed rc=0 check rc=0 SAME
+2026-12-21 10:45:01 p24 {'SAME': 3};nostate {'SAME': 3};base0 {'SAME': 3};VERDICT STATEPART_UNSEEN (no observable effect in this test);
+2026-12-21 10:45:01 restore p24
+2026-12-21 10:46:01 final live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e)
+2026-12-21 10:46:01 === runner exit ===
+Triggered job: 審查條件 2：rank1 state part 必要性測試結論 (7f8f7478ced4)
+  Next run: 2026-12-21T11:19:44.362029+08:00
+  Ran now: succeeded.

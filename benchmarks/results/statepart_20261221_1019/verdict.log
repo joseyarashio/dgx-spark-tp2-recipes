@@ -1,0 +1,4 @@
+p24 {'SAME': 3}
+nostate {'SAME': 3}
+base0 {'SAME': 3}
+VERDICT STATEPART_UNSEEN (no observable effect in this test)

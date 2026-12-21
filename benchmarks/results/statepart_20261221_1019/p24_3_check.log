@@ -1,0 +1,4 @@
+{"B": "statepartB_1797820011480871685", "recalls": ["info: prompt cache: read 14336 learned tokens from disk"], "same": true, "first_diff_char": null}
+COLD: Svc_statepartB_1797820011480871685_0 cap=687 drain=39 | Svc_statepartB_1797820011480871685_1 cap=741 drain=46 | Svc_statepartB_1797820011480871685_2 cap=685 drain=27 | Svc_statepartB_1797820011480871685_3 cap=476 drain=24 | Svc_statepartB_1797820011480871685_4 cap=886 drain=24 | Svc_statepartB_1797820011480871685_5 cap=326 drain=4 | Svc_statepartB_1797820011480871685_6 cap=17 drain=22 | Svc_statepartB_
+WARM: Svc_statepartB_1797820011480871685_0 cap=687 drain=39 | Svc_statepartB_1797820011480871685_1 cap=741 drain=46 | Svc_statepartB_1797820011480871685_2 cap=685 drain=27 | Svc_statepartB_1797820011480871685_3 cap=476 drain=24 | Svc_statepartB_1797820011480871685_4 cap=886 drain=24 | Svc_statepartB_1797820011480871685_5 cap=326 drain=4 | Svc_statepartB_1797820011480871685_6 cap=17 drain=22 | Svc_statepartB_
+SAME

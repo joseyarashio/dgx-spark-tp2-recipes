@@ -1,0 +1,26 @@
+{
+ "B": "statepartB_1797819674543089535",
+ "cold": {
+  "cached": 0,
+  "prompt": 16388,
+  "content": "Svc_statepartB_1797819674543089535_0 cap=672 drain=64\nSvc_statepartB_1797819674543089535_1 cap=983 drain=61\nSvc_statepartB_1797819674543089535_2 cap=278 drain=4\nSvc_statepartB_1797819674543089535_3 cap=419 drain=53\nSvc_statepartB_1797819674543089535_4 cap=930 drain=15\nSvc_statepartB_1797819674543089535_5 cap=189 drain=13\nSvc_statepartB_1797819674543089535_6 cap=612 drain=47\nSvc_statepartB_"
+ },
+ "learned": [
+  "info: prompt cache: learned 14336 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/91aad01afddcf7ae, 19447808 bytes)"
+ ],
+ "C": {
+  "cached": 0,
+  "prompt": 16388,
+  "content": "Svc_statepartC_1797819744085534335_0 cap=421 drain=7\nSvc_statepartC_1797819744085534335_1 cap=338 drain=52\nSvc_statepartC_1797819744085534335_2 cap=112 drain=57\nSvc_statepartC_1797819744085534335_3 cap=348 drain=32\nSvc_statepartC_1797819744085534335_4 cap=869 drain=15\nSvc_statepartC_1797819744085534335_5 cap=357 drain=51\nSvc_statepartC_1797819744085534335_6 cap=764 drain=38\nSvc_statepartC_"
+ },
+ "warm": {
+  "cached": 14336,
+  "prompt": 16388,
+  "content": "Svc_statepartB_1797819674543089535_0 cap=672 drain=64\nSvc_statepartB_1797819674543089535_1 cap=983 drain=61\nSvc_statepartB_1797819674543089535_2 cap=278 drain=4\nSvc_statepartB_1797819674543089535_3 cap=419 drain=53\nSvc_statepartB_1797819674543089535_4 cap=930 drain=15\nSvc_statepartB_1797819674543089535_5 cap=189 drain=13\nSvc_statepartB_1797819674543089535_6 cap=612 drain=47\nSvc_statepartB_"
+ },
+ "recalls": [
+  "info: prompt cache: read 14336 learned tokens from disk"
+ ],
+ "same": true,
+ "first_diff_char": null
+}
