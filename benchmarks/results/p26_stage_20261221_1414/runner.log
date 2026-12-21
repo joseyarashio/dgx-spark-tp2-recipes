@@ -1,0 +1,34 @@
+2026-12-21 14:14:58 === p26-ownlog stage; tf 5e2053e74a; gates ee4b5f5 2026-12-21 14:14:31 +0800 ===
+QUIET 30s at 14:16:03
+2026-12-21 14:16:23 serving stopped for build
+2026-12-21 14:17:47 build -> out.p26 rc=0 (84.34 s 3234256 KB)
+2026-12-21 14:17:48 p26 md5 2534a882/79a3e243
+2026-12-21 14:18:46 [repro1] live 2534a882/79a3e243
+2026-12-21 14:18:57 [repro 1] rc=0 GREEN
+2026-12-21 14:19:55 [f_load] live 2534a882/79a3e243
+2026-12-21 14:20:17 [f_load] repro rc=0, answers ok 1, fail-closed lines 1, restarts 0/0 (before 0/0)
+2026-12-21 14:21:15 [f_restore] live 2534a882/79a3e243
+2026-12-21 14:21:37 [f_restore] repro rc=0, answers ok 1, fail-closed lines 1, restarts 0/0 (before 0/0)
+2026-12-21 14:22:35 [f_late] live 2534a882/79a3e243
+2026-12-21 14:22:57 [f_late] repro rc=0, answers ok 1, fail-closed lines 1, restarts 0/0 (before 0/0)
+2026-12-21 14:23:57 [f_r0] live 2534a882/79a3e243
+2026-12-21 14:24:18 [f_r0] repro rc=0, answers ok 1, fail-closed lines 1, restarts 0/0 (before 0/0)
+2026-12-21 14:25:18 [verify_1] live 2534a882/79a3e243
+2026-12-21 14:25:29 [verify 1] repro GREEN; restore_verify: 4 same, 0 differ
+2026-12-21 14:26:29 [verify_2] live 2534a882/79a3e243
+2026-12-21 14:26:41 [verify 2] repro GREEN; restore_verify: 4 same, 0 differ
+2026-12-21 14:27:42 [main] live 2534a882/79a3e243
+2026-12-21 14:50:47 [main] scenario rc=0 ([14:50:47 + 21.0m] run_done {"elapsed_min": 21.0, "abort": []})
+2026-12-21 14:52:17 [drain probe 1] rank1_held lines since load end: 55
+2026-12-21 14:52:38 [G3 counts, reported] {"drops": 55, "evicted_final": 55, "extra_drops": 0, "violations": [], "unverified": [], "eq_points": 43, "final": {"rank1_kept": 61, "rank0_states": 61}, "verdict": "PASS", "self_test": {"verdict_with_plus1": "FAIL", "violations": 45}}
+2026-12-21 14:52:38 [G3 by id] {"r0_events": 171, "r1_events": 171, "r0_final": 61, "r1_final": 61, "r1_extra": [], "r0_only": [], "r0_only_never_on_r1": 0, "follow_refused": 0, "violations": [], "unverified": [], "verdict": "PASS", "self_test": "FAIL"}
+2026-12-21 14:52:39 [main] {"abort": [], "s8": {"n": 22, "n_cached": 11, "wrong_cached": 0, "wrong_cold": 0}, "s4_dsml_valid": [0, 23], "recalls": 13, "restores": 84, "g3": "PASS", "mem": {"n1_min": 3.347, "s_lt30": 0, "swap_growth_mib": 0.0}, "g4": "PASS", "hard_ok": true}; restarts 0/0 (before 0/0)
+2026-12-21 14:52:47 [G6] killed dsv41-rank1 at 2026-12-21T06:52:39
+2026-12-21 14:58:39 [G6] recovered=1 in 359 s; live 2534a882/79a3e243; inflight: ERR RemoteProtocolError('Server disconnected without sending a response.')
+2026-12-21 14:58:39 [G6] rank0 lines: 
+2026-12-21 14:58:40 ALL HARD GATES PASS: p26 (2534a882/79a3e243) stays serving
+2026-12-21 14:58:41 p26 stays serving: 2534a882/79a3e243, env r0: 0 r1: 0
+2026-12-21 14:58:41 === runner exit ===
+Triggered job: p26-ownlog 階段驗證結論 (8ff10054a9f5)
+  Next run: 2026-12-21T15:29:55.275392+08:00
+  Ran now: succeeded.

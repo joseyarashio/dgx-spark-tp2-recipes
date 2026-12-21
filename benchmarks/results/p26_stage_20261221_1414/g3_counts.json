@@ -1,0 +1,1 @@
+{"drops": 55, "evicted_final": 55, "extra_drops": 0, "violations": [], "unverified": [], "eq_points": 43, "final": {"rank1_kept": 61, "rank0_states": 61}, "verdict": "PASS", "self_test": {"verdict_with_plus1": "FAIL", "violations": 45}}

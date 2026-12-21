@@ -1,0 +1,1 @@
+{"abort": [], "s8": {"n": 22, "n_cached": 11, "wrong_cached": 0, "wrong_cold": 0}, "s4_dsml_valid": [0, 23], "recalls": 13, "restores": 84, "g3": "PASS", "mem": {"n1_min": 3.347, "s_lt30": 0, "swap_growth_mib": 0.0}, "g4": "PASS", "hard_ok": true}

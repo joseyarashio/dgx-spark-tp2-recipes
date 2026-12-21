@@ -1,0 +1,3 @@
+G1 repro+faults PASS; G2 PASS (8 same, sensitivity carried)
+main + G3 by id PASS; G4 PASS
+G6 PASS
