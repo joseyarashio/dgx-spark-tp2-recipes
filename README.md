@@ -174,6 +174,28 @@ Four runs on 2026-12-15 (1017, 1214, 1214, 1017), each from an empty Imprint: Om
 - **Worse or to watch:** uncached prefill +8.9% (1214 makes more parallel tool calls, so conversations grow faster). Seen once, in one run only: one DSML leak with one unparsable tool argument (a reply cut at 3000 tokens), one reply with 20 tool calls, one P0 rejected in a burst.
 - **Caveat:** a runner bug (`quiet()` reused the loop variable `i`) made run 3 reuse run 2's Imprint, so cache-dependent items (D1–D4, revisit) are excluded from the verdict.
 
+## Imprint recall fix: p20 → p26 (2026-12-20/21)
+
+**Status:** p26 serves since 2026-12-21 14:58 (rank 0 `out.p26` md5 `2534a882`, rank 1 `79a3e243`; engine fork branch `p23-recallfix` @ `5e2053e74a`). Release tag pending the final external review (Fable 5.2 + Astra 6.3) and the capacity A/B.
+
+**The bug (present since the NVMe Imprint port, fork commit `262249bf38`, i.e. p20 and later; not in upstream TensorFold, which has no `families/dsv41`).** A prompt state read back from disk (`snapReadFn`) was placed at pool base 0 on rank 0, and its compressed rows were imported over whatever kept state already held those rows; rank 1 imported its half at a placeholder base on `snap_load` and never restored its own state part. A later request resuming the overwritten state answered from another request's rows. Deterministic repro (`benchmarks/repro_recall_clobber.py`): p20 RED 5/5.
+
+**Fix (fork commits, oldest first):**
+- `5ac7943105` recalled state placed in a free extent; rank 1 stages rows until `snap_restore` names the extent, then restores its own part
+- `3b049d8764`, `ada7675791`, `d420189a99` followers answer `snap_load` / `snap_restore`; any rank that cannot complete makes the prompt run from 0 (fail closed); staged buffers freed on every path
+- `459df61faa` lane wire version handshake (mixed old/new ranks refuse to start)
+- `bf29b1f2b2` an ack transport error stops the rank (exit 70, the watchdog restarts the pair) instead of serving with unknown rank state
+- `fb4c8fff85` DSKV file version 2: states learned by earlier builds are not read back (they may hold clobbered rows); header part sizes checked
+- `645efcce5c`, `668e255858`, `5e2053e74a` test hooks and log-only lines (fault injection, restore timing, ownership by state id)
+
+**Evidence** (all gates predeclared in `benchmarks/gates/p25_predeclared_gates.md`, amendments dated and committed before the run they apply to):
+- Attribution (`results/recall_attrib_20261220_2112`): p20 RED 5/5, fix GREEN 5/5; undoing the placement half RED 5/5.
+- Rank 1 state part: a byte-for-byte check of the restored slot (`TF_DS_RECALL_VERIFY`) is 8/8 same on the fix and differs on 2 of 8 restores with rank 1's restore removed (`results/p25_stage_20261221_1052`). An answer-level test could not see this (`results/statepart_20261221_1019`).
+- Fingerprint gate (`results/fp_gate_20261220_2149`): the positive control (placement undone) answers 2 of 32 wrong from cached state; the fix 0 of 31.
+- p26 stage (`results/p26_stage_20261221_1414`), serving configuration: repro GREEN; four injected faults (rank 1 load, restore, partial restore; rank 0 partial restore) all answer correctly from 0 with no restart; 20 min main load S8 fingerprints 0/22 wrong (11 cached), S4 0/23; ownership by id 171/171 events matched, final 61/61; Node 1 MemAvailable min 3.347 GiB, no swap growth; link-loss drill: rank 1 killed, the watchdog restored the pair in 359 s.
+
+**Known limits:** the in-flight request at a rank loss is dropped; link loss is detected only by the watchdog's 5 min tick (no receive deadline on the lane link); rank 0's own exit path after a rank 1 kill was not captured. Count-based ownership checks failed twice for rule reasons before the id-based check (`benchmarks/g3_ids.py`) replaced them. Imprint states learned before p25 are relearned on use.
+
 ## Host services (P16 consolidated, 2026-11-09)
 
 User units live in `systemd/` and are installed to `~/.config/systemd/user/` (linger enabled):
