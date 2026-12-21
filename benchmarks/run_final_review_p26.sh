@@ -3,7 +3,7 @@
 # the result files, runs both reviewers, commits the reviews. Read-only for serving.
 set -u
 H=/home/joseyarashio; B=$H/dgx-spark-tp2-recipes/benchmarks
-while systemctl --user is-active -q recall-edges || systemctl --user is-active -q capacity-abba; do sleep 60; done
+sleep 120; while systemctl --user is-active -q recall-edges || systemctl --user is-active -q capacity-abba || systemctl --user is-active -q recall-edges2; do sleep 60; done
 D=$B/results/review_p26_final_$(date +%Y%m%d)
 mkdir -p $D; cd $D
 cp $B/results/review_p25_g3_20261221/run_review.py .

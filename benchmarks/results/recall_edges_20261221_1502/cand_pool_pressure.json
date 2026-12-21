@@ -1,0 +1,102 @@
+{
+ "P": "edgeP_1797837423588426210",
+ "Q": "edgeQ_1797837423588427170",
+ "seed": [
+  {
+   "name": "edgeP_1797837423588426210",
+   "k": 0,
+   "truth": "968",
+   "got": "968",
+   "cached": 0,
+   "ok": true,
+   "wall": 7.4,
+   "prompt": 16464
+  },
+  {
+   "name": "edgeQ_1797837423588427170",
+   "k": 0,
+   "truth": "399",
+   "got": "399",
+   "cached": 0,
+   "ok": true,
+   "wall": 12.28,
+   "prompt": 30506
+  }
+ ],
+ "cases": {
+  "pool_pressure": {
+   "rows": [
+    {
+     "name": "edgeP_1797837423588426210",
+     "k": 8,
+     "truth": "75",
+     "got": "75",
+     "cached": 14336,
+     "ok": true,
+     "wall": 194.67,
+     "prompt": 16464
+    },
+    {
+     "name": "edgeQ_1797837423588427170",
+     "k": 8,
+     "truth": "947",
+     "got": "947",
+     "cached": 28672,
+     "ok": true,
+     "wall": 195.68,
+     "prompt": 30506
+    },
+    {
+     "name": "edgeF0_1797837500783168464",
+     "k": 2,
+     "truth": "739",
+     "got": "739",
+     "cached": 0,
+     "ok": true,
+     "wall": 50.07,
+     "prompt": 117904
+    },
+    {
+     "name": "edgeF1_1797837500783169216",
+     "k": 2,
+     "truth": "17",
+     "got": "17",
+     "cached": 0,
+     "ok": true,
+     "wall": 100.23,
+     "prompt": 117904
+    },
+    {
+     "name": "edgeF2_1797837500783169472",
+     "k": 2,
+     "truth": "152",
+     "got": "152",
+     "cached": 0,
+     "ok": true,
+     "wall": 150.34,
+     "prompt": 117904
+    },
+    {
+     "name": "edgeF3_1797837500783169680",
+     "k": 2,
+     "truth": "910",
+     "got": "910",
+     "cached": 0,
+     "ok": true,
+     "wall": 201.24,
+     "prompt": 117904
+    }
+   ],
+   "log": {
+    "recalls": 2,
+    "restores": [
+     "recalled",
+     "recalled"
+    ],
+    "fail_closed": 0,
+    "context_full": 0,
+    "stale": 0
+   }
+  }
+ }
+}

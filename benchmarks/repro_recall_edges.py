@@ -10,7 +10,9 @@ the prefixes on disk from the seed phase). Each case answers fingerprint questio
   pool_pressure   : concurrent fresh cold prompts sized from the engine's own pool (from /health: context / parallel)
                     to fill it, then P and Q recalled
 Output JSON per case: rows (truth, got, cached, ok), plus rank 0 log lines (recalls, restores, fail-closed).
-Exit 0 if every fingerprint is right in every case (cold or warm), 1 otherwise, 2 if a precondition failed.
+Every case also keeps a victim corpus V (8K, fresh) in RAM before the case and asks it again after (it should be warm):
+a recall placed over V's rows (the bug) makes that answer wrong. Exit 0 if every fingerprint is right in every case (cold
+or warm, victim included), 1 otherwise, 2 if a precondition failed.
 usage: repro_recall_edges.py seed|check STATE.json
 """
 import json, random, re, subprocess, sys, threading, time
@@ -90,6 +92,10 @@ def main():
     case = phase
     P, Q = st["P"], st["Q"]
     since = time.strftime("%Y-%m-%dT%H:%M:%S")
+    # victim: a fresh corpus kept in RAM first (rank 0 places it from pool base 0 after the restart), asked again after the
+    # case: a recall placed over its rows (the bug, base0 control) makes the second answer wrong while it reads as cached
+    V = f"edgeV_{time.time_ns()}"
+    victim = [ask(V, 8000, 0)]
     if case == "shared":
         rows = par([(P, 14000, k) for k in (1, 2, 3, 4)])
     elif case == "two_recalls":
@@ -117,7 +123,10 @@ def main():
         th.join(); rows += res["fill"]
     else:
         print("unknown case"); sys.exit(2)
+    victim.append(ask(V, 8000, 9))
+    rows = rows + victim
     lg = logs(since)
+    lg["victim_cached"] = victim[1].get("cached")
     st.setdefault("cases", {})[case] = {"rows": rows, "log": lg}
     json.dump(st, open(path, "w"), indent=1)
     ok = all(r.get("ok") for r in rows)

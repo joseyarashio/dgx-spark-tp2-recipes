@@ -44,7 +44,6 @@ log "=== recall edge cases start; served $OUTD live $(live_md5)/$(live_md5_1) ==
 for arm in cand base0; do
   put $arm || exit 1
   for case in shared two_recalls live_writer cutin pool_pressure; do
-    [ $arm = base0 ] && [ $case != shared ] && [ $case != two_recalls ] && continue
     bash $H/.cache/round2-profile/quiet.sh > /dev/null
     restart "$TOP/start_${arm}_${case}_s.log" || exit 1
     "$PY" repro_recall_edges.py seed "$TOP/${arm}_$case.json" > "$TOP/${arm}_${case}_seed.log" 2>&1 || { log "[$arm $case] seed failed"; continue; }

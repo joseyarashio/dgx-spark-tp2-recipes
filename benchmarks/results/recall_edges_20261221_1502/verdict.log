@@ -1,0 +1,8 @@
+cand shared 0 0 0
+cand two_recalls 0 0 0
+cand live_writer 0 0 0
+cand cutin 0 0 0
+cand pool_pressure 0 0 0
+base0 shared 0 0 0
+base0 two_recalls 0 0 0
+VERDICT EDGES_OK | control NOT_SENSITIVE
