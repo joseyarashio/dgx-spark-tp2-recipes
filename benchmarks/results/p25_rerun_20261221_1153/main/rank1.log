@@ -1,0 +1,304 @@
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+NOTE: CUDA Forward Compatibility mode ENABLED.
+  Using CUDA 13.3 driver version 610.43.02 with kernel driver version 580.178.04.
+  See https://docs.nvidia.com/deploy/cuda-compatibility/ for details.
+
+info: the prompt pass's scratch in shared regions (TF_DS_PROMPT_ALIAS)
+info: rank cache: 95.1 GiB of expert entries read whole in 8.1 s
+RDMA rank 1 peer 0 rail 0: gid_index=3 path_mtu=5
+RDMA rank 1 peer 0 rail 1: gid_index=3 path_mtu=5
+info: x3gm: on (rank 1, TF_DS_X3GM v3): prompt chunks' routed experts through x3gm (48 SMs; CTAs an SM gate/up 2, down 2)
+info: the prompt pass's scratch: 25 buffers of 2841 MiB in shared regions of 1212 MiB (TF_DS_PROMPT_ALIAS)
+{"rank": 1, "loaded_s": 24.7, "pool": 2097152, "drafts": true, "arena_used": 4368567760, "arena_reserved": 4454354176}
+[rank1-debug] snap_persist received: id=1, key=92c4455586620232, at=2048, base=0, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(1) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=2, key=88ca5f23517b4cb0, at=14336, base=57344, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(2) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=3, key=b66961d75244bce7, at=26624, base=108544, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(3) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=4, key=6c89f780f5add116, at=2048, base=241664, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(4) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=5, key=d80a8e2716f65f62, at=2048, base=282624, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(5) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=6, key=e306371f25d01499, at=2048, base=323584, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(6) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=7, key=cbce017f3a78c9fa, at=36864, base=169984, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(7) found, writing .r1.bin
+info: dsv41: CUDA graphs: 64 kept
+[rank1-debug] snap_persist received: id=8, key=6066254a5c2d460d, at=12288, base=364544, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(8) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=9, key=85e17da28f59d987, at=2048, base=430080, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(9) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=10, key=5327c3c7aaa41892, at=12288, base=413696, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(10) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=11, key=554cd49bb4824755, at=2048, base=536576, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(11) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=12, key=3710a0471af6bd86, at=61440, base=471040, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(12) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=13, key=9350bd226b0ebb40, at=98304, base=577536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(13) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=15, key=790041977a950fd9, at=14336, base=821248, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(15) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=16, key=c080ce7672b39935, at=26624, base=870400, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(16) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=17, key=474c928cdf7cd0f2, at=2048, base=722944, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(17) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=18, key=406b786b4446183b, at=2048, base=712704, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(18) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=19, key=64a926c333e2b50b, at=2048, base=763904, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(19) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=20, key=bbac8ad08c8e75ad, at=14336, base=935936, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(20) found, writing .r1.bin
+info: dsv41: CUDA graphs: 128 kept
+[rank1-debug] snap_persist received: id=22, key=6bc6cdd5ea21b32b, at=145408, base=987136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(22) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=23, key=5145cb93c2fb2d51, at=2048, base=1208320, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(23) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=24, key=b031a18fd51f7104, at=34816, base=1171456, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(24) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=25, key=7f42981dc8c1a0a3, at=2048, base=1503232, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(25) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=26, key=949a6804018a15b3, at=2048, base=1544192, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(26) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=27, key=0c7f23d3373973e4, at=2048, base=1585152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(27) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=28, key=d9a3940ea72eb8fa, at=2048, base=1622016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(28) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=29, key=d9b9886ebb7898bc, at=2048, base=1662976, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(29) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=30, key=7487c667bdc236e0, at=102400, base=1703936, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(30) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=31, key=fb04157e33b63176, at=251904, base=1249280, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(31) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=32, key=d647420c5763c56d, at=34816, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(32) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=33, key=0a17e37b9538d457, at=12288, base=1943552, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(33) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=34, key=6a3a104c0d66869f, at=2048, base=1992704, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(34) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=35, key=6549025ab358eaa0, at=2048, base=2048000, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(35) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=36, key=fdbb5a1221e6a03a, at=12288, base=2033664, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(36) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=37, key=bcf2fb2b2b996b99, at=14336, base=8192, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(37) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=39, key=a6dd9874c7b3c2db, at=102400, base=577536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(39) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=40, key=07312a9abe90ece8, at=2048, base=2088960, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(40) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=41, key=cea2426cf8bf770c, at=149504, base=987136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(41) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=42, key=e06005e7cf1eb5fa, at=24576, base=137216, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(42) found, writing .r1.bin
+{"rank1_held": {"kept": 42, "kept_mib": 267, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 41, "kept_mib": 261, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 40, "kept_mib": 255, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 39, "kept_mib": 248, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 38, "kept_mib": 242, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 37, "kept_mib": 235, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=44, key=60adb04aacdc7b2d, at=14336, base=274432, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(44) found, writing .r1.bin
+{"rank1_held": {"kept": 37, "kept_mib": 235, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 36, "kept_mib": 229, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=45, key=f8201991a2fb1801, at=110592, base=577536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(45) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=46, key=37c81089f5417e1a, at=149504, base=987136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(46) found, writing .r1.bin
+{"rank1_held": {"kept": 37, "kept_mib": 235, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=47, key=528c496c232066c0, at=149504, base=987136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(47) found, writing .r1.bin
+{"rank1_held": {"kept": 37, "kept_mib": 235, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 36, "kept_mib": 229, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 35, "kept_mib": 223, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=48, key=80d3293754f048e7, at=2048, base=0, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(48) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=49, key=da9e037347165425, at=2048, base=196608, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(49) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=50, key=f9e717bbad9384ce, at=2048, base=237568, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(50) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=51, key=0ab599247df49db4, at=2048, base=409600, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(51) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=52, key=ead4e0fee5e611cf, at=2048, base=931840, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(52) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=53, key=95a9cb3cf5c150f9, at=2048, base=55296, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(53) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=54, key=49959b99239f6bcf, at=114688, base=290816, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(54) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=55, key=28ba936bb5c7a838, at=14336, base=59392, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(55) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=56, key=8c32a105c686f8f5, at=153600, base=987136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(56) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=57, key=4a2e2dd13e91da1a, at=12288, base=102400, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(57) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=58, key=0a68bfeaba411857, at=102400, base=577536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(58) found, writing .r1.bin
+{"rank1_held": {"kept": 45, "kept_mib": 286, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=59, key=1a1cffe982604e20, at=110592, base=577536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(59) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=60, key=fb2abe353fb4cab6, at=12288, base=118784, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(60) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=61, key=2463ec898807b095, at=2048, base=163840, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(61) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=62, key=8fdb199ee185f34d, at=2048, base=172032, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(62) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=63, key=a92872620201e812, at=118784, base=577536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(63) found, writing .r1.bin
+{"rank1_held": {"kept": 49, "kept_mib": 312, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=64, key=3a72d3cc9d87b415, at=2048, base=180224, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(64) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=65, key=a91cd603b7ebe892, at=34816, base=198656, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(65) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=67, key=b7f369fa5f268130, at=12288, base=245760, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(67) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=68, key=03a42f3de8fd6ece, at=2048, base=184320, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(68) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=70, key=e1515f1f3d73844c, at=2048, base=262144, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(70) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=71, key=9b9eac240932e438, at=45056, base=1806336, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(71) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=72, key=78fc358db05ad107, at=155648, base=987136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(72) found, writing .r1.bin
+{"rank1_held": {"kept": 57, "kept_mib": 363, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=74, key=d619c559b49d3e41, at=2048, base=270336, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(74) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=75, key=e571679353263386, at=2048, base=544768, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(75) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=76, key=adef5b5a946a889b, at=2048, base=552960, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(76) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=77, key=21dd412a5253ba8d, at=2048, base=561152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(77) found, writing .r1.bin
+{"rank1_held": {"kept": 61, "kept_mib": 388, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 60, "kept_mib": 382, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=78, key=83a724369e987e6f, at=165888, base=987136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(78) found, writing .r1.bin
+warning: _index_score: a launch whose specialization no captured variant has runs variant fa1370b0f6cb (assumes less)
+[rank1-debug] snap_persist received: id=79, key=f4c2660895e80928, at=14336, base=731136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(79) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=80, key=fb9a30d5524bc7b7, at=2048, base=569344, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(80) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=81, key=b1b40afa5ef1dbeb, at=2048, base=747520, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(81) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=82, key=c47f521315ed1015, at=2048, base=755712, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(82) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=83, key=b6bdbb25b8388f05, at=26624, base=788480, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(83) found, writing .r1.bin
+{"rank1_held": {"kept": 65, "kept_mib": 414, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=84, key=35d018e2080cd73c, at=110592, base=577536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(84) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=85, key=d43038228cbdcc5b, at=118784, base=577536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(85) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=86, key=9733359a454b8a58, at=2048, base=466944, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(86) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=87, key=f8072371f8a95c9b, at=12288, base=837632, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(87) found, writing .r1.bin
+{"rank1_held": {"kept": 68, "kept_mib": 433, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=88, key=57deaaa50ad56fcc, at=155648, base=987136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(88) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=89, key=55110fa2509ee5c6, at=2048, base=768000, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(89) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=90, key=2117cdd5c1c169a2, at=169984, base=987136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(90) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=91, key=5687566aa47479cf, at=2048, base=854016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(91) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=92, key=74ff47b09c0b7f30, at=2048, base=862208, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(92) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=93, key=4523bbf55902c5f1, at=2048, base=899072, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(93) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=94, key=02e97b0f1837847f, at=2048, base=907264, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(94) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=95, key=3236d7983fdc8af7, at=47104, base=1806336, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(95) found, writing .r1.bin
+{"rank1_held": {"kept": 75, "kept_mib": 478, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=96, key=43e70a2c6cd85dd5, at=2048, base=915456, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(96) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=97, key=ae51edf92b3ae1a4, at=2048, base=923648, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(97) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=98, key=40d9c1ceacc0b731, at=12288, base=954368, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(98) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=99, key=ffa403ed1eb11140, at=65536, base=471040, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(99) found, writing .r1.bin
+{"rank1_held": {"kept": 78, "kept_mib": 497, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 77, "kept_mib": 490, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=100, key=930ceb8e745bd1c8, at=47104, base=1806336, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(100) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=101, key=5b7fcb80e64ec342, at=14336, base=970752, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(101) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=102, key=f4679876dddf48f4, at=2048, base=47104, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(102) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=103, key=33db25121b4a8014, at=2048, base=1191936, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(103) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=104, key=85ae213aef561767, at=2048, base=1200128, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(104) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=105, key=c44ce13684f81032, at=2048, base=1216512, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(105) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=106, key=f0729e1733131a71, at=2048, base=1224704, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(106) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=107, key=f61e2fc844b7a669, at=2048, base=1232896, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(107) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=108, key=f6ece14d402ab327, at=45056, base=1806336, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(108) found, writing .r1.bin
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=109, key=dc28e3f3c8babb43, at=53248, base=1806336, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(109) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=110, key=575588ba58aaba1b, at=2048, base=1927168, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(110) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=111, key=90d7aedeba1bffc9, at=2048, base=817152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(111) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=112, key=82b3189f63539acd, at=65536, base=471040, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(112) found, writing .r1.bin
+{"rank1_held": {"kept": 87, "kept_mib": 554, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=113, key=aecc4ba3ec0f1270, at=67584, base=471040, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(113) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=114, key=a2526c060da84d1d, at=2048, base=1241088, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(114) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=115, key=c461b301210e8f60, at=2048, base=1511424, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(115) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=116, key=33da9bb5c571f71e, at=2048, base=1519616, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(116) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=117, key=9aa23e728babced8, at=65536, base=471040, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(117) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=118, key=71900860ce3e9579, at=73728, base=471040, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(118) found, writing .r1.bin
+{"rank1_held": {"kept": 91, "kept_mib": 580, "staged": 0, "staged_mib": 0}}
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+[rank1-debug] snap_persist received: id=119, key=789c35364fda9898, at=118784, base=577536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(119) found, writing .r1.bin
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+info: dsv41: CUDA graphs: 256 kept
+[rank1-debug] snap_persist received: id=120, key=2dda7f28ff458c81, at=36864, base=1546240, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(120) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=121, key=bde2ba24beb87c5a, at=24576, base=1589248, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(121) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=122, key=a782eda4821df089, at=24576, base=1630208, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(122) found, writing .r1.bin
+[rank1-debug] snap_persist received: id=123, key=fedd88f218830062, at=24576, base=1671168, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(123) found, writing .r1.bin

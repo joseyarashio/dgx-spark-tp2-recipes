@@ -66,17 +66,27 @@ SCN_FP=1 SCN_MAIN_ONLY=1 SCN_ML_MIN=20 SCN_SEED=20261222 SCN_MODEL=current IMPRI
 log "[main] scenario rc=$? ($(tail -n 1 $TOP/main_scenario.log | cut -c1-140))"
 sleep 30
 LOAD_END=$(date -u +%Y-%m-%dT%H:%M:%S)
-# 3 final probe: fresh prompts kept into a full RAM cache force evictions after the load
-"$PY" - > "$TOP/final_probe.log" 2>&1 <<'PY'
-import httpx, time, random
+# 3 final probe: evictions happen when a kept state goes stale (a long fresh prompt writes over its rows) and the next
+# pass's lookup sweeps it; repeat (long fresh prompt, then a short one) until rank 1 logs a drop after LOAD_END (<= 4 rounds)
+probe_round() { "$PY" - "$1" >> "$TOP/final_probe.log" 2>&1 <<'PY'
+import httpx, time, random, sys
 c = httpx.Client(timeout=900)
-for i in range(3):
+def ask(n):
     r = random.Random(time.time_ns())
-    body = "\n".join(f"line {j}: value {r.randint(0, 10**9)}" for j in range(2400))
+    body = "\n".join(f"line {j}: value {r.randint(0, 10**9)}" for j in range(n))
     o = c.post("http://127.0.0.1:8888/v1/chat/completions", json={"model": "current", "messages": [{"role": "user", "content": f"{body}\nHow many lines? Number only."}],
                "max_tokens": 8, "reasoning_effort": "none", "temperature": 0}).json()
-    print(o["usage"]); time.sleep(3)
+    print(sys.argv[1], n, o["usage"]["prompt_tokens"], flush=True)
+ask(11000); time.sleep(2); ask(5); time.sleep(2); ask(5)
 PY
+}
+for p in 1 2 3 4; do
+  probe_round $p
+  sleep 3
+  n=$($SSH $W "docker logs --since $LOAD_END dsv41-rank1 2>&1 | grep -c rank1_held" < /dev/null)
+  log "[final probe $p] rank1_held lines since load end: $n"
+  [ "${n:-0}" -ge 1 ] && break
+done
 sleep 20; touch "$TOP/main/mem/STOP"; wait $MS
 docker logs --since $S dsv41-rank0 > "$TOP/main/rank0.log" 2>&1
 $SSH $W "docker logs --since $S dsv41-rank1 2>&1" < /dev/null > "$TOP/main/rank1.log"

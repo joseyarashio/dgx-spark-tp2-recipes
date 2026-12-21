@@ -1,0 +1,1 @@
+{"drops": 29, "evicted_final": 29, "extra_drops": 0, "violations": [], "unverified": ["(d) no rank1_held line after the load (final probe forced no drop)"], "eq_points": 24, "verdict": "UNVERIFIED", "self_test": {"verdict_with_plus1": "FAIL", "violations": 25}}

@@ -1,0 +1,15 @@
+2026-12-21 11:53:22 === p25 rerun start; gates fe697e0 2026-12-21 11:52:55 +0800 ===
+QUIET 30s at 11:53:51
+2026-12-21 11:54:51 [repro 1] live 9ea34149/4a6ef180, TF_DS_RECALL_* env r0: 0 r1: 0
+2026-12-21 11:55:01 [repro 1] rc=0 GREEN
+2026-12-21 11:55:59 [main] live 9ea34149/4a6ef180
+2026-12-21 12:21:55 [main] scenario rc=0 ([12:21:55 + 23.9m] run_done {"elapsed_min": 23.9, "abort": []})
+2026-12-21 12:23:31 [G3] {"drops": 29, "evicted_final": 29, "extra_drops": 0, "violations": [], "unverified": ["(d) no rank1_held line after the load (final probe forced no drop)"], "eq_points": 24, "verdict": "UNVERIFIED", "self_test": {"verdict_with_plus1": "FAIL", "violations": 25}}
+2026-12-21 12:23:31 [main] {"abort": [], "s8": {"n": 30, "n_cached": 10, "wrong_cached": 0, "wrong_cold": 0}, "s4_dsml_valid": [0, 17], "recalls": 7, "restores": 85, "g3": "UNVERIFIED", "mem": {"n1_min": 3.136, "s_lt30": 0, "swap_growth_mib": 5.1}, "g4": "PASS", "hard_ok": false}; restarts 0/0 (before 0/0)
+2026-12-21 12:23:31 HARD GATE FAIL: main gates
+2026-12-21 12:23:31 restore p24
+2026-12-21 12:24:29 p24 restored: a044c5b4/1693ce9e (expect a044c5b4/1693ce9e)
+2026-12-21 12:24:29 === runner exit ===
+Triggered job: p25 主負載重跑 + 斷線重啟實測結論 (11b92d3c8b8a)
+  Next run: 2026-12-21T12:38:19.786216+08:00
+  Ran now: succeeded.
