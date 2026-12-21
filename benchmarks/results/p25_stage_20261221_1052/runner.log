@@ -1,0 +1,38 @@
+2026-12-21 10:52:42 === p25 stage start; tf 668e255858 / ablate 88856dc161; gates febab91 ===
+QUIET 30s at 10:54:18
+2026-12-21 10:54:39 serving stopped for builds
+2026-12-21 10:55:59 build p23-recallfix -> out.p25 rc=0 (79.80 s 3200728 KB) md5 9ea34149/4a6ef180
+2026-12-21 10:57:24 build p25-ablate -> out.p25ablate rc=0 (84.19 s 3194856 KB) md5 9489355b/9feb4e76
+2026-12-21 10:58:22 [repro1] live 9ea34149/4a6ef180
+2026-12-21 10:58:42 [repro 1] rc=2 PRECONDITION NOT MET
+2026-12-21 10:58:42 [repro 1] precondition expected after the DSKV version bump (v1 files forgotten); not counted
+2026-12-21 10:59:41 [repro2] live 9ea34149/4a6ef180
+2026-12-21 10:59:51 [repro 2] rc=0 GREEN
+2026-12-21 11:00:49 [repro3] live 9ea34149/4a6ef180
+2026-12-21 11:01:01 [repro 3] rc=0 GREEN
+2026-12-21 11:02:00 [f_load] live 9ea34149/4a6ef180
+2026-12-21 11:02:21 [f_load] repro rc=0, answers ok 1, fail-closed lines 1, restarts 0/0 (before 0/0)
+2026-12-21 11:03:20 [f_restore] live 9ea34149/4a6ef180
+2026-12-21 11:03:40 [f_restore] repro rc=0, answers ok 1, fail-closed lines 1, restarts 0/0 (before 0/0)
+2026-12-21 11:04:39 [f_late] live 9ea34149/4a6ef180
+2026-12-21 11:04:59 [f_late] repro rc=0, answers ok 1, fail-closed lines 1, restarts 0/0 (before 0/0)
+2026-12-21 11:05:58 [f_r0] live 9ea34149/4a6ef180
+2026-12-21 11:06:19 [f_r0] repro rc=0, answers ok 1, fail-closed lines 1, restarts 0/0 (before 0/0)
+2026-12-21 11:07:19 [verify_1] live 9ea34149/4a6ef180
+2026-12-21 11:07:30 [verify 1] repro GREEN; restore_verify: 4 same, 0 differ
+2026-12-21 11:08:28 [verify_2] live 9ea34149/4a6ef180
+2026-12-21 11:08:39 [verify 2] repro GREEN; restore_verify: 4 same, 0 differ
+2026-12-21 11:09:37 [ns_verify_1] live 9489355b/9feb4e76
+2026-12-21 11:09:49 [ns_verify 1] repro GREEN; restore_verify: 3 same, 1 differ
+2026-12-21 11:10:47 [ns_verify_2] live 9489355b/9feb4e76
+2026-12-21 11:10:58 [ns_verify 2] repro GREEN; restore_verify: 3 same, 1 differ
+2026-12-21 11:11:56 [main] live 9ea34149/4a6ef180
+2026-12-21 11:36:05 [main] scenario rc=0 ([11:36:05 + 22.1m] run_done {"elapsed_min": 22.1, "abort": []})
+2026-12-21 11:37:07 [main] {"abort": [], "s8": {"n": 18, "wrong_cached": 0, "n_cached": 5, "wrong_cold": 0}, "s4_dsml_valid": [0, 19], "verify": {"n": 70, "differ": 0}, "held": {"n": 40, "violations": [[1797823388, 35, 34], [1797823471, 40, 37], [1797823471, 39, 37], [1797823471, 38, 37], [1797823724, 59, 0], [1797823724, 58, 0], [1797823859, 70, 69]], "last_staged": 0}, "mem": {"n1_min": 3.258, "s_lt30": 0, "swap_growth_mib": -1.0}, "recalls": 6, "hard_ok": false}; restarts 0/0 (before 0/0)
+2026-12-21 11:37:07 HARD GATE FAIL: main load gates
+2026-12-21 11:37:07 restore p24
+2026-12-21 11:38:05 p24 restored: a044c5b4/1693ce9e (expect a044c5b4/1693ce9e)
+2026-12-21 11:38:05 === runner exit ===
+Triggered job: p25 階段驗證結論（依預先宣告閘門） (a5e668d61ea9)
+  Next run: 2026-12-21T11:52:36.862307+08:00
+  Ran now: succeeded.

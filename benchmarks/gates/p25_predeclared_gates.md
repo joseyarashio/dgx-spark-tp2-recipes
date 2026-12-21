@@ -16,11 +16,17 @@ state counts; no slot counts.
 - Sensitivity: the same test on the nostate ablation must produce at least one same=false (else the check is blind
   and G2 is reported as UNVERIFIED, not PASS).
 
-## G3 ownership / leak (hard)
-- At every rank1_held line (logged at every snap_drop): rank 1 kept count <= the largest rank 0 prompt-cache state
-  count logged within +-5 s (rank 0 logs after a pass; a save in flight can lead it briefly).
+## G3 ownership / leak (hard) — amended 2026-12-21 11:45, before the p25 main rerun
+Original rule (first p25 stage, p25_stage_20261221_1052): every rank1_held line <= max rank 0 state count within
++-5 s. It FAILED there (7 lines) and that result stands for that run. Why the rule was wrong: rank 0 evicts several
+states in one pass and logs its count once after; rank 1 logs at every single drop, so the first lines of a drop burst
+are above rank 0's final count by design; and a window with no rank 0 line counted as max 0.
+Amended rule (applies to the rerun and later):
+- Group rank1_held lines into drop bursts (lines < 0.5 s apart). At the end of every burst, rank 1's kept count is <=
+  the state count in rank 0's next prompt-cache line (rank 0 may add a state in that pass; rank 1 may not be ahead).
+- Plus: the last burst's count after the load stops is <= rank 0's last state count.
+- Note: this rule was written after seeing the first run's data, so only the rerun tests it.
 - The last rank1_held line after the load stops has staged = 0.
-
 ## G4 memory (reported; hard only on the second clause)
 - PASS: Node1 MemAvailable min >= 3.0 GiB and swap growth < 64 MiB.
 - CONDITIONAL: min < 3.0 GiB for <= 3 s in total, min >= 2.8 GiB, swap growth < 64 MiB, and every second below

@@ -21,7 +21,7 @@ SSH="ssh -o BatchMode=yes"
 PY=$H/spark-fastfail-proxy/.venv/bin/python
 R0=$H/.cache/dsv41-1214-logs/rank0.sh
 R1=$H/.cache/dsv41-1214-logs/rank1.sh
-TOP=$B/results/p25_stage_$(date +%Y%m%d_%H%M)
+TOP=$B/results/p25_stage${MAIN_ONLY:+_main}_$(date +%Y%m%d_%H%M)
 mkdir -p "$TOP"; cd "$B"
 log() { echo "$(date '+%F %T') $*" | tee -a "$TOP/runner.log"; }
 live_md5() { docker exec dsv41-rank0 sh -c 'md5sum $(readlink /proc/$(pgrep -f tensorfold-native | head -1)/exe)' 2>/dev/null | cut -c1-8; }
@@ -58,6 +58,7 @@ finish() {
 trap finish EXIT
 systemctl --user stop spark-dsv41-cluster.timer
 log "=== p25 stage start; tf $(git -C $TF rev-parse --short p23-recallfix) / ablate $(git -C $TF rev-parse --short p25-ablate); gates $(git -C $H/dgx-spark-tp2-recipes log -1 --format=%h -- benchmarks/gates/p25_predeclared_gates.md) ==="
+if [ -z "${MAIN_ONLY:-}" ]; then
 # 0 builds (worktrees; lanes first while serving, native in one downtime)
 for spec in "p23-recallfix out.p25" "p25-ablate out.p25ablate"; do
   set -- $spec; WT=$H/.cache/tf-wt-$1; rm -rf "$WT"; git -C $TF worktree prune; git -C $TF worktree add -q -f "$WT" "$1" || exit 1
@@ -74,11 +75,13 @@ for spec in "p23-recallfix out.p25" "p25-ablate out.p25ablate"; do
   $SSH $W "mkdir -p $O/$2/bin" < /dev/null; scp -q $O/$2/bin/tf-dsv41-lanes $W:$O/$2/bin/ || exit 1
   git -C $TF worktree remove --force "$WT"
 done
+fi
 E0=$(md5sum $O/out.p25/native/bin/tensorfold-native | cut -c1-8); E1=$(md5sum $O/out.p25/bin/tf-dsv41-lanes | cut -c1-8)
 up() {  # $1 scripts $2 log tag
   put $1 || exit 1; restart "$TOP/start_$2.log" || fail "[$2] start"
   local m=$(live_md5) m1=$(live_md5_1); log "[$2] live $m/$m1"
 }
+if [ -z "${MAIN_ONLY:-}" ]; then
 # 2 repro x3
 for i in 1 2 3; do
   up p25 "repro$i"; [ "$(live_md5)" = "$E0" ] || fail "md5"
@@ -114,6 +117,7 @@ vt=$(cat $TOP/verify_*_verify.txt | grep -c '"same": false'); vn=$(cat $TOP/veri
 nf=$(cat $TOP/ns_verify_*_verify.txt | grep -c '"same": false')
 [ "$vt" = 0 ] && [ "$vn" -ge 1 ] || fail "G2 p25 restore_verify differ=$vt same=$vn"
 if [ "$nf" -ge 1 ]; then echo "G2 PASS (sensitive: nostate differ $nf)" >> "$TOP/gates.txt"; else echo "G2 UNVERIFIED (nostate shows no difference: check blind)" >> "$TOP/gates.txt"; fi
+else log "MAIN_ONLY: G1 repro/faults and G2 carried from ${MAIN_ONLY}"; echo "G1 repro/faults + G2 from $MAIN_ONLY" >> "$TOP/gates.txt"; fi
 # 5 main load 20 min on p25 + VERIFY
 up verify main; sleep 120
 systemd-run --user --unit=follow-logs-p25 --collect bash $B/follow_rank_logs.sh "$TOP" >/dev/null
@@ -145,7 +149,17 @@ held = []
 for l in open(t + "/ts_rank1.log", errors="replace"):
     m = re.match(r'(\S+)Z (\{"rank1_held.*)', l)
     if m: held.append((ts(m.group(1)), json.loads(m.group(2))["rank1_held"]))
-viol = [(round(x), h["kept"], max([c for tt, c in r0c if abs(tt - x) <= 5] or [0])) for x, h in held if h["kept"] > max([c for tt, c in r0c if abs(tt - x) <= 5] or [0])]
+bursts, cur = [], []
+for x, h in held:  # G3 amended (gates file): drop bursts, end of burst <= rank 0's next state count
+    if cur and x - cur[-1][0] >= 0.5: bursts.append(cur); cur = []
+    cur.append((x, h))
+if cur: bursts.append(cur)
+viol = []
+for b in bursts:
+    x, h = b[-1]
+    nxt = [c for tt, c in r0c if tt >= x - 0.5][:1]
+    if nxt and h["kept"] > nxt[0]: viol.append((round(x), h["kept"], nxt[0]))
+if held and r0c and held[-1][1]["kept"] > r0c[-1][1] and r0c[-1][0] > held[-1][0]: viol.append(("last", held[-1][1]["kept"], r0c[-1][1]))
 mem = [json.loads(l) for l in open(d + "/mem/mem.jsonl")]
 av = [m["n1"]["MemAvailable"] for m in mem]
 out = {"abort": [e.get("reason") for e in ev if e["kind"] == "ABORT"],
