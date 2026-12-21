@@ -11,18 +11,18 @@
   },
   "cryptographic_hashes": {
     "recipe_commit": "6b3152d83635480a7ec81640dce54c17b8f7107c",
-    "engine_commit": "d420189a9977ffcc7a90fd007f651b633f282973",
+    "engine_commit": "5e2053e74adb4540dc6afaf6b2567e9e0a51c462",
     "patchset_sha256": "4a33c4cb07a1a01be75362f246f4661f2b81958cd57e2bb6bdf06bf92768c4cd",
     "kernel_manifest_sha256": "23910cedc7772d855a3bbd9eccd4404c73a96f2ad4ec8cbe9865a267d7c47c33",
     "launch_config_sha256": "33b6c06ff88ba32cbf1bb63c0d1a9667301d04c213e879b9497c703a1e276530",
     "proxy_sha256": "6003532d013978d1e010e723206dbe542fc2a5d494d2756a5e96bc03bf52b6e3"
   },
   "engine_binaries": {
-    "rank0_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p24ack/native/bin/tensorfold-native",
-    "rank0_tensorfold_native_sha256": "62ac2ec71d1bce47be036d1c2ed591aac908f1b0ba1ba1b98d089fa4fdc160f0",
-    "rank1_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p24ack/bin/tf-dsv41-lanes",
-    "rank1_tf_dsv41_lanes_sha256": "44f2cf617c7442d10f7542c9fff9c38ccce407f5c8cfeda26b40cbd01abb4db7",
-    "node2_tf_dsv41_lanes_sha256": "44f2cf617c7442d10f7542c9fff9c38ccce407f5c8cfeda26b40cbd01abb4db7",
+    "rank0_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p26/native/bin/tensorfold-native",
+    "rank0_tensorfold_native_sha256": "355bf51f873a312ab4e500abfb9f7834bd798ab7f49845be87040edae63ac371",
+    "rank1_binary_path": "/home/joseyarashio/TensorFold-dsv41-zig/out.p26/bin/tf-dsv41-lanes",
+    "rank1_tf_dsv41_lanes_sha256": "725e765af549229178233b230ec6b560333f3a57f58d8eff13db0970e0db5f90",
+    "node2_tf_dsv41_lanes_sha256": "725e765af549229178233b230ec6b560333f3a57f58d8eff13db0970e0db5f90",
     "rank1_binary_synced": true
   },
   "model_checkpoint": {
