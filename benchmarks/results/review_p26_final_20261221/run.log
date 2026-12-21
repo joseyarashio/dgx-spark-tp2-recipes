@@ -2,3 +2,6 @@ dossier chars 53995
 gpt-6.3-astra True stop 142.0 24361 {'prompt_tokens': 17393, 'completion_tokens': 5532, 'total_tokens': 22925, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 24}}
 anthropic/claude-fable-5-2 True stop 312.5 9562 {'prompt_tokens': 24321, 'completion_tokens': 29760, 'total_tokens': 54081, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 25884}}
 ALL DONE
+Triggered job: p26 最終審查結論（Fable 5.2 + Astra 6.3） (9c90a5d07e2d)
+  Next run: 2026-12-21T20:20:59.195972+08:00
+  Ran now: succeeded.

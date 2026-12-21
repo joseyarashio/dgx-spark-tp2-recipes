@@ -1,0 +1,6 @@
+2026-12-21 18:37:39.977 === G6 capture start; watchdog timer active, next Mon 2026-12-21 ===
+2026-12-21 18:37:51.127 killed dsv41-rank1
+2026-12-21 18:40:05.934 serving again after 136.3 s; live 2534a882/79a3e243
+2026-12-21 18:40:16.488 repro 1 rc=0 GREEN
+2026-12-21 18:40:20.159 summary: {'linkLost_logged': False, 'rank0_first_non_running_poll': None, 'client_probe_codes': ['000', '200', '502'], 'inflight': "18:39:26 103.6 ERR RemoteProtocolError('Server disconnected without sending a response.')"}
+2026-12-21 18:40:20.702 G6 capture PASS; final live 2534a882/79a3e243

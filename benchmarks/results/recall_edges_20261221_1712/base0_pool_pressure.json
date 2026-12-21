@@ -1,0 +1,124 @@
+{
+ "P": "edgeP_1797846376103374379",
+ "Q": "edgeQ_1797846376103375307",
+ "seed": [
+  {
+   "name": "edgeP_1797846376103374379",
+   "k": 0,
+   "truth": "627",
+   "got": "627",
+   "cached": 0,
+   "ok": true,
+   "wall": 7.24,
+   "prompt": 16464
+  },
+  {
+   "name": "edgeQ_1797846376103375307",
+   "k": 0,
+   "truth": "621",
+   "got": "621",
+   "cached": 0,
+   "ok": true,
+   "wall": 12.42,
+   "prompt": 30506
+  }
+ ],
+ "cases": {
+  "pool_pressure": {
+   "rows": [
+    {
+     "name": "edgeP_1797846376103374379",
+     "k": 8,
+     "truth": "813",
+     "got": "813",
+     "cached": 14336,
+     "ok": true,
+     "wall": 193.26,
+     "prompt": 16464
+    },
+    {
+     "name": "edgeQ_1797846376103375307",
+     "k": 8,
+     "truth": "114",
+     "got": "114",
+     "cached": 28672,
+     "ok": true,
+     "wall": 194.25,
+     "prompt": 30506
+    },
+    {
+     "name": "edgeF0_1797846454066658147",
+     "k": 2,
+     "truth": "408",
+     "got": "408",
+     "cached": 0,
+     "ok": true,
+     "wall": 49.88,
+     "prompt": 117904
+    },
+    {
+     "name": "edgeF1_1797846454066659427",
+     "k": 2,
+     "truth": "975",
+     "got": "975",
+     "cached": 0,
+     "ok": true,
+     "wall": 99.88,
+     "prompt": 117904
+    },
+    {
+     "name": "edgeF2_1797846454066659683",
+     "k": 2,
+     "truth": "790",
+     "got": "790",
+     "cached": 0,
+     "ok": true,
+     "wall": 149.55,
+     "prompt": 117904
+    },
+    {
+     "name": "edgeF3_1797846454066659859",
+     "k": 2,
+     "truth": "43",
+     "got": "43",
+     "cached": 0,
+     "ok": true,
+     "wall": 199.6,
+     "prompt": 117904
+    },
+    {
+     "name": "edgeV_1797846449778589367",
+     "k": 0,
+     "truth": "194",
+     "got": "194",
+     "cached": 0,
+     "ok": true,
+     "wall": 4.29,
+     "prompt": 9502
+    },
+    {
+     "name": "edgeV_1797846449778589367",
+     "k": 9,
+     "truth": "22",
+     "got": "330",
+     "cached": 8192,
+     "ok": false,
+     "wall": 0.81,
+     "prompt": 9502
+    }
+   ],
+   "log": {
+    "recalls": 2,
+    "restores": [
+     "recalled",
+     "recalled",
+     "copied"
+    ],
+    "fail_closed": 0,
+    "context_full": 0,
+    "stale": 0,
+    "victim_cached": 8192
+   }
+  }
+ }
+}

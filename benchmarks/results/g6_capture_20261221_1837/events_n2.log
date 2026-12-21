@@ -1,0 +1,11 @@
+1797849469 kill dsv41-rank1 exit=<no value>
+1797849471 die dsv41-rank1 exit=137
+1797849568 destroy dsv41-rank1 exit=<no value>
+1797849575 create dsv41-rank1 exit=<no value>
+1797849575 start dsv41-rank1 exit=<no value>
+1797849605 exec_create: sh -c md5sum $(readlink /proc/$(pgrep -f tf-dsv41-lanes | head -1)/exe) dsv41-rank1 exit=<no value>
+1797849605 exec_start: sh -c md5sum $(readlink /proc/$(pgrep -f tf-dsv41-lanes | head -1)/exe) dsv41-rank1 exit=<no value>
+1797849605 exec_die dsv41-rank1 exit=0
+1797849605 exec_create: sh -c md5sum $(readlink /proc/$(pgrep -f tf-dsv41-lanes | head -1)/exe) dsv41-rank1 exit=<no value>
+1797849605 exec_start: sh -c md5sum $(readlink /proc/$(pgrep -f tf-dsv41-lanes | head -1)/exe) dsv41-rank1 exit=<no value>
+1797849605 exec_die dsv41-rank1 exit=0

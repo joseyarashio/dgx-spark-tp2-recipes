@@ -1,0 +1,9 @@
+12月 21 18:39:24 johnny-dgx-spark systemd[2006]: Starting spark-dsv41-cluster.service - DGX Spark TP=2 Cluster Health & Auto-Heal Watchdog...
+12月 21 18:39:32 johnny-dgx-spark sudo[1370790]: joseyarashio : PWD=/home/joseyarashio/GLM-5.3-Flash-EXL3-2x-DGX-Sparks-TensorFold ; USER=root ; COMMAND=/usr/sbin/sysctl -w vm.drop_caches=3
+12月 21 18:39:32 johnny-dgx-spark sudo[1370790]: pam_unix(sudo:session): session opened for user root(uid=0) by joseyarashio(uid=1000)
+12月 21 18:39:32 johnny-dgx-spark sudo[1370790]: pam_unix(sudo:session): session closed for user root
+12月 21 18:39:32 johnny-dgx-spark sudo[1370792]: joseyarashio : PWD=/home/joseyarashio/GLM-5.3-Flash-EXL3-2x-DGX-Sparks-TensorFold ; USER=root ; COMMAND=/usr/sbin/sysctl -w vm.compact_memory=1
+12月 21 18:39:32 johnny-dgx-spark sudo[1370792]: pam_unix(sudo:session): session opened for user root(uid=0) by joseyarashio(uid=1000)
+12月 21 18:39:32 johnny-dgx-spark sudo[1370792]: pam_unix(sudo:session): session closed for user root
+12月 21 18:40:18 johnny-dgx-spark systemd[2006]: Finished spark-dsv41-cluster.service - DGX Spark TP=2 Cluster Health & Auto-Heal Watchdog.
+12月 21 18:40:18 johnny-dgx-spark systemd[2006]: spark-dsv41-cluster.service: Consumed 5.462s CPU time.

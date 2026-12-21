@@ -1,0 +1,8 @@
+1797849566 kill dsv41-rank0 exit=<no value>
+1797849568 die dsv41-rank0 exit=137
+1797849568 destroy dsv41-rank0 exit=<no value>
+1797849577 create dsv41-rank0 exit=<no value>
+1797849578 start dsv41-rank0 exit=<no value>
+1797849605 exec_create: sh -c md5sum $(readlink /proc/$(pgrep -f tensorfold-native | head -1)/exe) dsv41-rank0 exit=<no value>
+1797849605 exec_start: sh -c md5sum $(readlink /proc/$(pgrep -f tensorfold-native | head -1)/exe) dsv41-rank0 exit=<no value>
+1797849605 exec_die dsv41-rank0 exit=0
