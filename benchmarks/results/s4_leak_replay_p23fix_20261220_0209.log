@@ -1,0 +1,3 @@
+PHASE A_idle {"n": 180, "ok": 180, "dsml": 0, "canary_in_s4": 0, "warm": 180, "wall_s": 636.7, "invoked": {}, "dsml_by_effort": {"none": [0, 100], "low": [0, 40], "high": [0, 40]}, "dsml_by_priority": {"1": [0, 90], "2": [0, 90]}}
+PHASE B_canary {"n": 180, "ok": 180, "dsml": 0, "canary_in_s4": 0, "warm": 180, "wall_s": 2337.4, "invoked": {}, "dsml_by_effort": {"none": [0, 100], "low": [0, 40], "high": [0, 40]}, "dsml_by_priority": {"1": [0, 90], "2": [0, 90]}}
+SUMMARY {"A_idle": [0, 180, 0], "B_canary": [0, 180, 0], "bg": {"n": 278, "ok": 278, "canary_called": 278, "with_tool_calls": 278}}

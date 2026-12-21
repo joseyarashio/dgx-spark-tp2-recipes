@@ -10,3 +10,6 @@ QUIET 30s at 01:13:26
 2026-12-21 01:42:22 restore served p24
 2026-12-21 01:43:20 final live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e)
 2026-12-21 01:43:20 === runner exit ===
+Triggered job: 第 5 項：P0 延遲與 restore 耗時結論 (3fcf8f9ece03)
+  Next run: 2026-12-21T01:57:54.219924+08:00
+  Ran now: succeeded.

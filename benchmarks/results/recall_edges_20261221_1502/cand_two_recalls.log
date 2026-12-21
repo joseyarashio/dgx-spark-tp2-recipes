@@ -1,0 +1,2 @@
+{"case": "two_recalls", "ok": true, "log": {"recalls": 2, "restores": {"recalled": 2}, "fail_closed": 0, "context_full": 0, "stale": 0}, "rows": [{"name": "edgeP_1797836836172006287", "k": 5, "truth": "97", "got": "97", "cached": 14336, "wall": 1.45, "error": null}, {"name": "edgeQ_1797836836172007135", "k": 5, "truth": "278", "got": "278", "cached": 28672, "wall": 2.5, "error": null}]}
+OK

@@ -1,0 +1,1 @@
+{"restore_verify": {"id": 2, "slot": 0, "same": true, "bytes": 6684672, "differing": 0}}

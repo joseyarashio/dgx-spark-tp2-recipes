@@ -1,0 +1,11 @@
+2026-12-20 03:27:08 === p23-recallfix full regression start; model DeepSeek-V4.1-Flash-1214-TF; live md5 3a2389a5 (expect 3a2389a5); X3GM env rank0=1 rank1=1; imprint-1214 states 3181; n1 3.68 GiB, n2 5.00 GiB, swap n1 1.17 GiB, swap n2 0.85 GiB; rank0 0 rank1 0 ===
+2026-12-20 04:17:18 scenario rc=0 ([04:17:17 + 50.1m] run_done {"elapsed_min": 50.1, "abort": []}); n1 3.21 GiB, n2 3.82 GiB, swap n1 1.19 GiB, swap n2 0.85 GiB
+2026-12-20 04:17:18 summary rc=0
+2026-12-20 04:21:22 decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 87.7, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 76.43, "sweep_greedy_max": 96.67, "c2_agg": 114.07, "c2_streams_ok": true, "c4_agg": 148.0, "c4_streams_ok": true, "c8_agg": 150.5, "c8_streams_ok": true, "checks": {"sweep_greedy_)
+2026-12-20 04:31:23 idle tail end: n1 3.25 GiB, n2 3.82 GiB, swap n1 1.19 GiB, swap n2 0.85 GiB
+2026-12-20 04:31:24 crash lines since start: rank0 0 rank1 0; rank0 0 rank1 0; OOM kills n1 0 n2 0
+2026-12-20 04:31:28 === done; p23-recallfix left serving ===
+2026-12-20 04:31:28 === runner exit ===
+Triggered job: p23-recallfix 完整回歸結論 (174b9dc2f0b8)
+  Next run: 2026-12-20T05:26:34.279997+08:00
+  Ran now: succeeded.

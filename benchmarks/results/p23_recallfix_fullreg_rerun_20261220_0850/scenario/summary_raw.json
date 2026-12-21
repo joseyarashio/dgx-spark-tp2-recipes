@@ -1,0 +1,59 @@
+{
+ "env": {
+  "pilot": false,
+  "start": "2026-12-20 08:50:56",
+  "proxy_sha": "6003532d",
+  "imprint_files": 3441
+ },
+ "preflight": {
+  "int_effort_400": true,
+  "xhigh_200": true,
+  "xhigh_engine": {
+   "prompt": 40,
+   "cached": 0,
+   "thinking": true,
+   "effort": "xhigh",
+   "tokens": 15,
+   "finish": "stop"
+  },
+  "over_context_4xx": true,
+  "over_context_status": 400,
+  "malformed_json_4xx": true,
+  "malformed_json_status": 400,
+  "cancel_32k_release_s": 11.34,
+  "cancel_32k_cancelled": "prefill",
+  "cancel_100k_release_s": 5.64,
+  "cancel_100k_cancelled": "prefill",
+  "bad_lines": 0
+ },
+ "standard": {
+  "omni_standard": {
+   "rc": 0,
+   "s": 28.6
+  },
+  "full_eval": {
+   "rc": 0,
+   "s": 268.3
+  }
+ },
+ "final": {
+  "close_wait_8888_8889": 1,
+  "probes": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "cutin_short_ttft": null,
+  "n1_mem": 4.025951385498047,
+  "n1_swap": 1868.5625,
+  "n2_mem": 4.235206604003906,
+  "n2_swap": 867.91015625,
+  "imprint_files": 3494
+ },
+ "abort": [
+  "Node1 swap grew 528 MiB"
+ ],
+ "elapsed_min": 22.4
+}

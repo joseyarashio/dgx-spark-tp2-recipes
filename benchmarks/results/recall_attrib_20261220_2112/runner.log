@@ -32,3 +32,5 @@ QUIET 30s at 21:12:36
 2026-12-20 21:44:42 restore p24
 2026-12-20 21:45:40 final live md5 a044c5b4/1693ce9e (expect a044c5b4/1693ce9e)
 2026-12-20 21:45:40 === runner exit ===
+Triggered job: 719c3e584259 (719c3e584259)
+  Ran now: failed.

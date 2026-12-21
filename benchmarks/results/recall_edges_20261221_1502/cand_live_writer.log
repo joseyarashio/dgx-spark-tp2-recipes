@@ -1,0 +1,2 @@
+{"case": "live_writer", "ok": true, "log": {"recalls": 1, "restores": {"recalled": 1}, "fail_closed": 0, "context_full": 0, "stale": 0}, "rows": [{"name": "edgeQ_1797837002739524336", "k": 6, "truth": "734", "got": "734", "cached": 28672, "wall": 26.32, "error": null}, {"name": "edgeL_1797837080431795912", "k": 3, "truth": "618", "got": "618", "cached": 0, "wall": 29.3, "error": null}]}
+OK
