@@ -62,3 +62,18 @@ Amended rule (applies to the rerun and later):
 - G6 link-loss drill (hard): with the cluster watchdog timer on, kill rank 1's container during a request. Pass: the pair
   serves again within 10 min with no manual action, both containers run the p25 md5s, and a repro after recovery is GREEN
   (rc=2 allowance as in G1). Reported: whether rank 0 logged the linkLost line or exited another way, the restart path.
+
+## Amendment 3 (2026-12-21 ~14:20, after p25_rerun_20261221_1228, before the p26-ownlog stage) — applies from that stage on
+- Rerun 2 result stands: G3 (count-aligned, g3_score.py) FAIL at 2 points where rank 1 held ONE FEWER than rank 0 (71 vs 72,
+  76 vs 77), never more; everything else passed (S8 36 rows 0 wrong / 20 cached, S4 0/21, recalls 27, restores 124,
+  G4 PASS n1 min 3.289 GiB, final drain point 85 = 85, self-test FAIL as required). G6 not reached.
+- A count cannot tell a state rank 0 kept in an overlapping pass (logged in its count, its save frame not yet processed
+  by rank 1) from a lost save; so G3 is now scored BY ID (Astra 6.3's 'ownership by snapshot ID'):
+  engine 5e2053e74a logs every keep/drop on both ranks with the state id ("own" lines, log only); g3_ids.py:
+  (i) no rank 1 id rank 0 never kept; (ii) every rank 0 drop of an id rank 1 held is followed by rank 1's drop within
+  10 s; (iii) at the end rank 1's set is a subset of rank 0's; (iv) ids only rank 0 holds at the end are listed and must
+  be covered by follow_refused lines, else UNVERIFIED; (v) self-test with an injected rank 1 leak must FAIL.
+  Hard: verdict PASS. g3_score.py (counts) is still run and reported, not gating.
+- The engine changed (log only), so nothing is carried: the p26-ownlog stage reruns G1 repro, the four faults, G2 verify on
+  the new binary (sensitivity of the verify check is carried from p25_stage_20261221_1052, nostate 2/8 differ: the check,
+  not the binary), then the main load in serving config, the drain probe, G3 by id, G4, and G6.

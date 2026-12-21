@@ -1,0 +1,703 @@
+2026-12-21T04:33:37.311543791Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 0 states, 0 MiB and 0 MiB spare of 2048 MiB (hits 0, misses 1, evicted 0, refused 0, failed 0)
+2026-12-21T04:33:37.556597284Z info: prompt cache: 71 tokens, resumed at 0, kept 0; 0 states, 0 MiB and 0 MiB spare of 2048 MiB (hits 0, misses 2, evicted 0, refused 0, failed 0)
+2026-12-21T04:33:38.070640373Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 0 states, 0 MiB and 0 MiB spare of 2048 MiB (hits 0, misses 3, evicted 0, refused 0, failed 0)
+2026-12-21T04:33:38.435492483Z info: prompt cache: 158 tokens, resumed at 0, kept 0; 0 states, 0 MiB and 0 MiB spare of 2048 MiB (hits 0, misses 4, evicted 0, refused 0, failed 0)
+2026-12-21T04:33:39.404608355Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/52965127a69695ad, 8511488 bytes)
+2026-12-21T04:33:40.280450872Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 1 states, 6 MiB and 0 MiB spare of 2048 MiB (hits 0, misses 5, evicted 0, refused 0, failed 0)
+2026-12-21T04:33:42.407896873Z info: prompt cache: read 14336 learned tokens from disk
+2026-12-21T04:33:42.409082963Z info: dsv41: restore 14336 tokens (recalled) rank0 1162 us, follower wait 10 us
+2026-12-21T04:33:43.252974706Z info: prompt cache: 15892 tokens, resumed at 14336, kept 0; 2 states, 12 MiB and 0 MiB spare of 2048 MiB (hits 1, misses 5, evicted 0, refused 0, failed 0)
+2026-12-21T04:33:43.300187287Z info: prompt cache: read 26624 learned tokens from disk
+2026-12-21T04:33:43.303664869Z info: dsv41: restore 26624 tokens (recalled) rank0 1331 us, follower wait 1270 us
+2026-12-21T04:33:43.783247759Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 3 states, 19 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 5, evicted 0, refused 0, failed 0)
+2026-12-21T04:33:57.653890997Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/62b10a17e9e703b2, 8511488 bytes)
+2026-12-21T04:33:58.545672859Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 4 states, 25 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 7, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:03.232611576Z info: prompt cache: learned 36864 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/e292e8d239785be7, 39497728 bytes)
+2026-12-21T04:34:04.271832687Z info: prompt cache: 37409 tokens, resumed at 0, kept 2; 5 states, 31 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 7, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:06.918170588Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/c03a12e148c3d025, 8511488 bytes)
+2026-12-21T04:34:07.805895110Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 6 states, 38 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 9, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:12.265658316Z info: prompt cache: learned 12288 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/93260775bb944f51, 17625088 bytes)
+2026-12-21T04:34:14.370779842Z info: prompt cache: 14340 tokens, resumed at 0, kept 2; 7 states, 44 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 9, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:18.210376102Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/20fabe5d30f6ee35, 8511488 bytes)
+2026-12-21T04:34:19.096001408Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 8 states, 51 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 11, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:23.049210707Z info: prompt cache: learned 12288 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/ad1951c686000085, 17625088 bytes)
+2026-12-21T04:34:24.424833743Z info: prompt cache: 14340 tokens, resumed at 0, kept 2; 9 states, 57 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 11, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:27.024291190Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/ad53abe1f433e4f9, 8511488 bytes)
+2026-12-21T04:34:27.898455028Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 10 states, 63 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 13, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:28.617601326Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 10 states, 63 MiB and 0 MiB spare of 2048 MiB (hits 2, misses 14, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:30.633017811Z info: dsv41: restore 36864 tokens (in place) rank0 158 us, follower wait 1339 us
+2026-12-21T04:34:31.333021937Z info: prompt cache: 37910 tokens, resumed at 36864, kept 0; 10 states, 63 MiB and 0 MiB spare of 2048 MiB (hits 3, misses 14, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:37.348713978Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 10 states, 63 MiB and 0 MiB spare of 2048 MiB (hits 3, misses 15, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:39.542706283Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 10 states, 63 MiB and 0 MiB spare of 2048 MiB (hits 3, misses 16, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:42.419942502Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/e7919f2a1d23b1f6, 8511488 bytes)
+2026-12-21T04:34:43.323789303Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 11 states, 70 MiB and 0 MiB spare of 2048 MiB (hits 3, misses 17, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:50.295438547Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 11 states, 70 MiB and 0 MiB spare of 2048 MiB (hits 3, misses 18, evicted 0, refused 0, failed 0)
+2026-12-21T04:34:54.210532998Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 11 states, 70 MiB and 0 MiB spare of 2048 MiB (hits 3, misses 19, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:01.237722631Z info: prompt cache: learned 61440 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/0e8c66ee374e7af3, 61370368 bytes)
+2026-12-21T04:35:02.556018618Z info: prompt cache: 61853 tokens, resumed at 0, kept 3; 12 states, 76 MiB and 0 MiB spare of 2048 MiB (hits 3, misses 19, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:04.705223774Z info: dsv41: restore 36864 tokens (in place) rank0 160 us, follower wait 683 us
+2026-12-21T04:35:06.062953673Z info: prompt cache: learned 38912 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/054b9a363c2cdbb0, 41320448 bytes)
+2026-12-21T04:35:06.684082303Z info: prompt cache: 39916 tokens, resumed at 36864, kept 1; 13 states, 82 MiB and 0 MiB spare of 2048 MiB (hits 4, misses 20, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:12.700880763Z info: prompt cache: 94 tokens, resumed at 0, kept 0; 13 states, 82 MiB and 0 MiB spare of 2048 MiB (hits 4, misses 21, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:37.110187039Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 13 states, 82 MiB and 0 MiB spare of 2048 MiB (hits 4, misses 22, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:45.776392258Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 13 states, 82 MiB and 0 MiB spare of 2048 MiB (hits 4, misses 23, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:47.934572573Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 13 states, 82 MiB and 0 MiB spare of 2048 MiB (hits 4, misses 24, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:48.182848614Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 13 states, 82 MiB and 0 MiB spare of 2048 MiB (hits 4, misses 25, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:55.161821469Z info: prompt cache: learned 98304 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/34c35bb9e597d833, 94179328 bytes)
+2026-12-21T04:35:55.877913097Z info: prompt cache: 98519 tokens, resumed at 0, kept 2; 14 states, 89 MiB and 0 MiB spare of 2048 MiB (hits 4, misses 25, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:56.004907051Z info: prompt cache: read 8192 learned tokens from disk
+2026-12-21T04:35:56.343554001Z info: dsv41: restore 8192 tokens (recalled) rank0 792 us, follower wait 1735 us
+2026-12-21T04:35:57.230829115Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 15 states, 95 MiB and 0 MiB spare of 2048 MiB (hits 5, misses 25, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:57.747745693Z info: prompt cache: read 14336 learned tokens from disk
+2026-12-21T04:35:57.749004808Z info: dsv41: restore 14336 tokens (recalled) rank0 1146 us, follower wait 13 us
+2026-12-21T04:35:58.605028578Z info: prompt cache: 15892 tokens, resumed at 14336, kept 0; 16 states, 102 MiB and 0 MiB spare of 2048 MiB (hits 6, misses 25, evicted 0, refused 0, failed 0)
+2026-12-21T04:35:58.665776880Z info: dsv41: restore 8192 tokens (in place) rank0 151 us, follower wait 219 us
+2026-12-21T04:35:59.551057449Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 16 states, 102 MiB and 0 MiB spare of 2048 MiB (hits 7, misses 25, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:01.281575846Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 16 states, 102 MiB and 0 MiB spare of 2048 MiB (hits 7, misses 27, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:01.376185196Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 16 states, 102 MiB and 0 MiB spare of 2048 MiB (hits 7, misses 28, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:01.655974929Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 16 states, 102 MiB and 0 MiB spare of 2048 MiB (hits 7, misses 29, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:01.750547703Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 16 states, 102 MiB and 0 MiB spare of 2048 MiB (hits 7, misses 30, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:02.040591277Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 16 states, 102 MiB and 0 MiB spare of 2048 MiB (hits 7, misses 31, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:02.143566558Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 16 states, 102 MiB and 0 MiB spare of 2048 MiB (hits 7, misses 32, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:07.043300022Z info: prompt cache: learned 14336 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/a6ce7314c8e8b842, 19447808 bytes)
+2026-12-21T04:36:07.744537566Z info: prompt cache: 15435 tokens, resumed at 0, kept 1; 17 states, 108 MiB and 0 MiB spare of 2048 MiB (hits 7, misses 32, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:07.899577415Z info: dsv41: restore 8192 tokens (in place) rank0 144 us, follower wait 909 us
+2026-12-21T04:36:08.827587322Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 17 states, 108 MiB and 0 MiB spare of 2048 MiB (hits 8, misses 32, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:08.874735846Z info: prompt cache: read 26624 learned tokens from disk
+2026-12-21T04:36:08.877497706Z info: dsv41: restore 26624 tokens (recalled) rank0 2837 us, follower wait 14 us
+2026-12-21T04:36:09.374751367Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 18 states, 114 MiB and 0 MiB spare of 2048 MiB (hits 9, misses 32, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:09.454478835Z info: dsv41: restore 8192 tokens (copied) rank0 227 us, follower wait 1911 us
+2026-12-21T04:36:10.395525711Z info: prompt cache: 10064 tokens, resumed at 8192, kept 0; 18 states, 114 MiB and 0 MiB spare of 2048 MiB (hits 10, misses 32, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:16.352551559Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/48db2e26a7382a17, 8511488 bytes)
+2026-12-21T04:36:17.270458141Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 19 states, 121 MiB and 0 MiB spare of 2048 MiB (hits 10, misses 33, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:22.351360286Z info: dsv41: restore 8192 tokens (in place) rank0 147 us, follower wait 328 us
+2026-12-21T04:36:23.248386226Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 19 states, 121 MiB and 0 MiB spare of 2048 MiB (hits 11, misses 33, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:24.969246788Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 19 states, 121 MiB and 0 MiB spare of 2048 MiB (hits 11, misses 35, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:24.970752317Z info: dsv41: restore 61440 tokens (copied) rank0 295 us, follower wait 858 us
+2026-12-21T04:36:25.775589600Z info: prompt cache: 62709 tokens, resumed at 61440, kept 0; 19 states, 121 MiB and 0 MiB spare of 2048 MiB (hits 12, misses 35, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:26.689288195Z info: prompt cache: 544 tokens, resumed at 0, kept 0; 19 states, 121 MiB and 0 MiB spare of 2048 MiB (hits 12, misses 36, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:31.615388571Z info: prompt cache: learned 12288 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/02a1a5628e53b33b, 17625088 bytes)
+2026-12-21T04:36:33.031148711Z info: prompt cache: 14340 tokens, resumed at 0, kept 1; 20 states, 127 MiB and 0 MiB spare of 2048 MiB (hits 12, misses 36, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:33.179587865Z info: prompt cache: read 14336 learned tokens from disk
+2026-12-21T04:36:33.180746932Z info: dsv41: restore 14336 tokens (recalled) rank0 1159 us, follower wait 10 us
+2026-12-21T04:36:33.675152849Z info: prompt cache: 14823 tokens, resumed at 14336, kept 0; 21 states, 133 MiB and 0 MiB spare of 2048 MiB (hits 13, misses 36, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:33.736417140Z info: dsv41: restore 8192 tokens (in place) rank0 151 us, follower wait 1407 us
+2026-12-21T04:36:34.674029218Z info: prompt cache: 10064 tokens, resumed at 8192, kept 0; 21 states, 133 MiB and 0 MiB spare of 2048 MiB (hits 14, misses 36, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:35.188545481Z info: prompt cache: 544 tokens, resumed at 0, kept 0; 21 states, 133 MiB and 0 MiB spare of 2048 MiB (hits 14, misses 37, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:36.912019083Z info: dsv41: restore 98304 tokens (copied) rank0 292 us, follower wait 1125 us
+2026-12-21T04:36:37.591036226Z info: prompt cache: 98888 tokens, resumed at 98304, kept 0; 21 states, 133 MiB and 0 MiB spare of 2048 MiB (hits 15, misses 38, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:37.684535047Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 21 states, 133 MiB and 0 MiB spare of 2048 MiB (hits 15, misses 39, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:42.820357012Z info: prompt cache: learned 14336 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/855ecf23c708cbde, 19447808 bytes)
+2026-12-21T04:36:43.757279725Z info: prompt cache: 16158 tokens, resumed at 0, kept 1; 22 states, 140 MiB and 0 MiB spare of 2048 MiB (hits 15, misses 39, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:50.453639500Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/390055d6d3877eba, 8511488 bytes)
+2026-12-21T04:36:50.928674198Z info: prompt cache: 2540 tokens, resumed at 0, kept 1; 23 states, 146 MiB and 0 MiB spare of 2048 MiB (hits 15, misses 41, evicted 0, refused 0, failed 0)
+2026-12-21T04:36:51.223426626Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 23 states, 146 MiB and 0 MiB spare of 2048 MiB (hits 15, misses 42, evicted 0, refused 0, failed 0)
+2026-12-21T04:37:03.137054391Z info: dsv41: restore 98304 tokens (in place) rank0 158 us, follower wait 427 us
+2026-12-21T04:37:03.860527360Z info: prompt cache: 99271 tokens, resumed at 98304, kept 0; 23 states, 146 MiB and 0 MiB spare of 2048 MiB (hits 16, misses 42, evicted 0, refused 0, failed 0)
+2026-12-21T04:37:11.064534727Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/eaf2f359215cfd21, 8511488 bytes)
+2026-12-21T04:37:11.952414492Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 24 states, 153 MiB and 0 MiB spare of 2048 MiB (hits 16, misses 43, evicted 0, refused 0, failed 0)
+2026-12-21T04:37:18.504249351Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 24 states, 153 MiB and 0 MiB spare of 2048 MiB (hits 16, misses 44, evicted 0, refused 0, failed 0)
+2026-12-21T04:37:24.894788178Z info: dsv41: restore 98304 tokens (copied) rank0 358 us, follower wait 2152 us
+2026-12-21T04:37:25.770682331Z info: prompt cache: 99633 tokens, resumed at 98304, kept 0; 24 states, 153 MiB and 0 MiB spare of 2048 MiB (hits 17, misses 44, evicted 0, refused 0, failed 0)
+2026-12-21T04:37:36.632675416Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 24 states, 153 MiB and 0 MiB spare of 2048 MiB (hits 17, misses 45, evicted 0, refused 0, failed 0)
+2026-12-21T04:37:36.818313349Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 24 states, 153 MiB and 0 MiB spare of 2048 MiB (hits 17, misses 46, evicted 0, refused 0, failed 0)
+2026-12-21T04:37:43.989854830Z info: prompt cache: 136 tokens, resumed at 0, kept 0; 24 states, 153 MiB and 0 MiB spare of 2048 MiB (hits 17, misses 47, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:06.088459605Z info: prompt cache: learned 145408 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/6df12dcb212fce36, 136101888 bytes)
+2026-12-21T04:38:07.941087592Z info: prompt cache: 146457 tokens, resumed at 0, kept 3; 25 states, 159 MiB and 0 MiB spare of 2048 MiB (hits 17, misses 47, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:08.121828248Z info: dsv41: restore 8192 tokens (in place) rank0 147 us, follower wait 550 us
+2026-12-21T04:38:09.006781593Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 25 states, 159 MiB and 0 MiB spare of 2048 MiB (hits 18, misses 47, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:09.064535913Z info: dsv41: restore 8192 tokens (copied) rank0 202 us, follower wait 604 us
+2026-12-21T04:38:09.951274228Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 25 states, 159 MiB and 0 MiB spare of 2048 MiB (hits 19, misses 47, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:10.008101656Z info: prompt cache: read 24576 learned tokens from disk
+2026-12-21T04:38:10.009819473Z info: dsv41: restore 24576 tokens (recalled) rank0 1329 us, follower wait 38 us
+2026-12-21T04:38:10.567370149Z info: prompt cache: 25205 tokens, resumed at 24576, kept 0; 26 states, 165 MiB and 0 MiB spare of 2048 MiB (hits 20, misses 47, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:10.569566556Z info: dsv41: restore 98304 tokens (copied) rank0 347 us, follower wait 1536 us
+2026-12-21T04:38:13.537335602Z info: prompt cache: learned 102400 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/f4176102d32e813c, 97824768 bytes)
+2026-12-21T04:38:14.852261224Z info: prompt cache: 103882 tokens, resumed at 98304, kept 1; 27 states, 172 MiB and 0 MiB spare of 2048 MiB (hits 21, misses 47, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:15.231106007Z info: dsv41: restore 8192 tokens (in place) rank0 151 us, follower wait 1349 us
+2026-12-21T04:38:16.158417159Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 27 states, 172 MiB and 0 MiB spare of 2048 MiB (hits 22, misses 47, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:16.218949517Z info: dsv41: restore 8192 tokens (copied) rank0 233 us, follower wait 634 us
+2026-12-21T04:38:17.141498963Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 27 states, 172 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 47, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:17.443981808Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 27 states, 172 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 48, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:17.943484686Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 27 states, 172 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 49, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:19.711707025Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 27 states, 172 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 50, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:19.980353291Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 27 states, 172 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 51, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:21.116697143Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/ac168796b539ab6f, 8511488 bytes)
+2026-12-21T04:38:22.015107211Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 28 states, 178 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 52, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:27.931341161Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/cf0b7d7e29630467, 8511488 bytes)
+2026-12-21T04:38:28.857215498Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 29 states, 184 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 53, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:29.664200566Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 29 states, 184 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 54, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:30.564208502Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/a1acc66b87507c19, 8511488 bytes)
+2026-12-21T04:38:31.465002084Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 30 states, 191 MiB and 0 MiB spare of 2048 MiB (hits 23, misses 55, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:31.670219801Z info: dsv41: restore 145408 tokens (in place) rank0 143 us, follower wait 1150 us
+2026-12-21T04:38:32.723551656Z info: prompt cache: 147115 tokens, resumed at 145408, kept 0; 30 states, 191 MiB and 0 MiB spare of 2048 MiB (hits 24, misses 55, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:32.817435463Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 30 states, 191 MiB and 0 MiB spare of 2048 MiB (hits 24, misses 56, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:32.817759030Z info: dsv41: restore 26624 tokens (in place) rank0 148 us, follower wait 732 us
+2026-12-21T04:38:33.310476737Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 30 states, 191 MiB and 0 MiB spare of 2048 MiB (hits 25, misses 56, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:33.531597847Z info: prompt cache: read 2048 learned tokens from disk
+2026-12-21T04:38:33.532756306Z info: dsv41: restore 2048 tokens (recalled) rank0 965 us, follower wait 10 us
+2026-12-21T04:38:34.099422271Z info: prompt cache: 2781 tokens, resumed at 2048, kept 0; 31 states, 197 MiB and 0 MiB spare of 2048 MiB (hits 26, misses 56, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:37.951060918Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 31 states, 197 MiB and 0 MiB spare of 2048 MiB (hits 26, misses 58, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:39.972801247Z info: prompt cache: learned 12288 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/70003ebbe941c9f6, 17625088 bytes)
+2026-12-21T04:38:41.517614843Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/701abf835176658f, 8511488 bytes)
+2026-12-21T04:38:42.412581031Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 26, misses 59, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:43.467469817Z info: prompt cache: 14340 tokens, resumed at 0, kept 2; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 26, misses 59, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:47.606692047Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 26, misses 60, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:47.670850938Z info: dsv41: restore 8192 tokens (in place) rank0 135 us, follower wait 4751 us
+2026-12-21T04:38:49.447581618Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 27, misses 60, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:52.287107927Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 27, misses 61, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:52.396798522Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 27, misses 62, evicted 0, refused 0, failed 0)
+2026-12-21T04:38:54.371643073Z info: dsv41: restore 98304 tokens (in place) rank0 212 us, follower wait 1259 us
+2026-12-21T04:38:58.369040504Z info: prompt cache: learned 104448 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/5b0ce9fc9e429089, 99647488 bytes)
+2026-12-21T04:38:58.717270840Z info: prompt cache: 104707 tokens, resumed at 98304, kept 1; 34 states, 216 MiB and 0 MiB spare of 2048 MiB (hits 28, misses 63, evicted 0, refused 0, failed 0)
+2026-12-21T04:39:04.604069680Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 28, misses 64, evicted 1, refused 0, failed 0)
+2026-12-21T04:39:04.969642542Z info: prompt cache: 148 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 28, misses 65, evicted 1, refused 0, failed 0)
+2026-12-21T04:39:11.630003761Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 28, misses 66, evicted 1, refused 0, failed 0)
+2026-12-21T04:39:17.451299857Z info: dsv41: restore 24576 tokens (in place) rank0 136 us, follower wait 1002 us
+2026-12-21T04:39:18.001296582Z info: prompt cache: 25205 tokens, resumed at 24576, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 29, misses 66, evicted 1, refused 0, failed 0)
+2026-12-21T04:39:23.152032184Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 29, misses 67, evicted 1, refused 0, failed 0)
+2026-12-21T04:39:30.882691366Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 29, misses 68, evicted 1, refused 0, failed 0)
+2026-12-21T04:39:33.044716965Z info: prompt cache: 107 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 29, misses 69, evicted 1, refused 0, failed 0)
+2026-12-21T04:39:33.557432305Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 29, misses 70, evicted 1, refused 0, failed 0)
+2026-12-21T04:39:46.667303296Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 33 states, 210 MiB and 0 MiB spare of 2048 MiB (hits 29, misses 71, evicted 1, refused 0, failed 0)
+2026-12-21T04:39:50.289583035Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/24b12b13a1554415, 8511488 bytes)
+2026-12-21T04:39:51.237837573Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 34 states, 216 MiB and 0 MiB spare of 2048 MiB (hits 29, misses 72, evicted 1, refused 0, failed 0)
+2026-12-21T04:40:02.626005978Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/6bf24ee6d507b17f, 8511488 bytes)
+2026-12-21T04:40:03.581257184Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 35 states, 223 MiB and 0 MiB spare of 2048 MiB (hits 29, misses 73, evicted 1, refused 0, failed 0)
+2026-12-21T04:40:09.982072581Z info: prompt cache: read 2048 learned tokens from disk
+2026-12-21T04:40:09.983102513Z info: dsv41: restore 2048 tokens (recalled) rank0 843 us, follower wait 9 us
+2026-12-21T04:40:10.434953167Z info: prompt cache: 2417 tokens, resumed at 2048, kept 0; 36 states, 229 MiB and 0 MiB spare of 2048 MiB (hits 30, misses 73, evicted 1, refused 0, failed 0)
+2026-12-21T04:41:22.985128101Z info: prompt cache: learned 251904 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/ed0b1ddc2fa7c3f6, 230883328 bytes)
+2026-12-21T04:41:23.594404443Z info: prompt cache: 252335 tokens, resumed at 0, kept 4; 37 states, 235 MiB and 0 MiB spare of 2048 MiB (hits 30, misses 73, evicted 1, refused 0, failed 0)
+2026-12-21T04:41:23.715540578Z info: prompt cache: read 8192 learned tokens from disk
+2026-12-21T04:41:23.780882972Z info: dsv41: restore 8192 tokens (recalled) rank0 1049 us, follower wait 3914 us
+2026-12-21T04:41:24.701749356Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 38 states, 242 MiB and 0 MiB spare of 2048 MiB (hits 31, misses 73, evicted 1, refused 0, failed 0)
+2026-12-21T04:41:24.731069773Z info: prompt cache: read 12288 learned tokens from disk
+2026-12-21T04:41:24.734627328Z info: dsv41: restore 12288 tokens (recalled) rank0 3333 us, follower wait 22 us
+2026-12-21T04:41:25.592653006Z info: prompt cache: 13890 tokens, resumed at 12288, kept 0; 39 states, 248 MiB and 0 MiB spare of 2048 MiB (hits 32, misses 73, evicted 1, refused 0, failed 0)
+2026-12-21T04:41:27.496542379Z info: dsv41: the kept state of 104448 tokens at 536576 goes stale: a stream writes over its rows
+2026-12-21T04:41:27.498604067Z info: dsv41: restore 98304 tokens (in place) rank0 146 us, follower wait 1814 us
+2026-12-21T04:41:31.422292378Z info: prompt cache: learned 104448 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/8bccde4d0267f1b6, 99647488 bytes)
+2026-12-21T04:41:32.055758749Z info: prompt cache: 104974 tokens, resumed at 98304, kept 1; 40 states, 255 MiB and 0 MiB spare of 2048 MiB (hits 33, misses 74, evicted 1, refused 0, failed 0)
+2026-12-21T04:41:38.576287401Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 39 states, 248 MiB and 0 MiB spare of 2048 MiB (hits 33, misses 75, evicted 2, refused 0, failed 0)
+2026-12-21T04:41:47.934953694Z info: prompt cache: learned 34816 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/e9b5a7486fcf1d3a, 37675008 bytes)
+2026-12-21T04:41:48.047156636Z info: prompt cache: read 14336 learned tokens from disk
+2026-12-21T04:41:48.048577446Z info: dsv41: restore 14336 tokens (recalled) rank0 1218 us, follower wait 34 us
+2026-12-21T04:41:49.098876007Z info: prompt cache: 15651 tokens, resumed at 14336, kept 0; 41 states, 261 MiB and 0 MiB spare of 2048 MiB (hits 34, misses 75, evicted 2, refused 0, failed 0)
+2026-12-21T04:41:54.207298584Z info: dsv41: restore 8192 tokens (in place) rank0 133 us, follower wait 1111 us
+2026-12-21T04:41:55.096887000Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 41 states, 261 MiB and 0 MiB spare of 2048 MiB (hits 35, misses 75, evicted 2, refused 0, failed 0)
+2026-12-21T04:42:11.464668031Z info: prompt cache: learned 34816 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/854d295ced24cfaf, 37675008 bytes)
+2026-12-21T04:42:11.941531084Z info: prompt cache: 35025 tokens, resumed at 0, kept 1; 42 states, 267 MiB and 0 MiB spare of 2048 MiB (hits 35, misses 76, evicted 2, refused 0, failed 0)
+2026-12-21T04:42:12.102098282Z info: dsv41: restore 8192 tokens (in place) rank0 133 us, follower wait 2042 us
+2026-12-21T04:42:13.026971056Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 42 states, 267 MiB and 0 MiB spare of 2048 MiB (hits 36, misses 76, evicted 2, refused 0, failed 0)
+2026-12-21T04:42:13.087874431Z info: dsv41: restore 8192 tokens (copied) rank0 186 us, follower wait 4323 us
+2026-12-21T04:42:13.977488857Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 42 states, 267 MiB and 0 MiB spare of 2048 MiB (hits 37, misses 76, evicted 2, refused 0, failed 0)
+2026-12-21T04:42:13.977519849Z info: dsv41: the kept state of 104448 tokens at 536576 goes stale: a stream writes over its rows
+2026-12-21T04:42:13.980368318Z info: dsv41: restore 98304 tokens (in place) rank0 141 us, follower wait 2231 us
+2026-12-21T04:42:16.934219863Z info: prompt cache: learned 102400 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/4fef8133409d3aff, 97824768 bytes)
+2026-12-21T04:42:17.243668290Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 42 states, 267 MiB and 0 MiB spare of 2048 MiB (hits 38, misses 77, evicted 3, refused 0, failed 0)
+2026-12-21T04:42:22.695680569Z info: prompt cache: learned 110592 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/ea14e66478cc54ed, 105115648 bytes)
+2026-12-21T04:42:24.084786290Z info: prompt cache: 112599 tokens, resumed at 98304, kept 2; 43 states, 274 MiB and 0 MiB spare of 2048 MiB (hits 38, misses 77, evicted 3, refused 0, failed 0)
+2026-12-21T04:42:28.581816001Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 34 states, 216 MiB and 0 MiB spare of 2048 MiB (hits 38, misses 79, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:32.746732079Z info: prompt cache: 544 tokens, resumed at 0, kept 0; 34 states, 216 MiB and 0 MiB spare of 2048 MiB (hits 38, misses 80, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:41.033321923Z info: dsv41: restore 8192 tokens (in place) rank0 137 us, follower wait 5330 us
+2026-12-21T04:42:41.954839180Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 34 states, 216 MiB and 0 MiB spare of 2048 MiB (hits 39, misses 80, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:42.016354620Z info: dsv41: restore 8192 tokens (copied) rank0 200 us, follower wait 5087 us
+2026-12-21T04:42:42.912308787Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 34 states, 216 MiB and 0 MiB spare of 2048 MiB (hits 40, misses 80, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:42.961077489Z info: prompt cache: read 24576 learned tokens from disk
+2026-12-21T04:42:42.962614987Z info: dsv41: restore 24576 tokens (recalled) rank0 1385 us, follower wait 13 us
+2026-12-21T04:42:43.529536581Z info: prompt cache: 25230 tokens, resumed at 24576, kept 0; 35 states, 223 MiB and 0 MiB spare of 2048 MiB (hits 41, misses 80, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:43.621166663Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 35 states, 223 MiB and 0 MiB spare of 2048 MiB (hits 41, misses 81, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:43.835809351Z info: prompt cache: read 12288 learned tokens from disk
+2026-12-21T04:42:43.837219618Z info: dsv41: restore 12288 tokens (recalled) rank0 1187 us, follower wait 13 us
+2026-12-21T04:42:44.715703532Z info: prompt cache: 13865 tokens, resumed at 12288, kept 0; 36 states, 229 MiB and 0 MiB spare of 2048 MiB (hits 42, misses 81, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:44.718604049Z info: dsv41: restore 145408 tokens (in place) rank0 156 us, follower wait 2187 us
+2026-12-21T04:42:45.902031187Z info: prompt cache: 147413 tokens, resumed at 145408, kept 0; 36 states, 229 MiB and 0 MiB spare of 2048 MiB (hits 43, misses 81, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:46.731436610Z info: dsv41: restore 8192 tokens (in place) rank0 134 us, follower wait 5210 us
+2026-12-21T04:42:47.677714888Z info: prompt cache: 10064 tokens, resumed at 8192, kept 0; 36 states, 229 MiB and 0 MiB spare of 2048 MiB (hits 44, misses 81, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:47.962189435Z info: dsv41: restore 8192 tokens (in place) rank0 135 us, follower wait 5153 us
+2026-12-21T04:42:48.874226495Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 36 states, 229 MiB and 0 MiB spare of 2048 MiB (hits 45, misses 81, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:49.577572221Z info: dsv41: restore 8192 tokens (in place) rank0 135 us, follower wait 6033 us
+2026-12-21T04:42:50.512891839Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 36 states, 229 MiB and 0 MiB spare of 2048 MiB (hits 46, misses 81, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:50.759761548Z info: prompt cache: read 14336 learned tokens from disk
+2026-12-21T04:42:50.764601754Z info: dsv41: restore 14336 tokens (recalled) rank0 4721 us, follower wait 24 us
+2026-12-21T04:42:51.553639697Z info: prompt cache: 15650 tokens, resumed at 14336, kept 0; 37 states, 235 MiB and 0 MiB spare of 2048 MiB (hits 47, misses 81, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:51.644966693Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 37 states, 235 MiB and 0 MiB spare of 2048 MiB (hits 47, misses 82, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:53.561470248Z info: dsv41: restore 26624 tokens (in place) rank0 137 us, follower wait 673 us
+2026-12-21T04:42:54.061011519Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 37 states, 235 MiB and 0 MiB spare of 2048 MiB (hits 48, misses 82, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:54.382149807Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 37 states, 235 MiB and 0 MiB spare of 2048 MiB (hits 48, misses 83, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:56.459041234Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 37 states, 235 MiB and 0 MiB spare of 2048 MiB (hits 48, misses 84, evicted 12, refused 0, failed 0)
+2026-12-21T04:42:56.561842509Z info: dsv41: restore 145408 tokens (in place) rank0 138 us, follower wait 1120 us
+2026-12-21T04:43:01.261331722Z info: prompt cache: learned 151552 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/bd67e2fe64e64ce5, 141570048 bytes)
+2026-12-21T04:43:01.819628225Z info: prompt cache: 151755 tokens, resumed at 145408, kept 1; 38 states, 242 MiB and 0 MiB spare of 2048 MiB (hits 49, misses 84, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:02.547405058Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 38 states, 242 MiB and 0 MiB spare of 2048 MiB (hits 49, misses 85, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:05.658512379Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 38 states, 242 MiB and 0 MiB spare of 2048 MiB (hits 49, misses 86, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:06.213443794Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 38 states, 242 MiB and 0 MiB spare of 2048 MiB (hits 49, misses 87, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:06.704084098Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 38 states, 242 MiB and 0 MiB spare of 2048 MiB (hits 49, misses 88, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:07.199740224Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 38 states, 242 MiB and 0 MiB spare of 2048 MiB (hits 49, misses 89, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:07.683639081Z info: dsv41: restore 8192 tokens (in place) rank0 134 us, follower wait 4766 us
+2026-12-21T04:43:08.585873161Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 38 states, 242 MiB and 0 MiB spare of 2048 MiB (hits 50, misses 89, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:09.274219471Z info: dsv41: restore 8192 tokens (in place) rank0 137 us, follower wait 875 us
+2026-12-21T04:43:10.199253039Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 38 states, 242 MiB and 0 MiB spare of 2048 MiB (hits 51, misses 89, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:10.467757204Z info: prompt cache: read 14336 learned tokens from disk
+2026-12-21T04:43:10.469040176Z info: dsv41: restore 14336 tokens (recalled) rank0 1219 us, follower wait 15 us
+2026-12-21T04:43:10.959669282Z info: prompt cache: 14823 tokens, resumed at 14336, kept 0; 39 states, 248 MiB and 0 MiB spare of 2048 MiB (hits 52, misses 89, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:11.248878829Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 39 states, 248 MiB and 0 MiB spare of 2048 MiB (hits 52, misses 90, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:12.939843473Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 39 states, 248 MiB and 0 MiB spare of 2048 MiB (hits 52, misses 91, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:14.029238051Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/0af2b3aa300ba8c6, 8511488 bytes)
+2026-12-21T04:43:14.929962496Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 40 states, 255 MiB and 0 MiB spare of 2048 MiB (hits 52, misses 92, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:20.811802317Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/14c131c3cbbb6e44, 8511488 bytes)
+2026-12-21T04:43:21.289456101Z info: prompt cache: 2540 tokens, resumed at 0, kept 1; 41 states, 261 MiB and 0 MiB spare of 2048 MiB (hits 52, misses 93, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:26.323825560Z info: prompt cache: read 2048 learned tokens from disk
+2026-12-21T04:43:26.324887332Z info: dsv41: restore 2048 tokens (recalled) rank0 946 us, follower wait 12 us
+2026-12-21T04:43:26.829846205Z info: prompt cache: 2583 tokens, resumed at 2048, kept 0; 42 states, 267 MiB and 0 MiB spare of 2048 MiB (hits 53, misses 93, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:26.908937729Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 42 states, 267 MiB and 0 MiB spare of 2048 MiB (hits 53, misses 94, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:26.922118434Z info: prompt cache: read 2048 learned tokens from disk
+2026-12-21T04:43:26.923384365Z info: dsv41: restore 2048 tokens (recalled) rank0 926 us, follower wait 13 us
+2026-12-21T04:43:27.441484392Z info: prompt cache: 2635 tokens, resumed at 2048, kept 0; 43 states, 274 MiB and 0 MiB spare of 2048 MiB (hits 54, misses 94, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:27.752194572Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 43 states, 274 MiB and 0 MiB spare of 2048 MiB (hits 54, misses 95, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:28.137116741Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 43 states, 274 MiB and 0 MiB spare of 2048 MiB (hits 54, misses 96, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:29.343913576Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 43 states, 274 MiB and 0 MiB spare of 2048 MiB (hits 54, misses 97, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:29.845488111Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 43 states, 274 MiB and 0 MiB spare of 2048 MiB (hits 54, misses 98, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:31.288347237Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/7f6c052e2df8761e, 8511488 bytes)
+2026-12-21T04:43:32.179165418Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 44 states, 280 MiB and 0 MiB spare of 2048 MiB (hits 54, misses 99, evicted 12, refused 0, failed 0)
+2026-12-21T04:43:34.403553635Z info: dsv41: the kept state of 151552 tokens at 1241088 goes stale: a stream writes over its rows
+2026-12-21T04:43:34.405317917Z info: dsv41: restore 145408 tokens (in place) rank0 136 us, follower wait 1174 us
+2026-12-21T04:43:36.511492420Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 43 states, 274 MiB and 0 MiB spare of 2048 MiB (hits 55, misses 100, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:36.591866500Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 43 states, 274 MiB and 0 MiB spare of 2048 MiB (hits 55, misses 101, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:36.962436229Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 43 states, 274 MiB and 0 MiB spare of 2048 MiB (hits 55, misses 102, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:38.143588833Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/91f9f838d4e6c848, 8511488 bytes)
+2026-12-21T04:43:39.542073045Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 44 states, 280 MiB and 0 MiB spare of 2048 MiB (hits 55, misses 103, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:42.048308547Z info: prompt cache: learned 151552 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/21309049829a7598, 141570048 bytes)
+2026-12-21T04:43:42.933794551Z info: prompt cache: 152886 tokens, resumed at 145408, kept 2; 45 states, 286 MiB and 0 MiB spare of 2048 MiB (hits 55, misses 103, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:46.100238267Z info: dsv41: restore 24576 tokens (in place) rank0 291 us, follower wait 920 us
+2026-12-21T04:43:46.748506194Z info: prompt cache: 25205 tokens, resumed at 24576, kept 0; 45 states, 286 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 104, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:46.832348327Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 45 states, 286 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 105, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:49.054976831Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 45 states, 286 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 106, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:51.637650075Z info: prompt cache: 113 tokens, resumed at 0, kept 0; 45 states, 286 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 107, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:55.935407736Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 45 states, 286 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 108, evicted 13, refused 0, failed 0)
+2026-12-21T04:43:59.869892773Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 45 states, 286 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 109, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:02.063288441Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 45 states, 286 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 110, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:03.595309084Z info: prompt cache: learned 34816 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/b1acd24f6d3ce2c5, 37675008 bytes)
+2026-12-21T04:44:03.999262978Z info: prompt cache: 35025 tokens, resumed at 0, kept 1; 46 states, 293 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 110, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:05.478643284Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 46 states, 293 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 111, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:07.158391154Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 46 states, 293 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 112, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:14.367838580Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/b96170eb9b594e7a, 8511488 bytes)
+2026-12-21T04:44:14.846324440Z info: prompt cache: 2540 tokens, resumed at 0, kept 1; 47 states, 299 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 114, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:21.099291769Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 47 states, 299 MiB and 0 MiB spare of 2048 MiB (hits 56, misses 115, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:21.099707303Z info: dsv41: restore 12288 tokens (copied) rank0 219 us, follower wait 380 us
+2026-12-21T04:44:21.964284238Z info: prompt cache: 13865 tokens, resumed at 12288, kept 0; 47 states, 299 MiB and 0 MiB spare of 2048 MiB (hits 57, misses 115, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:27.275186229Z info: prompt cache: learned 34816 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/5c6bd599d057ff50, 37675008 bytes)
+2026-12-21T04:44:27.856183352Z info: prompt cache: 35025 tokens, resumed at 0, kept 2; 48 states, 306 MiB and 0 MiB spare of 2048 MiB (hits 57, misses 115, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:28.037370954Z info: prompt cache: read 26624 learned tokens from disk
+2026-12-21T04:44:28.039404547Z info: dsv41: restore 26624 tokens (recalled) rank0 1417 us, follower wait 56 us
+2026-12-21T04:44:28.584835651Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 49 states, 312 MiB and 0 MiB spare of 2048 MiB (hits 58, misses 115, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:30.973768848Z info: prompt cache: 544 tokens, resumed at 0, kept 0; 49 states, 312 MiB and 0 MiB spare of 2048 MiB (hits 58, misses 117, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:34.874053094Z info: prompt cache: learned 12288 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/66d66e3e0d4e3512, 17625088 bytes)
+2026-12-21T04:44:36.317806825Z info: prompt cache: 14340 tokens, resumed at 0, kept 1; 50 states, 318 MiB and 0 MiB spare of 2048 MiB (hits 58, misses 117, evicted 13, refused 0, failed 0)
+2026-12-21T04:44:36.437699141Z info: dsv41: the kept state of 102400 tokens at 1423360 goes stale: a stream writes over its rows
+2026-12-21T04:44:36.437706132Z info: dsv41: the kept state of 151552 tokens at 1241088 goes stale: a stream writes over its rows
+2026-12-21T04:44:36.439020272Z info: dsv41: restore 145408 tokens (in place) rank0 149 us, follower wait 586 us
+2026-12-21T04:44:38.526121700Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 48 states, 306 MiB and 0 MiB spare of 2048 MiB (hits 59, misses 118, evicted 15, refused 0, failed 0)
+2026-12-21T04:44:38.606504986Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 48 states, 306 MiB and 0 MiB spare of 2048 MiB (hits 59, misses 119, evicted 15, refused 0, failed 0)
+2026-12-21T04:44:46.020538818Z info: prompt cache: learned 159744 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/6db10538ea4f7b7d, 148860928 bytes)
+2026-12-21T04:44:49.399696391Z info: prompt cache: 161687 tokens, resumed at 145408, kept 1; 49 states, 312 MiB and 0 MiB spare of 2048 MiB (hits 59, misses 119, evicted 15, refused 0, failed 0)
+2026-12-21T04:44:50.366605988Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/88b662bb0694b237, 8511488 bytes)
+2026-12-21T04:44:50.864110281Z info: prompt cache: 2583 tokens, resumed at 0, kept 1; 50 states, 318 MiB and 0 MiB spare of 2048 MiB (hits 59, misses 120, evicted 15, refused 0, failed 0)
+2026-12-21T04:44:50.981848446Z info: prompt cache: read 2048 learned tokens from disk
+2026-12-21T04:44:50.982944746Z info: dsv41: restore 2048 tokens (recalled) rank0 1013 us, follower wait 6 us
+2026-12-21T04:44:51.434034241Z info: prompt cache: 2442 tokens, resumed at 2048, kept 0; 51 states, 325 MiB and 0 MiB spare of 2048 MiB (hits 60, misses 120, evicted 15, refused 0, failed 0)
+2026-12-21T04:44:52.319649212Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/581414d4c61ecb35, 8511488 bytes)
+2026-12-21T04:44:53.225408081Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 52 states, 331 MiB and 0 MiB spare of 2048 MiB (hits 60, misses 121, evicted 15, refused 0, failed 0)
+2026-12-21T04:44:53.746514133Z info: prompt cache: 544 tokens, resumed at 0, kept 0; 52 states, 331 MiB and 0 MiB spare of 2048 MiB (hits 60, misses 122, evicted 15, refused 0, failed 0)
+2026-12-21T04:44:55.487154202Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 52 states, 331 MiB and 0 MiB spare of 2048 MiB (hits 60, misses 123, evicted 15, refused 0, failed 0)
+2026-12-21T04:44:56.040168241Z info: prompt cache: 190 tokens, resumed at 0, kept 0; 52 states, 331 MiB and 0 MiB spare of 2048 MiB (hits 60, misses 124, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:05.397774618Z info: dsv41: restore 8192 tokens (in place) rank0 140 us, follower wait 364 us
+2026-12-21T04:45:06.292738881Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 52 states, 331 MiB and 0 MiB spare of 2048 MiB (hits 61, misses 124, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:06.869630331Z info: dsv41: restore 8192 tokens (in place) rank0 129 us, follower wait 3612 us
+2026-12-21T04:45:07.803329725Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 52 states, 331 MiB and 0 MiB spare of 2048 MiB (hits 62, misses 124, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:07.883329399Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 52 states, 331 MiB and 0 MiB spare of 2048 MiB (hits 62, misses 125, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:08.120413855Z info: prompt cache: read 26624 learned tokens from disk
+2026-12-21T04:45:08.123641571Z info: dsv41: restore 26624 tokens (recalled) rank0 1426 us, follower wait 1339 us
+2026-12-21T04:45:08.629346342Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 53 states, 337 MiB and 0 MiB spare of 2048 MiB (hits 63, misses 125, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:08.721886628Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 53 states, 337 MiB and 0 MiB spare of 2048 MiB (hits 63, misses 126, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:09.018887500Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 53 states, 337 MiB and 0 MiB spare of 2048 MiB (hits 63, misses 127, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:10.786295632Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 53 states, 337 MiB and 0 MiB spare of 2048 MiB (hits 63, misses 128, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:12.247876605Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/e5d8109db15ba581, 8511488 bytes)
+2026-12-21T04:45:13.332854423Z info: prompt cache: 2540 tokens, resumed at 0, kept 1; 54 states, 344 MiB and 0 MiB spare of 2048 MiB (hits 63, misses 129, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:16.217751072Z info: dsv41: restore 2048 tokens (in place) rank0 132 us, follower wait 63 us
+2026-12-21T04:45:16.674701695Z info: prompt cache: 2417 tokens, resumed at 2048, kept 0; 54 states, 344 MiB and 0 MiB spare of 2048 MiB (hits 64, misses 129, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:16.767127167Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 54 states, 344 MiB and 0 MiB spare of 2048 MiB (hits 64, misses 130, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:16.767478494Z info: dsv41: restore 14336 tokens (in place) rank0 131 us, follower wait 728 us
+2026-12-21T04:45:17.257290556Z info: prompt cache: 14823 tokens, resumed at 14336, kept 0; 54 states, 344 MiB and 0 MiB spare of 2048 MiB (hits 65, misses 130, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:17.338224579Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 54 states, 344 MiB and 0 MiB spare of 2048 MiB (hits 65, misses 131, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:18.452629677Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/58c3ee4207dbf68d, 8511488 bytes)
+2026-12-21T04:45:19.351308868Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 55 states, 350 MiB and 0 MiB spare of 2048 MiB (hits 65, misses 132, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:20.250373481Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/4863822242f10181, 8511488 bytes)
+2026-12-21T04:45:21.155795930Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 56 states, 357 MiB and 0 MiB spare of 2048 MiB (hits 65, misses 133, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:21.249236647Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 56 states, 357 MiB and 0 MiB spare of 2048 MiB (hits 65, misses 134, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:23.944549110Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/dfc211cf45d53533, 8511488 bytes)
+2026-12-21T04:45:24.847084149Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 57 states, 363 MiB and 0 MiB spare of 2048 MiB (hits 65, misses 135, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:24.926270099Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 57 states, 363 MiB and 0 MiB spare of 2048 MiB (hits 65, misses 136, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:25.008589670Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 57 states, 363 MiB and 0 MiB spare of 2048 MiB (hits 65, misses 137, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:25.779354445Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 57 states, 363 MiB and 0 MiB spare of 2048 MiB (hits 65, misses 138, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:27.021185048Z info: dsv41: restore 8192 tokens (in place) rank0 131 us, follower wait 4137 us
+2026-12-21T04:45:27.924809589Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 57 states, 363 MiB and 0 MiB spare of 2048 MiB (hits 66, misses 138, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:28.004154419Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 57 states, 363 MiB and 0 MiB spare of 2048 MiB (hits 66, misses 139, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:28.704071313Z info: prompt cache: read 14336 learned tokens from disk
+2026-12-21T04:45:28.705390988Z info: dsv41: restore 14336 tokens (recalled) rank0 1204 us, follower wait 11 us
+2026-12-21T04:45:29.201986648Z info: prompt cache: 14823 tokens, resumed at 14336, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 67, misses 139, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:29.285629752Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 67, misses 140, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:30.012342762Z info: prompt cache: 544 tokens, resumed at 0, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 67, misses 141, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:30.090438956Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 67, misses 142, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:30.352020869Z info: dsv41: restore 8192 tokens (in place) rank0 137 us, follower wait 893 us
+2026-12-21T04:45:31.291480233Z info: prompt cache: 10064 tokens, resumed at 8192, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 68, misses 142, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:36.429266590Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 68, misses 143, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:36.498671519Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 68, misses 144, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:37.007461813Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 68, misses 145, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:37.905908749Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/80da1b18971fb637, 8511488 bytes)
+2026-12-21T04:45:38.810487473Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 68, misses 146, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:42.240061217Z info: dsv41: restore 8192 tokens (in place) rank0 136 us, follower wait 1283 us
+2026-12-21T04:45:43.141650995Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 69, misses 146, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:43.237023915Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 69, misses 147, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:43.308174902Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 69, misses 148, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:43.914789952Z info: dsv41: restore 8192 tokens (in place) rank0 134 us, follower wait 969 us
+2026-12-21T04:45:44.845336352Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 70, misses 148, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:45.356883185Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 70, misses 149, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:45.440100130Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 70, misses 150, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:48.172069525Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/7395213bdf7f5420, 8511488 bytes)
+2026-12-21T04:45:49.070724646Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 70, misses 151, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:50.978211857Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 70, misses 152, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:51.063705915Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 70, misses 153, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:51.145712594Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 70, misses 154, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:51.695327571Z info: dsv41: restore 26624 tokens (in place) rank0 138 us, follower wait 1955 us
+2026-12-21T04:45:52.196322604Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 71, misses 154, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:52.510971156Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 71, misses 155, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:53.108623106Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 71, misses 156, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:53.514378114Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 71, misses 157, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:53.596485848Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 71, misses 158, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:54.205811822Z info: prompt cache: read 2048 learned tokens from disk
+2026-12-21T04:45:54.206431772Z info: dsv41: restore 2048 tokens (recalled) rank0 966 us, follower wait 13 us
+2026-12-21T04:45:54.721633701Z info: prompt cache: 2583 tokens, resumed at 2048, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 72, misses 158, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:54.945820133Z info: dsv41: restore 26624 tokens (in place) rank0 142 us, follower wait 996 us
+2026-12-21T04:45:55.441071219Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 73, misses 158, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:55.752932918Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 73, misses 159, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:55.824239857Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 73, misses 160, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:56.080334003Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 73, misses 161, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:56.775956483Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 73, misses 162, evicted 15, refused 0, failed 0)
+2026-12-21T04:45:58.538898394Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/db544be2c77feaab, 8511488 bytes)
+2026-12-21T04:46:00.997233768Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 73, misses 163, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:03.302916662Z info: dsv41: restore 8192 tokens (in place) rank0 134 us, follower wait 1289 us
+2026-12-21T04:46:04.205705894Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 74, misses 163, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:04.299458118Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 74, misses 164, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:09.965679202Z info: prompt cache: learned 12288 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/fd03645de138f0fc, 17625088 bytes)
+2026-12-21T04:46:11.419665438Z info: prompt cache: 14340 tokens, resumed at 0, kept 1; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 74, misses 165, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:11.576414407Z info: dsv41: restore 8192 tokens (in place) rank0 135 us, follower wait 2523 us
+2026-12-21T04:46:12.509713382Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 165, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:12.603694981Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 166, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:12.682128073Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 167, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:12.761481834Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 168, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:13.027807870Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 169, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:13.113820488Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 170, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:14.013803002Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/15620f97e2f5cc4e, 8511488 bytes)
+2026-12-21T04:46:15.119220592Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 171, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:16.808986319Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 172, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:16.892460595Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 173, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:17.787579352Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/2ed65084651c2df1, 8511488 bytes)
+2026-12-21T04:46:18.690350724Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 65 states, 414 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 174, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:21.168902267Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/04445f7599a50ef8, 8511488 bytes)
+2026-12-21T04:46:22.069528370Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 175, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:22.160283469Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 176, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:22.242164982Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 177, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:23.146408769Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/8fec1dd902c67c93, 8511488 bytes)
+2026-12-21T04:46:24.047670807Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 67 states, 427 MiB and 0 MiB spare of 2048 MiB (hits 75, misses 178, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:25.688652889Z info: dsv41: restore 8192 tokens (in place) rank0 136 us, follower wait 3532 us
+2026-12-21T04:46:26.580520129Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 67 states, 427 MiB and 0 MiB spare of 2048 MiB (hits 76, misses 178, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:26.580884592Z info: dsv41: restore 2048 tokens (in place) rank0 143 us, follower wait 616 us
+2026-12-21T04:46:27.085845131Z info: prompt cache: 2583 tokens, resumed at 2048, kept 0; 67 states, 427 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 178, evicted 15, refused 0, failed 0)
+2026-12-21T04:46:29.399393222Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 180, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:29.747877974Z info: prompt cache: 128 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 181, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:30.042535661Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 182, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:31.956803433Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 183, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:37.681925180Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 184, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:42.313045604Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/3f894ce12d940658, 8511488 bytes)
+2026-12-21T04:46:43.210187399Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 185, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:49.324584319Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 186, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:50.217007687Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/605e09ff934c8be5, 8511488 bytes)
+2026-12-21T04:46:51.110086302Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 187, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:57.315332333Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 188, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:57.398159749Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 189, evicted 23, refused 0, failed 0)
+2026-12-21T04:46:58.247559589Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/055f9d8bb0cdaaf6, 8511488 bytes)
+2026-12-21T04:46:58.733755598Z info: prompt cache: 2540 tokens, resumed at 0, kept 1; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 190, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:04.889083869Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 191, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:04.973098882Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 192, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:05.219541300Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 193, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:10.820487036Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 194, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:10.891697949Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 195, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:13.810001375Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/a2591da48241feac, 8511488 bytes)
+2026-12-21T04:47:14.705241232Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 196, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:20.991294890Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 197, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:21.341911107Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 198, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:25.455501465Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 199, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:25.675740503Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 200, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:27.717577250Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 201, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:39.068537461Z info: prompt cache: learned 114688 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/72a857e225454c71, 108761088 bytes)
+2026-12-21T04:47:39.218191234Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 202, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:40.714812878Z info: prompt cache: 116463 tokens, resumed at 0, kept 5; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 77, misses 202, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:40.871336132Z info: dsv41: restore 8192 tokens (in place) rank0 131 us, follower wait 1838 us
+2026-12-21T04:47:41.796233509Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 78, misses 202, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:41.844300485Z info: prompt cache: read 36864 learned tokens from disk
+2026-12-21T04:47:41.846887308Z info: dsv41: restore 36864 tokens (recalled) rank0 1478 us, follower wait 955 us
+2026-12-21T04:47:43.075496953Z info: prompt cache: learned 38912 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/5570b1c9ef2f6756, 41320448 bytes)
+2026-12-21T04:47:43.876561818Z info: prompt cache: 40286 tokens, resumed at 36864, kept 1; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 202, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:50.610878624Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 204, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:50.703635835Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 205, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:50.795045579Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 206, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:51.058526445Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 207, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:51.155102588Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 208, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:51.249575873Z info: prompt cache: 19 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 209, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:51.522789636Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 210, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:52.395901097Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/3f2f891a719a91ac, 8511488 bytes)
+2026-12-21T04:47:53.292093427Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 67 states, 427 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 211, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:56.942384964Z info: prompt cache: learned 12288 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/90395e86435ca5d5, 17625088 bytes)
+2026-12-21T04:47:58.361594326Z info: prompt cache: 14340 tokens, resumed at 0, kept 2; 68 states, 433 MiB and 0 MiB spare of 2048 MiB (hits 79, misses 211, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:58.540439108Z info: dsv41: restore 8192 tokens (in place) rank0 134 us, follower wait 778 us
+2026-12-21T04:47:59.425635446Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 68 states, 433 MiB and 0 MiB spare of 2048 MiB (hits 80, misses 211, evicted 23, refused 0, failed 0)
+2026-12-21T04:47:59.426747714Z info: dsv41: restore 36864 tokens (in place) rank0 146 us, follower wait 701 us
+2026-12-21T04:48:00.378939942Z info: prompt cache: learned 38912 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/c962821e0a1cfe8a, 41320448 bytes)
+2026-12-21T04:48:02.273822080Z info: prompt cache: 40741 tokens, resumed at 36864, kept 1; 69 states, 439 MiB and 0 MiB spare of 2048 MiB (hits 81, misses 211, evicted 23, refused 0, failed 0)
+2026-12-21T04:48:03.249446408Z info: dsv41: restore 145408 tokens (copied) rank0 347 us, follower wait 2350 us
+2026-12-21T04:48:05.321456106Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 82, misses 212, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:05.984514369Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 58 states, 369 MiB and 0 MiB spare of 2048 MiB (hits 82, misses 213, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:08.655384901Z info: prompt cache: learned 151552 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/33d8c7b48778cdac, 141570048 bytes)
+2026-12-21T04:48:09.822288392Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 82, misses 214, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:12.236046295Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 59 states, 376 MiB and 0 MiB spare of 2048 MiB (hits 82, misses 215, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:19.677481849Z info: prompt cache: learned 167936 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/6e6a96181c98a678, 156151808 bytes)
+2026-12-21T04:48:20.298038324Z info: prompt cache: 168553 tokens, resumed at 145408, kept 2; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 82, misses 215, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:20.509406521Z info: dsv41: restore 8192 tokens (in place) rank0 136 us, follower wait 993 us
+2026-12-21T04:48:23.494643962Z info: prompt cache: 10064 tokens, resumed at 8192, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 83, misses 215, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:25.561420316Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 83, misses 216, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:27.926520359Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 83, misses 217, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:28.005740753Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 83, misses 218, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:28.083981967Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 83, misses 219, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:28.084376942Z info: dsv41: restore 2048 tokens (in place) rank0 138 us, follower wait 649 us
+2026-12-21T04:48:28.592455056Z info: prompt cache: 2583 tokens, resumed at 2048, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 84, misses 219, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:29.104318214Z info: prompt cache: 544 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 84, misses 220, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:29.357557298Z info: dsv41: restore 8192 tokens (in place) rank0 129 us, follower wait 1609 us
+2026-12-21T04:48:30.250233423Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 85, misses 220, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:30.328277870Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 85, misses 221, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:30.329803081Z info: dsv41: restore 38912 tokens (in place) rank0 135 us, follower wait 902 us
+2026-12-21T04:48:32.176369899Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 86, misses 222, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:34.803828736Z info: prompt cache: learned 47104 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/551d333c21e5e364, 48611328 bytes)
+2026-12-21T04:48:34.978394321Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 86, misses 223, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:36.197094383Z info: prompt cache: 48632 tokens, resumed at 38912, kept 1; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 86, misses 223, evicted 34, refused 0, failed 0)
+2026-12-21T04:48:36.292068949Z info: dsv41: the kept state of 110592 tokens at 536576 goes stale: a stream writes over its rows
+2026-12-21T04:48:36.293459857Z info: dsv41: restore 102400 tokens (in place) rank0 133 us, follower wait 1083 us
+2026-12-21T04:48:38.308292576Z info: prompt cache: learned 104448 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/dfdc69d96de4a1d5, 99647488 bytes)
+2026-12-21T04:48:39.451755177Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 87, misses 224, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:39.549557735Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 87, misses 225, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:41.901549013Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 87, misses 226, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:42.265615542Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 60 states, 382 MiB and 0 MiB spare of 2048 MiB (hits 87, misses 227, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:44.330019627Z info: prompt cache: learned 112640 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/37d32142179f0a2b, 106938368 bytes)
+2026-12-21T04:48:45.173800370Z info: prompt cache: 113809 tokens, resumed at 102400, kept 2; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 87, misses 227, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:45.342762278Z info: dsv41: restore 8192 tokens (in place) rank0 135 us, follower wait 2332 us
+2026-12-21T04:48:46.262097670Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 88, misses 227, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:46.489713641Z info: dsv41: restore 26624 tokens (in place) rank0 142 us, follower wait 553 us
+2026-12-21T04:48:46.983187106Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 61 states, 388 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 227, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:48.058793952Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/754ab3ff030124e1, 8511488 bytes)
+2026-12-21T04:48:48.541351886Z info: prompt cache: 2540 tokens, resumed at 0, kept 1; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 228, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:49.222598686Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 229, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:49.576415027Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 230, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:50.175376450Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 231, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:50.679467433Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 62 states, 395 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 232, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:51.984977079Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/8dbfb0f842d5ea44, 8511488 bytes)
+2026-12-21T04:48:52.885722456Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 63 states, 401 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 233, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:54.294821459Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/76ae7d579fc4e68f, 8511488 bytes)
+2026-12-21T04:48:55.194246938Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 234, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:55.286372315Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 235, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:56.498973806Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 236, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:56.795904447Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 237, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:57.301951826Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 64 states, 408 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 238, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:58.372291418Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/4325448640c6ab4a, 8511488 bytes)
+2026-12-21T04:48:59.715265268Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 65 states, 414 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 239, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:59.815156428Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 65 states, 414 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 240, evicted 36, refused 0, failed 0)
+2026-12-21T04:48:59.926515967Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 65 states, 414 MiB and 0 MiB spare of 2048 MiB (hits 89, misses 241, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:00.819850988Z info: dsv41: restore 8192 tokens (in place) rank0 138 us, follower wait 3500 us
+2026-12-21T04:49:02.714655463Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 65 states, 414 MiB and 0 MiB spare of 2048 MiB (hits 90, misses 241, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:04.040310093Z info: dsv41: restore 8192 tokens (in place) rank0 137 us, follower wait 1423 us
+2026-12-21T04:49:06.179778314Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 65 states, 414 MiB and 0 MiB spare of 2048 MiB (hits 91, misses 241, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:06.372516435Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 65 states, 414 MiB and 0 MiB spare of 2048 MiB (hits 91, misses 242, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:06.373783311Z info: dsv41: restore 26624 tokens (in place) rank0 143 us, follower wait 969 us
+2026-12-21T04:49:06.864155672Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 65 states, 414 MiB and 0 MiB spare of 2048 MiB (hits 92, misses 242, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:07.771526524Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/4375b6c0b7058757, 8511488 bytes)
+2026-12-21T04:49:08.670186429Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 92, misses 243, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:10.004297469Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 66 states, 420 MiB and 0 MiB spare of 2048 MiB (hits 92, misses 244, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:11.211217775Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/8038839385acc365, 8511488 bytes)
+2026-12-21T04:49:12.112313306Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 67 states, 427 MiB and 0 MiB spare of 2048 MiB (hits 92, misses 245, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:12.112432921Z info: dsv41: restore 2048 tokens (in place) rank0 140 us, follower wait 323 us
+2026-12-21T04:49:12.579309330Z info: prompt cache: 2417 tokens, resumed at 2048, kept 0; 67 states, 427 MiB and 0 MiB spare of 2048 MiB (hits 93, misses 245, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:12.668817597Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 67 states, 427 MiB and 0 MiB spare of 2048 MiB (hits 93, misses 246, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:13.240701278Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 67 states, 427 MiB and 0 MiB spare of 2048 MiB (hits 93, misses 247, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:16.385696960Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/fdee50ffd186ade0, 8511488 bytes)
+2026-12-21T04:49:17.294421941Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 68 states, 433 MiB and 0 MiB spare of 2048 MiB (hits 93, misses 248, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:22.320172976Z info: dsv41: restore 26624 tokens (in place) rank0 135 us, follower wait 1237 us
+2026-12-21T04:49:22.813602324Z info: prompt cache: 27063 tokens, resumed at 26624, kept 0; 68 states, 433 MiB and 0 MiB spare of 2048 MiB (hits 94, misses 248, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:23.323576211Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 68 states, 433 MiB and 0 MiB spare of 2048 MiB (hits 94, misses 249, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:24.229055255Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/50f933bb5f83510f, 8511488 bytes)
+2026-12-21T04:49:25.135480568Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 69 states, 439 MiB and 0 MiB spare of 2048 MiB (hits 94, misses 250, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:26.779599986Z info: prompt cache: read 2048 learned tokens from disk
+2026-12-21T04:49:26.780630943Z info: dsv41: restore 2048 tokens (recalled) rank0 953 us, follower wait 12 us
+2026-12-21T04:49:27.301487116Z info: prompt cache: 2651 tokens, resumed at 2048, kept 0; 70 states, 446 MiB and 0 MiB spare of 2048 MiB (hits 95, misses 250, evicted 36, refused 0, failed 0)
+2026-12-21T04:49:27.301520556Z info: dsv41: the kept state of 112640 tokens at 536576 goes stale: a stream writes over its rows
+2026-12-21T04:49:27.304008308Z info: dsv41: restore 104448 tokens (in place) rank0 140 us, follower wait 2147 us
+2026-12-21T04:49:29.323887847Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 69 states, 439 MiB and 0 MiB spare of 2048 MiB (hits 96, misses 251, evicted 37, refused 0, failed 0)
+2026-12-21T04:49:29.403488051Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 69 states, 439 MiB and 0 MiB spare of 2048 MiB (hits 96, misses 252, evicted 37, refused 0, failed 0)
+2026-12-21T04:49:32.798075112Z info: prompt cache: learned 112640 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/d6486eafaecbb475, 106938368 bytes)
+2026-12-21T04:49:32.971411347Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 70 states, 446 MiB and 0 MiB spare of 2048 MiB (hits 96, misses 253, evicted 37, refused 0, failed 0)
+2026-12-21T04:49:33.041439103Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 70 states, 446 MiB and 0 MiB spare of 2048 MiB (hits 96, misses 254, evicted 37, refused 0, failed 0)
+2026-12-21T04:49:34.368128332Z info: prompt cache: 114420 tokens, resumed at 104448, kept 1; 70 states, 446 MiB and 0 MiB spare of 2048 MiB (hits 96, misses 254, evicted 37, refused 0, failed 0)
+2026-12-21T04:49:34.478143749Z info: dsv41: the kept state of 167936 tokens at 1017856 goes stale: a stream writes over its rows
+2026-12-21T04:49:34.479856736Z info: dsv41: restore 151552 tokens (in place) rank0 152 us, follower wait 1070 us
+2026-12-21T04:49:36.549794025Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 69 states, 439 MiB and 0 MiB spare of 2048 MiB (hits 97, misses 255, evicted 38, refused 0, failed 0)
+2026-12-21T04:49:40.312107856Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 69 states, 439 MiB and 0 MiB spare of 2048 MiB (hits 97, misses 256, evicted 38, refused 0, failed 0)
+2026-12-21T04:49:40.738886003Z info: prompt cache: 82 tokens, resumed at 0, kept 0; 69 states, 439 MiB and 0 MiB spare of 2048 MiB (hits 97, misses 257, evicted 38, refused 0, failed 0)
+2026-12-21T04:49:47.253422448Z info: prompt cache: learned 167936 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/f3a87f0b58a4364e, 156151808 bytes)
+2026-12-21T04:49:48.421740972Z info: prompt cache: 168783 tokens, resumed at 151552, kept 1; 70 states, 446 MiB and 0 MiB spare of 2048 MiB (hits 97, misses 257, evicted 38, refused 0, failed 0)
+2026-12-21T04:49:48.601335732Z info: dsv41: restore 8192 tokens (in place) rank0 145 us, follower wait 296 us
+2026-12-21T04:49:49.609526120Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 70 states, 446 MiB and 0 MiB spare of 2048 MiB (hits 98, misses 257, evicted 38, refused 0, failed 0)
+2026-12-21T04:49:54.718332218Z info: dsv41: restore 8192 tokens (in place) rank0 138 us, follower wait 3040 us
+2026-12-21T04:49:55.659120269Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 70 states, 446 MiB and 0 MiB spare of 2048 MiB (hits 99, misses 257, evicted 38, refused 0, failed 0)
+2026-12-21T04:49:56.853054523Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 70 states, 446 MiB and 0 MiB spare of 2048 MiB (hits 99, misses 258, evicted 38, refused 0, failed 0)
+2026-12-21T04:49:57.755812602Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/d31d928eea142edc, 8511488 bytes)
+2026-12-21T04:49:58.661556240Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 71 states, 452 MiB and 0 MiB spare of 2048 MiB (hits 99, misses 259, evicted 38, refused 0, failed 0)
+2026-12-21T04:49:58.837016455Z info: dsv41: restore 8192 tokens (in place) rank0 139 us, follower wait 3303 us
+2026-12-21T04:49:59.744391224Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 71 states, 452 MiB and 0 MiB spare of 2048 MiB (hits 100, misses 259, evicted 38, refused 0, failed 0)
+2026-12-21T04:49:59.837231051Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 71 states, 452 MiB and 0 MiB spare of 2048 MiB (hits 100, misses 260, evicted 38, refused 0, failed 0)
+2026-12-21T04:50:00.578963126Z info: dsv41: restore 8192 tokens (in place) rank0 138 us, follower wait 880 us
+2026-12-21T04:50:01.502565860Z info: prompt cache: 10048 tokens, resumed at 8192, kept 0; 71 states, 452 MiB and 0 MiB spare of 2048 MiB (hits 101, misses 260, evicted 38, refused 0, failed 0)
+2026-12-21T04:50:01.814223954Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 71 states, 452 MiB and 0 MiB spare of 2048 MiB (hits 101, misses 261, evicted 38, refused 0, failed 0)
+2026-12-21T04:50:02.033994185Z info: dsv41: restore 2048 tokens (in place) rank0 138 us, follower wait 55 us
+2026-12-21T04:50:02.488438072Z info: prompt cache: 2417 tokens, resumed at 2048, kept 0; 71 states, 452 MiB and 0 MiB spare of 2048 MiB (hits 102, misses 261, evicted 38, refused 0, failed 0)
+2026-12-21T04:50:04.160035791Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/67aa99a60b971af4, 8511488 bytes)
+2026-12-21T04:50:05.071120167Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 72 states, 459 MiB and 0 MiB spare of 2048 MiB (hits 102, misses 262, evicted 38, refused 0, failed 0)
+2026-12-21T04:50:11.799382096Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 72 states, 459 MiB and 0 MiB spare of 2048 MiB (hits 102, misses 264, evicted 38, refused 0, failed 0)
+2026-12-21T04:50:14.374801988Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 72 states, 459 MiB and 0 MiB spare of 2048 MiB (hits 102, misses 265, evicted 38, refused 0, failed 0)
+2026-12-21T04:50:29.371041056Z info: dsv41: the kept state of 167936 tokens at 1017856 goes stale: a stream writes over its rows
+2026-12-21T04:50:29.372033149Z info: dsv41: restore 151552 tokens (in place) rank0 153 us, follower wait 858 us
+2026-12-21T04:50:35.041174247Z info: prompt cache: learned 159744 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/2f896d9bfd6685b8, 148860928 bytes)
+2026-12-21T04:50:37.596114703Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 72 states, 459 MiB and 0 MiB spare of 2048 MiB (hits 103, misses 266, evicted 39, refused 0, failed 0)
+2026-12-21T04:50:41.081490056Z info: prompt cache: learned 167936 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/4ced9f22b9c8fc5f, 156151808 bytes)
+2026-12-21T04:50:42.383983303Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/e5d1dd93d9ee19f2, 8511488 bytes)
+2026-12-21T04:50:43.291229280Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 74 states, 471 MiB and 0 MiB spare of 2048 MiB (hits 103, misses 267, evicted 39, refused 0, failed 0)
+2026-12-21T04:50:44.633372833Z info: prompt cache: 169544 tokens, resumed at 151552, kept 3; 74 states, 471 MiB and 0 MiB spare of 2048 MiB (hits 103, misses 267, evicted 39, refused 0, failed 0)
+2026-12-21T04:50:44.799532250Z info: dsv41: restore 8192 tokens (in place) rank0 133 us, follower wait 908 us
+2026-12-21T04:50:45.695507272Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 74 states, 471 MiB and 0 MiB spare of 2048 MiB (hits 104, misses 267, evicted 39, refused 0, failed 0)
+2026-12-21T04:50:45.696557029Z info: dsv41: restore 38912 tokens (in place) rank0 144 us, follower wait 614 us
+2026-12-21T04:50:47.552008389Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 73 states, 465 MiB and 0 MiB spare of 2048 MiB (hits 105, misses 268, evicted 40, refused 0, failed 0)
+2026-12-21T04:50:48.489570431Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 73 states, 465 MiB and 0 MiB spare of 2048 MiB (hits 105, misses 269, evicted 40, refused 0, failed 0)
+2026-12-21T04:50:54.995612564Z info: prompt cache: learned 49152 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/6b02398bb6fe7150, 50434048 bytes)
+2026-12-21T04:50:55.311397614Z info: prompt cache: 49357 tokens, resumed at 38912, kept 1; 74 states, 471 MiB and 0 MiB spare of 2048 MiB (hits 105, misses 269, evicted 40, refused 0, failed 0)
+2026-12-21T04:50:56.479877606Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/06b2be2ce6460204, 8511488 bytes)
+2026-12-21T04:50:57.376063544Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 75 states, 478 MiB and 0 MiB spare of 2048 MiB (hits 105, misses 270, evicted 40, refused 0, failed 0)
+2026-12-21T04:50:59.146543765Z info: dsv41: restore 8192 tokens (in place) rank0 133 us, follower wait 4169 us
+2026-12-21T04:51:00.080152033Z info: prompt cache: 10064 tokens, resumed at 8192, kept 0; 75 states, 478 MiB and 0 MiB spare of 2048 MiB (hits 106, misses 270, evicted 40, refused 0, failed 0)
+2026-12-21T04:51:00.169527778Z info: prompt cache: read 61440 learned tokens from disk
+2026-12-21T04:51:00.169551298Z info: dsv41: the kept state of 145408 tokens at 1241088 goes stale: a placement needed its room (oldest first)
+2026-12-21T04:51:00.176290828Z info: dsv41: restore 61440 tokens (recalled) rank0 4039 us, follower wait 2222 us
+2026-12-21T04:51:03.029218316Z info: prompt cache: 63084 tokens, resumed at 61440, kept 0; 76 states, 484 MiB and 0 MiB spare of 2048 MiB (hits 107, misses 270, evicted 40, refused 0, failed 0)
+2026-12-21T04:51:04.379785120Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 73 states, 465 MiB and 0 MiB spare of 2048 MiB (hits 107, misses 271, evicted 43, refused 0, failed 0)
+2026-12-21T04:51:07.086645722Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 73 states, 465 MiB and 0 MiB spare of 2048 MiB (hits 107, misses 272, evicted 43, refused 0, failed 0)
+2026-12-21T04:51:09.572269676Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/5c271cd3fcba43c9, 8511488 bytes)
+2026-12-21T04:51:10.054651395Z info: prompt cache: 2540 tokens, resumed at 0, kept 1; 74 states, 471 MiB and 0 MiB spare of 2048 MiB (hits 107, misses 273, evicted 43, refused 0, failed 0)
+2026-12-21T04:51:10.237241434Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 74 states, 471 MiB and 0 MiB spare of 2048 MiB (hits 107, misses 274, evicted 43, refused 0, failed 0)
+2026-12-21T04:51:10.237503577Z info: dsv41: restore 12288 tokens (copied) rank0 219 us, follower wait 1079 us
+2026-12-21T04:51:11.183492882Z info: prompt cache: 13865 tokens, resumed at 12288, kept 0; 74 states, 471 MiB and 0 MiB spare of 2048 MiB (hits 108, misses 274, evicted 43, refused 0, failed 0)
+2026-12-21T04:51:14.010094870Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/b53b1e3fb60e97f4, 8511488 bytes)
+2026-12-21T04:51:14.900789427Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 75 states, 478 MiB and 0 MiB spare of 2048 MiB (hits 108, misses 276, evicted 43, refused 0, failed 0)
+2026-12-21T04:51:23.000409354Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 75 states, 478 MiB and 0 MiB spare of 2048 MiB (hits 108, misses 277, evicted 43, refused 0, failed 0)
+2026-12-21T04:51:30.298118707Z info: prompt cache: learned 34816 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/ce5de3e07330e010, 37675008 bytes)
+2026-12-21T04:51:30.704507121Z info: prompt cache: 35025 tokens, resumed at 0, kept 2; 76 states, 484 MiB and 0 MiB spare of 2048 MiB (hits 108, misses 277, evicted 43, refused 0, failed 0)
+2026-12-21T04:51:32.377987746Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/a9435e9ed1b116e9, 8511488 bytes)
+2026-12-21T04:51:32.926816522Z info: prompt cache: 2737 tokens, resumed at 0, kept 1; 77 states, 490 MiB and 0 MiB spare of 2048 MiB (hits 108, misses 278, evicted 43, refused 0, failed 0)
+2026-12-21T04:51:37.942947844Z info: dsv41: restore 38912 tokens (in place) rank0 124 us, follower wait 215 us
+2026-12-21T04:51:39.689592545Z info: dsv41: the kept state of 251904 tokens at 1726464 goes stale: a stream writes over its rows
+2026-12-21T04:51:39.691199612Z info: dsv41: restore 61440 tokens (in place) rank0 172 us, follower wait 1281 us
+2026-12-21T04:51:45.912535910Z info: prompt cache: learned 67584 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/fddec67a9d7263c9, 66838528 bytes)
+2026-12-21T04:51:46.288229465Z info: prompt cache: 67813 tokens, resumed at 61440, kept 1; 77 states, 490 MiB and 0 MiB spare of 2048 MiB (hits 110, misses 278, evicted 44, refused 0, failed 0)
+2026-12-21T04:51:51.421112687Z info: prompt cache: learned 51200 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/179de22e02c9ffaa, 52256768 bytes)
+2026-12-21T04:51:51.613202588Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 77 states, 490 MiB and 0 MiB spare of 2048 MiB (hits 110, misses 279, evicted 45, refused 0, failed 0)
+2026-12-21T04:51:52.603607676Z info: prompt cache: 51965 tokens, resumed at 38912, kept 2; 77 states, 490 MiB and 0 MiB spare of 2048 MiB (hits 110, misses 279, evicted 45, refused 0, failed 0)
+2026-12-21T04:51:52.716796355Z info: dsv41: restore 104448 tokens (copied) rank0 347 us, follower wait 1103 us
+2026-12-21T04:51:57.189634333Z info: prompt cache: learned 110592 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/c53c94416f178b16, 105115648 bytes)
+2026-12-21T04:52:00.722353420Z info: prompt cache: learned 114688 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/7b75916b2570ac51, 108761088 bytes)
+2026-12-21T04:52:01.216691624Z info: prompt cache: 115033 tokens, resumed at 104448, kept 2; 79 states, 503 MiB and 0 MiB spare of 2048 MiB (hits 111, misses 279, evicted 45, refused 0, failed 0)
+2026-12-21T04:52:05.203777562Z info: dsv41: restore 8192 tokens (in place) rank0 133 us, follower wait 2977 us
+2026-12-21T04:52:06.095812169Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 79 states, 503 MiB and 0 MiB spare of 2048 MiB (hits 112, misses 279, evicted 45, refused 0, failed 0)
+2026-12-21T04:52:06.822257926Z info: dsv41: restore 167936 tokens (in place) rank0 143 us, follower wait 1219 us
+2026-12-21T04:52:17.175470380Z info: prompt cache: learned 178176 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/fcb93cb3df9fa084, 165265408 bytes)
+2026-12-21T04:52:17.832530344Z info: prompt cache: 178984 tokens, resumed at 167936, kept 1; 80 states, 510 MiB and 0 MiB spare of 2048 MiB (hits 113, misses 279, evicted 45, refused 0, failed 0)
+2026-12-21T04:52:18.008362027Z info: dsv41: restore 8192 tokens (in place) rank0 131 us, follower wait 3433 us
+2026-12-21T04:52:19.187474736Z info: prompt cache: 10064 tokens, resumed at 8192, kept 0; 80 states, 510 MiB and 0 MiB spare of 2048 MiB (hits 114, misses 279, evicted 45, refused 0, failed 0)
+2026-12-21T04:52:23.825252790Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 80 states, 510 MiB and 0 MiB spare of 2048 MiB (hits 114, misses 280, evicted 45, refused 0, failed 0)
+2026-12-21T04:52:24.873566188Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/8b6ae55ce9ee3d9f, 8511488 bytes)
+2026-12-21T04:52:25.351467347Z info: prompt cache: 2540 tokens, resumed at 0, kept 1; 81 states, 516 MiB and 0 MiB spare of 2048 MiB (hits 114, misses 281, evicted 45, refused 0, failed 0)
+2026-12-21T04:52:25.460073355Z info: dsv41: the kept state of 114688 tokens at 1765376 goes stale: a stream writes over its rows
+2026-12-21T04:52:25.461473222Z info: dsv41: restore 110592 tokens (in place) rank0 134 us, follower wait 1096 us
+2026-12-21T04:52:27.873993294Z info: prompt cache: learned 112640 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/255b7e8c8de395f4, 106938368 bytes)
+2026-12-21T04:52:29.893289892Z info: prompt cache: learned 114688 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/77df5d8f9553cad7, 108761088 bytes)
+2026-12-21T04:52:30.780052094Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/f230c22614fea5e7, 8511488 bytes)
+2026-12-21T04:52:31.674518495Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 83 states, 529 MiB and 0 MiB spare of 2048 MiB (hits 115, misses 282, evicted 46, refused 0, failed 0)
+2026-12-21T04:52:31.762513224Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 83 states, 529 MiB and 0 MiB spare of 2048 MiB (hits 115, misses 283, evicted 46, refused 0, failed 0)
+2026-12-21T04:52:32.802854636Z info: prompt cache: 115444 tokens, resumed at 110592, kept 3; 83 states, 529 MiB and 0 MiB spare of 2048 MiB (hits 115, misses 283, evicted 46, refused 0, failed 0)
+2026-12-21T04:52:32.913391710Z info: dsv41: restore 12288 tokens (copied) rank0 216 us, follower wait 240 us
+2026-12-21T04:52:33.767013249Z info: prompt cache: 13865 tokens, resumed at 12288, kept 0; 83 states, 529 MiB and 0 MiB spare of 2048 MiB (hits 116, misses 283, evicted 46, refused 0, failed 0)
+2026-12-21T04:52:34.313536304Z info: dsv41: the kept state of 67584 tokens at 1630208 goes stale: a stream writes over its rows
+2026-12-21T04:52:34.314367261Z info: dsv41: restore 61440 tokens (in place) rank0 135 us, follower wait 807 us
+2026-12-21T04:52:38.180575257Z info: prompt cache: learned 67584 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/d428a8ca6d5e3cf3, 66838528 bytes)
+2026-12-21T04:52:38.896955968Z info: prompt cache: 68625 tokens, resumed at 61440, kept 1; 84 states, 535 MiB and 0 MiB spare of 2048 MiB (hits 117, misses 283, evicted 46, refused 0, failed 0)
+2026-12-21T04:52:39.105409085Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 83 states, 529 MiB and 0 MiB spare of 2048 MiB (hits 117, misses 284, evicted 47, refused 0, failed 0)
+2026-12-21T04:52:39.550699950Z info: prompt cache: 14 tokens, resumed at 0, kept 0; 83 states, 529 MiB and 0 MiB spare of 2048 MiB (hits 117, misses 285, evicted 47, refused 0, failed 0)
+2026-12-21T04:52:46.116861489Z info: prompt cache: 541 tokens, resumed at 0, kept 0; 83 states, 529 MiB and 0 MiB spare of 2048 MiB (hits 117, misses 286, evicted 47, refused 0, failed 0)
+2026-12-21T04:52:48.322031821Z info: prompt cache: read 14336 learned tokens from disk
+2026-12-21T04:52:48.323540952Z info: dsv41: restore 14336 tokens (recalled) rank0 1242 us, follower wait 29 us
+2026-12-21T04:52:49.528210540Z info: prompt cache: 14823 tokens, resumed at 14336, kept 0; 84 states, 535 MiB and 0 MiB spare of 2048 MiB (hits 118, misses 286, evicted 47, refused 0, failed 0)
+2026-12-21T04:52:50.447411223Z info: dsv41: the kept state of 67584 tokens at 1630208 goes stale: a stream writes over its rows
+2026-12-21T04:52:50.448296788Z info: dsv41: restore 61440 tokens (in place) rank0 132 us, follower wait 894 us
+2026-12-21T04:52:54.260187270Z info: prompt cache: learned 67584 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/7da3091124bdb649, 66838528 bytes)
+2026-12-21T04:52:56.219498353Z info: prompt cache: 69438 tokens, resumed at 61440, kept 1; 84 states, 535 MiB and 0 MiB spare of 2048 MiB (hits 119, misses 286, evicted 48, refused 0, failed 0)
+2026-12-21T04:52:56.353294443Z info: dsv41: the kept state of 114688 tokens at 1765376 goes stale: a stream writes over its rows
+2026-12-21T04:52:56.354417959Z info: dsv41: restore 112640 tokens (in place) rank0 136 us, follower wait 850 us
+2026-12-21T04:53:07.881128638Z info: prompt cache: learned 122880 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/925566ad1c8b88b5, 116051968 bytes)
+2026-12-21T04:53:08.247018925Z info: prompt cache: 123024 tokens, resumed at 112640, kept 1; 84 states, 535 MiB and 0 MiB spare of 2048 MiB (hits 120, misses 286, evicted 49, refused 0, failed 0)
+2026-12-21T04:53:08.416864838Z info: dsv41: restore 8192 tokens (in place) rank0 130 us, follower wait 2218 us
+2026-12-21T04:53:09.406871593Z info: prompt cache: 10013 tokens, resumed at 8192, kept 0; 84 states, 535 MiB and 0 MiB spare of 2048 MiB (hits 121, misses 286, evicted 49, refused 0, failed 0)
+2026-12-21T04:53:14.489124363Z info: dsv41: restore 8192 tokens (in place) rank0 136 us, follower wait 2061 us
+2026-12-21T04:53:15.427393123Z info: prompt cache: 10064 tokens, resumed at 8192, kept 0; 84 states, 535 MiB and 0 MiB spare of 2048 MiB (hits 122, misses 286, evicted 49, refused 0, failed 0)
+2026-12-21T04:53:15.508833763Z info: prompt cache: 10 tokens, resumed at 0, kept 0; 84 states, 535 MiB and 0 MiB spare of 2048 MiB (hits 122, misses 287, evicted 49, refused 0, failed 0)
+2026-12-21T04:53:15.732109108Z info: dsv41: restore 2048 tokens (in place) rank0 145 us, follower wait 84 us
+2026-12-21T04:53:16.186090672Z info: prompt cache: 2417 tokens, resumed at 2048, kept 0; 84 states, 535 MiB and 0 MiB spare of 2048 MiB (hits 123, misses 287, evicted 49, refused 0, failed 0)
+2026-12-21T04:53:17.097338413Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/90234ddc077658e9, 8511488 bytes)
+2026-12-21T04:53:17.999599335Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 85 states, 541 MiB and 0 MiB spare of 2048 MiB (hits 123, misses 288, evicted 49, refused 0, failed 0)
+2026-12-21T04:53:23.945380161Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/aaf13eed3f51cfe6, 8511488 bytes)
+2026-12-21T04:53:24.462740711Z info: prompt cache: 2651 tokens, resumed at 0, kept 1; 86 states, 548 MiB and 0 MiB spare of 2048 MiB (hits 123, misses 289, evicted 49, refused 0, failed 0)
+2026-12-21T04:53:30.490799326Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/07b8815e420eb29d, 8511488 bytes)
+2026-12-21T04:53:31.007312296Z info: prompt cache: 2635 tokens, resumed at 0, kept 1; 87 states, 554 MiB and 0 MiB spare of 2048 MiB (hits 123, misses 290, evicted 49, refused 0, failed 0)
+2026-12-21T04:53:36.012397688Z info: dsv41: restore 38912 tokens (in place) rank0 131 us, follower wait 394 us
+2026-12-21T04:53:41.271971732Z info: prompt cache: learned 2048 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/9355f4712fed42d0, 8511488 bytes)
+2026-12-21T04:53:42.163391913Z info: prompt cache: 3887 tokens, resumed at 0, kept 1; 86 states, 548 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 291, evicted 51, refused 0, failed 0)
+2026-12-21T04:53:45.015484363Z info: prompt cache: learned 47104 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/990a4ed5030ebd27, 48611328 bytes)
+2026-12-21T04:53:50.286000966Z info: prompt cache: learned 55296 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/6f21dd5b50e19361, 55902208 bytes)
+2026-12-21T04:53:51.426702017Z info: prompt cache: 56193 tokens, resumed at 38912, kept 3; 88 states, 561 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 291, evicted 51, refused 0, failed 0)
+2026-12-21T04:54:40.496649300Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 88 states, 561 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 292, evicted 51, refused 0, failed 0)
+2026-12-21T04:54:40.624225959Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 88 states, 561 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 293, evicted 51, refused 0, failed 0)
+2026-12-21T04:54:40.772076491Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 88 states, 561 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 294, evicted 51, refused 0, failed 0)
+2026-12-21T04:54:40.932321783Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 88 states, 561 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 295, evicted 51, refused 0, failed 0)
+2026-12-21T04:54:41.055037049Z info: prompt cache: 15 tokens, resumed at 0, kept 0; 88 states, 561 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 296, evicted 51, refused 0, failed 0)
+2026-12-21T04:54:45.811376848Z info: prompt cache: 7 tokens, resumed at 0, kept 0; 88 states, 561 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 298, evicted 51, refused 0, failed 0)
+2026-12-21T04:54:58.738865355Z info: prompt cache: learned 36864 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/ff4ce4b1b0bed3ce, 39497728 bytes)
+2026-12-21T04:54:59.556580205Z info: prompt cache: 37308 tokens, resumed at 0, kept 1; 89 states, 567 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 298, evicted 51, refused 0, failed 0)
+2026-12-21T04:55:30.391106678Z info: dsv41: the kept state of 98304 tokens at 536576 goes stale: a placement needed its room (oldest first)
+2026-12-21T04:56:25.898534294Z info: prompt cache: learned 118784 tokens to disk (/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344/4a4c4d888af5a1cb, 112406528 bytes)
+2026-12-21T04:56:26.684900351Z info: prompt cache: 120004 tokens, resumed at 0, kept 1; 90 states, 573 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 299, evicted 51, refused 0, failed 0)
+2026-12-21T04:56:28.936683732Z info: prompt cache: 61 tokens, resumed at 0, kept 0; 85 states, 541 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 300, evicted 56, refused 0, failed 0)
+2026-12-21T04:56:31.165653137Z info: prompt cache: 61 tokens, resumed at 0, kept 0; 85 states, 541 MiB and 0 MiB spare of 2048 MiB (hits 124, misses 301, evicted 56, refused 0, failed 0)
