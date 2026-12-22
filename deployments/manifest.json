@@ -10,11 +10,11 @@
     "cpu_pinning": "5-9,15-19 (10x Cortex-X925 Super-Cores)"
   },
   "cryptographic_hashes": {
-    "recipe_commit": "6b3152d83635480a7ec81640dce54c17b8f7107c",
+    "recipe_commit": "69faafb729818b945b844c07ae2da10792cbe4b7",
     "engine_commit": "5e2053e74adb4540dc6afaf6b2567e9e0a51c462",
-    "patchset_sha256": "4a33c4cb07a1a01be75362f246f4661f2b81958cd57e2bb6bdf06bf92768c4cd",
+    "patchset_sha256": "68db3d325c29245eee932690929aacc5a765c180b2ae70bbb382572c0586f650",
     "kernel_manifest_sha256": "23910cedc7772d855a3bbd9eccd4404c73a96f2ad4ec8cbe9865a267d7c47c33",
-    "launch_config_sha256": "33b6c06ff88ba32cbf1bb63c0d1a9667301d04c213e879b9497c703a1e276530",
+    "launch_config_sha256": "8b0d5acb92382c437d7a7cfae6e3a92208a98ff838172fe45049a5e5a0308b09",
     "proxy_sha256": "6003532d013978d1e010e723206dbe542fc2a5d494d2756a5e96bc03bf52b6e3"
   },
   "engine_binaries": {
@@ -43,14 +43,14 @@
     ]
   },
   "memory_audit_ledger": {
-    "measured_at": "2026-12-20 21:06:21 +0800",
-    "rank0_engine_active_gib": 105.95,
+    "measured_at": "2026-12-22 18:48:04 +0800",
+    "rank0_engine_active_gib": 105.71,
     "parallel_slots": 8,
     "kv_pool_allocated_tokens": 2097152,
     "host_prompt_cache_budget_gib": 2.0,
     "cuda_graph_lru_cap": 128,
-    "node1_available_memory_gib": 3.25,
-    "node2_available_memory_gib": 4.95,
+    "node1_available_memory_gib": 4.23,
+    "node2_available_memory_gib": 4.15,
     "engram_mode": "O_DIRECT Linux AIO from local NVMe (203 GB tables)"
   }
 }
