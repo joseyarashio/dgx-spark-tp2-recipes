@@ -1,0 +1,14 @@
+QUIET 30s at 19:25:51
+2026-12-21 19:26:45 clean restart rc=0
+2026-12-21 19:31:45 idle 5 min done
+2026-12-21 19:31:48 === p26 full regression start; model DeepSeek-V4.1-Flash-1214-TF; live md5 2534a882 (expect 2534a882); X3GM env rank0=1 rank1=1; imprint-1214 states 4542; n1 5.19 GiB, n2 6.66 GiB, swap n1 1.11 GiB, swap n2 0.85 GiB; rank0 0 rank1 0 ===
+2026-12-21 20:22:37 scenario rc=0 ([20:22:37 + 50.8m] run_done {"elapsed_min": 50.8, "abort": []}); n1 3.17 GiB, n2 4.24 GiB, swap n1 1.12 GiB, swap n2 0.85 GiB
+2026-12-21 20:22:37 summary rc=0
+2026-12-21 20:26:39 decode gate rc=1 ({"verdict": "fail", "sweep_prompts_clean": 9, "sweep_greedy_tps": 86.27, "sweep_mtp_accept": 0.7321, "sweep_greedy_min": 81.87, "sweep_greedy_max": 96.37, "c2_agg": 107.01, "c2_streams_ok": true, "c4_agg": 145.0, "c4_streams_ok": true, "c8_agg": 153.93, "c8_streams_ok": true, "checks": {"sweep_greed)
+2026-12-21 20:36:40 idle tail end: n1 3.26 GiB, n2 4.21 GiB, swap n1 1.12 GiB, swap n2 0.85 GiB
+2026-12-21 20:36:41 crash lines since start: rank0 0 rank1 0; rank0 0 rank1 0; OOM kills n1 0 n2 0
+2026-12-21 20:36:42 === done; p26 left serving ===
+2026-12-21 20:36:42 === runner exit ===
+Triggered job: p26 全量回歸完成通知 (918f6ca93f48)
+  Next run: 2026-12-21T20:45:17.202389+08:00
+  Ran now: succeeded.
