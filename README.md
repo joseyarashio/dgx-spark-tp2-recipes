@@ -1,21 +1,20 @@
-# DeepSeek V4.1 Flash 1017 · Dual DGX Spark TP=2 (TensorFold Native Zig)
+# DeepSeek-V4.1-Flash-1214 · Dual DGX Spark TP=2 (TensorFold Native Zig)
 
 <div align="center">
 
 [![Language: English](https://img.shields.io/badge/Language-English-2563eb?style=for-the-badge)](#english-edition)
 [![語言：繁體中文](https://img.shields.io/badge/%E8%AA%9E%E8%A8%80-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-059669?style=for-the-badge)](README.zh-TW.md)
-[![Milestone: Production Champion P15](https://img.shields.io/badge/Release-v2b2--p15--transcending--champion-10b981?style=for-the-badge)](https://github.com/bertholomus/TensorFold)
-[![Engine: TensorFold Native Zig](https://img.shields.io/badge/Engine-TensorFold_Native_Zig-0891b2?style=for-the-badge)](https://github.com/bertholomus/TensorFold)
-[![Weights: Plus-Ten 2.9bpw](https://img.shields.io/badge/Weights-Plus--Ten_2.9bpw_6--bit_MTP-d97706?style=for-the-badge)](https://huggingface.co/Plus-Ten/DeepSeek-V4.1-Flash-1017-TensorFold-EXL3-2.9bpw)
-[![PDF Report](https://img.shields.io/badge/PDF-Production_Champion_Milestone_Report-dc2626?style=for-the-badge)](reports/DGX_Spark_TP2_Production_Champion_Milestone_Report_20261109.pdf)
+[![Release: v2b2-p26-recallfix](https://img.shields.io/badge/Release-v2b2--p26--recallfix-10b981?style=for-the-badge)](https://github.com/joseyarashio/TensorFold/releases/tag/dgx-spark-tp2-p26-recallfix)
+[![Engine: TensorFold Native Zig p26](https://img.shields.io/badge/Engine-TensorFold_p26_(5e2053e7)-0891b2?style=for-the-badge)](https://github.com/joseyarashio/TensorFold/tree/p23-recallfix)
+[![Weights: nixlab 1214 EXL3 2.9bpw](https://img.shields.io/badge/Weights-nixlab_1214_EXL3_2.9bpw-d97706?style=for-the-badge)](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw)
 
 </div>
 
-![DeepSeek-V4.1-Flash-1017 on Dual NVIDIA DGX Spark TP2 with TensorFold Native Zig](assets/hero.png)
+![DeepSeek-V4.1-Flash on Dual NVIDIA DGX Spark TP2 with TensorFold Native Zig](assets/hero.png)
 
 > **🌍 Bilingual Documentation / 中英雙語文件導覽**：
 > - **[English Edition](#english-edition)** (Below)
-> - **[繁體中文完整版 (Traditional Chinese Edition)](README.zh-TW.md)** (Or jump directly to [繁體中文章節](#繁體中文完整版))
+> - **[繁體中文完整版 (Traditional Chinese Edition)](README.zh-TW.md)**
 
 ---
 
@@ -23,80 +22,80 @@
 
 ## English Edition
 
-A battle-tested production deployment recipe for **DeepSeek-V4.1-Flash-1017 (763B MoE, 1M Context)** across **two NVIDIA DGX Spark (GB10, 2× 128 GB Unified LPDDR5X Memory)** nodes linked via **Twin ConnectX-7 200G RoCEv2 (185 Gbps line rate)**.
+Production recipe for **DeepSeek-V4.1-Flash-1214 (1M context)** on **two NVIDIA DGX Spark (GB10, 128 GB unified memory each)** linked by **ConnectX-7 200G RoCEv2 (185 Gbps measured)**, served by the native Zig TensorFold engine at TP=2.
 
-This repository documents the end-to-end evolution from early baseline stages to the **Transcending Production Champion (`v2b2-p15-transcending-champion`)**, achieving **100.00% HTTP 200 delivery (833/833 requests, 0 drops)**, **9,566,208 cached tokens/h** (all-time record), **279,583 generated tokens/h**, and **30.63s mean duration** (-0.47s faster than baseline).
+### Current production (2026-12-21 →): p26 recall fix
 
-### Key Architectural Highlights
-1. **TensorFold Native Zig Engine (`out.p11b` / `out.2m`)**: Decoupled single-request context window (1M) from shared multi-stream pool capacity (`TF_DS_WINDOW=2097152`, Patch 0063). MLA compression yields 890 bytes/token/rank, reducing the entire 2M token KV footprint to just 1.74 GiB per node.
-2. **Strata 3-Tier Storage Hierarchy & NVMe Maximization**:
-   - **Tier L1 (Hot - UMA RAM)**: 256 GB aggregate LPDDR5X @ 546 GB/s, 2M shared token pool, 2.5 GiB host RAM snapshot cache pool (`--prompt-cache-gib 2.5`).
-   - **Tier L2 (Warm - High-Throughput NVMe Imprint)**: **32 GiB persistent learn imprint** (`--learn --learn-gib 32`), **126.9 GB raw store across 3,433+ active chunk snapshots**, **zero host RAM overhead** for radix tree indices, sub-second DMA stream re-hydration across node restarts.
-   - **Tier L3 (Cold - Asynchronous Disk Offload)**: 50 GB hard quota manager with background gzip compression, zero main-thread inference stall.
-3. **Erlang Safe Work-Stealing Arbiter & Priority Scheduler (Port 8889)**:
-   - 8 physical concurrency execution slots: Slots 1~6 standard access, **Slot 7 safe work-stealing** (borrowable by Priority 2 background batch when no runnable urgent tasks exist), **Slot 8 sacred reservation** (guarantees sub-second interactive response under heavy load).
-   - Stepped anti-convoy timeout matrix: `[25s, 22s, 19s, 16s, 13s, 10s, 7s, 4s]`.
-   - Adaptive P0 window (`max(14.0, min(base_t, 16.0))`) and +8.0s heavy root extension for >12K token session contexts.
-4. **Proactive Dynamic Prefill Barrier (3.05G Ladder)**:
-   - Evaluates host RAM headroom before admitting large prefills (>20K tokens): RAM ≥ 3.05 GiB authorizes up to 3 concurrent large prefills; throttles to 2 when RAM < 3.05 GiB.
-   - Warm prefix exemption (clamped to 512B) prevents false blocking on heavy session resumes.
-   - Overlapping prefill counter decrements immediately upon emission of first token delta.
-5. **MS-DTC Adaptive Thermal Governor (`scripts/ms_dtc_governor.py`)**:
-   - 50 MHz smooth frequency stepping eliminates discrete 150 MHz oscillation penalties.
-   - 2400 MHz idle/standby clock (9.4W low power), sweet-zone dynamic burst to 2500 MHz (<84°C), soft-clamped to 2200 MHz at 89°C thermal panic (eliminating 1800 MHz catastrophic clock collapse).
+| Item | Value |
+| :--- | :--- |
+| Model | DeepSeek-V4.1-Flash-1214, [nixlab EXL3 2.9bpw](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw) @ `307f7d7c`, Engram shards 47/48 of the official 1214 checkpoint |
+| Engine | fork [joseyarashio/TensorFold](https://github.com/joseyarashio/TensorFold) branch `p23-recallfix` @ `5e2053e74a` (x3gm prompt-chunk experts + Imprint recall fix) |
+| Binaries | rank 0 `tensorfold-native` sha256 `355bf51f…` (md5 `2534a882`), rank 1 `tf-dsv41-lanes` sha256 `725e765a…` (md5 `79a3e243`); release [`dgx-spark-tp2-p26-recallfix`](https://github.com/joseyarashio/TensorFold/releases/tag/dgx-spark-tp2-p26-recallfix) |
+| Launch | `~/start-dsv41.sh`, `scripts/rank0.sh` / `scripts/rank1.sh`: `--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`, `TF_DS_X3GM=1`, `TF_DS_STREAMS=8`, `TF_FILL_CUT_IN=8192` |
+| Served ids | `DeepSeek-V4.1-Flash-1214-TF`, `DeepSeek-V4.1-Flash-TF`, `current` (port 8888; priority proxy 8889) |
+| Recipe tag | [`v2b2-p26-recallfix`](https://github.com/joseyarashio/dgx-spark-tp2-recipes/releases/tag/v2b2-p26-recallfix) |
 
----
+**What p26 fixes:** a prompt state read back from the NVMe Imprint was placed over another kept state's rows (rank 0) and rank 1 never restored its own part, so a later request could answer from another request's cache. Fixed, fail-closed on every rank, verified with a deterministic repro, a sensitive positive control and an id-level ownership check. Details: [Imprint recall fix: p20 → p26](#imprint-recall-fix-p20--p26-2026-12-2021).
 
-### System Architecture & Storage Blueprint
+### Full regression: p26 vs p24 vs p23 (one clean run each)
+
+Same flow for every build: clean restart, OmniScenario-1h (30-question bank, thinking matrix, ~50 min mixed main load with tools, vision, 250K needle, revisits, priority bursts, cancels, S8 cache fingerprints), decode gate (3 reps), 10 min idle tail. One run per build, no pooling. p26: `benchmarks/results/p26_fullreg_20261221_1925` (comparison JSON `compare_p26_p24_p23.json`, script `benchmarks/compare_fullreg.py`).
+
+| Metric | **p26 (serving)** | p24-ack | p23-recallfix |
+| :--- | :---: | :---: | :---: |
+| 30-question bank | **28/30** | 28/30 | 28/30 |
+| M2 thinking efforts correct | 23/28 | 23/28 | 23/28 |
+| Cached-answer fingerprints (S8) wrong | **0/60** (35 cached) | 0/58 (34 cached) | not run |
+| S4 no-tool DSML leaks | 0/39 | 0/37 | 0/44 |
+| Tool calls valid (S1) | 102/102 | 101/101 | 108/108 |
+| Vision (S5) | 50/50 | 48/48 | 52/53 |
+| Long-context task (S6) | 10/10 | 4/6 | 4/6 |
+| Repetition loops | 0/792 | 0/786 | 0/839 |
+| Engine failures (5xx / truncated) | 0 | 0 | 0 |
+| Main load: valid deliveries excl. 429 | 477/496 | 479/503 | 578/598 |
+| Main load: completed | 562 | 558 | 669 |
+| S1 TTFT p50 | 8.54 s | 10.12 s | 9.24 s |
+| S3a TTFT p50 | 0.51 s | 1.14 s | 0.19 s |
+| P0 probes ok / TTFT p50 | 39/41 (2 × 429 under 8/8 load) / 1.87 s | 41/41 / 0.83 s | 41/41 / 1.35 s |
+| Burst P0 rejected | 0 / 0 | 0 / 1 | 0 / 0 |
+| 250K needle | found, TTFT 188.8 s | found, 155.2 s | found, 157.0 s |
+| Revisit 30K / 50K TTFT | 17.7 s / 11.8 s | 20.3 s / 16.3 s | 13.6 s / 10.4 s |
+| Decode greedy (1 stream) | 86.27 tok/s, MTP 0.732 | 88.61, 0.737 | 87.56, 0.737 |
+| Decode C2 / C4 / C8 aggregate | 107.0 / 145.0 / 153.9 | 109.9 / 144.7 / 154.7 | 112.8 / 145.0 / 155.2 |
+| Node 1 MemAvailable min | 2.84 GiB (43 s < 3.0) | 2.90 GiB | 3.01 GiB |
+| Swap growth Node 1 | +11.9 MiB | +2.9 MiB | +56.6 MiB |
+| Loaded time ≥ 2350 MHz | 81.7 % | 64.2 % | 92.1 % |
+| Crash / rank restart / OOM | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+**Reading the table:**
+- **Correctness is unchanged or better** on p26: same bank and effort scores, 0 wrong cached fingerprints, 0 DSML leaks, 0 loops, 0 engine failures.
+- **Throughput:** p26 ≈ p24 on main-load completions (562 vs 558). p23 completed more (669), but p23 has the recall clobber (wrong cached answers are possible) and no follower acks. A dedicated ABBA (`results/capacity_abba_p23_p26_20261221_1508`, p23 251/275 vs p26 254/225, A/A spread 29) found no binary effect; each run here is n=1.
+- **Decode C2 107.0** is under the gate floor 111.4 (per-rep 106.0 / 107.0 / 117.8), as were p24 (109.9) and other runs: historical C2 spread is 106–118 and not attributed to the build. Single-stream greedy and C4/C8 pass.
+- **Watch items (single run):** needle TTFT 188.8 s (vs ~156 s), two P0 probes got 429 while all 8 slots were busy, Node 1 dipped to 2.84 GiB (43 s under 3.0 GiB) with no OOM and +11.9 MiB swap.
+
+### Key architecture
+
+1. **TensorFold native Zig engine, TP=2 lane backend:** rank 0 serves HTTP and drives the lanes; rank 1 follows over a versioned lane wire (`wire_version` 2) plus NCCL over RoCE. 1M context per request, 2M-token shared pool (`TF_DS_WINDOW=2097152`); MLA compression stores 890 bytes/token/rank.
+2. **Three cache tiers:** device KV pool → 2 GiB host prompt-state cache (`--prompt-cache-gib 2.0`) → NVMe Imprint (`--learn-gib 186.26`, DSKV v2 files on both nodes) read back across restarts. Every recall is acknowledged by each rank; any rank that cannot complete makes the prompt run from 0.
+3. **Priority fast-fail proxy (port 8889):** 8 engine slots, tiered queue and stepped timeouts; P0 interactive traffic is protected, background work gets 429 fast when the pool is full.
+4. **MS-DTC thermal governor:** sets clocks on both nodes (1800–2500 MHz, standby 2400, 89 °C → 2200 MHz).
+5. **Self-healing:** `spark-dsv41-cluster.timer` checks every 5 min and restarts the pair when rank 0 health fails or rank 1 is down; `post_reboot_verify.py` checks binary hashes and the Engram token map after a reboot.
+
+### System architecture
 
 ![Dual NVIDIA DGX Spark TP=2 System Architecture and Strata Tiered Storage](assets/architecture.png)
 
----
+### Version history (milestones)
 
-### Empirical Benchmark Marathon: Milestone Progression
-
-All benchmarks were evaluated under identical 1-hour sustained stress conditions (`benchmarks/run_omni_eval.py --profile standard --duration 3600`) using the full 30-item multi-domain evaluation harness (Competition Math, MMLU-Pro Hard Calculation, Executed Python with assertions, Strict IFEval Formatting, and Multi-Turn Vision/Tools).
-
-| Evaluation Metric | P11 Baseline | P12 v1 (Initial) | P12 v4 (De-Guillotine) | P13 (Prefix-Aware) | P14 (Regressed) | P15 Transcending Champion ⭐ |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Total Requests Attempted** | 839 | 711 | 725 | 757 | 778 | **833** |
-| **Successful 200 OK Delivery** | 836 (99.64%) | 647 (91.00%) | 713 (98.34%) | 745 (98.41%) | 694 (89.20%) | **833 (100.00% PERFECT)** |
-| **HTTP 429 Shed / Drops** | 3 (0.36%) | 64 (9.00%) | 12 (1.66%) | 12 (1.59%) | 84 (10.80%) | **0 (0.00% ZERO DROPS)** |
-| **Prompt Cache Tokens Reused** | 9,259,008 | 5,027,840 | 5,701,632 | 7,018,496 | 5,793,792 | **9,566,208 (+307K record)** |
-| **Generated Tokens Count** | 273,847 | 211,262 | 228,633 | 239,951 | 226,285 | **279,583 (+5,736 record)** |
-| **Mean Wall Clock Latency** | 31.10 s | 37.84 s | 35.22 s | 32.58 s | 41.93 s | **30.63 s (-0.47s faster)** |
-| **P0 Interactive Delivery** | 100.0% | 100.0% | 100.0% | 98.2% (3 drops) | 99.4% (1 drop) | **100.0% (163/163)** |
-| **P1 Vision Arena Delivery** | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | **100.0% (499/499)** |
-| **P2 Background Batch Delivery** | 98.2% | 63.2% (60 drops) | 92.9% (12 drops) | 94.7% (9 drops) | 54.0% (80 drops) | **100.0% (171/171)** |
-| **Single-Stream Greedy Decode** | 91.56 tok/s | 91.80 tok/s | 92.10 tok/s | 92.38 tok/s | 92.10 tok/s | **92.14 tok/s (MTP 81.7%)** |
-| **Multi-Stream Saturation (C8)** | 168.0 tok/s | 162.0 tok/s | 170.5 tok/s | 172.0 tok/s | 169.0 tok/s | **175.0 tok/s** |
-| **Total Ingestion Velocity** | 2,648 tok/s | 1,455 tok/s | 1,647 tok/s | 2,016 tok/s | 1,672 tok/s | **2,735 tok/s (35.2x over decode)** |
-| **Cold 8K Prefill Rate** | 2,135 tok/s | 2,097 tok/s | 2,145 tok/s | 2,210 tok/s | 2,180 tok/s | **2,221 tok/s (TTFT 2.64s)** |
-| **32K Cut-In Latency** | 0.94 s | 1.13 s | 0.88 s | 0.79 s | 0.82 s | **0.783 s** |
-| **Vision Turn-2 Cache TTFT** | 0.71 s | 0.73 s | 0.54 s | 0.48 s | 0.49 s | **0.475 s (100% cache hit)** |
-| **Node 1 Steady RAM Cushion** | 3.80 GiB | 4.10 GiB | 3.50 GiB | 3.50 GiB | 3.48 GiB | **3.20 ~ 3.50 GiB (>2.80G floor)** |
-| **Node 1 Swap Leakage** | 0 MB | 0 MB | 473 MB flat | 473 MB flat | 473 MB flat | **473 MB flat (0 activity / 0 OOM)** |
-
----
-
-### Latency Waterfall Breakdown (P15 Transcending Champion)
-
-```
-Total Request Wall Clock: 30.63s (100.0%)
-│
-├── [TTFE] Priority Arbiter Queue & Lock Wait: 0.82s (2.7%)
-│   └── Little's Law Equilibrium L = 7.09; 0ms bufferbloat under 8-slot concurrency
-│
-├── [TTFT] Context Ingestion & Dynamic Prefill: 10.45s (34.1%)
-│   ├── Cold 8K Prefill Rate: 2,221.0 tok/s
-│   ├── 32K Background Cut-In Latency: 0.783s
-│   └── Vision Turn-2 Cache Follower: 0.475s (Turn-2 8,192 tokens 100% reused)
-│
-└── [TTET] Autoregressive Token Generation: 20.18s (63.2%)
-    ├── Single-Stream Greedy Decode: 92.14 tok/s
-    ├── DSpark Speculative Drafting (MTP): 81.7% Acceptance Rate
-    └── First DSML Tool-Call Delta Emission: +0.694s
-```
+| Version | Date | Change |
+| :--- | :--- | :--- |
+| **p26** `v2b2-p26-recallfix` | 2026-12-21 | Imprint recall fix (placement, rank 1 state part, follower acks, fail closed, wire handshake, DSKV v2); full regression above |
+| p24-ack | 2026-12-20 | first ack/fail-closed build (superseded) |
+| p22-x3gm | 2026-12-19 | x3gm routed experts in prompt chunks (`TF_DS_X3GM=1`) |
+| p21 | 2026-12-15 | model 1017 → 1214 (nixlab EXL3 2.9bpw) |
+| p18 | 2026-11-16 | structured output |
+| p17 | 2026-11-15 | long-loop guard + proxy fallback |
+| p15 `v2b2-p15-transcending-champion` | 2026-11-09 | 1017 era production champion (1 h OmniBench 833/833); [report](reports/DGX_Spark_TP2_Production_Champion_Milestone_Report_20261109.pdf) |
 
 ---
 
@@ -104,44 +103,7 @@ Total Request Wall Clock: 30.63s (100.0%)
 
 ## 繁體中文完整版 (Traditional Chinese Edition)
 
-> 📘 獨立繁體中文專頁：[**`README.zh-TW.md`**](README.zh-TW.md)
-
-本儲存庫記錄了在 **兩台 NVIDIA DGX Spark（GB10，2× 128 GB Unified LPDDR5X Memory）** 透過 **ConnectX-7 200G RoCEv2 雙軌直連（實測 185 Gbps）** 叢集架構下，將 **DeepSeek-V4.1-Flash-1017（763B MoE，1M Context）** 調優至超越 P11 極限指標的 **超越級生產冠軍配方（`v2b2-p15-transcending-champion`）**。
-
-### 核心調優與重大革新
-1. **解耦 2M 多流共享 KV 池（Patch 0063 / `out.p11b`）**：
-   * 將單一請求上下文長度（1M）與多流共享緩衝池（`TF_DS_WINDOW=2097152`）解耦。
-   * 透過 MLA 壓縮（890 bytes/token/rank），2M 完整 Token KV 池於每節點僅佔用 **1.74 GiB** 物理空間。
-2. **Strata 三層存儲分級與 NVMe 快取最大化**：
-   * **L1 熱池（UMA LPDDR5X）**：546 GB/s 聚合帶寬，常駐 2M KV 池與 2.5 GiB 主機顯存快照池。
-   * **L2 溫池（PCIe 4.0 NVMe Learn Imprint 最大化）**：**32 GiB 持久化學習印記（`--learn --learn-gib 32`）**，**126.9 GB 快照存儲（3,433+ 份活躍塊文件）**，**零宿主實體顯存索引佔用**，重啟時毫秒級熱 Radix 樹還原。
-   * **L3 冷池（異步落盤冷存儲）**：50 GB 硬配額管理，背景 gzip 異步落盤，主推論線程 0ms 阻塞。
-3. **8 槽位 Erlang 安全工作竊取排程器（Port 8889 Proxy）**：
-   * 1~6 號槽位標準全開放，**7 號槽位支援安全工作竊取（Safe Work-Stealing）**（在無可運行之 P0/P1 緊急任務時開放 P2 背景長文本借調），**8 號槽位神聖保留**（專屬 P0 前景互動與 P1 視覺跟隨）。
-   * 階梯式超時矩陣 `[25s, 22s, 19s, 16s, 13s, 10s, 7s, 4s]`，P0 自適應 16s 視窗，>12K 根節點主動展延 +8s 防驚群。
-4. **3.05 GiB 主動預填流水線屏障**：
-   * 根據主機剩餘可用 RAM 階梯動態調控大預填並發（>20K tokens）：RAM ≥ 3.05G 允許 3 路並發；< 3.05G 壓制為 2 路。
-   * 暖前綴完全豁免（標記為 512B），大預填計數器於首字 Delta 發出時立即遞減釋放，徹底根除虛假阻擋。
-5. **MS-DTC 動態溫控變速箱**：
-   * 50 MHz 平滑調頻消除 150MHz 離散震盪；2400 MHz 待機（9.4W），2500 MHz 甜區爆發，89°C 軟夾持於 2200 MHz（杜絕 1800MHz 崩潰斷崖）。
-
----
-
-### 快速啟動與運維指令
-
-```bash
-# 1. 啟動生產冠軍叢集（雙機 TP=2 + Strata 2M 池 + 2.5G 快照）
-/home/joseyarashio/start-dsv41.sh
-
-# 2. 檢查 Port 8889 快速失敗代理狀態與 POSIX 共享記憶體健康
-curl -s http://127.0.0.1:8889/proxy/status | python3 -m json.tool
-
-# 3. 執行 1 小時全維度標準壓力測試（OmniBench Marathon）
-python3 benchmarks/run_omni_eval.py --profile standard --duration 3600
-
-# 4. 檢視即時硬體溫度、GPU 時脈與 MS-DTC 變速箱日誌
-sudo journalctl -u spark-ms-dtc -f
-```
+> 📘 獨立繁體中文專頁：[**`README.zh-TW.md`**](README.zh-TW.md)（含目前生產版本 p26、全量回歸數據與版本歷程）
 
 ---
 
@@ -152,9 +114,9 @@ sudo journalctl -u spark-ms-dtc -f
 - **[DeepSeek](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)**：官方開源檢查點與 43 層 FP32 路由偏置權重。
 - **[MiaAI-Lab](https://github.com/MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks)**：上游參考修補 Patch 0048 原生工具串流。
 
-## Current serving checkpoint: DeepSeek-V4.1-Flash-1214 (p21, 2026-12-15)
+## History: DeepSeek-V4.1-Flash-1214 switch (p21, 2026-12-15)
 
-Since 2026-12-15 the pair serves **DeepSeek-V4.1-Flash-1214** on the same p20 engine (`out.p20`, engine 0d2b0be1b) and the same launch flags; only the data changed.
+On 2026-12-15 the pair switched to **DeepSeek-V4.1-Flash-1214** on the same p20 engine (now p26, see top) (`out.p20`, engine 0d2b0be1b) and the same launch flags; only the data changed.
 
 - **Weights:** [nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw) @ `307f7d7c` (exllamav3 1.7.4, `mul1`, 2.90 bpw, 43 shards). Its tensor names match the 1017 EXL3 layout, so `tf-dsv41-rank-cache` and the p20 loader read it unchanged. Differences from the 1017 pack: 4 extra `attn.compressor.ape` tensors (ignored), MTP dense matrices at 4 bpw instead of 6, F16 MTP `gate.bias`.
 - **Why not Mia-AiLab v3 or LibertAIDAI:** both store `indexer.wk` / `engram.wkv` (and Mia also the compressor) as plain F16. The p20 plan expects EXL3 trellises there and stops with `MissingTensor`; Mia's 74-patch engine is not applicable to p20.

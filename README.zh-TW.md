@@ -1,123 +1,105 @@
-# DeepSeek V4.1 Flash 1017 · 雙節點 DGX Spark TP=2 生產配方與基準追蹤庫 (`dgx-spark-tp2-recipes`)
+# DeepSeek-V4.1-Flash-1214 · 雙節點 DGX Spark TP=2 生產配方與基準追蹤庫 (`dgx-spark-tp2-recipes`)
 
 <div align="center">
 
 [![語言：繁體中文](https://img.shields.io/badge/%E8%AA%9E%E8%A8%80-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-059669?style=for-the-badge)](README.zh-TW.md)
 [![Language: English](https://img.shields.io/badge/Language-English-2563eb?style=for-the-badge)](README.md)
-[![發行版本：超越級生產冠軍 P15](https://img.shields.io/badge/%E7%94%9F%E7%94%A2%E5%86%A0%E8%BB%9D-v2b2--p15--transcending--champion-10b981?style=for-the-badge)](https://github.com/bertholomus/TensorFold)
-[![推論引擎：TensorFold Native Zig](https://img.shields.io/badge/Engine-TensorFold_Native_Zig-0891b2?style=for-the-badge)](https://github.com/bertholomus/TensorFold)
-[![模型權重：Plus-Ten 2.9bpw](https://img.shields.io/badge/Weights-Plus--Ten_2.9bpw_6--bit_MTP-d97706?style=for-the-badge)](https://huggingface.co/Plus-Ten/DeepSeek-V4.1-Flash-1017-TensorFold-EXL3-2.9bpw)
-[![PDF 報告](https://img.shields.io/badge/PDF-%E7%94%9F%E7%94%A2%E5%86%A0%E8%BB%9D%E9%87%8C%E7%A8%8B%E7%A2%91%E5%A0%B1%E5%91%8A-dc2626?style=for-the-badge)](reports/DGX_Spark_TP2_Production_Champion_Milestone_Report_20261109.pdf)
+[![發行版本 v2b2-p26-recallfix](https://img.shields.io/badge/Release-v2b2--p26--recallfix-10b981?style=for-the-badge)](https://github.com/joseyarashio/TensorFold/releases/tag/dgx-spark-tp2-p26-recallfix)
+[![引擎 TensorFold p26](https://img.shields.io/badge/Engine-TensorFold_p26_(5e2053e7)-0891b2?style=for-the-badge)](https://github.com/joseyarashio/TensorFold/tree/p23-recallfix)
+[![權重 nixlab 1214 EXL3 2.9bpw](https://img.shields.io/badge/Weights-nixlab_1214_EXL3_2.9bpw-d97706?style=for-the-badge)](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw)
 
 </div>
 
-![DeepSeek-V4.1-Flash-1017 on Dual NVIDIA DGX Spark TP2 with TensorFold Native Zig](assets/hero.png)
+![DeepSeek-V4.1-Flash on Dual NVIDIA DGX Spark TP2 with TensorFold Native Zig](assets/hero.png)
 
 > **🌍 中英雙語導覽 / Bilingual Documentation**：
 > - **繁體中文版**（本頁：`README.zh-TW.md`）
-> - **[English Edition (`README.md`)](README.md)**
+> - **[English Edition (`README.md`)](README.md)**（完整技術細節：Imprint 讀回修正、證據與已知限制）
 
 ---
 
 ## 專案概述
 
-本儲存庫記錄了在 **兩台 NVIDIA DGX Spark（GB10，2× 128 GB Unified LPDDR5X Memory）** 透過 **ConnectX-7 200G RoCEv2 雙軌直連（實測 185 Gbps）** 叢集架構下，將 **DeepSeek-V4.1-Flash-1017（763B MoE，1M Context）** 調優至全面超越早期基準的 **超越級生產冠軍配方（`v2b2-p15-transcending-champion`）**。
+在 **兩台 NVIDIA DGX Spark（GB10，每台 128 GB 統一記憶體）**、以 **ConnectX-7 200G RoCEv2（實測 185 Gbps）** 直連的叢集上，用原生 Zig TensorFold 引擎以 TP=2 服務 **DeepSeek-V4.1-Flash-1214（1M context）** 的生產配方。
 
-在 1 小時連續隨機混流高壓馬拉松（`omni_eval_1hour_p15_transcending_champion.json`）實測中，本配方達成：
-* **100.00% 完美成功交付**：833 / 833 筆請求全量成功交付，**0 筆失敗、0 筆 429 秒退、0 筆 OOM**。
-* **9,566,208 (9.57M) Tokens 快取命中復用**：創歷史全時段最高紀錄（比 P11 基準多出 +30.7 萬 tokens）。
-* **279,583 Tokens 生成總量**：創歷史全時段最高紀錄（比 P11 基準多出 +5,736 tokens）。
-* **30.63 秒平均整體耗時**：比 P11 基準更快 0.47 秒，動態排隊常駐僅 0~1 筆，達成 **0ms 緩衝膨脹**。
+### 目前生產版本（2026-12-21 起）：p26 讀回修正版
 
----
+- **模型：** DeepSeek-V4.1-Flash-1214，[nixlab EXL3 2.9bpw](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw) @ `307f7d7c`，Engram 用官方 1214 第 47/48 分片。
+- **引擎：** fork [joseyarashio/TensorFold](https://github.com/joseyarashio/TensorFold) branch `p23-recallfix` @ `5e2053e74a`（x3gm + Imprint 讀回修正）。
+- **Binary：** rank0 `tensorfold-native` sha256 `355bf51f…`（md5 `2534a882`）、rank1 `tf-dsv41-lanes` sha256 `725e765a…`（md5 `79a3e243`）；release [`dgx-spark-tp2-p26-recallfix`](https://github.com/joseyarashio/TensorFold/releases/tag/dgx-spark-tp2-p26-recallfix)。
+- **啟動：** `~/start-dsv41.sh`；`--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`，`TF_DS_X3GM=1`、`TF_DS_STREAMS=8`、`TF_FILL_CUT_IN=8192`。
+- **服務名稱：** `DeepSeek-V4.1-Flash-1214-TF`、`DeepSeek-V4.1-Flash-TF`、`current`（port 8888；優先權代理 8889）。
+- **配方 tag：** [`v2b2-p26-recallfix`](https://github.com/joseyarashio/dgx-spark-tp2-recipes/releases/tag/v2b2-p26-recallfix)。
 
-### 五大關鍵技術革新與突破
+**p26 修了什麼：** 從 NVMe Imprint 讀回的快取，rank0 會放到另一份快取所在的位置並蓋掉它，rank1 也沒有還原自己那份狀態，後續請求可能用別人的快取內容回答。p26 修正放置位置、補上 rank1 還原、每台都要回覆確認，任何一台做不到就從頭算。用確定性重現、能抓到污染的對照組、按快取 ID 比對持有都驗證過。
 
-1. **解耦 2M 多流共享 KV 池（Patch 0063 / `out.p11b` / `out.2m`）**：
-   * 將單一請求上下文長度（1M）與多流共享緩衝池（`TF_DS_WINDOW=2097152`）徹底解耦。
-   * 透過 MLA 壓縮（890 bytes/token/rank），2M 完整 Token KV 池於每節點僅佔用 **1.74 GiB** 物理空間。
-2. **Strata 三層存儲分級架構與 NVMe 快取最大化**：
-   * **L1 熱池（UMA LPDDR5X @ 546 GB/s）**：常駐 2M KV 池與 2.5 GiB 主機顯存快照池（`--prompt-cache-gib 2.5`）。
-   * **L2 溫池（PCIe 4.0 NVMe Learn Imprint 最大化）**：**32 GiB 持久化學習印記（`--learn --learn-gib 32`）**，**126.9 GB 快照存儲（3,433+ 份活躍塊檔案）**，**零宿主實體顯存索引佔用**，重啟時毫秒級熱 Radix 樹還原。
-   * **L3 冷池（異步落盤冷存儲）**：50 GB 硬配額管理，背景 gzip 異步落盤，主推論線程 0ms 阻塞。
-3. **8 槽位 Erlang 安全工作竊取排程器（Port 8889 Proxy）**：
-   * 1~6 號槽位標準全開放，**7 號槽位支援安全工作竊取（Safe Work-Stealing）**（在無可運行之 P0/P1 緊急任務時開放 P2 背景長文本借調），**8 號槽位神聖保留**（專屬 P0 前景互動與 P1 視覺跟隨）。
-   * 階梯式超時矩陣 `[25s, 22s, 19s, 16s, 13s, 10s, 7s, 4s]`，P0 自適應 16s 視窗，>12K 根節點主動展延 +8s 防驚群。
-4. **3.05 GiB 主動預填流水線屏障**：
-   * 根據主機剩餘可用 RAM 階梯動態調控大預填並發（>20K tokens）：RAM ≥ 3.05G 允許 3 路並發；< 3.05G 壓制為 2 路。
-   * 暖前綴完全豁免（標記為 512B），大預填計數器於首字 Delta 發出時立即遞減釋放，徹底根除虛假阻擋。
-5. **MS-DTC 動態溫控變速箱（`scripts/ms_dtc_governor.py`）**：
-   * 50 MHz 平滑調頻消除 150MHz 離散震盪；2400 MHz 待機（9.4W），2500 MHz 甜區爆發，89°C 軟夾持於 2200 MHz（杜絕 1800MHz 崩潰斷崖）。
+### 全量回歸：p26 vs p24 vs p23（各一次乾淨執行）
 
----
+三個版本跑同一套流程：乾淨重啟 → OmniScenario-1h（30 題題庫、思考強度矩陣、約 50 分鐘混合主負載：工具、看圖、250K 大海撈針、長對話重訪、優先權爆量、取消、S8 快取指紋）→ 解碼門檻（3 次）→ 閒置 10 分鐘。每個版本只用一次執行，不合併。p26 結果：`benchmarks/results/p26_fullreg_20261221_1925`（對照 JSON `compare_p26_p24_p23.json`）。
 
-### 系統架構與 Strata 存儲設計圖
+| 指標 | **p26（服務中）** | p24-ack | p23-recallfix |
+| :--- | :---: | :---: | :---: |
+| 30 題題庫 | **28/30** | 28/30 | 28/30 |
+| 各思考強度答對（M2） | 23/28 | 23/28 | 23/28 |
+| 快取指紋答錯（S8） | **0/60**（35 筆用快取） | 0/58（34 筆） | 未測 |
+| 不帶工具時假工具呼叫（S4） | 0/39 | 0/37 | 0/44 |
+| 工具呼叫有效（S1） | 102/102 | 101/101 | 108/108 |
+| 看圖（S5） | 50/50 | 48/48 | 52/53 |
+| 長文任務（S6） | 10/10 | 4/6 | 4/6 |
+| 重複迴圈 | 0/792 | 0/786 | 0/839 |
+| 引擎錯誤（5xx／截斷） | 0 | 0 | 0 |
+| 主負載有效交付（不含 429） | 477/496 | 479/503 | 578/598 |
+| 主負載完成數 | 562 | 558 | 669 |
+| S1 首字延遲 p50 | 8.54 s | 10.12 s | 9.24 s |
+| S3a 首字延遲 p50 | 0.51 s | 1.14 s | 0.19 s |
+| P0 探針成功／首字 p50 | 39/41（滿載 8/8 時 2 筆 429）／1.87 s | 41/41／0.83 s | 41/41／1.35 s |
+| 爆量時 P0 被拒 | 0／0 | 0／1 | 0／0 |
+| 250K 大海撈針 | 找到，首字 188.8 s | 找到，155.2 s | 找到，157.0 s |
+| 30K／50K 對話重訪首字 | 17.7 s／11.8 s | 20.3 s／16.3 s | 13.6 s／10.4 s |
+| 單流解碼 | 86.27 tok/s，MTP 0.732 | 88.61，0.737 | 87.56，0.737 |
+| C2／C4／C8 總吞吐 | 107.0／145.0／153.9 | 109.9／144.7／154.7 | 112.8／145.0／155.2 |
+| Node1 可用記憶體最低 | 2.84 GiB（低於 3.0 共 43 秒） | 2.90 GiB | 3.01 GiB |
+| Node1 swap 增量 | +11.9 MiB | +2.9 MiB | +56.6 MiB |
+| 負載中 ≥2350 MHz 時間 | 81.7 % | 64.2 % | 92.1 % |
+| 崩潰／rank 重啟／OOM | 0／0／0 | 0／0／0 | 0／0／0 |
 
-![Dual NVIDIA DGX Spark TP=2 System Architecture and Strata Tiered Storage](assets/architecture.png)
+**怎麼看：**
+- **正確性持平或更好：** 題庫、思考強度分數相同；快取指紋 0 錯、假工具呼叫 0、迴圈 0、引擎錯誤 0。
+- **吞吐：** 主負載完成數 p26 與 p24 相當（562 vs 558）。p23 較多（669），但 p23 有快取覆蓋 bug（可能回錯答案）且沒有回覆確認。專門的容量 ABBA（p23 251/275、p26 254/225，同版本差 29）判定無版本差異；本表每格都只有一次執行。
+- **C2 107.0** 低於門檻 111.4（三次 106.0／107.0／117.8），p24 也一樣；歷來 C2 落在 106–118，未歸因到版本。單流與 C4／C8 通過。
+- **待觀察（單次）：** 大海撈針首字 188.8 s（先前約 156 s）；8 個槽滿載時 2 筆 P0 探針收到 429；Node1 最低 2.84 GiB（低於 3.0 共 43 秒），沒有 OOM，swap 只多 11.9 MiB。
 
----
+### 架構重點
 
-### 1 小時馬拉松長跑全階段實測數據對照表
+1. **TensorFold 原生 Zig 引擎（TP=2 lane 後端）：** rank0 負責 HTTP 與調度，rank1 透過有版本號的 lane 協定（`wire_version` 2）與 RoCE 上的 NCCL 跟隨。每個請求 1M context，共用 2M token 池（`TF_DS_WINDOW=2097152`），MLA 壓縮每 token 每 rank 890 bytes。
+2. **三層快取：** 裝置 KV 池 → 2 GiB 主機快取（`--prompt-cache-gib 2.0`）→ NVMe Imprint（`--learn-gib 186.26`，兩台 DSKV v2 檔案），重啟後可讀回。每次讀回兩台都要回覆確認，任何一台做不到就從頭算。
+3. **優先權快速失敗代理（port 8889）：** 8 個引擎槽位、分級佇列、階梯逾時；保護 P0 互動流量，池滿時背景工作快速回 429。
+4. **MS-DTC 溫控：** 兩台時脈 1800–2500 MHz，待機 2400，89 °C 降到 2200 MHz。
+5. **自我修復：** `spark-dsv41-cluster.timer` 每 5 分鐘檢查，rank0 健康檢查失敗或 rank1 掛掉時重啟兩台；重開機後 `post_reboot_verify.py` 檢查 binary 雜湊與 Engram token map。
 
-所有階段均在完全相同的硬體配置下，以 1 小時連續壓力測試基準（`benchmarks/run_omni_eval.py --profile standard --duration 3600`）進行全量回歸評測：
+### 版本歷程
 
-| 評測核心指標 | P11 基準 | P12 v1 (初版) | P12 v4 (去截斷) | P13 (前綴感知) | P14 (負向回退) | P15 終極超越冠軍 ⭐ |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **總發起請求數** | 839 | 711 | 725 | 757 | 778 | **833** |
-| **成功交付筆數 (200 OK)** | 836 (99.64%) | 647 (91.00%) | 713 (98.34%) | 745 (98.41%) | 694 (89.20%) | **833 (100.00% 完美全交付)** |
-| **429 秒退 / 丟棄筆數** | 3 (0.36%) | 64 (9.00%) | 12 (1.66%) | 12 (1.59%) | 84 (10.80%) | **0 (0.00% 零秒退)** |
-| **Prompt Cache 命中 Tokens** | 9,259,008 | 5,027,840 | 5,701,632 | 7,018,496 | 5,793,792 | **9,566,208 (歷史新高 +30.7萬)** |
-| **產出 Tokens 總量** | 273,847 | 211,262 | 228,633 | 239,951 | 226,285 | **279,583 (歷史新高 +5,736)** |
-| **單筆平均耗時 (Wall Clock)** | 31.10 秒 | 37.84 秒 | 35.22 秒 | 32.58 秒 | 41.93 秒 | **30.63 秒 (比基準快 0.47 秒)** |
-| **P0 互動式任務交付率** | 100.0% | 100.0% | 100.0% | 98.2% (退 3) | 99.4% (退 1) | **100.0% (163/163 全交付)** |
-| **P1 視覺追蹤任務交付率** | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | **100.0% (499/499 全交付)** |
-| **P2 背景長文本任務交付率** | 98.2% | 63.2% (退 60) | 92.9% (退 12) | 94.7% (退 9) | 54.0% (退 80) | **100.0% (171/171 全交付)** |
-| **單流貪婪解碼速率** | 91.56 tok/s | 91.80 tok/s | 92.10 tok/s | 92.38 tok/s | 92.10 tok/s | **92.14 tok/s (MTP 81.7%)** |
-| **多流滿載聚合吞吐 (C8)** | 168.0 tok/s | 162.0 tok/s | 170.5 tok/s | 172.0 tok/s | 169.0 tok/s | **175.0 tok/s (8 槽位滿載)** |
-| **系統全量接入速率** | 2,648 tok/s | 1,455 tok/s | 1,647 tok/s | 2,016 tok/s | 1,672 tok/s | **2,735 tok/s (35.2x 解碼放大)** |
-| **冷 8K 預填速率** | 2,135 tok/s | 2,097 tok/s | 2,145 tok/s | 2,210 tok/s | 2,180 tok/s | **2,221 tok/s (TTFT 2.64s)** |
-| **32K 搶佔插隊首字延遲** | 0.94 秒 | 1.13 秒 | 0.88 秒 | 0.79 秒 | 0.82 秒 | **0.783 秒** |
-| **視覺第二輪快取首字延遲** | 0.71 秒 | 0.73 秒 | 0.54 秒 | 0.48 秒 | 0.49 秒 | **0.475 秒 (100% 快取命中)** |
-| **Node 1 穩態可用顯存** | 3.80 GiB | 4.10 GiB | 3.50 GiB | 3.50 GiB | 3.48 GiB | **3.20 ~ 3.50 GiB (>2.80G 安全底線)** |
-| **Node 1 Swap 記憶體洩漏** | 0 MB | 0 MB | 473 MB 平整 | 473 MB 平整 | 473 MB 平整 | **473 MB 平整 (零活動 · 零 OOM)** |
+| 版本 | 日期 | 變更 |
+| :--- | :--- | :--- |
+| **p26** `v2b2-p26-recallfix` | 2026-12-21 | Imprint 讀回修正（放置、rank1 狀態、回覆確認、fail closed、協定版本、DSKV v2）；上表全量回歸 |
+| p24-ack | 2026-12-20 | 第一版回覆確認（已取代） |
+| p22-x3gm | 2026-12-19 | prompt chunk 用 x3gm 專家（`TF_DS_X3GM=1`） |
+| p21 | 2026-12-15 | 模型 1017 → 1214（nixlab EXL3 2.9bpw） |
+| p18 | 2026-11-16 | 結構化輸出 |
+| p17 | 2026-11-15 | 長迴圈防護 + 代理回退 |
+| p15 `v2b2-p15-transcending-champion` | 2026-11-09 | 1017 時期生產冠軍（1 小時 OmniBench 833/833）；[報告](reports/DGX_Spark_TP2_Production_Champion_Milestone_Report_20261109.pdf) |
 
----
-
-### 端到端延遲瀑布分解（Latency Waterfall Breakdown）
-
-```
-總平均請求耗時：30.63 秒 (100.0%)
-│
-├── [TTFE] 快速失敗代理排隊與鎖持有：0.82 秒 (佔 2.7%)
-│   └── 處於 Little's Law 平衡態 L = 7.09；8 槽位滿載下維持 0ms 緩衝膨脹
-│
-├── [TTFT] 上下文接入與動態預填階梯：10.45 秒 (佔 34.1%)
-│   ├── 冷 8K 預填速率：2,221.0 tok/s
-│   ├── 32K 背景並發插隊延遲：0.783 秒
-│   └── 視覺第二輪跟隨任務：0.475 秒 (第二輪 8,192 tokens 100% 命中)
-│
-└── [TTET] 自回歸解碼輸出階段：20.18 秒 (佔 63.2%)
-    ├── 單流貪婪解碼：92.14 tok/s
-    ├── DSpark 投機接受率 (MTP)：81.7%
-    └── DSML 原生工具調用首字發出：+0.694 秒
-```
-
----
-
-### 快速啟動與運維指令
+### 快速啟動與運維
 
 ```bash
-# 1. 啟動生產冠軍叢集（雙機 TP=2 + Strata 2M 池 + 2.5G 快照）
-/home/joseyarashio/start-dsv41.sh
-
-# 2. 檢查 Port 8889 快速失敗代理狀態與 POSIX 共享記憶體健康
-curl -s http://127.0.0.1:8889/proxy/status | python3 -m json.tool
-
-# 3. 執行 1 小時全維度標準壓力測試（OmniBench Marathon）
-python3 benchmarks/run_omni_eval.py --profile standard --duration 3600
-
-# 4. 檢視即時硬體溫度、GPU 時脈與 MS-DTC 變速箱日誌
-sudo journalctl -u spark-ms-dtc -f
+# 啟動雙機 TP=2（p26）
+~/start-dsv41.sh
+# 健康與代理狀態
+curl -s http://127.0.0.1:8888/health; curl -s http://127.0.0.1:8889/proxy/status | python3 -m json.tool
+# 全量回歸（乾淨重啟 + OmniScenario-1h + 解碼門檻 + 閒置尾段）
+bash benchmarks/run_p26_fullreg.sh
+# 多版本對照
+python3 benchmarks/compare_fullreg.py --json out.json p26=p26_fullreg_20261221_1925:p26_fullreg p24=p24ack_fullreg_20261221_0150:p24ack_fullreg
 ```
 
 ---
@@ -143,7 +125,7 @@ sudo journalctl -u spark-ms-dtc -f
 
 **解碼門檻。** 不要只用一道題當門檻，單題速度跟著輸出內容走：9 道程式碼題的 greedy 在 79–96 tok/s、接受率在 0.64–0.80 之間。`benchmarks/run_decode_gate.py` 改取 9 題程式碼掃描的中位數，加上 C2/C4/C8 併發。測試走 8889、先等空檔，有外部流量的樣本直接剔除。達到 `benchmarks/gates/decode_gate_baseline.json` 的 95% 才算通過。目前基準（3 輪，每題波動 < 1 tok/s）是 greedy 中位數 88.10 tok/s、MTP 0.731、C2 117.3、C4 143.4、C8 157.1。只有在刻意的變更通過完整回歸後，才用 `--write-baseline` 重設基準。
 
-## 目前服務版本：DeepSeek-V4.1-Flash-1214（p21，2026-12-15）
+## 歷程：切換到 DeepSeek-V4.1-Flash-1214（p21，2026-12-15）
 
 自 2026-12-15 起改服務 **DeepSeek-V4.1-Flash-1214**。引擎仍是 p20（`out.p20`，engine 0d2b0be1b），啟動參數不變，只換資料。
 
