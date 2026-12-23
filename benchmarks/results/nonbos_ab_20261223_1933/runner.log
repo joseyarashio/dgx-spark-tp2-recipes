@@ -1,0 +1,40 @@
+2026-12-23 19:33:55 === nonbos A/B start; tf d3500ee47b; gates 034bf3f 2026-12-23 19:33:30 +0800; n1 4.00 GiB, n2 6.10 GiB ===
+QUIET 30s at 19:34:24
+2026-12-23 19:34:27 A0 exact rc=0 greedy_chat_nothink 200 stop c3ad3e5253a0 greedy_code_nothink 200 stop a5c88d7bef40 greedy_think 200 stop 37b7b4308cd3 sampled_seed_nothink 200 stop e1b812065df7 greedy_tools 200 tool_calls 4d0e81d04e86 
+QUIET 30s at 19:34:56
+2026-12-23 19:35:17 serving stopped for build; n1 116.35 GiB, n2 115.89 GiB
+2026-12-23 19:37:13 build rc=0 (84.53 s 3206104 KB)
+2026-12-23 19:37:13 H1 strings native=3 lanes=3
+2026-12-23 19:37:14 p27 md5 b375a3d6/f386f55d
+2026-12-23 19:38:11 [off] live b375a3d6/f386f55d (expect b375a3d6/f386f55d); n1 5.84 GiB, n2 7.02 GiB
+2026-12-23 19:38:12 [off] guard lines rank0=0 rank1=0
+QUIET 30s at 19:39:41
+2026-12-23 19:39:45 [off] exact rc=0 greedy_chat_nothink 200 stop c3ad3e5253a0 greedy_code_nothink 200 stop a5c88d7bef40 greedy_think 200 stop 37b7b4308cd3 sampled_seed_nothink 200 stop e1b812065df7 greedy_tools 200 tool_calls 4d0e81d04e86 
+2026-12-23 19:39:45 [off] H2 exactness vs p26: 5/5
+2026-12-23 19:40:27 [off] probe rc=0 SUMMARY {"requests": 102, "non200": 0, "sampled_broken": 40, "sampled_n": 96, "nosys_broken": 40, "nosys_n": 88, "lang_cjk_ascii_prompts": 11}
+2026-12-23 19:40:27 [off] vision rc=1 Traceback (most recent call last):   File "/home/joseyarashio/dgx-spark-tp2-recipes/scripts/vision_probe.py", line 2, in <module>     from PIL import Image, ImageDraw ModuleNotFoundError: No module named 'PIL' 
+2026-12-23 20:00:45 [off] tool-eval rc=0 {'final_score': 93, 'weighted_score': 93, 'rating': '★★★★★ Excellent'}
+2026-12-23 20:51:27 [off] scenario rc=0 ([20:51:27 + 50.7m] run_done {"elapsed_min": 50.7, "abort": []}); n1 4.14 GiB, n2 4.76 GiB
+2026-12-23 20:51:27 [off] summary rc=0
+2026-12-23 20:55:27 [off] decode gate rc=1 ({"verdict": "fail", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.12, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 80.62, "sweep_greedy_max": 96.57, "c2_agg": 116.47, "c2_streams_ok": true, "c4_agg": 141.78, "c4_streams_ok": true, "c8_agg": 157.21, "c8_s)
+2026-12-23 20:55:28 [off] crash lines rank0 0 rank1 0
+2026-12-23 20:56:27 [on] live b375a3d6/f386f55d (expect b375a3d6/f386f55d); n1 6.26 GiB, n2 7.08 GiB
+2026-12-23 20:56:28 [on] guard lines rank0=1 rank1=1
+QUIET 30s at 20:57:57
+2026-12-23 20:58:01 [on] exact rc=0 greedy_chat_nothink 200 stop c3ad3e5253a0 greedy_code_nothink 200 stop a5c88d7bef40 greedy_think 200 stop 74f84478b78d sampled_seed_nothink 200 stop e1b812065df7 greedy_tools 200 tool_calls f183400b375d 
+2026-12-23 20:58:39 [on] probe rc=0 SUMMARY {"requests": 102, "non200": 0, "sampled_broken": 0, "sampled_n": 96, "nosys_broken": 0, "nosys_n": 88, "lang_cjk_ascii_prompts": 16}
+2026-12-23 20:58:39 [on] vision rc=1 Traceback (most recent call last):   File "/home/joseyarashio/dgx-spark-tp2-recipes/scripts/vision_probe.py", line 2, in <module>     from PIL import Image, ImageDraw ModuleNotFoundError: No module named 'PIL' 
+2026-12-23 21:18:44 [on] tool-eval rc=0 {'final_score': 92, 'weighted_score': 91, 'rating': '★★★★★ Excellent'}
+2026-12-23 22:09:48 [on] scenario rc=0 ([22:09:48 + 51.1m] run_done {"elapsed_min": 51.1, "abort": []}); n1 3.88 GiB, n2 4.09 GiB
+2026-12-23 22:09:48 [on] summary rc=0
+2026-12-23 22:13:47 [on] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 85.31, "sweep_mtp_accept": 0.7008, "sweep_greedy_min": 83.19, "sweep_greedy_max": 97.24, "c2_agg": 117.15, "c2_streams_ok": true, "c4_agg": 146.32, "c4_streams_ok": true, "c8_agg": 155.9, "c8_st)
+2026-12-23 22:13:48 [on] crash lines rank0 0 rank1 0
+2026-12-23 22:13:48 === both arms done ===
+2026-12-23 22:13:48 restore p26
+2026-12-23 22:14:46 final live 2534a882/79a3e243 (expect 2534a882/79a3e243); n1 5.21 GiB, n2 6.94 GiB
+2026-12-23 22:14:47 scratch dirs removed
+2026-12-23 22:14:47 verdict rc=0 HOLD ['quality', 'speed', 'memory']
+2026-12-23 22:14:47 === runner exit ===
+Triggered job: NON_BOS_GUARD 隔離 A/B 結論 (929b9fd603fc)
+  Next run: 2026-12-23T23:33:51.122697+08:00
+  Ran now: succeeded.

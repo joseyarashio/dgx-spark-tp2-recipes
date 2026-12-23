@@ -1,0 +1,45 @@
+======================================================================
+=== DGX Spark TP=2 Principal Test (OmniBench) ===
+Profile: standard | Target Ports: 8888 / 8889 | Time: 2026-12-23 21:19:34
+======================================================================
+
+--- [1/6] Quality Bench (sparkDash Aligned) ---
+  GSM8K Math Combinatorics: PASS (TTFT: 0.1834s)
+  MMLU-Pro Knowledge:   PASS (TTFT: 0.2737s)
+  IFEval Constraints:   PASS (Count: 2/2, Ends: True)
+  Python Code Assert:   PASS
+
+--- [2/6] Tool Eval Bench (PR #118 Handle Fix Check) ---
+  Tool Required Call:   PASS (Function: True, FirstTokenClean: True)
+  Tool Auto Precision:  PASS (No hallucinated tool calls)
+
+--- [3/6] Prefill Bench (Gradient Scaling & Cache Hit) ---
+  Cold 8K Prefill:      2357.8 tok/s (Tokens: 5876, Prefill: 2.492s)
+  Cached 8K Prefill:    TTFT 0.850s (Cached: 4096/5876 tokens)
+  Vision Arena Reuse:   Turn 1 TTFT: 0.6761s, Turn 2 TTFT: 0.4326s (Cached: 0)
+
+--- [4/6] Decode Bench (Greedy, MTP & Sampling) ---
+  Greedy Decode Rate:   96.80 tok/s (MTP Acceptance: 79.4%)
+  Sampling (T=0.7):     73.70 tok/s
+
+--- [5/6] Concurrency & Cut-In Scheduling Bench ---
+  Concurrency C=1:     Aggregate 79.55 tok/s (Wall: 1.61s, Tokens: 128)
+  Concurrency C=2:     Aggregate 106.78 tok/s (Wall: 2.40s, Tokens: 256)
+  Concurrency C=4:     Aggregate 155.67 tok/s (Wall: 3.29s, Tokens: 512)
+  Testing 32K Cut-in Short Request (PR #95)...
+  32K Cut-in TTFT:      PASS (1.387s, target <= 1.5s)
+
+--- [6/6] Fault Isolation (PR #119) & NVMe Storage Bench ---
+  CUDA Graph Engine:    HEALTHY (status: ok)
+  NVMe Snapshots:       INACTIVE (0 .bin files, 0.0 MB)
+
+======================================================================
+OmniBench Completed in 35.14s
+Summary Scorecard:
+  - Quality Pass Rate:     4/4
+  - PR #118 Tool Gate:     PASS
+  - Single Stream Decode:  96.80 tok/s
+  - MTP Speculative Rate:  79.4%
+======================================================================
+Report saved to: /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/nonbos_ab_20261223_1933/on/scenario/omni_standard_front.json
+

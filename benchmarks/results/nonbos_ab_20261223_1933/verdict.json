@@ -1,0 +1,395 @@
+{
+ "off": {
+  "dir": "/home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/nonbos_ab_20261223_1933/off",
+  "probe_total": {
+   "requests": 102,
+   "non200": 0,
+   "sampled_broken": 40,
+   "sampled_n": 96,
+   "nosys_broken": 40,
+   "nosys_n": 88,
+   "lang_cjk_ascii_prompts": 11
+  },
+  "probe_cases": {
+   "hi_nosys_nothink": {
+    "n": 8,
+    "broken": 8,
+    "lang_cjk": 1,
+    "greedy_broken": true
+   },
+   "hello_nosys_think": {
+    "n": 8,
+    "broken": 8,
+    "lang_cjk": 0,
+    "greedy_broken": true
+   },
+   "hi_sys_nothink": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   },
+   "france_nosys_nothink": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": false
+   },
+   "q_mark": {
+    "n": 8,
+    "broken": 2,
+    "lang_cjk": 1,
+    "greedy_broken": false
+   },
+   "one": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 8,
+    "greedy_broken": false
+   },
+   "ok": {
+    "n": 8,
+    "broken": 8,
+    "lang_cjk": 1,
+    "greedy_broken": null
+   },
+   "thanks": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   },
+   "nihao": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": false
+   },
+   "hey_there": {
+    "n": 8,
+    "broken": 8,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   },
+   "test": {
+    "n": 8,
+    "broken": 6,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   },
+   "good_morning": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   }
+  },
+  "bank": {
+   "passed": 28,
+   "total": 30,
+   "score_pct": 93.3
+  },
+  "bank_fail_ids": [
+   "math_1_mod",
+   "mmlu_6_calc_circuit"
+  ],
+  "cold_8k_tok_s": 2432.5,
+  "cold_32k_tok_s": 2335.1,
+  "cutin_short_ttft": 1.243,
+  "tooleval": {
+   "final_score": 93,
+   "weighted_score": 93,
+   "rating": "★★★★★ Excellent",
+   "responsiveness": 55,
+   "total_scenarios": 109
+  },
+  "decode": {
+   "sweep_prompts_clean": 9,
+   "sweep_greedy_tps": 89.12,
+   "sweep_mtp_accept": 0.7373,
+   "sweep_greedy_min": 80.62,
+   "sweep_greedy_max": 96.57,
+   "c2_agg": 116.47,
+   "c2_streams_ok": true,
+   "c4_agg": 141.78,
+   "c4_streams_ok": true,
+   "c8_agg": 157.21,
+   "c8_streams_ok": true
+  },
+  "scenario": {
+   "main_completed": 603,
+   "valid_excl_429": "529/545",
+   "main_429": 0,
+   "engine_failures": 0,
+   "dsml_tools": 0,
+   "abort": [],
+   "S5": "74/74",
+   "S6": "5/6",
+   "loop": "0/837",
+   "M2": {
+    "none": "3/4",
+    "minimal": "4/4",
+    "low": "4/4",
+    "medium": "3/4",
+    "high": "3/4",
+    "xhigh": "3/4",
+    "max": "3/4"
+   },
+   "clock": {
+    "ticks": 2848,
+    "ge2350_pct": 60.3,
+    "n1_clock_p50": 2372,
+    "n1_temp_max": 79
+   },
+   "S1_ttft_p50": 7.57,
+   "S8_wrong": [
+    0,
+    64
+   ]
+  },
+  "mem_min": {
+   "n1": 3.58,
+   "n2": 4.48
+  },
+  "exact": {
+   "greedy_chat_nothink": "c3ad3e5253a0",
+   "greedy_code_nothink": "a5c88d7bef40",
+   "greedy_think": "37b7b4308cd3",
+   "sampled_seed_nothink": "e1b812065df7",
+   "greedy_tools": "4d0e81d04e86"
+  }
+ },
+ "on": {
+  "dir": "/home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/nonbos_ab_20261223_1933/on",
+  "probe_total": {
+   "requests": 102,
+   "non200": 0,
+   "sampled_broken": 0,
+   "sampled_n": 96,
+   "nosys_broken": 0,
+   "nosys_n": 88,
+   "lang_cjk_ascii_prompts": 16
+  },
+  "probe_cases": {
+   "hi_nosys_nothink": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": false
+   },
+   "hello_nosys_think": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": false
+   },
+   "hi_sys_nothink": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   },
+   "france_nosys_nothink": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": false
+   },
+   "q_mark": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 8,
+    "greedy_broken": false
+   },
+   "one": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 8,
+    "greedy_broken": false
+   },
+   "ok": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   },
+   "thanks": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   },
+   "nihao": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": false
+   },
+   "hey_there": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   },
+   "test": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   },
+   "good_morning": {
+    "n": 8,
+    "broken": 0,
+    "lang_cjk": 0,
+    "greedy_broken": null
+   }
+  },
+  "bank": {
+   "passed": 28,
+   "total": 30,
+   "score_pct": 93.3
+  },
+  "bank_fail_ids": [
+   "math_1_mod",
+   "mmlu_6_calc_circuit"
+  ],
+  "cold_8k_tok_s": 2201.4,
+  "cold_32k_tok_s": 2449.6,
+  "cutin_short_ttft": 0.7699,
+  "tooleval": {
+   "final_score": 92,
+   "weighted_score": 91,
+   "rating": "★★★★★ Excellent",
+   "responsiveness": 54,
+   "total_scenarios": 109
+  },
+  "decode": {
+   "sweep_prompts_clean": 9,
+   "sweep_greedy_tps": 85.31,
+   "sweep_mtp_accept": 0.7008,
+   "sweep_greedy_min": 83.19,
+   "sweep_greedy_max": 97.24,
+   "c2_agg": 117.15,
+   "c2_streams_ok": true,
+   "c4_agg": 146.32,
+   "c4_streams_ok": true,
+   "c8_agg": 155.9,
+   "c8_streams_ok": true
+  },
+  "scenario": {
+   "main_completed": 590,
+   "valid_excl_429": "513/532",
+   "main_429": 0,
+   "engine_failures": 0,
+   "dsml_tools": 0,
+   "abort": [],
+   "S5": "60/60",
+   "S6": "6/7",
+   "loop": "0/822",
+   "M2": {
+    "none": "4/4",
+    "minimal": "4/4",
+    "low": "3/4",
+    "medium": "4/4",
+    "high": "3/4",
+    "xhigh": "3/4",
+    "max": "3/4"
+   },
+   "clock": {
+    "ticks": 2872,
+    "ge2350_pct": 63.7,
+    "n1_clock_p50": 2372,
+    "n1_temp_max": 81
+   },
+   "S1_ttft_p50": 8.493,
+   "S8_wrong": [
+    0,
+    61
+   ]
+  },
+  "mem_min": {
+   "n1": 3.52,
+   "n2": 3.93
+  },
+  "exact": {
+   "greedy_chat_nothink": "c3ad3e5253a0",
+   "greedy_code_nothink": "a5c88d7bef40",
+   "greedy_think": "74f84478b78d",
+   "sampled_seed_nothink": "e1b812065df7",
+   "greedy_tools": "f183400b375d"
+  }
+ },
+ "checks": {
+  "H2_off_identity": true,
+  "on_changed_exact": [
+   "greedy_think",
+   "greedy_tools"
+  ],
+  "probe_sensitive": true,
+  "probe": {
+   "off_nosys_broken": "40/88",
+   "on_nosys_broken": "0/88",
+   "off_hi": "8/8",
+   "on_hi": "0/8",
+   "on_hi_greedy_broken": false,
+   "lang_cjk_off": 11,
+   "lang_cjk_on": 16,
+   "per_case_off": {
+    "hi_nosys_nothink": 8,
+    "hello_nosys_think": 8,
+    "hi_sys_nothink": 0,
+    "france_nosys_nothink": 0,
+    "q_mark": 2,
+    "one": 0,
+    "ok": 8,
+    "thanks": 0,
+    "nihao": 0,
+    "hey_there": 8,
+    "test": 6,
+    "good_morning": 0
+   },
+   "per_case_on": {
+    "hi_nosys_nothink": 0,
+    "hello_nosys_think": 0,
+    "hi_sys_nothink": 0,
+    "france_nosys_nothink": 0,
+    "q_mark": 0,
+    "one": 0,
+    "ok": 0,
+    "thanks": 0,
+    "nihao": 0,
+    "hey_there": 0,
+    "test": 0,
+    "good_morning": 0
+   }
+  },
+  "efficacy": true,
+  "quality_items": [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "quality": false,
+  "decode_below_95": [],
+  "speed_items": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "speed": false,
+  "speed_notes": [],
+  "memory": false
+ },
+ "verdict": "HOLD",
+ "fails": [
+  "quality",
+  "speed",
+  "memory"
+ ]
+}

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/joseyarashio/dgx-spark-tp2-recipes/scripts/vision_probe.py", line 2, in <module>
+    from PIL import Image, ImageDraw
+ModuleNotFoundError: No module named 'PIL'

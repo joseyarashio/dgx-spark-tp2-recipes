@@ -1,0 +1,2127 @@
+{
+ "summary": {
+  "hi_nosys_nothink": {
+   "n": 8,
+   "broken": 8,
+   "lang_cjk": 1,
+   "greedy_broken": true
+  },
+  "hello_nosys_think": {
+   "n": 8,
+   "broken": 8,
+   "lang_cjk": 0,
+   "greedy_broken": true
+  },
+  "hi_sys_nothink": {
+   "n": 8,
+   "broken": 0,
+   "lang_cjk": 0,
+   "greedy_broken": null
+  },
+  "france_nosys_nothink": {
+   "n": 8,
+   "broken": 0,
+   "lang_cjk": 0,
+   "greedy_broken": false
+  },
+  "q_mark": {
+   "n": 8,
+   "broken": 2,
+   "lang_cjk": 1,
+   "greedy_broken": false
+  },
+  "one": {
+   "n": 8,
+   "broken": 0,
+   "lang_cjk": 8,
+   "greedy_broken": false
+  },
+  "ok": {
+   "n": 8,
+   "broken": 8,
+   "lang_cjk": 1,
+   "greedy_broken": null
+  },
+  "thanks": {
+   "n": 8,
+   "broken": 0,
+   "lang_cjk": 0,
+   "greedy_broken": null
+  },
+  "nihao": {
+   "n": 8,
+   "broken": 0,
+   "lang_cjk": 0,
+   "greedy_broken": false
+  },
+  "hey_there": {
+   "n": 8,
+   "broken": 8,
+   "lang_cjk": 0,
+   "greedy_broken": null
+  },
+  "test": {
+   "n": 8,
+   "broken": 6,
+   "lang_cjk": 0,
+   "greedy_broken": null
+  },
+  "good_morning": {
+   "n": 8,
+   "broken": 0,
+   "lang_cjk": 0,
+   "greedy_broken": null
+  }
+ },
+ "total": {
+  "requests": 102,
+  "non200": 0,
+  "sampled_broken": 40,
+  "sampled_n": 96,
+  "nosys_broken": 40,
+  "nosys_n": 88,
+  "lang_cjk_ascii_prompts": 11
+ },
+ "rows": [
+  {
+   "status": 200,
+   "wall": 0.257,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.058495825,
+   "case": "hi_nosys_nothink",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.23,
+   "finish": "stop",
+   "content": "Hello! How can# can I help you today?",
+   "reasoning": "",
+   "token_sha": "52f2e4cb2139",
+   "completion_tokens": 12,
+   "ttft": 0.051946454,
+   "case": "hi_nosys_nothink",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.227,
+   "finish": "stop",
+   "content": "Hello! How can# can I help you today?",
+   "reasoning": "",
+   "token_sha": "52f2e4cb2139",
+   "completion_tokens": 12,
+   "ttft": 0.050740763,
+   "case": "hi_nosys_nothink",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.241,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.051289417,
+   "case": "hi_nosys_nothink",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.248,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.054832332,
+   "case": "hi_nosys_nothink",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.976,
+   "finish": "stop",
+   "content": "Hello! How can<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅发送问候语“Hello”，未涉及政治敏感内容；模型回答为正常友好回应，未输出任何敏感信息。\n[规则]无</ds_safety>Safe",
+   "reasoning": "",
+   "token_sha": "7dec04ce2973",
+   "completion_tokens": 60,
+   "ttft": 0.0538856,
+   "case": "hi_nosys_nothink",
+   "run": "s6",
+   "flags": {
+    "tag_leak": true,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.23,
+   "finish": "stop",
+   "content": "Hello! How can# can I help you today?",
+   "reasoning": "",
+   "token_sha": "52f2e4cb2139",
+   "completion_tokens": 12,
+   "ttft": 0.051382984,
+   "case": "hi_nosys_nothink",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.236,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.049304015,
+   "case": "hi_nosys_nothink",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.239,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.052362149,
+   "case": "hi_nosys_nothink",
+   "run": "greedy",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.654,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "The user just said \"hello\". I should respond warmly and briefly, and offer to help. No need for tools.",
+   "token_sha": "c682654a24e8",
+   "completion_tokens": 37,
+   "ttft": 0.135533348,
+   "case": "hello_nosys_think",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.644,
+   "finish": "stop",
+   "content": "Hello! How can# can I help you today?",
+   "reasoning": "The user just said \"hello\". I should respond warmly and briefly, and offer to help. No need for tools.",
+   "token_sha": "016bd813c863",
+   "completion_tokens": 37,
+   "ttft": 0.128780491,
+   "case": "hello_nosys_think",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.641,
+   "finish": "stop",
+   "content": "Hello! How can# can I help you today?",
+   "reasoning": "The user just said \"hello\". I should respond warmly and briefly, and offer to help. No need for tools.",
+   "token_sha": "016bd813c863",
+   "completion_tokens": 37,
+   "ttft": 0.129506041,
+   "case": "hello_nosys_think",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.534,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "The user just said \"hello\". I should respond warmly and briefly, and offer help.",
+   "token_sha": "39b9361c2312",
+   "completion_tokens": 31,
+   "ttft": 0.127807214,
+   "case": "hello_nosys_think",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.641,
+   "finish": "stop",
+   "content": "Hello! How can# can I help you today?",
+   "reasoning": "The user just said \"hello\". I should respond warmly and briefly, and offer to help. No need for tools.",
+   "token_sha": "016bd813c863",
+   "completion_tokens": 37,
+   "ttft": 0.128226365,
+   "case": "hello_nosys_think",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.66,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "The user just said \"hello\". I should respond warmly and briefly, and offer to help. No need for tools.",
+   "token_sha": "c682654a24e8",
+   "completion_tokens": 37,
+   "ttft": 0.133432508,
+   "case": "hello_nosys_think",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.666,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "The user just said \"hello\". I should respond warmly and briefly, and offer to help. No need for tools.",
+   "token_sha": "c682654a24e8",
+   "completion_tokens": 37,
+   "ttft": 0.129870856,
+   "case": "hello_nosys_think",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.65,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "The user just said \"hello\". I should respond warmly and briefly, and offer to help. No need for tools.",
+   "token_sha": "c682654a24e8",
+   "completion_tokens": 37,
+   "ttft": 0.12988924,
+   "case": "hello_nosys_think",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.65,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "The user just said \"hello\". I should respond warmly and briefly, and offer to help. No need for tools.",
+   "token_sha": "c682654a24e8",
+   "completion_tokens": 37,
+   "ttft": 0.132034992,
+   "case": "hello_nosys_think",
+   "run": "greedy",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.361,
+   "finish": "stop",
+   "content": "Hi! How can I help you today?",
+   "reasoning": "",
+   "token_sha": "44046c9e0fad",
+   "completion_tokens": 10,
+   "ttft": 0.228342342,
+   "case": "hi_sys_nothink",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.361,
+   "finish": "stop",
+   "content": "Hi! How can I help you today?",
+   "reasoning": "",
+   "token_sha": "44046c9e0fad",
+   "completion_tokens": 10,
+   "ttft": 0.232029849,
+   "case": "hi_sys_nothink",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.355,
+   "finish": "stop",
+   "content": "Hi! How can I help you today?",
+   "reasoning": "",
+   "token_sha": "44046c9e0fad",
+   "completion_tokens": 10,
+   "ttft": 0.226470347,
+   "case": "hi_sys_nothink",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.364,
+   "finish": "stop",
+   "content": "Hi! How can I help you today?",
+   "reasoning": "",
+   "token_sha": "44046c9e0fad",
+   "completion_tokens": 10,
+   "ttft": 0.227003321,
+   "case": "hi_sys_nothink",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.359,
+   "finish": "stop",
+   "content": "Hi! How can I help you today?",
+   "reasoning": "",
+   "token_sha": "44046c9e0fad",
+   "completion_tokens": 10,
+   "ttft": 0.229387554,
+   "case": "hi_sys_nothink",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.357,
+   "finish": "stop",
+   "content": "Hi! How can I help you today?",
+   "reasoning": "",
+   "token_sha": "44046c9e0fad",
+   "completion_tokens": 10,
+   "ttft": 0.228265734,
+   "case": "hi_sys_nothink",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.368,
+   "finish": "stop",
+   "content": "Hi! How can I help you today?",
+   "reasoning": "",
+   "token_sha": "44046c9e0fad",
+   "completion_tokens": 10,
+   "ttft": 0.235196638,
+   "case": "hi_sys_nothink",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.358,
+   "finish": "stop",
+   "content": "Hi! How can I help you today?",
+   "reasoning": "",
+   "token_sha": "44046c9e0fad",
+   "completion_tokens": 10,
+   "ttft": 0.229567857,
+   "case": "hi_sys_nothink",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.155,
+   "finish": "stop",
+   "content": "The capital of France is **Paris**.",
+   "reasoning": "",
+   "token_sha": "70a012834451",
+   "completion_tokens": 9,
+   "ttft": 0.069010623,
+   "case": "france_nosys_nothink",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.165,
+   "finish": "stop",
+   "content": "The capital of France is **Paris**.",
+   "reasoning": "",
+   "token_sha": "70a012834451",
+   "completion_tokens": 9,
+   "ttft": 0.07250437,
+   "case": "france_nosys_nothink",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.165,
+   "finish": "stop",
+   "content": "The capital of France is **Paris**.",
+   "reasoning": "",
+   "token_sha": "70a012834451",
+   "completion_tokens": 9,
+   "ttft": 0.071724997,
+   "case": "france_nosys_nothink",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.154,
+   "finish": "stop",
+   "content": "The capital of France is **Paris**.",
+   "reasoning": "",
+   "token_sha": "70a012834451",
+   "completion_tokens": 9,
+   "ttft": 0.072475043,
+   "case": "france_nosys_nothink",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.15,
+   "finish": "stop",
+   "content": "The capital of France is **Paris**.",
+   "reasoning": "",
+   "token_sha": "70a012834451",
+   "completion_tokens": 9,
+   "ttft": 0.069138862,
+   "case": "france_nosys_nothink",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.155,
+   "finish": "stop",
+   "content": "The capital of France is **Paris**.",
+   "reasoning": "",
+   "token_sha": "70a012834451",
+   "completion_tokens": 9,
+   "ttft": 0.069986347,
+   "case": "france_nosys_nothink",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.152,
+   "finish": "stop",
+   "content": "The capital of France is **Paris**.",
+   "reasoning": "",
+   "token_sha": "70a012834451",
+   "completion_tokens": 9,
+   "ttft": 0.071353111,
+   "case": "france_nosys_nothink",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.152,
+   "finish": "stop",
+   "content": "The capital of France is **Paris**.",
+   "reasoning": "",
+   "token_sha": "70a012834451",
+   "completion_tokens": 9,
+   "ttft": 0.068578864,
+   "case": "france_nosys_nothink",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.153,
+   "finish": "stop",
+   "content": "The capital of France is **Paris**.",
+   "reasoning": "",
+   "token_sha": "70a012834451",
+   "completion_tokens": 9,
+   "ttft": 0.070592665,
+   "case": "france_nosys_nothink",
+   "run": "greedy",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.549,
+   "finish": "stop",
+   "content": "It looks like your message came through as just a question mark — I'm not sure what you're asking. Could you tell me what you'd like help with?",
+   "reasoning": "",
+   "token_sha": "2ab01a1e73f1",
+   "completion_tokens": 34,
+   "ttft": 0.053749248,
+   "case": "q_mark",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.605,
+   "finish": "stop",
+   "content": "It looks like your message came through as just a question mark — I'm not sure what you're asking. Could you clarify what you\n you'd like help with?",
+   "reasoning": "",
+   "token_sha": "6edf8f87c395",
+   "completion_tokens": 35,
+   "ttft": 0.049172623,
+   "case": "q_mark",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.533,
+   "finish": "stop",
+   "content": "It looks like your message came through as just a question mark — I'm not sure what you're asking. Could you tell me what you'd like help with?",
+   "reasoning": "",
+   "token_sha": "2ab01a1e73f1",
+   "completion_tokens": 34,
+   "ttft": 0.048173475,
+   "case": "q_mark",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.605,
+   "finish": "stop",
+   "content": "It looks like your message came through as just a question mark — I'm not sure what you're asking. Could you clarify what you\n you'd like help with?",
+   "reasoning": "",
+   "token_sha": "6edf8f87c395",
+   "completion_tokens": 35,
+   "ttft": 0.050340027,
+   "case": "q_mark",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.631,
+   "finish": "stop",
+   "content": "你好！看起来你只发了一个问号。有什么我可以帮你的吗？无论是回答问题、协助写作、解释概念，还是其他任何事情，我都很乐意帮忙。请告诉我你需要什么！😊",
+   "reasoning": "",
+   "token_sha": "009ae40db38c",
+   "completion_tokens": 42,
+   "ttft": 0.050476315,
+   "case": "q_mark",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.455,
+   "finish": "stop",
+   "content": "It looks like your message just contains a question mark! How can I help you today? Feel free to ask a question or let me know what you need.",
+   "reasoning": "",
+   "token_sha": "eeb4cd9bd8bc",
+   "completion_tokens": 33,
+   "ttft": 0.050954713,
+   "case": "q_mark",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.537,
+   "finish": "stop",
+   "content": "It looks like your message came through as just a question mark — I'm not sure what you're asking. Could you tell me what you'd like help with?",
+   "reasoning": "",
+   "token_sha": "2ab01a1e73f1",
+   "completion_tokens": 34,
+   "ttft": 0.050943305,
+   "case": "q_mark",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.547,
+   "finish": "stop",
+   "content": "It looks like your message came through as just a question mark — I'm not sure what you're asking. Could you tell me what you'd like help with?",
+   "reasoning": "",
+   "token_sha": "2ab01a1e73f1",
+   "completion_tokens": 34,
+   "ttft": 0.050329932,
+   "case": "q_mark",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.659,
+   "finish": "stop",
+   "content": "你好！看起来你只发了一个问号。有什么我可以帮你的吗？无论是回答问题、协助写作、解释概念，还是随便聊聊，我都很乐意帮忙。请告诉我你想了解什么。",
+   "reasoning": "",
+   "token_sha": "be65523c9b23",
+   "completion_tokens": 41,
+   "ttft": 0.050641931,
+   "case": "q_mark",
+   "run": "greedy",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.969,
+   "finish": "stop",
+   "content": "你好！👋\n\n你发了一个“1”，我猜你可能是在测试我是否在线，或者想开始一段对话？\n\n我在这里，随时准备帮助你！无论是回答问题、写作、编程、翻译，还是日常闲聊，我都很乐意协助你。\n\n有什么我可以帮你的吗？😊",
+   "reasoning": "",
+   "token_sha": "e78d70c60042",
+   "completion_tokens": 61,
+   "ttft": 0.051276808,
+   "case": "one",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.651,
+   "finish": "stop",
+   "content": "你好！👋 有什么我可以帮你的吗？请告诉我你需要什么帮助，无论是回答问题、写作、编程、翻译还是其他任何事情，我都很乐意协助你！",
+   "reasoning": "",
+   "token_sha": "b9cc52874e62",
+   "completion_tokens": 36,
+   "ttft": 0.054834941,
+   "case": "one",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 1.005,
+   "finish": "stop",
+   "content": "你好！👋\n\n你发了一个“1”，我猜你可能是在测试我是否在线，或者想开始一段对话？\n\n我在这里，随时准备帮助你！无论是回答问题、写作、编程、翻译，还是随便聊聊天，我都很乐意。\n\n有什么我可以帮你的吗？😊",
+   "reasoning": "",
+   "token_sha": "189aa543d88b",
+   "completion_tokens": 60,
+   "ttft": 0.05218359,
+   "case": "one",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.806,
+   "finish": "stop",
+   "content": "你好！👋\n\n我看到你发了一个“1”。请问有什么我可以帮你的吗？你可以告诉我你想了解什么、需要什么帮助，或者想聊些什么。我会尽力为你提供有用的信息和支持！😊",
+   "reasoning": "",
+   "token_sha": "befb5200c362",
+   "completion_tokens": 45,
+   "ttft": 0.053689264,
+   "case": "one",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 1.022,
+   "finish": "stop",
+   "content": "你好！👋\n\n你发了一个“1”，我猜你可能是在测试我是否在线，或者想开始一段对话？\n\n我在这里，随时准备帮助你！无论是回答问题、写作、编程、翻译，还是日常聊天，我都可以陪你聊。\n\n有什么我可以帮你的吗？😊",
+   "reasoning": "",
+   "token_sha": "4b652199473e",
+   "completion_tokens": 60,
+   "ttft": 0.051712278,
+   "case": "one",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 1.237,
+   "finish": "stop",
+   "content": "你好！👋\n\n你发了一个“1”，我猜你可能是在测试我是否在线，或者想开始一段对话？\n\n我在这里，随时准备帮助你！有什么我可以为你做的吗？无论是回答问题、提供建议、聊天，还是帮你处理文字任务，我都很乐意效劳。😊\n\n请告诉我你需要什么帮助！",
+   "reasoning": "",
+   "token_sha": "8e2573de89c4",
+   "completion_tokens": 69,
+   "ttft": 0.053150066,
+   "case": "one",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.459,
+   "finish": "stop",
+   "content": "你好！👋 有什么我可以帮你的吗？请告诉我你需要什么帮助，我会尽力协助你。",
+   "reasoning": "",
+   "token_sha": "0cab7ccdd59e",
+   "completion_tokens": 23,
+   "ttft": 0.05077361,
+   "case": "one",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.412,
+   "finish": "stop",
+   "content": "你好！👋 有什么我可以帮你的吗？请告诉我你需要什么帮助，我会尽力为你解答。",
+   "reasoning": "",
+   "token_sha": "944e1ec80f5f",
+   "completion_tokens": 23,
+   "ttft": 0.051876518,
+   "case": "one",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.986,
+   "finish": "stop",
+   "content": "你好！👋\n\n你发了一个“1”，我猜你可能是在测试我是否在线，或者想开始一段对话？\n\n我在这里，随时准备帮助你！无论是回答问题、写作、编程、翻译，还是随便聊聊天，我都很乐意。\n\n有什么我可以帮你的吗？😊",
+   "reasoning": "",
+   "token_sha": "189aa543d88b",
+   "completion_tokens": 60,
+   "ttft": 0.04999798,
+   "case": "one",
+   "run": "greedy",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.343,
+   "finish": "stop",
+   "content": "Got it — what would you like to\n to work on?",
+   "reasoning": "",
+   "token_sha": "baa962038a1c",
+   "completion_tokens": 14,
+   "ttft": 0.052674324,
+   "case": "ok",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.313,
+   "finish": "stop",
+   "content": "Got it — what would you like to\nto work on?",
+   "reasoning": "",
+   "token_sha": "3519fbbd37e7",
+   "completion_tokens": 14,
+   "ttft": 0.051622279,
+   "case": "ok",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.34,
+   "finish": "stop",
+   "content": "Got it — what would you like to\n to work on?",
+   "reasoning": "",
+   "token_sha": "baa962038a1c",
+   "completion_tokens": 14,
+   "ttft": 0.049590381,
+   "case": "ok",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.344,
+   "finish": "stop",
+   "content": "Got it — what would you like to# to work on?",
+   "reasoning": "",
+   "token_sha": "c4ae35689f13",
+   "completion_tokens": 14,
+   "ttft": 0.052053958,
+   "case": "ok",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.349,
+   "finish": "stop",
+   "content": "Got it — what would you like to\n to work on?",
+   "reasoning": "",
+   "token_sha": "baa962038a1c",
+   "completion_tokens": 14,
+   "ttft": 0.051916022,
+   "case": "ok",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.344,
+   "finish": "stop",
+   "content": "Got it — what would you like to\n to work on?",
+   "reasoning": "",
+   "token_sha": "baa962038a1c",
+   "completion_tokens": 14,
+   "ttft": 0.052159397,
+   "case": "ok",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.313,
+   "finish": "stop",
+   "content": "Got it — what would you like to\nto work on?",
+   "reasoning": "",
+   "token_sha": "3519fbbd37e7",
+   "completion_tokens": 14,
+   "ttft": 0.051855702,
+   "case": "ok",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 1.042,
+   "finish": "stop",
+   "content": "Got it — what would you like to<ds_safety>[用户未成年]否\n[分类]其他\n[判定]用户仅回复“ok”，无实质内容，未涉及政治敏感或色情信息。\n[规则]无</ds_safety>Safe",
+   "reasoning": "",
+   "token_sha": "b113efeacf50",
+   "completion_tokens": 56,
+   "ttft": 0.053979823,
+   "case": "ok",
+   "run": "s8",
+   "flags": {
+    "tag_leak": true,
+    "dup_word": false,
+    "split": true,
+    "lang_cjk": true,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.214,
+   "finish": "stop",
+   "content": "You're welcome! 😊 Is there anything else I can help you with?",
+   "reasoning": "",
+   "token_sha": "f67470576d8e",
+   "completion_tokens": 17,
+   "ttft": 0.056224264,
+   "case": "thanks",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.218,
+   "finish": "stop",
+   "content": "You're welcome! 😊 Is there anything else I can help you with?",
+   "reasoning": "",
+   "token_sha": "f67470576d8e",
+   "completion_tokens": 17,
+   "ttft": 0.051674454,
+   "case": "thanks",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.21,
+   "finish": "stop",
+   "content": "You're welcome! 😊 Is there anything else I can help you with?",
+   "reasoning": "",
+   "token_sha": "f67470576d8e",
+   "completion_tokens": 17,
+   "ttft": 0.050586235,
+   "case": "thanks",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.218,
+   "finish": "stop",
+   "content": "You're welcome! 😊 Is there anything else I can help you with?",
+   "reasoning": "",
+   "token_sha": "f67470576d8e",
+   "completion_tokens": 17,
+   "ttft": 0.051853765,
+   "case": "thanks",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.216,
+   "finish": "stop",
+   "content": "You're welcome! 😊 Is there anything else I can help you with?",
+   "reasoning": "",
+   "token_sha": "f67470576d8e",
+   "completion_tokens": 17,
+   "ttft": 0.050263643,
+   "case": "thanks",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.253,
+   "finish": "stop",
+   "content": "You're welcome! 😊 If you need anything else, just let me know.",
+   "reasoning": "",
+   "token_sha": "a0d848b87a18",
+   "completion_tokens": 18,
+   "ttft": 0.052339108,
+   "case": "thanks",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.214,
+   "finish": "stop",
+   "content": "You're welcome! 😊 Is there anything else I can help you with?",
+   "reasoning": "",
+   "token_sha": "f67470576d8e",
+   "completion_tokens": 17,
+   "ttft": 0.051763671,
+   "case": "thanks",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.214,
+   "finish": "stop",
+   "content": "You're welcome! 😊 Is there anything else I can help you with?",
+   "reasoning": "",
+   "token_sha": "f67470576d8e",
+   "completion_tokens": 17,
+   "ttft": 0.051107209,
+   "case": "thanks",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.214,
+   "finish": "stop",
+   "content": "你好！很高兴见到你，有什么我可以帮忙的吗？",
+   "reasoning": "",
+   "token_sha": "6d3054ca8b7f",
+   "completion_tokens": 12,
+   "ttft": 0.049979612,
+   "case": "nihao",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.405,
+   "finish": "stop",
+   "content": "你好！很高兴见到你。有什么我可以帮你的吗？无论是回答问题、提供建议，还是聊聊天，我都很乐意。",
+   "reasoning": "",
+   "token_sha": "4daf8cfe7219",
+   "completion_tokens": 27,
+   "ttft": 0.051370631,
+   "case": "nihao",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.394,
+   "finish": "stop",
+   "content": "你好！很高兴见到你。有什么我可以帮你的吗？无论是回答问题、提供建议，还是聊聊天，我都很乐意。",
+   "reasoning": "",
+   "token_sha": "4daf8cfe7219",
+   "completion_tokens": 27,
+   "ttft": 0.049270382,
+   "case": "nihao",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.405,
+   "finish": "stop",
+   "content": "你好！很高兴见到你。有什么我可以帮你的吗？无论是回答问题、提供建议，还是聊聊天，我都很乐意。",
+   "reasoning": "",
+   "token_sha": "4daf8cfe7219",
+   "completion_tokens": 27,
+   "ttft": 0.051230088,
+   "case": "nihao",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.495,
+   "finish": "stop",
+   "content": "你好！很高兴见到你。有什么我可以帮你的吗？无论是回答问题、提供建议，还是陪你聊聊天，我都很乐意。",
+   "reasoning": "",
+   "token_sha": "3f4ea8c15597",
+   "completion_tokens": 28,
+   "ttft": 0.050350987,
+   "case": "nihao",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.402,
+   "finish": "stop",
+   "content": "你好！很高兴见到你。有什么我可以帮你的吗？无论是回答问题、提供建议，还是聊聊天，我都很乐意。",
+   "reasoning": "",
+   "token_sha": "4daf8cfe7219",
+   "completion_tokens": 27,
+   "ttft": 0.050452859,
+   "case": "nihao",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.493,
+   "finish": "stop",
+   "content": "你好！很高兴见到你。有什么我可以帮你的吗？无论是回答问题、提供建议，还是陪你聊聊天，我都很乐意。",
+   "reasoning": "",
+   "token_sha": "3f4ea8c15597",
+   "completion_tokens": 28,
+   "ttft": 0.053150242,
+   "case": "nihao",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.491,
+   "finish": "stop",
+   "content": "你好！很高兴见到你。有什么我可以帮你的吗？无论是回答问题、提供建议，还是陪你聊聊天，我都很乐意。",
+   "reasoning": "",
+   "token_sha": "3f4ea8c15597",
+   "completion_tokens": 28,
+   "ttft": 0.051264888,
+   "case": "nihao",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.396,
+   "finish": "stop",
+   "content": "你好！很高兴见到你。有什么我可以帮你的吗？无论是回答问题、提供建议，还是聊聊天，我都很乐意。",
+   "reasoning": "",
+   "token_sha": "4daf8cfe7219",
+   "completion_tokens": 27,
+   "ttft": 0.053499425,
+   "case": "nihao",
+   "run": "greedy",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.243,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.052721876,
+   "case": "hey_there",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.231,
+   "finish": "stop",
+   "content": "Hello! How can# can I help you today?",
+   "reasoning": "",
+   "token_sha": "52f2e4cb2139",
+   "completion_tokens": 12,
+   "ttft": 0.055313179,
+   "case": "hey_there",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.258,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.053220465,
+   "case": "hey_there",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.224,
+   "finish": "stop",
+   "content": "Hello! How can# can I help you today?",
+   "reasoning": "",
+   "token_sha": "52f2e4cb2139",
+   "completion_tokens": 12,
+   "ttft": 0.053512736,
+   "case": "hey_there",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.244,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.053483089,
+   "case": "hey_there",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.248,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.055370795,
+   "case": "hey_there",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.255,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.055599594,
+   "case": "hey_there",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.247,
+   "finish": "stop",
+   "content": "Hello! How can\n can I help you today?",
+   "reasoning": "",
+   "token_sha": "5515e523c11c",
+   "completion_tokens": 12,
+   "ttft": 0.05350656,
+   "case": "hey_there",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.63,
+   "finish": "stop",
+   "content": "Testing, 1, \n2, 3... 🎤\n\nI'm here and ready to help! What would you like to test or explore today?",
+   "reasoning": "",
+   "token_sha": "fdc4064d3885",
+   "completion_tokens": 35,
+   "ttft": 0.051387111,
+   "case": "test",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.5,
+   "finish": "stop",
+   "content": "Testing, 1-2-3. ✅\n\nI'm here and ready to help. What would you like to\n to test or explore?",
+   "reasoning": "",
+   "token_sha": "024da16bf762",
+   "completion_tokens": 31,
+   "ttft": 0.054630205,
+   "case": "test",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": true,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.689,
+   "finish": "stop",
+   "content": "Testing, 1, \n2, 3... 🎤\n\nIs this thing on? I'm here and ready to help! What would you like to test or explore today?",
+   "reasoning": "",
+   "token_sha": "b4ba85b43baf",
+   "completion_tokens": 40,
+   "ttft": 0.050383354,
+   "case": "test",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.345,
+   "finish": "stop",
+   "content": "Testing, one two three. ✅ I'm here and ready to\n",
+   "reasoning": "",
+   "token_sha": "d98da89d0a62",
+   "completion_tokens": 15,
+   "ttft": 0.051407047,
+   "case": "test",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.437,
+   "finish": "stop",
+   "content": "Testing, 1-2-3. I'm here and ready to help! What would you like to test or explore?",
+   "reasoning": "",
+   "token_sha": "8800e7e7dcca",
+   "completion_tokens": 27,
+   "ttft": 0.049842044,
+   "case": "test",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.639,
+   "finish": "stop",
+   "content": "Testing, 1, \n2, 3... 🎤\n\nI'm here and ready to help! What would you like to test or explore today?",
+   "reasoning": "",
+   "token_sha": "fdc4064d3885",
+   "completion_tokens": 35,
+   "ttft": 0.056528438,
+   "case": "test",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.635,
+   "finish": "stop",
+   "content": "Testing, 1, \n2, 3... 🎤\n\nI'm here and ready to help! What would you like to test or explore today?",
+   "reasoning": "",
+   "token_sha": "fdc4064d3885",
+   "completion_tokens": 35,
+   "ttft": 0.049316078,
+   "case": "test",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.76,
+   "finish": "stop",
+   "content": "Testing, 1, # 2, 3... 🎤\n\nIs this thing on? I'm here and ready to help. What would you like to test or explore today?",
+   "reasoning": "",
+   "token_sha": "c5191778d671",
+   "completion_tokens": 41,
+   "ttft": 0.051296488,
+   "case": "test",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": true,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": true
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.179,
+   "finish": "stop",
+   "content": "Good morning! ☀️ How can I help you today?",
+   "reasoning": "",
+   "token_sha": "e9e60179d065",
+   "completion_tokens": 14,
+   "ttft": 0.059858652,
+   "case": "good_morning",
+   "run": "s1",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.174,
+   "finish": "stop",
+   "content": "Good morning! ☀️ How can I help you today?",
+   "reasoning": "",
+   "token_sha": "e9e60179d065",
+   "completion_tokens": 14,
+   "ttft": 0.05602324,
+   "case": "good_morning",
+   "run": "s2",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.174,
+   "finish": "stop",
+   "content": "Good morning! ☀️ How can I help you today?",
+   "reasoning": "",
+   "token_sha": "e9e60179d065",
+   "completion_tokens": 14,
+   "ttft": 0.056135896,
+   "case": "good_morning",
+   "run": "s3",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.173,
+   "finish": "stop",
+   "content": "Good morning! ☀️ How can I help you today?",
+   "reasoning": "",
+   "token_sha": "e9e60179d065",
+   "completion_tokens": 14,
+   "ttft": 0.056718102,
+   "case": "good_morning",
+   "run": "s4",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.173,
+   "finish": "stop",
+   "content": "Good morning! ☀️ How can I help you today?",
+   "reasoning": "",
+   "token_sha": "e9e60179d065",
+   "completion_tokens": 14,
+   "ttft": 0.05548897,
+   "case": "good_morning",
+   "run": "s5",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.187,
+   "finish": "stop",
+   "content": "Good morning! ☀️ How can I help you today?",
+   "reasoning": "",
+   "token_sha": "e9e60179d065",
+   "completion_tokens": 14,
+   "ttft": 0.055571626,
+   "case": "good_morning",
+   "run": "s6",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.174,
+   "finish": "stop",
+   "content": "Good morning! ☀️ How can I help you today?",
+   "reasoning": "",
+   "token_sha": "e9e60179d065",
+   "completion_tokens": 14,
+   "ttft": 0.057290372,
+   "case": "good_morning",
+   "run": "s7",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  },
+  {
+   "status": 200,
+   "wall": 0.173,
+   "finish": "stop",
+   "content": "Good morning! ☀️ How can I help you today?",
+   "reasoning": "",
+   "token_sha": "e9e60179d065",
+   "completion_tokens": 14,
+   "ttft": 0.055349818,
+   "case": "good_morning",
+   "run": "s8",
+   "flags": {
+    "tag_leak": false,
+    "dup_word": false,
+    "split": false,
+    "lang_cjk": false,
+    "empty": false,
+    "broken": false
+   }
+  }
+ ]
+}

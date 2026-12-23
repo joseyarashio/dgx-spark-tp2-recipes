@@ -1,0 +1,41 @@
+{"n1_mib": 1114.7, "n2_mib": 1486.4, "kind": "swap_baseline", "t": 1.2, "wall": "21:18:46"}
+{"kind": "preflight_start", "t": 3.2, "wall": "21:18:48"}
+{"int_effort_400": true, "xhigh_200": true, "xhigh_engine": {"prompt": 40, "cached": 0, "thinking": true, "effort": "xhigh", "tokens": 15, "finish": "stop"}, "over_context_4xx": true, "over_context_status": 400, "malformed_json_4xx": true, "malformed_json_status": 400, "cancel_32k_release_s": 11.72, "cancel_32k_cancelled": "prefill", "cancel_100k_release_s": 5.65, "cancel_100k_cancelled": "prefill", "bad_lines": 0, "kind": "preflight_done", "t": 49.2, "wall": "21:19:34"}
+{"kind": "omni_standard_start", "t": 49.2, "wall": "21:19:34"}
+{"rc": 0, "s": 35.2, "kind": "omni_standard_done", "t": 84.4, "wall": "21:20:09"}
+{"kind": "full_eval_start", "t": 84.4, "wall": "21:20:09"}
+{"rc": 0, "s": 304.0, "kind": "full_eval_done", "t": 388.4, "wall": "21:25:13"}
+{"kind": "M1_start", "t": 388.4, "wall": "21:25:13"}
+{"ok": 20, "n": 20, "fails": [], "kind": "M1_done", "t": 396.8, "wall": "21:25:21"}
+{"kind": "M3_start", "t": 396.8, "wall": "21:25:21"}
+{"ok": 13, "n": 13, "fails": [], "kind": "M3_done", "t": 402.1, "wall": "21:25:27"}
+{"kind": "M6_start", "t": 402.1, "wall": "21:25:27"}
+{"rc": 0, "summary": "mock loop fallback: 7/7 pass", "kind": "M6_done", "t": 407.2, "wall": "21:25:32"}
+{"kind": "M245_start", "t": 407.2, "wall": "21:25:32"}
+{"rows": [["auto|low", "tool_calls", 1, true, false], ["auto|high", "tool_calls", 1, true, false], ["required|low", "tool_calls", 1, true, false], ["required|high", "tool_calls", 1, true, false], ["function|low", "tool_calls", 1, true, false], ["function|high", "tool_calls", 1, true, false], ["none|low", "stop", 0, false, true], ["none|high", "stop", 0, true, false], ["budget0|tools=True", "tool_calls", 1, true, false], ["budget0|tools=False", "stop", 0, false, true], ["budget1024|tools=True", "tool_calls", 1, true, false], ["budget1024|tools=False", "stop", 0, false, true]], "kind": "M4_done", "t": 495.4, "wall": "21:27:00"}
+{"reasoning_tokens_by_effort": {"none": [0, 0, 0, 0], "minimal": [206, 491, 718, 1124], "low": [225, 497, 870, 1741], "medium": [344, 491, 717, 1420], "high": [278, 606, 829, 2048], "xhigh": [297, 643, 740, 1772], "max": [506, 569, 904, 2048]}, "correct": {"none": 4, "minimal": 4, "low": 3, "medium": 4, "high": 3, "xhigh": 3, "max": 3}, "vision": [true, true], "kind": "M2_done", "t": 691.8, "wall": "21:30:16"}
+{"turns": [[24446, 0, 2, true], [24967, 22528, 2, true], [25435, 24576, 2, true], [25877, 22528, 3, true], [37367, 24576, 3, true], [42351, 24576, 3, true], [46257, 24576, 2, true], [47318, 24576, 2, true], [56321, 36864, 0, false], [56949, 40960, 2, true]], "kind": "M5_done", "t": 733.4, "wall": "21:30:58"}
+{"minutes": 37.0, "kind": "main_load_start", "t": 733.4, "wall": "21:30:58"}
+{"kind": "mark_revisit_A_fire", "t": 943.6, "wall": "21:34:28"}
+{"kind": "burst1_fire", "t": 973.6, "wall": "21:34:58"}
+{"px_active": 7, "px_wait": 0, "kind": "burst1_start", "t": 973.6, "wall": "21:34:58"}
+{"status_by_prio": {"p2:200": 6, "p2:429": 10, "p0:200": 2}, "reject_wall_s": [0.003, 0.004, 0.004, 0.006, 0.006, 0.006, 0.008, 0.009, 0.01, 0.012], "p0_rejected": 0, "kind": "burst1_done", "t": 998.2, "wall": "21:35:23"}
+{"kind": "mark_revisit_B_fire", "t": 1033.6, "wall": "21:35:58"}
+{"kind": "needle_fire", "t": 1153.6, "wall": "21:37:58"}
+{"est_tokens": 216037, "long_inflight": 1, "kind": "needle_start", "t": 1153.7, "wall": "21:37:58"}
+{"found": true, "ttft": 153.71, "prompt_tokens": 252214, "min_n1_mem": 4.143161773681641, "min_n2_mem": 4.517326354980469, "kind": "needle_done", "t": 1311.4, "wall": "21:40:36"}
+{"kind": "cancel100k_20_fire", "t": 1693.9, "wall": "21:46:58"}
+{"after": 20.0, "cancelled": "prefill", "status": 200, "wall": "21:48:11", "eng_conn_at_cancel": 6, "bad_lines": 0, "kind": "cancel100k_done", "t": 1766.6}
+{"kind": "cancel100k_40_fire", "t": 1873.5, "wall": "21:49:58"}
+{"after": 40.0, "cancelled": "prefill", "status": 200, "wall": "21:51:38", "eng_conn_at_cancel": 7, "bad_lines": 0, "kind": "cancel100k_done", "t": 1973.7}
+{"kind": "revisit_A_fire", "t": 2173.7, "wall": "21:54:58"}
+{"session": "sess0_30k", "idle_s": 1208, "prompt": 48174, "cached": 36864, "ttft": 10.482, "disk_reads": [[2177.4, 36864]], "kind": "revisit_done", "t": 2232.7, "wall": "21:55:57"}
+{"kind": "burst2_fire", "t": 2293.7, "wall": "21:56:58"}
+{"px_active": 7, "px_wait": 0, "kind": "burst2_start", "t": 2293.7, "wall": "21:56:58"}
+{"status_by_prio": {"p0:200": 6, "p1:200": 1, "p1:429": 5, "p2:429": 6}, "reject_wall_s": [0.004, 0.005, 0.005, 0.005, 0.008, 0.008, 0.009, 0.01, 0.011, 0.014, 4.006], "p0_rejected": 0, "kind": "burst2_done", "t": 2301.8, "wall": "21:57:06"}
+{"kind": "revisit_B_fire", "t": 2653.4, "wall": "22:02:58"}
+{"session": "sess1_50k", "idle_s": 1596, "prompt": 70739, "cached": 61440, "ttft": 34.859, "disk_reads": [[2662.5, 2048], [2681.7, 61440]], "kind": "revisit_done", "t": 2708.2, "wall": "22:03:53"}
+{"kind": "main_load_stop_admit", "t": 2953.6, "wall": "22:07:58"}
+{"kind": "main_load_done", "t": 3016.1, "wall": "22:09:01"}
+{"close_wait_8888_8889": 0, "probes": [0.096, 0.086, 0.089, 0.091, 0.088], "cutin_short_ttft": 0.658, "n1_mem": 3.825702667236328, "n1_swap": 1114.48046875, "n2_mem": 4.129444122314453, "n2_swap": 1119.10546875, "imprint_files": 327, "kind": "final_checks", "t": 3063.3, "wall": "22:09:48"}
+{"elapsed_min": 51.1, "abort": [], "kind": "run_done", "t": 3063.3, "wall": "22:09:48"}
