@@ -42,7 +42,7 @@ cp -p "$R0" "$TOP/rank0.sh.served"; $SSH $W "cat $R1" < /dev/null > "$TOP/rank1.
 [ "$(md5sum < $TOP/rank0.sh.served | cut -c1-8)" = c4bf7ff0 ] && [ "$(md5sum < $TOP/rank1.sh.served | cut -c1-8)" = a886d59a ] \
   || { echo "ABORT: served scripts differ from the ABCCBA served pair" >> "$TOP/runner.log"; exit 1; }
 NC='export NCCL_MAX_NCHANNELS=4  # memtrim stage 1 (MiaAI v1.5.2 ENGINE_NCCL_TRIM): 128 -> 29 NCCL shm maps, +1.6 GiB a node\nexport NCCL_BUFFSIZE=2097152\nexport NCCL_PROTO=Simple\n'
-sed "s#^exec #${NC}exec #" "$TOP/rank0.sh.served" > "$TOP/rank0.sh.nccl"; sed "s#^exec #${NC}exec #" "$TOP/rank1.sh.served" > "$TOP/rank1.sh.nccl"
+sed "s@^exec @${NC}exec @" "$TOP/rank0.sh.served" > "$TOP/rank0.sh.nccl"; sed "s@^exec @${NC}exec @" "$TOP/rank1.sh.served" > "$TOP/rank1.sh.nccl"
 for r in 0 1; do
   d=$(diff "$TOP/rank$r.sh.served" "$TOP/rank$r.sh.nccl"); echo "$d" > "$TOP/rank$r.diff"
   [ "$(echo "$d" | grep -c '^>')" = 3 ] && [ "$(echo "$d" | grep -c '^<')" = 0 ] && bash -n "$TOP/rank$r.sh.nccl" || { echo "ABORT: rank$r diff not the 3 exports" >> "$TOP/runner.log"; exit 1; }
