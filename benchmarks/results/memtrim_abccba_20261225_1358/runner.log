@@ -1,0 +1,85 @@
+2026-12-25 13:58:44 === memtrim ABCCBA start; gates c3274fc 2026-12-25 13:58:16 +0800; n1 4.24 GiB, n2 5.95 GiB ===
+2026-12-25 13:58:45 A0 snapshot (served, up since last start) {"n1": {"MemAvailable": 4.24, "Shmem": 1.23, "AnonPages": 3.669, "Cached": 4.403, "SwapUsed": 1.068, "VmRSS": 3.73, "RssAnon": 2.26, "RssShmem": 1.229, "heap": 1.346, "zero_rss": 1.197, "zero_maps": 149, "env": ["MALLOC_ARENA_MAX=4"]}, "n2": {"MemAvailable": 5.954, "Shmem": 1.283, "AnonPages": 2.378, "Cached": 6.168, "SwapUsed": 1.091, "VmRSS": 2.894, "RssAnon": 1.432, "RssShmem": 1.229, "heap": 0
+QUIET 30s at 13:59:13
+2026-12-25 13:59:17 A0 exact rc=0 greedy_chat_nothink 200 stop c3ad3e5253a0 greedy_code_nothink 200 stop a5c88d7bef40 greedy_think 200 stop 37b7b4308cd3 sampled_seed_nothink 200 stop e1b812065df7 greedy_tools 200 tool_calls 4d0e81d04e86 
+QUIET 30s at 13:59:45
+2026-12-25 14:00:52 [r1_base] live 2534a882/79a3e243 (expect 2534a882/79a3e243); n1 5.50 GiB, n2 6.81 GiB
+2026-12-25 14:01:53 [r1_base] idle snapshot {"n1": {"MemAvailable": 5.989, "Shmem": 1.23, "AnonPages": 2.454, "Cached": 5.842, "SwapUsed": 1.068, "VmRSS": 2.52, "RssAnon": 1.057, "RssShmem": 1.229, "heap": 0.262, "zero_rss": 1.197, "zero_maps": 149, "env": ["MALLOC_ARENA_MAX=4"]}, "n2": {"MemAvailable": 6.897, "Shmem": 1.283, "AnonPages": 1.948, "Cached": 6.811, "SwapUsed": 1.091, "VmRSS": 2.433, "RssAnon": 0.969, "RssShmem": 1.229, "heap": 0.145, "zero_rss": 1.197, "zero_maps": 149, "env": []}}
+QUIET 30s at 14:02:22
+2026-12-25 14:02:25 [r1_base] exactness vs A0: 5/5
+2026-12-25 14:02:34 [r1_base] vision rc=0 === Running Synthetic Vision Challenge Probe === [Challenge 1: Circle/Red] Shape: circle, Color: red  [Challenge 2: Square/Green] Shape: square, Color: green  [Challenge 3: Count Quadrants] 4  [Challe
+2026-12-25 14:04:44 [r1_base] cold rc=0 SUMMARY {"8k": {"n": 5, "median": 2393.9, "min": 2273.7, "max": 2464.2}, "32k": {"n": 3, "median": 2470.0, "min": 2406.0, "max": 2477.6}}
+2026-12-25 14:07:44 [r1_base] idle 3 min done; n1 5.33 GiB, n2 6.17 GiB
+2026-12-25 14:29:15 [r1_base] scenario rc=0 ([14:29:14 + 21.5m] run_done {"elapsed_min": 21.5, "abort": []}); n1 4.09 GiB, n2 4.58 GiB
+2026-12-25 14:30:16 [r1_base] summary rc=0
+2026-12-25 14:34:15 [r1_base] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 87.18, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 81.68, "sweep_greedy_max": 96.23, "c2_agg": 115.43, "c2_streams_ok": true, "c4_agg": 147.67, "c4_streams_ok": true, "c8_agg": 152.54, "c8_s)
+2026-12-25 14:34:16 [r1_base] crash lines rank0 0 rank1 0; restarts rank0 0 rank1 0
+QUIET 30s at 14:34:44
+2026-12-25 14:35:40 [r2_nccl] live 2534a882/79a3e243 (expect 2534a882/79a3e243); n1 7.43 GiB, n2 8.29 GiB
+2026-12-25 14:36:41 [r2_nccl] idle snapshot {"n1": {"MemAvailable": 7.578, "Shmem": 0.136, "AnonPages": 2.364, "Cached": 5.571, "SwapUsed": 1.071, "VmRSS": 1.353, "RssAnon": 0.996, "RssShmem": 0.135, "heap": 0.26, "zero_rss": 0.104, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=4", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}, "n2": {"MemAvailable": 8.488, "Shmem": 0.19, "AnonPages": 1.88, "Cached": 5.708, "SwapUsed": 1.091, "VmRSS": 1.28, "RssAnon": 0.909, "RssShmem": 0.136, "heap": 0.144, "zero_rss": 0.104, "zero_
+QUIET 30s at 14:37:10
+2026-12-25 14:37:14 [r2_nccl] exactness vs A0: 5/5
+2026-12-25 14:37:22 [r2_nccl] vision rc=0 === Running Synthetic Vision Challenge Probe === [Challenge 1: Circle/Red] Shape: circle, Color: red  [Challenge 2: Square/Green] Shape: square, Color: green  [Challenge 3: Count Quadrants] 4  [Challe
+2026-12-25 14:39:31 [r2_nccl] cold rc=0 SUMMARY {"8k": {"n": 5, "median": 2455.2, "min": 2392.7, "max": 2461.9}, "32k": {"n": 3, "median": 2469.0, "min": 2459.5, "max": 2471.1}}
+2026-12-25 14:42:31 [r2_nccl] idle 3 min done; n1 6.90 GiB, n2 8.13 GiB
+2026-12-25 15:04:11 [r2_nccl] scenario rc=0 ([15:04:10 + 21.6m] run_done {"elapsed_min": 21.6, "abort": []}); n1 5.62 GiB, n2 6.21 GiB
+2026-12-25 15:05:12 [r2_nccl] summary rc=0
+2026-12-25 15:09:09 [r2_nccl] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 87.42, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 80.78, "sweep_greedy_max": 95.75, "c2_agg": 116.35, "c2_streams_ok": true, "c4_agg": 148.06, "c4_streams_ok": true, "c8_agg": 157.32, "c8_s)
+2026-12-25 15:09:10 [r2_nccl] crash lines rank0 0 rank1 0; restarts rank0 0 rank1 0
+QUIET 30s at 15:09:38
+2026-12-25 15:10:35 [r3_nm] live 2534a882/79a3e243 (expect 2534a882/79a3e243); n1 7.25 GiB, n2 8.38 GiB
+2026-12-25 15:11:36 [r3_nm] idle snapshot {"n1": {"MemAvailable": 7.574, "Shmem": 0.136, "AnonPages": 2.371, "Cached": 5.921, "SwapUsed": 1.071, "VmRSS": 1.347, "RssAnon": 0.976, "RssShmem": 0.135, "heap": 0.058, "zero_rss": 0.104, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=2", "MALLOC_MMAP_THRESHOLD_=131072", "MALLOC_TRIM_THRESHOLD_=131072", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}, "n2": {"MemAvailable": 8.449, "Shmem": 0.19, "AnonPages": 1.862, "Cached": 5.702, "SwapUsed": 1.091, "VmRSS": 1.268, "RssAnon
+QUIET 30s at 15:12:05
+2026-12-25 15:12:09 [r3_nm] exactness vs A0: 5/5
+2026-12-25 15:12:17 [r3_nm] vision rc=0 === Running Synthetic Vision Challenge Probe === [Challenge 1: Circle/Red] Shape: circle, Color: red  [Challenge 2: Square/Green] Shape: square, Color: green  [Challenge 3: Count Quadrants] 4  [Challe
+2026-12-25 15:14:27 [r3_nm] cold rc=0 SUMMARY {"8k": {"n": 5, "median": 2387.3, "min": 2246.6, "max": 2393.4}, "32k": {"n": 3, "median": 2461.2, "min": 2460.8, "max": 2465.1}}
+2026-12-25 15:17:27 [r3_nm] idle 3 min done; n1 6.98 GiB, n2 8.14 GiB
+2026-12-25 15:41:34 [r3_nm] scenario rc=0 ([15:41:34 + 24.1m] run_done {"elapsed_min": 24.1, "abort": []}); n1 6.11 GiB, n2 6.41 GiB
+2026-12-25 15:42:35 [r3_nm] summary rc=0
+2026-12-25 15:46:30 [r3_nm] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.12, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.17, "sweep_greedy_max": 96.4, "c2_agg": 119.19, "c2_streams_ok": true, "c4_agg": 143.67, "c4_streams_ok": true, "c8_agg": 159.61, "c8_st)
+2026-12-25 15:46:31 [r3_nm] crash lines rank0 0 rank1 0; restarts rank0 0 rank1 0
+QUIET 30s at 15:47:00
+2026-12-25 15:47:56 [r4_nm] live 2534a882/79a3e243 (expect 2534a882/79a3e243); n1 6.89 GiB, n2 8.48 GiB
+2026-12-25 15:48:57 [r4_nm] idle snapshot {"n1": {"MemAvailable": 7.153, "Shmem": 0.136, "AnonPages": 2.357, "Cached": 6.013, "SwapUsed": 1.071, "VmRSS": 1.346, "RssAnon": 0.977, "RssShmem": 0.135, "heap": 0.059, "zero_rss": 0.104, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=2", "MALLOC_MMAP_THRESHOLD_=131072", "MALLOC_TRIM_THRESHOLD_=131072", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}, "n2": {"MemAvailable": 8.532, "Shmem": 0.19, "AnonPages": 1.863, "Cached": 5.718, "SwapUsed": 1.091, "VmRSS": 1.268, "RssAnon
+QUIET 30s at 15:49:26
+2026-12-25 15:49:30 [r4_nm] exactness vs A0: 5/5
+2026-12-25 15:49:38 [r4_nm] vision rc=0 === Running Synthetic Vision Challenge Probe === [Challenge 1: Circle/Red] Shape: circle, Color: red  [Challenge 2: Square/Green] Shape: square, Color: green  [Challenge 3: Count Quadrants] 4  [Challe
+2026-12-25 15:51:48 [r4_nm] cold rc=0 SUMMARY {"8k": {"n": 5, "median": 2396.8, "min": 2372.0, "max": 2397.3}, "32k": {"n": 3, "median": 2455.6, "min": 2454.0, "max": 2458.3}}
+2026-12-25 15:54:48 [r4_nm] idle 3 min done; n1 7.02 GiB, n2 8.12 GiB
+2026-12-25 16:19:09 [r4_nm] scenario rc=0 ([16:19:08 + 24.3m] run_done {"elapsed_min": 24.3, "abort": []}); n1 6.04 GiB, n2 6.36 GiB
+2026-12-25 16:20:10 [r4_nm] summary rc=0
+2026-12-25 16:24:07 [r4_nm] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.13, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 81.78, "sweep_greedy_max": 96.8, "c2_agg": 112.92, "c2_streams_ok": true, "c4_agg": 145.76, "c4_streams_ok": true, "c8_agg": 155.85, "c8_st)
+2026-12-25 16:24:08 [r4_nm] crash lines rank0 0 rank1 0; restarts rank0 0 rank1 0
+QUIET 30s at 16:24:36
+2026-12-25 16:25:33 [r5_nccl] live 2534a882/79a3e243 (expect 2534a882/79a3e243); n1 7.40 GiB, n2 8.48 GiB
+2026-12-25 16:26:34 [r5_nccl] idle snapshot {"n1": {"MemAvailable": 7.596, "Shmem": 0.136, "AnonPages": 2.369, "Cached": 6.482, "SwapUsed": 1.071, "VmRSS": 1.368, "RssAnon": 0.996, "RssShmem": 0.135, "heap": 0.26, "zero_rss": 0.104, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=4", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}, "n2": {"MemAvailable": 8.504, "Shmem": 0.19, "AnonPages": 1.878, "Cached": 5.713, "SwapUsed": 1.091, "VmRSS": 1.28, "RssAnon": 0.909, "RssShmem": 0.136, "heap": 0.144, "zero_rss": 0.104, "zero
+QUIET 30s at 16:27:02
+2026-12-25 16:27:06 [r5_nccl] exactness vs A0: 5/5
+2026-12-25 16:27:15 [r5_nccl] vision rc=0 === Running Synthetic Vision Challenge Probe === [Challenge 1: Circle/Red] Shape: circle, Color: red  [Challenge 2: Square/Green] Shape: square, Color: green  [Challenge 3: Count Quadrants] 4  [Challe
+2026-12-25 16:29:24 [r5_nccl] cold rc=0 SUMMARY {"8k": {"n": 5, "median": 2401.0, "min": 2214.6, "max": 2460.0}, "32k": {"n": 3, "median": 2468.1, "min": 2465.1, "max": 2468.2}}
+2026-12-25 16:32:24 [r5_nccl] idle 3 min done; n1 6.92 GiB, n2 7.94 GiB
+2026-12-25 16:56:15 [r5_nccl] scenario rc=0 ([16:56:14 + 23.8m] run_done {"elapsed_min": 23.8, "abort": []}); n1 5.60 GiB, n2 6.71 GiB
+2026-12-25 16:57:16 [r5_nccl] summary rc=0
+2026-12-25 17:01:11 [r5_nccl] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 88.54, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 81.82, "sweep_greedy_max": 96.92, "c2_agg": 117.8, "c2_streams_ok": true, "c4_agg": 150.15, "c4_streams_ok": true, "c8_agg": 156.48, "c8_st)
+2026-12-25 17:01:12 [r5_nccl] crash lines rank0 0 rank1 0; restarts rank0 0 rank1 0
+QUIET 30s at 17:01:40
+2026-12-25 17:02:40 [r6_base] live 2534a882/79a3e243 (expect 2534a882/79a3e243); n1 5.56 GiB, n2 6.75 GiB
+2026-12-25 17:03:41 [r6_base] idle snapshot {"n1": {"MemAvailable": 5.951, "Shmem": 1.23, "AnonPages": 2.511, "Cached": 6.143, "SwapUsed": 1.071, "VmRSS": 2.522, "RssAnon": 1.057, "RssShmem": 1.229, "heap": 0.262, "zero_rss": 1.197, "zero_maps": 149, "env": ["MALLOC_ARENA_MAX=4"]}, "n2": {"MemAvailable": 6.908, "Shmem": 1.283, "AnonPages": 1.939, "Cached": 6.809, "SwapUsed": 1.091, "VmRSS": 2.432, "RssAnon": 0.968, "RssShmem": 1.229, "heap": 0.145, "zero_rss": 1.197, "zero_maps": 149, "env": []}}
+QUIET 30s at 17:04:10
+2026-12-25 17:04:13 [r6_base] exactness vs A0: 5/5
+2026-12-25 17:04:22 [r6_base] vision rc=0 === Running Synthetic Vision Challenge Probe === [Challenge 1: Circle/Red] Shape: circle, Color: red  [Challenge 2: Square/Green] Shape: square, Color: green  [Challenge 3: Count Quadrants] 4  [Challe
+2026-12-25 17:06:33 [r6_base] cold rc=0 SUMMARY {"8k": {"n": 5, "median": 2436.7, "min": 2388.5, "max": 2458.0}, "32k": {"n": 3, "median": 2400.0, "min": 2347.0, "max": 2452.5}}
+2026-12-25 17:09:33 [r6_base] idle 3 min done; n1 5.32 GiB, n2 6.33 GiB
+2026-12-25 17:34:24 [r6_base] scenario rc=0 ([17:34:24 + 24.8m] run_done {"elapsed_min": 24.8, "abort": []}); n1 3.95 GiB, n2 4.56 GiB
+2026-12-25 17:35:25 [r6_base] summary rc=0
+2026-12-25 17:39:21 [r6_base] decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 89.0, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 82.37, "sweep_greedy_max": 97.21, "c2_agg": 114.92, "c2_streams_ok": true, "c4_agg": 146.98, "c4_streams_ok": true, "c8_agg": 156.48, "c8_st)
+2026-12-25 17:39:22 [r6_base] crash lines rank0 0 rank1 0; restarts rank0 0 rank1 0
+2026-12-25 17:39:22 === all arms done ===
+2026-12-25 17:39:22 restore served scripts
+2026-12-25 17:40:21 final live 2534a882/79a3e243 (expect 2534a882/79a3e243); r0 sha c4bf7ff0 served c4bf7ff0; n1 5.01 GiB, n2 6.82 GiB
+2026-12-25 17:41:22 final snapshot {"n1": {"MemAvailable": 5.338, "Shmem": 1.23, "AnonPages": 3.125, "Cached": 5.618, "SwapUsed": 1.071, "VmRSS": 3.229, "RssAnon": 1.763, "RssShmem": 1.229, "heap": 0.968, "zero_rss": 1.197, "zero_maps": 149, "env": ["MALLOC_ARENA_MAX=4"]}, "n2": {"MemAvailable": 6.912, "Shmem": 1.283, "AnonPages": 1.939, "Cached": 6.811, "SwapUsed": 1.091, "VmRSS": 2.433, "RssAnon": 0.969, "RssShmem": 1.229, "heap"
+2026-12-25 17:41:22 scratch dirs removed
+2026-12-25 17:41:22 verdict rc=0 {'nccl': ('KEEP_CANDIDATE', []), 'malloc': ('NO_GAIN', ['memory_gain'])}
+2026-12-25 17:41:22 === runner exit ===
+Triggered job: memtrim 第1步 ABCCBA 結論 (3a2745dac3b9)
+  Job is paused/disabled; resume it before running.

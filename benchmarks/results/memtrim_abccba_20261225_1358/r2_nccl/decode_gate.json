@@ -1,0 +1,736 @@
+{
+  "label": "memtrim_r2_nccl",
+  "time": "2026-12-25 15:05:12",
+  "sweep": [
+    {
+      "tps": 96.90313482817669,
+      "accepted": 288,
+      "drafted": 375,
+      "rounds": 95,
+      "tokens": 384,
+      "sha": "0a1d251a727f",
+      "clk": [
+        2392,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 0,
+      "rep": 0
+    },
+    {
+      "tps": 95.49399073320728,
+      "accepted": 282,
+      "drafted": 356,
+      "rounds": 101,
+      "tokens": 384,
+      "sha": "8ccef85446a4",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 1,
+      "rep": 0
+    },
+    {
+      "tps": 92.86745191675776,
+      "accepted": 280,
+      "drafted": 367,
+      "rounds": 103,
+      "tokens": 384,
+      "sha": "36405acbfeb9",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 2,
+      "rep": 0
+    },
+    {
+      "tps": 89.18072481381219,
+      "accepted": 275,
+      "drafted": 373,
+      "rounds": 109,
+      "tokens": 384,
+      "sha": "c1515826291e",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 3,
+      "rep": 0
+    },
+    {
+      "tps": 80.77933491175718,
+      "accepted": 265,
+      "drafted": 402,
+      "rounds": 119,
+      "tokens": 384,
+      "sha": "f0ba8cd2c95a",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 4,
+      "rep": 0
+    },
+    {
+      "tps": 91.64795623189947,
+      "accepted": 279,
+      "drafted": 354,
+      "rounds": 104,
+      "tokens": 384,
+      "sha": "fd09a757e9e6",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 5,
+      "rep": 0
+    },
+    {
+      "tps": 86.71821331607705,
+      "accepted": 274,
+      "drafted": 390,
+      "rounds": 109,
+      "tokens": 384,
+      "sha": "80ef08447dd5",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 6,
+      "rep": 0
+    },
+    {
+      "tps": 81.33003987443037,
+      "accepted": 262,
+      "drafted": 366,
+      "rounds": 122,
+      "tokens": 384,
+      "sha": "eed5c20b4c26",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 7,
+      "rep": 0
+    },
+    {
+      "tps": 81.05821728699969,
+      "accepted": 264,
+      "drafted": 389,
+      "rounds": 119,
+      "tokens": 384,
+      "sha": "f6dcc2ed15e8",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 8,
+      "rep": 0
+    },
+    {
+      "tps": 95.7452213081319,
+      "accepted": 288,
+      "drafted": 374,
+      "rounds": 95,
+      "tokens": 384,
+      "sha": "0a1d251a727f",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 0,
+      "rep": 1
+    },
+    {
+      "tps": 94.82843937470294,
+      "accepted": 282,
+      "drafted": 356,
+      "rounds": 101,
+      "tokens": 384,
+      "sha": "8ccef85446a4",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 1,
+      "rep": 1
+    },
+    {
+      "tps": 89.67942794334918,
+      "accepted": 280,
+      "drafted": 370,
+      "rounds": 103,
+      "tokens": 384,
+      "sha": "36405acbfeb9",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 2,
+      "rep": 1
+    },
+    {
+      "tps": 87.06035193693556,
+      "accepted": 275,
+      "drafted": 374,
+      "rounds": 109,
+      "tokens": 384,
+      "sha": "c1515826291e",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 3,
+      "rep": 1
+    },
+    {
+      "tps": 80.16445071888414,
+      "accepted": 265,
+      "drafted": 401,
+      "rounds": 119,
+      "tokens": 384,
+      "sha": "f0ba8cd2c95a",
+      "clk": [
+        2476,
+        2184
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 4,
+      "rep": 1
+    },
+    {
+      "tps": 90.03771894444492,
+      "accepted": 278,
+      "drafted": 355,
+      "rounds": 105,
+      "tokens": 384,
+      "sha": "fd09a757e9e6",
+      "clk": [
+        2184,
+        2184
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 5,
+      "rep": 1
+    },
+    {
+      "tps": 85.25472884018288,
+      "accepted": 274,
+      "drafted": 390,
+      "rounds": 109,
+      "tokens": 384,
+      "sha": "80ef08447dd5",
+      "clk": [
+        2184,
+        2184
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 6,
+      "rep": 1
+    },
+    {
+      "tps": 80.92418504155845,
+      "accepted": 262,
+      "drafted": 366,
+      "rounds": 122,
+      "tokens": 384,
+      "sha": "eed5c20b4c26",
+      "clk": [
+        2184,
+        2327
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 7,
+      "rep": 1
+    },
+    {
+      "tps": 80.71968569084686,
+      "accepted": 264,
+      "drafted": 389,
+      "rounds": 119,
+      "tokens": 384,
+      "sha": "f6dcc2ed15e8",
+      "clk": [
+        2327,
+        2275
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 8,
+      "rep": 1
+    },
+    {
+      "tps": 93.68871861888664,
+      "accepted": 288,
+      "drafted": 376,
+      "rounds": 95,
+      "tokens": 384,
+      "sha": "0a1d251a727f",
+      "clk": [
+        2275,
+        2223
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 0,
+      "rep": 2
+    },
+    {
+      "tps": 93.79977501592514,
+      "accepted": 282,
+      "drafted": 356,
+      "rounds": 101,
+      "tokens": 384,
+      "sha": "8ccef85446a4",
+      "clk": [
+        2223,
+        2184
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 1,
+      "rep": 2
+    },
+    {
+      "tps": 91.07891297940407,
+      "accepted": 280,
+      "drafted": 367,
+      "rounds": 103,
+      "tokens": 384,
+      "sha": "36405acbfeb9",
+      "clk": [
+        2184,
+        2327
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 2,
+      "rep": 2
+    },
+    {
+      "tps": 87.41554490349135,
+      "accepted": 275,
+      "drafted": 373,
+      "rounds": 109,
+      "tokens": 384,
+      "sha": "c1515826291e",
+      "clk": [
+        2327,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 3,
+      "rep": 2
+    },
+    {
+      "tps": 81.67261851502585,
+      "accepted": 265,
+      "drafted": 401,
+      "rounds": 119,
+      "tokens": 384,
+      "sha": "f0ba8cd2c95a",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 4,
+      "rep": 2
+    },
+    {
+      "tps": 91.07116697705956,
+      "accepted": 278,
+      "drafted": 355,
+      "rounds": 105,
+      "tokens": 384,
+      "sha": "fd09a757e9e6",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 5,
+      "rep": 2
+    },
+    {
+      "tps": 86.6595509189527,
+      "accepted": 274,
+      "drafted": 390,
+      "rounds": 109,
+      "tokens": 384,
+      "sha": "80ef08447dd5",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 6,
+      "rep": 2
+    },
+    {
+      "tps": 80.88794885668976,
+      "accepted": 262,
+      "drafted": 366,
+      "rounds": 122,
+      "tokens": 384,
+      "sha": "eed5c20b4c26",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 7,
+      "rep": 2
+    },
+    {
+      "tps": 82.20231350822142,
+      "accepted": 264,
+      "drafted": 389,
+      "rounds": 119,
+      "tokens": 384,
+      "sha": "f6dcc2ed15e8",
+      "clk": [
+        2476,
+        2476
+      ],
+      "external": 0,
+      "idle_before": true,
+      "status": 200,
+      "prompt": 8,
+      "rep": 2
+    }
+  ],
+  "c2": [
+    {
+      "agg_tps": 119.90789931151403,
+      "wall": 6.404915809631348,
+      "tokens": [
+        384,
+        384
+      ],
+      "accept": 0.7900709219858156,
+      "statuses": [
+        200,
+        200
+      ],
+      "clk": [
+        2476,
+        2483
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "agg_tps": 112.40554841850252,
+      "wall": 6.832402944564819,
+      "tokens": [
+        384,
+        384
+      ],
+      "accept": 0.7667140825035562,
+      "statuses": [
+        200,
+        200
+      ],
+      "clk": [
+        2275,
+        2125
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "agg_tps": 116.347158364488,
+      "wall": 6.600934743881226,
+      "tokens": [
+        384,
+        384
+      ],
+      "accept": 0.7766714082503556,
+      "statuses": [
+        200,
+        200
+      ],
+      "clk": [
+        2333,
+        2275
+      ],
+      "external": 0,
+      "idle_before": true
+    }
+  ],
+  "c4": [
+    {
+      "agg_tps": 148.05562006522035,
+      "wall": 10.374479532241821,
+      "tokens": [
+        384,
+        384,
+        384,
+        384
+      ],
+      "accept": 0.8370607028753994,
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "clk": [
+        2483,
+        2411
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "agg_tps": 139.37279674105955,
+      "wall": 11.020802021026611,
+      "tokens": [
+        384,
+        384,
+        384,
+        384
+      ],
+      "accept": 0.8054263565891473,
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "clk": [
+        2125,
+        2379
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "agg_tps": 148.1262420885212,
+      "wall": 10.36953330039978,
+      "tokens": [
+        384,
+        384,
+        384,
+        384
+      ],
+      "accept": 0.8337273443656422,
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "clk": [
+        2223,
+        2405
+      ],
+      "external": 0,
+      "idle_before": true
+    }
+  ],
+  "c8": [
+    {
+      "agg_tps": 156.17282976898608,
+      "wall": 19.670515060424805,
+      "tokens": [
+        384,
+        384,
+        384,
+        384,
+        384,
+        384,
+        384,
+        384
+      ],
+      "accept": 0.9402271368798566,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "clk": [
+        2411,
+        2275
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "agg_tps": 157.32455581390272,
+      "wall": 19.52651309967041,
+      "tokens": [
+        384,
+        384,
+        384,
+        384,
+        384,
+        384,
+        384,
+        384
+      ],
+      "accept": 0.9316696375519905,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "clk": [
+        2379,
+        2333
+      ],
+      "external": 0,
+      "idle_before": true
+    },
+    {
+      "agg_tps": 158.53618260642926,
+      "wall": 19.37727999687195,
+      "tokens": [
+        384,
+        384,
+        384,
+        384,
+        384,
+        384,
+        384,
+        384
+      ],
+      "accept": 0.9365269461077844,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "clk": [
+        2483,
+        2483
+      ],
+      "external": 0,
+      "idle_before": true
+    }
+  ],
+  "summary": {
+    "sweep_prompts_clean": 9,
+    "sweep_greedy_tps": 87.42,
+    "sweep_mtp_accept": 0.7373,
+    "sweep_greedy_min": 80.78,
+    "sweep_greedy_max": 95.75,
+    "c2_agg": 116.35,
+    "c2_streams_ok": true,
+    "c4_agg": 148.06,
+    "c4_streams_ok": true,
+    "c8_agg": 157.32,
+    "c8_streams_ok": true
+  },
+  "checks": {
+    "sweep_greedy_tps": {
+      "value": 87.42,
+      "need": 85.101,
+      "baseline": 89.58,
+      "ok": true
+    },
+    "sweep_mtp_accept": {
+      "value": 0.7373,
+      "need": 0.7004,
+      "baseline": 0.7373,
+      "ok": true
+    },
+    "c2_agg": {
+      "value": 116.35,
+      "need": 111.359,
+      "baseline": 117.22,
+      "ok": true
+    },
+    "c4_agg": {
+      "value": 148.06,
+      "need": 142.3385,
+      "baseline": 149.83,
+      "ok": true
+    },
+    "c8_agg": {
+      "value": 157.32,
+      "need": 149.834,
+      "baseline": 157.72,
+      "ok": true
+    }
+  },
+  "verdict": "pass"
+}

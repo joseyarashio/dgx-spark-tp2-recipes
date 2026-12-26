@@ -1,0 +1,25 @@
+[14:42:33 +  0.0m] swap_baseline {"n1_mib": 1097.2, "n2_mib": 1116.9}
+[14:42:34 +  0.1m] main_load_start {"minutes": 20.0}
+[14:44:28 +  1.9m] mark_revisit_A_fire {}
+[14:44:45 +  2.2m] burst1_fire {}
+[14:44:45 +  2.2m] burst1_start {"px_active": 6, "px_wait": 0}
+[14:44:54 +  2.4m] burst1_done {"status_by_prio": {"p2:200": 7, "p2:429": 9, "p0:200": 2}, "reject_wall_s": [0.009, 0.01, 0.01, 0.011, 0.011, 0.012, 0.013, 0.013, 0.014], "p0_rejected": 0}
+[14:45:17 +  2.8m] mark_revisit_B_fire {}
+[14:46:22 +  3.8m] needle_fire {}
+[14:47:50 +  5.3m] needle_start {"est_tokens": 216130, "long_inflight": 2}
+[14:50:11 +  7.7m] needle_done {"found": true, "ttft": 139.121, "prompt_tokens": 252337, "min_n1_mem": 5.822040557861328, "min_n2_mem": 7.119777679443359}
+[14:51:14 +  8.7m] cancel100k_20_fire {}
+[14:52:24 +  9.9m] cancel100k_done {"after": 20.0, "cancelled": "prefill", "status": 200, "eng_conn_at_cancel": 7, "bad_lines": 0}
+[14:52:51 + 10.3m] cancel100k_40_fire {}
+[14:54:43 + 12.2m] cancel100k_done {"after": 40.0, "cancelled": "prefill", "status": 200, "eng_conn_at_cancel": 7, "bad_lines": 0}
+[14:55:33 + 13.0m] revisit_A_fire {}
+[14:56:38 + 14.1m] burst2_fire {}
+[14:56:38 + 14.1m] burst2_start {"px_active": 7, "px_wait": 0}
+[14:56:39 + 14.1m] revisit_done {"session": "sess0_30k", "idle_s": 639, "prompt": 40959, "cached": 36864, "ttft": 5.492, "disk_reads": [[785.0, 36864]]}
+[14:56:45 + 14.2m] burst2_done {"status_by_prio": {"p0:200": 6, "p1:200": 3, "p1:429": 3, "p2:429": 6}, "reject_wall_s": [0.003, 0.003, 0.004, 0.004, 0.004, 0.004, 0.005, 0.006, 0.006], "p0_rejected": 0}
+[14:59:53 + 17.4m] revisit_B_fire {}
+[15:00:45 + 18.2m] revisit_done {"session": "sess1_50k", "idle_s": 838, "prompt": 67443, "cached": 61440, "ttft": 22.499, "disk_reads": [[1060.2, 61440]]}
+[15:02:35 + 20.1m] main_load_stop_admit {}
+[15:03:24 + 20.9m] main_load_done {}
+[15:04:10 + 21.6m] final_checks {"close_wait_8888_8889": 0, "probes": [0.092, 0.085, 0.085, 0.089, 0.106], "cutin_short_ttft": 0.701, "n1_mem": 5.565563201904297, "n1_swap": 1097.2109375, "n2_mem": 6.264423370361328, "n2_swap": 1116.9375, "imprint_files": 122}
+[15:04:10 + 21.6m] run_done {"elapsed_min": 21.6, "abort": []}

@@ -1,0 +1,25 @@
+{"n1_mib": 1097.2, "n2_mib": 1116.9, "kind": "swap_baseline", "t": 1.2, "wall": "17:09:34"}
+{"minutes": 20.0, "kind": "main_load_start", "t": 3.2, "wall": "17:09:36"}
+{"kind": "mark_revisit_A_fire", "t": 116.7, "wall": "17:11:30"}
+{"kind": "burst1_fire", "t": 133.2, "wall": "17:11:46"}
+{"px_active": 6, "px_wait": 0, "kind": "burst1_start", "t": 133.2, "wall": "17:11:46"}
+{"status_by_prio": {"p2:200": 7, "p2:429": 9, "p0:200": 2}, "reject_wall_s": [0.006, 0.007, 0.008, 0.008, 0.009, 0.01, 0.011, 0.014, 0.015], "p0_rejected": 0, "kind": "burst1_done", "t": 140.8, "wall": "17:11:54"}
+{"kind": "mark_revisit_B_fire", "t": 165.7, "wall": "17:12:19"}
+{"kind": "needle_fire", "t": 230.3, "wall": "17:13:23"}
+{"est_tokens": 216031, "long_inflight": 2, "kind": "needle_start", "t": 270.3, "wall": "17:14:03"}
+{"found": true, "ttft": 170.758, "prompt_tokens": 252216, "min_n1_mem": 4.257785797119141, "min_n2_mem": 5.238029479980469, "kind": "needle_done", "t": 442.3, "wall": "17:16:55"}
+{"kind": "cancel100k_20_fire", "t": 522.4, "wall": "17:18:16"}
+{"after": 20.0, "cancelled": "prefill", "status": 200, "wall": "17:18:56", "eng_conn_at_cancel": 7, "bad_lines": 0, "kind": "cancel100k_done", "t": 562.6}
+{"kind": "cancel100k_40_fire", "t": 619.5, "wall": "17:19:53"}
+{"kind": "revisit_A_fire", "t": 781.6, "wall": "17:22:35"}
+{"session": "sess0_30k", "idle_s": 668, "prompt": 38644, "cached": 36864, "ttft": 3.747, "disk_reads": [], "kind": "revisit_done", "t": 806.6, "wall": "17:23:00"}
+{"kind": "burst2_fire", "t": 846.6, "wall": "17:23:40"}
+{"px_active": 6, "px_wait": 0, "kind": "burst2_start", "t": 846.6, "wall": "17:23:40"}
+{"status_by_prio": {"p0:200": 6, "p1:200": 4, "p1:429": 2, "p2:429": 6}, "reject_wall_s": [0.004, 0.004, 0.005, 0.005, 0.006, 0.006, 0.007, 0.007], "p0_rejected": 0, "kind": "burst2_done", "t": 851.5, "wall": "17:23:45"}
+{"kind": "revisit_B_fire", "t": 1041.2, "wall": "17:26:54"}
+{"session": "sess1_50k", "idle_s": 875, "prompt": 70813, "cached": 61440, "ttft": 7.219, "disk_reads": [], "kind": "revisit_done", "t": 1085.0, "wall": "17:27:38"}
+{"kind": "main_load_stop_admit", "t": 1203.3, "wall": "17:29:36"}
+{"in_flight": 2, "kind": "drain_cancel", "t": 1383.4, "wall": "17:32:37"}
+{"kind": "main_load_done", "t": 1443.4, "wall": "17:33:37"}
+{"close_wait_8888_8889": 2, "probes": [0.093, 0.085, 0.086, 0.088, 0.088], "cutin_short_ttft": 0.661, "n1_mem": 3.9503555297851562, "n1_swap": 1097.1796875, "n2_mem": 4.551486968994141, "n2_swap": 1116.84375, "imprint_files": 130, "kind": "final_checks", "t": 1490.5, "wall": "17:34:24"}
+{"elapsed_min": 24.8, "abort": [], "kind": "run_done", "t": 1490.5, "wall": "17:34:24"}

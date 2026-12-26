@@ -1,0 +1,138 @@
+{
+ "summary": {
+  "8k": {
+   "n": 5,
+   "median": 2455.2,
+   "min": 2392.7,
+   "max": 2461.9
+  },
+  "32k": {
+   "n": 3,
+   "median": 2469.0,
+   "min": 2459.5,
+   "max": 2471.1
+  }
+ },
+ "rows": [
+  {
+   "size": "8k",
+   "rep": 0,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 6.094297547,
+   "tok_s": 2392.7,
+   "cached": 0,
+   "clk": [
+    2392,
+    2385
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 6.1116
+  },
+  {
+   "size": "8k",
+   "rep": 1,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 6.082848507,
+   "tok_s": 2397.2,
+   "cached": 0,
+   "clk": [
+    2392,
+    2385
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 6.0942
+  },
+  {
+   "size": "8k",
+   "rep": 2,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 5.922977615,
+   "tok_s": 2461.9,
+   "cached": 0,
+   "clk": [
+    2392,
+    2385
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 5.9353
+  },
+  {
+   "size": "8k",
+   "rep": 3,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 5.935629495,
+   "tok_s": 2456.7,
+   "cached": 0,
+   "clk": [
+    2392,
+    2379
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 5.9472
+  },
+  {
+   "size": "8k",
+   "rep": 4,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 5.939186588,
+   "tok_s": 2455.2,
+   "cached": 0,
+   "clk": [
+    2392,
+    2385
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 5.9504
+  },
+  {
+   "size": "32k",
+   "rep": 0,
+   "status": 200,
+   "prompt_tokens": 59018,
+   "prefill_seconds": 23.903178054,
+   "tok_s": 2469.0,
+   "cached": 0,
+   "clk": [
+    2392,
+    2372
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 23.9475
+  },
+  {
+   "size": "32k",
+   "rep": 1,
+   "status": 200,
+   "prompt_tokens": 59018,
+   "prefill_seconds": 23.995834909,
+   "tok_s": 2459.5,
+   "cached": 0,
+   "clk": [
+    2385,
+    2372
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 24.04
+  },
+  {
+   "size": "32k",
+   "rep": 2,
+   "status": 200,
+   "prompt_tokens": 59018,
+   "prefill_seconds": 23.883277227,
+   "tok_s": 2471.1,
+   "cached": 0,
+   "clk": [
+    2385,
+    2372
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 23.924
+  }
+ ]
+}

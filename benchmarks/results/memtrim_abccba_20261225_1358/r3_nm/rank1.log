@@ -1,0 +1,590 @@
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.07 (build 373437299)
+PyTorch Version 2.13.0a0+9186a08
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+NOTE: CUDA Forward Compatibility mode ENABLED.
+  Using CUDA 13.3 driver version 610.43.02 with kernel driver version 580.178.04.
+  See https://docs.nvidia.com/deploy/cuda-compatibility/ for details.
+
+{"rank": 1, "loaded_s": 23.7, "pool": 2097152, "drafts": true, "arena_used": 4368567760, "arena_reserved": 4454354176}
+info: the prompt pass's scratch in shared regions (TF_DS_PROMPT_ALIAS)
+info: rank cache: 95.1 GiB of expert entries read whole in 8.1 s
+RDMA rank 1 peer 0 rail 0: gid_index=3 path_mtu=5
+RDMA rank 1 peer 0 rail 1: gid_index=3 path_mtu=5
+info: x3gm: on (rank 1, TF_DS_X3GM v3): prompt chunks' routed experts through x3gm (48 SMs; CTAs an SM gate/up 2, down 2)
+info: the prompt pass's scratch: 25 buffers of 2841 MiB in shared regions of 1212 MiB (TF_DS_PROMPT_ALIAS)
+{"own": {"r": 1, "op": "+", "id": 1, "n": 1}}
+[rank1-debug] snap_persist received: id=1, key=33f1a35a712b6968, at=14336, base=0, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(1) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 2, "n": 2}}
+[rank1-debug] snap_persist received: id=2, key=b3b8d267aeaeba4b, at=14336, base=49152, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(2) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 3, "n": 3}}
+[rank1-debug] snap_persist received: id=3, key=54ec672f993e9002, at=14336, base=98304, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(3) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 4, "n": 4}}
+[rank1-debug] snap_persist received: id=4, key=a992818e4793e36e, at=14336, base=147456, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(4) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 5, "n": 5}}
+[rank1-debug] snap_persist received: id=5, key=4f1b761e44a043c6, at=14336, base=196608, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(5) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 6, "n": 6}}
+[rank1-debug] snap_persist received: id=6, key=0e881d6df479762a, at=57344, base=245760, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(6) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 7, "n": 7}}
+[rank1-debug] snap_persist received: id=7, key=d787094b1e0994cd, at=57344, base=337920, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(7) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 8, "n": 8}}
+[rank1-debug] snap_persist received: id=8, key=96afcacc84c4033c, at=57344, base=430080, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(8) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 9, "n": 9}}
+[rank1-debug] snap_persist received: id=9, key=004cb573090ec137, at=2048, base=538624, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(9) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 10, "n": 10}}
+[rank1-debug] snap_persist received: id=10, key=86059c1e62967d9a, at=34816, base=575488, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(10) found, writing .r1.bin
+info: dsv41: CUDA graphs: 64 kept
+{"own": {"r": 1, "op": "+", "id": 11, "n": 11}}
+[rank1-debug] snap_persist received: id=11, key=164fed8736d4b85d, at=36864, base=645120, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(11) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 12, "n": 12}}
+[rank1-debug] snap_persist received: id=12, key=7a48a40bc7071986, at=61440, base=718848, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(12) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 13, "n": 13}}
+[rank1-debug] snap_persist received: id=13, key=16f098053e598be8, at=8192, base=847872, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(13) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 14, "n": 14}}
+[rank1-debug] snap_persist received: id=14, key=a05fe8b648314c40, at=2048, base=995328, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(14) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 15, "n": 15}}
+[rank1-debug] snap_persist received: id=15, key=55e070b1901fb050, at=98304, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(15) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 16, "n": 16}}
+[rank1-debug] snap_persist received: id=16, key=25f4fe3fa5e54cae, at=2048, base=1036288, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(16) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 17, "n": 17}}
+[rank1-debug] snap_persist received: id=17, key=b05700d657899acb, at=2048, base=1077248, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(17) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 18, "n": 18}}
+[rank1-debug] snap_persist received: id=18, key=2bd6e96516373849, at=2048, base=1118208, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(18) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 19, "n": 19}}
+[rank1-debug] snap_persist received: id=19, key=37ef256ec938e4e2, at=2048, base=534528, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(19) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 20, "n": 20}}
+[rank1-debug] snap_persist received: id=20, key=e678b8900e189c50, at=2048, base=1290240, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(20) found, writing .r1.bin
+info: dsv41: CUDA graphs: 128 kept
+{"own": {"r": 1, "op": "+", "id": 21, "n": 21}}
+[rank1-debug] snap_persist received: id=21, key=e9e7fba943df47dc, at=26624, base=1331200, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(21) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 22, "n": 22}}
+[rank1-debug] snap_persist received: id=22, key=0d2ea3e01f5f7f1b, at=67584, base=718848, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(22) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 23, "n": 23}}
+[rank1-debug] snap_persist received: id=23, key=78f4c3fe21f41e85, at=2048, base=1155072, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(23) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 24, "n": 24}}
+[rank1-debug] snap_persist received: id=24, key=17985ac5f73f1adb, at=2048, base=1202176, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(24) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 25, "n": 25}}
+[rank1-debug] snap_persist received: id=25, key=46e1c313c2845a12, at=2048, base=1243136, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(25) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 26, "n": 26}}
+[rank1-debug] snap_persist received: id=26, key=eebd7107dc40ba3b, at=2048, base=1576960, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(26) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 27, "n": 27}}
+[rank1-debug] snap_persist received: id=27, key=29807d25e646c431, at=145408, base=1396736, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(27) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 28, "n": 28}}
+[rank1-debug] snap_persist received: id=28, key=5095764b277aae85, at=2048, base=1871872, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(28) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 29, "n": 29}}
+[rank1-debug] snap_persist received: id=29, key=a3724951d236cc6f, at=2048, base=1912832, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(29) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 30, "n": 30}}
+[rank1-debug] snap_persist received: id=30, key=05f6102319743a76, at=251904, base=1617920, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(30) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 31, "n": 31}}
+[rank1-debug] snap_persist received: id=31, key=ee4d58aa85e56613, at=24576, base=1953792, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(31) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 32, "n": 32}}
+[rank1-debug] snap_persist received: id=32, key=01c9f7f5ed5b0a62, at=14336, base=2013184, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(32) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 33, "n": 33}}
+[rank1-debug] snap_persist received: id=33, key=079a83699de53a73, at=12288, base=2062336, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(33) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 14, "n": 32}}
+{"rank1_held": {"kept": 32, "kept_mib": 204, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 34, "n": 33}}
+[rank1-debug] snap_persist received: id=34, key=c3c893eec89cfa99, at=106496, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(34) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 35, "n": 34}}
+[rank1-debug] snap_persist received: id=35, key=3fb436f8dc728a4c, at=14336, base=16384, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(35) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 36, "n": 35}}
+[rank1-debug] snap_persist received: id=36, key=f71649013a8bf7ab, at=2048, base=32768, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(36) found, writing .r1.bin
+warning: _index_score: a launch whose specialization no captured variant has runs variant fa1370b0f6cb (assumes less)
+warning: _index_score: a launch whose specialization no captured variant has runs variant 5f4fceb20cc9 (assumes less)
+{"own": {"r": 1, "op": "+", "id": 37, "n": 36}}
+[rank1-debug] snap_persist received: id=37, key=08a1a47caea286ed, at=106496, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(37) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 34, "n": 35}}
+{"rank1_held": {"kept": 35, "kept_mib": 223, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 38, "n": 36}}
+[rank1-debug] snap_persist received: id=38, key=60a5843a140c480e, at=2048, base=40960, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(38) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 39, "n": 37}}
+[rank1-debug] snap_persist received: id=39, key=e770c96068d56b30, at=2048, base=65536, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(39) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 40, "n": 38}}
+[rank1-debug] snap_persist received: id=40, key=13580bfc48a11c72, at=2048, base=73728, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(40) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 41, "n": 39}}
+[rank1-debug] snap_persist received: id=41, key=b25dae55a0bae31e, at=2048, base=81920, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(41) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 42, "n": 40}}
+[rank1-debug] snap_persist received: id=42, key=bfb8cc72f225b436, at=151552, base=1396736, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(42) found, writing .r1.bin
+info: dsv41: CUDA graphs: 256 kept
+{"own": {"r": 1, "op": "+", "id": 43, "n": 41}}
+[rank1-debug] snap_persist received: id=43, key=b3c2d65226c7f15b, at=34816, base=1163264, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(43) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 37, "n": 40}}
+{"rank1_held": {"kept": 40, "kept_mib": 255, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 44, "n": 41}}
+[rank1-debug] snap_persist received: id=44, key=b8c2b3d4dec63a27, at=106496, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(44) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 45, "n": 42}}
+[rank1-debug] snap_persist received: id=45, key=719c9a528e719e98, at=2048, base=1286144, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(45) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 46, "n": 43}}
+[rank1-debug] snap_persist received: id=46, key=dc1c2f0916c3064e, at=2048, base=90112, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(46) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 47, "n": 44}}
+[rank1-debug] snap_persist received: id=47, key=052a088082d22d13, at=14336, base=114688, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(47) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 1, "n": 43}}
+{"rank1_held": {"kept": 43, "kept_mib": 274, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 2, "n": 42}}
+{"rank1_held": {"kept": 42, "kept_mib": 267, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 3, "n": 41}}
+{"rank1_held": {"kept": 41, "kept_mib": 261, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 4, "n": 40}}
+{"rank1_held": {"kept": 40, "kept_mib": 255, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 5, "n": 39}}
+{"rank1_held": {"kept": 39, "kept_mib": 248, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 6, "n": 38}}
+{"rank1_held": {"kept": 38, "kept_mib": 242, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 48, "n": 39}}
+[rank1-debug] snap_persist received: id=48, key=1f62952f8d2261d3, at=2048, base=2048, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(48) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 49, "n": 40}}
+[rank1-debug] snap_persist received: id=49, key=d488bb9001de18d5, at=2048, base=282624, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(49) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 50, "n": 41}}
+[rank1-debug] snap_persist received: id=50, key=11f26236a9fd922e, at=2048, base=163840, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(50) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 51, "n": 42}}
+[rank1-debug] snap_persist received: id=51, key=82033fd5e6ccf47f, at=2048, base=208896, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(51) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 52, "n": 43}}
+[rank1-debug] snap_persist received: id=52, key=2152394211182329, at=2048, base=249856, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(52) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 26, "n": 42}}
+{"rank1_held": {"kept": 42, "kept_mib": 267, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 42, "n": 41}}
+{"rank1_held": {"kept": 41, "kept_mib": 261, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 53, "n": 42}}
+[rank1-debug] snap_persist received: id=53, key=5be4d4ae05ed9d8a, at=155648, base=1396736, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(53) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 54, "n": 43}}
+[rank1-debug] snap_persist received: id=54, key=3f81aa205aaa3af2, at=2048, base=329728, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(54) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 55, "n": 44}}
+[rank1-debug] snap_persist received: id=55, key=1245d0bf1e76ea5f, at=2048, base=49152, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(55) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 56, "n": 45}}
+[rank1-debug] snap_persist received: id=56, key=462154086215f1f7, at=2048, base=57344, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(56) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 57, "n": 46}}
+[rank1-debug] snap_persist received: id=57, key=f97cc0010b3db420, at=2048, base=98304, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(57) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 58, "n": 47}}
+[rank1-debug] snap_persist received: id=58, key=a037b22d8fd60c62, at=112640, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(58) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 59, "n": 48}}
+[rank1-debug] snap_persist received: id=59, key=fdbb5a1221e6a03a, at=12288, base=131072, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(59) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 60, "n": 49}}
+[rank1-debug] snap_persist received: id=60, key=ba26ff86c2917cb6, at=2048, base=106496, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(60) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 61, "n": 50}}
+[rank1-debug] snap_persist received: id=61, key=fabab1dd99d08d0f, at=34816, base=172032, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(61) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 62, "n": 51}}
+[rank1-debug] snap_persist received: id=62, key=78c9bf7e4b61be40, at=2048, base=145408, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(62) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 63, "n": 52}}
+[rank1-debug] snap_persist received: id=63, key=c22984e5cd8a3562, at=14336, base=217088, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(63) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 64, "n": 53}}
+[rank1-debug] snap_persist received: id=64, key=e80afa1e80b09d0c, at=2048, base=323584, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(64) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 7, "n": 52}}
+{"rank1_held": {"kept": 52, "kept_mib": 331, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 8, "n": 51}}
+{"rank1_held": {"kept": 51, "kept_mib": 325, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 65, "n": 52}}
+[rank1-debug] snap_persist received: id=65, key=746245976b9f247c, at=2048, base=489472, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(65) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 66, "n": 53}}
+[rank1-debug] snap_persist received: id=66, key=2f03296c5f32b76f, at=2048, base=1392640, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(66) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 67, "n": 54}}
+[rank1-debug] snap_persist received: id=67, key=b091457baac22fe9, at=2048, base=10240, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(67) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 68, "n": 55}}
+[rank1-debug] snap_persist received: id=68, key=b17844fd853adfb3, at=2048, base=387072, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(68) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 69, "n": 56}}
+[rank1-debug] snap_persist received: id=69, key=1e9009b0ed7e6a09, at=14336, base=370688, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(69) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 16, "n": 55}}
+{"rank1_held": {"kept": 55, "kept_mib": 350, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 58, "n": 54}}
+{"rank1_held": {"kept": 54, "kept_mib": 344, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 70, "n": 55}}
+[rank1-debug] snap_persist received: id=70, key=143fa708f3a49994, at=2048, base=430080, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(70) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 71, "n": 56}}
+[rank1-debug] snap_persist received: id=71, key=77688682032ced3c, at=112640, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(71) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 72, "n": 57}}
+[rank1-debug] snap_persist received: id=72, key=a4ed1bb9c57e65e2, at=14336, base=471040, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(72) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 53, "n": 56}}
+{"rank1_held": {"kept": 56, "kept_mib": 357, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 73, "n": 57}}
+[rank1-debug] snap_persist received: id=73, key=8ae5c10de059b050, at=2048, base=153600, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(73) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 74, "n": 58}}
+[rank1-debug] snap_persist received: id=74, key=3f2fc89e516c187e, at=155648, base=1396736, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(74) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 75, "n": 59}}
+[rank1-debug] snap_persist received: id=75, key=eba692ff65d217a5, at=2048, base=239616, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(75) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 76, "n": 60}}
+[rank1-debug] snap_persist received: id=76, key=e09ffd7fe25d464b, at=108544, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(76) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 71, "n": 59}}
+{"rank1_held": {"kept": 59, "kept_mib": 376, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 77, "n": 60}}
+[rank1-debug] snap_persist received: id=77, key=12d62fd05d43b419, at=2048, base=258048, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(77) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 78, "n": 61}}
+[rank1-debug] snap_persist received: id=78, key=1f58f2eb709bbbac, at=114688, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(78) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 79, "n": 62}}
+[rank1-debug] snap_persist received: id=79, key=0b2516faa08f0286, at=40960, base=645120, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(79) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 80, "n": 63}}
+[rank1-debug] snap_persist received: id=80, key=7f6630d38aab4071, at=2048, base=266240, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(80) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 81, "n": 64}}
+[rank1-debug] snap_persist received: id=81, key=9e4ef82f2d1ccbd2, at=2048, base=274432, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(81) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 82, "n": 65}}
+[rank1-debug] snap_persist received: id=82, key=bba54042c03c6a42, at=112640, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(82) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 83, "n": 66}}
+[rank1-debug] snap_persist received: id=83, key=af9a9add5a8d09ce, at=114688, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(83) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 78, "n": 65}}
+{"rank1_held": {"kept": 65, "kept_mib": 414, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 84, "n": 66}}
+[rank1-debug] snap_persist received: id=84, key=35e205cc6b7b92b0, at=34816, base=497664, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(84) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 85, "n": 67}}
+[rank1-debug] snap_persist received: id=85, key=a7c40c2938e31691, at=114688, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(85) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 83, "n": 66}}
+{"rank1_held": {"kept": 66, "kept_mib": 420, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 86, "n": 67}}
+[rank1-debug] snap_persist received: id=86, key=eb49252ab2f53884, at=2048, base=290816, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(86) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 87, "n": 68}}
+[rank1-debug] snap_persist received: id=87, key=da858cf06d80e4f4, at=2048, base=299008, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(87) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 88, "n": 69}}
+[rank1-debug] snap_persist received: id=88, key=a98f234a9aa1265d, at=2048, base=307200, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(88) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 89, "n": 70}}
+[rank1-debug] snap_persist received: id=89, key=69d86333b5a9f969, at=34816, base=331776, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(89) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 90, "n": 71}}
+[rank1-debug] snap_persist received: id=90, key=954382daa6702446, at=2048, base=315392, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(90) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 91, "n": 72}}
+[rank1-debug] snap_persist received: id=91, key=cb1adbe1d99fc74f, at=151552, base=1396736, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(91) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 74, "n": 71}}
+{"rank1_held": {"kept": 71, "kept_mib": 452, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 92, "n": 72}}
+[rank1-debug] snap_persist received: id=92, key=f43831a8accb44de, at=2048, base=395264, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(92) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 93, "n": 73}}
+[rank1-debug] snap_persist received: id=93, key=b23462a36340f4b6, at=2048, base=403456, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(93) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 94, "n": 74}}
+[rank1-debug] snap_persist received: id=94, key=48b771e6206239d4, at=2048, base=407552, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(94) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 95, "n": 75}}
+[rank1-debug] snap_persist received: id=95, key=07649c16229c792f, at=167936, base=1396736, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(95) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 96, "n": 76}}
+[rank1-debug] snap_persist received: id=96, key=ae701807e49d5f5d, at=2048, base=415744, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(96) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 97, "n": 77}}
+[rank1-debug] snap_persist received: id=97, key=b8a71c55831d5f7b, at=2048, base=423936, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(97) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 98, "n": 78}}
+[rank1-debug] snap_persist received: id=98, key=eee41dfcd12092e1, at=43008, base=645120, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(98) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 12, "n": 77}}
+{"rank1_held": {"kept": 77, "kept_mib": 490, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 22, "n": 76}}
+{"rank1_held": {"kept": 76, "kept_mib": 484, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 79, "n": 75}}
+{"rank1_held": {"kept": 75, "kept_mib": 478, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 99, "n": 76}}
+[rank1-debug] snap_persist received: id=99, key=f7c38915921b5232, at=34816, base=786432, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(99) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 100, "n": 77}}
+[rank1-debug] snap_persist received: id=100, key=8235fa501ff8d824, at=116736, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(100) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 101, "n": 78}}
+[rank1-debug] snap_persist received: id=101, key=365315f6f29b132c, at=26624, base=755712, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(101) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 102, "n": 79}}
+[rank1-debug] snap_persist received: id=102, key=728a0529d82144ea, at=34816, base=856064, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(102) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 103, "n": 80}}
+[rank1-debug] snap_persist received: id=103, key=d8a262b799d4d66c, at=2048, base=454656, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(103) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 104, "n": 81}}
+[rank1-debug] snap_persist received: id=104, key=cd36e711e0d1b75c, at=47104, base=645120, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(104) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 98, "n": 80}}
+{"rank1_held": {"kept": 80, "kept_mib": 510, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 105, "n": 81}}
+[rank1-debug] snap_persist received: id=105, key=6cbcc384397e482a, at=2048, base=462848, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(105) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 106, "n": 82}}
+[rank1-debug] snap_persist received: id=106, key=286744521c9370f9, at=14336, base=542720, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(106) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 100, "n": 81}}
+{"rank1_held": {"kept": 81, "kept_mib": 516, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 107, "n": 82}}
+[rank1-debug] snap_persist received: id=107, key=2aed3f26311bc28f, at=124928, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(107) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 108, "n": 83}}
+[rank1-debug] snap_persist received: id=108, key=d3a253053931d32f, at=2048, base=438272, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(108) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 109, "n": 84}}
+[rank1-debug] snap_persist received: id=109, key=a8150cdf57b144d5, at=12288, base=612352, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(109) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 110, "n": 85}}
+[rank1-debug] snap_persist received: id=110, key=b453791a66dbb113, at=2048, base=446464, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(110) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 111, "n": 86}}
+{"own": {"r": 1, "op": "+", "id": 112, "n": 87}}
+[rank1-debug] snap_persist received: id=112, key=ea3cd34003e1f328, at=69632, base=1054720, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(112) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 9, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 10, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 13, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 17, "n": 83}}
+{"rank1_held": {"kept": 83, "kept_mib": 529, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 18, "n": 82}}
+{"rank1_held": {"kept": 82, "kept_mib": 522, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 113, "n": 83}}
+[rank1-debug] snap_persist received: id=113, key=3dab5b838d1f0256, at=2048, base=593920, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(113) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 114, "n": 84}}
+[rank1-debug] snap_persist received: id=114, key=d5625e4c6b717596, at=14336, base=561152, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(114) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 115, "n": 85}}
+[rank1-debug] snap_persist received: id=115, key=ab00cd2496615b4c, at=2048, base=538624, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(115) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 23, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 112, "n": 83}}
+{"rank1_held": {"kept": 83, "kept_mib": 529, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 116, "n": 84}}
+[rank1-debug] snap_persist received: id=116, key=c476cd0393ade047, at=2048, base=579584, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(116) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 117, "n": 85}}
+[rank1-debug] snap_persist received: id=117, key=3a7780d27e38d007, at=2048, base=602112, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(117) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 118, "n": 86}}
+[rank1-debug] snap_persist received: id=118, key=c023382bfa73a081, at=71680, base=1054720, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(118) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 119, "n": 87}}
+[rank1-debug] snap_persist received: id=119, key=041fd02325fdad07, at=2048, base=628736, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(119) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 15, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 19, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 20, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 21, "n": 83}}
+{"rank1_held": {"kept": 83, "kept_mib": 529, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 24, "n": 82}}
+{"rank1_held": {"kept": 82, "kept_mib": 522, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 25, "n": 81}}
+{"rank1_held": {"kept": 81, "kept_mib": 516, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 28, "n": 80}}
+{"rank1_held": {"kept": 80, "kept_mib": 510, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 29, "n": 79}}
+{"rank1_held": {"kept": 79, "kept_mib": 503, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 30, "n": 78}}
+{"rank1_held": {"kept": 78, "kept_mib": 497, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 120, "n": 79}}
+[rank1-debug] snap_persist received: id=120, key=94d303b338411502, at=133120, base=1632256, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(120) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 121, "n": 80}}
+[rank1-debug] snap_persist received: id=121, key=5ecb02dc1bffed94, at=12288, base=1249280, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(121) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 122, "n": 81}}
+[rank1-debug] snap_persist received: id=122, key=72e885da6a914fb2, at=2048, base=1323008, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(122) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 123, "n": 82}}
+{"own": {"r": 1, "op": "+", "id": 124, "n": 83}}
+[rank1-debug] snap_persist received: id=124, key=caf55bcc8621f5d2, at=69632, base=1832960, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(124) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 125, "n": 84}}
+[rank1-debug] snap_persist received: id=125, key=e856064f1644870e, at=75776, base=1832960, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(125) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 126, "n": 85}}
+[rank1-debug] snap_persist received: id=126, key=c9facaf2a67574e2, at=116736, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(126) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 127, "n": 86}}
+[rank1-debug] snap_persist received: id=127, key=43e0e4b6f5fbe59c, at=133120, base=892928, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(127) found, writing .r1.bin
+warning: _index_score_rows: a launch whose specialization no captured variant has runs variant 6ab60cc3ab32 (assumes less)
+{"own": {"r": 1, "op": "-", "id": 107, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 128, "n": 86}}
+[rank1-debug] snap_persist received: id=128, key=ab683a5e0283aa36, at=2048, base=1232896, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(128) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 11, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 27, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 31, "n": 83}}
+{"rank1_held": {"kept": 83, "kept_mib": 529, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 32, "n": 82}}
+{"rank1_held": {"kept": 82, "kept_mib": 522, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 33, "n": 81}}
+{"rank1_held": {"kept": 81, "kept_mib": 516, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 35, "n": 80}}
+{"rank1_held": {"kept": 80, "kept_mib": 510, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 36, "n": 79}}
+{"rank1_held": {"kept": 79, "kept_mib": 503, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 38, "n": 78}}
+{"rank1_held": {"kept": 78, "kept_mib": 497, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 39, "n": 77}}
+{"rank1_held": {"kept": 77, "kept_mib": 490, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 40, "n": 76}}
+{"rank1_held": {"kept": 76, "kept_mib": 484, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 41, "n": 75}}
+{"rank1_held": {"kept": 75, "kept_mib": 478, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 43, "n": 74}}
+{"rank1_held": {"kept": 74, "kept_mib": 471, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 44, "n": 73}}
+{"rank1_held": {"kept": 73, "kept_mib": 465, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 45, "n": 72}}
+{"rank1_held": {"kept": 72, "kept_mib": 459, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 46, "n": 71}}
+{"rank1_held": {"kept": 71, "kept_mib": 452, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 47, "n": 70}}
+{"rank1_held": {"kept": 70, "kept_mib": 446, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 48, "n": 69}}
+{"rank1_held": {"kept": 69, "kept_mib": 439, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 49, "n": 68}}
+{"rank1_held": {"kept": 68, "kept_mib": 433, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 50, "n": 67}}
+{"rank1_held": {"kept": 67, "kept_mib": 427, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 51, "n": 66}}
+{"rank1_held": {"kept": 66, "kept_mib": 420, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 52, "n": 65}}
+{"rank1_held": {"kept": 65, "kept_mib": 414, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 54, "n": 64}}
+{"rank1_held": {"kept": 64, "kept_mib": 408, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 55, "n": 63}}
+{"rank1_held": {"kept": 63, "kept_mib": 401, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 56, "n": 62}}
+{"rank1_held": {"kept": 62, "kept_mib": 395, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 57, "n": 61}}
+{"rank1_held": {"kept": 61, "kept_mib": 388, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 59, "n": 60}}
+{"rank1_held": {"kept": 60, "kept_mib": 382, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 60, "n": 59}}
+{"rank1_held": {"kept": 59, "kept_mib": 376, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 61, "n": 58}}
+{"rank1_held": {"kept": 58, "kept_mib": 369, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 62, "n": 57}}
+{"rank1_held": {"kept": 57, "kept_mib": 363, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 63, "n": 56}}
+{"rank1_held": {"kept": 56, "kept_mib": 357, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 64, "n": 55}}
+{"rank1_held": {"kept": 55, "kept_mib": 350, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 65, "n": 54}}
+{"rank1_held": {"kept": 54, "kept_mib": 344, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 66, "n": 53}}
+{"rank1_held": {"kept": 53, "kept_mib": 337, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 67, "n": 52}}
+{"rank1_held": {"kept": 52, "kept_mib": 331, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 68, "n": 51}}
+{"rank1_held": {"kept": 51, "kept_mib": 325, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 69, "n": 50}}
+{"rank1_held": {"kept": 50, "kept_mib": 318, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 70, "n": 49}}
+{"rank1_held": {"kept": 49, "kept_mib": 312, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 72, "n": 48}}
+{"rank1_held": {"kept": 48, "kept_mib": 306, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 73, "n": 47}}
+{"rank1_held": {"kept": 47, "kept_mib": 299, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 129, "n": 48}}
+[rank1-debug] snap_persist received: id=129, key=8e0483949606eb91, at=36864, base=0, dir=/home/joseyarashio/.cache/dsv41-imprint-scratch-memtrim/nm/00000000564b5344
+[rank1-debug] kept.get(129) found, writing .r1.bin

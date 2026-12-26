@@ -1,0 +1,25 @@
+[17:09:34 +  0.0m] swap_baseline {"n1_mib": 1097.2, "n2_mib": 1116.9}
+[17:09:36 +  0.1m] main_load_start {"minutes": 20.0}
+[17:11:30 +  1.9m] mark_revisit_A_fire {}
+[17:11:46 +  2.2m] burst1_fire {}
+[17:11:46 +  2.2m] burst1_start {"px_active": 6, "px_wait": 0}
+[17:11:54 +  2.3m] burst1_done {"status_by_prio": {"p2:200": 7, "p2:429": 9, "p0:200": 2}, "reject_wall_s": [0.006, 0.007, 0.008, 0.008, 0.009, 0.01, 0.011, 0.014, 0.015], "p0_rejected": 0}
+[17:12:19 +  2.8m] mark_revisit_B_fire {}
+[17:13:23 +  3.8m] needle_fire {}
+[17:14:03 +  4.5m] needle_start {"est_tokens": 216031, "long_inflight": 2}
+[17:16:55 +  7.4m] needle_done {"found": true, "ttft": 170.758, "prompt_tokens": 252216, "min_n1_mem": 4.257785797119141, "min_n2_mem": 5.238029479980469}
+[17:18:16 +  8.7m] cancel100k_20_fire {}
+[17:18:56 +  9.4m] cancel100k_done {"after": 20.0, "cancelled": "prefill", "status": 200, "eng_conn_at_cancel": 7, "bad_lines": 0}
+[17:19:53 + 10.3m] cancel100k_40_fire {}
+[17:22:35 + 13.0m] revisit_A_fire {}
+[17:23:00 + 13.4m] revisit_done {"session": "sess0_30k", "idle_s": 668, "prompt": 38644, "cached": 36864, "ttft": 3.747, "disk_reads": []}
+[17:23:40 + 14.1m] burst2_fire {}
+[17:23:40 + 14.1m] burst2_start {"px_active": 6, "px_wait": 0}
+[17:23:45 + 14.2m] burst2_done {"status_by_prio": {"p0:200": 6, "p1:200": 4, "p1:429": 2, "p2:429": 6}, "reject_wall_s": [0.004, 0.004, 0.005, 0.005, 0.006, 0.006, 0.007, 0.007], "p0_rejected": 0}
+[17:26:54 + 17.4m] revisit_B_fire {}
+[17:27:38 + 18.1m] revisit_done {"session": "sess1_50k", "idle_s": 875, "prompt": 70813, "cached": 61440, "ttft": 7.219, "disk_reads": []}
+[17:29:36 + 20.1m] main_load_stop_admit {}
+[17:32:37 + 23.1m] drain_cancel {"in_flight": 2}
+[17:33:37 + 24.1m] main_load_done {}
+[17:34:24 + 24.8m] final_checks {"close_wait_8888_8889": 2, "probes": [0.093, 0.085, 0.086, 0.088, 0.088], "cutin_short_ttft": 0.661, "n1_mem": 3.9503555297851562, "n1_swap": 1097.1796875, "n2_mem": 4.551486968994141, "n2_swap": 1116.84375, "imprint_files": 130}
+[17:34:24 + 24.8m] run_done {"elapsed_min": 24.8, "abort": []}
