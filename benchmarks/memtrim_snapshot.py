@@ -7,10 +7,17 @@ pat = sys.argv[1]
 mi = {}
 for line in open("/proc/meminfo"):
     k, _, v = line.partition(":")
-    if k in ("MemAvailable", "MemFree", "Shmem", "AnonPages", "Cached", "SwapTotal", "SwapFree"):
+    if k in ("MemAvailable", "MemFree", "Shmem", "AnonPages", "Cached", "SwapTotal", "SwapFree", "Slab", "SUnreclaim", "PageTables"):
         mi[k] = int(v.split()[0]) / 1048576
 out = {"MemAvailable": round(mi["MemAvailable"], 3), "Shmem": round(mi["Shmem"], 3), "AnonPages": round(mi["AnonPages"], 3),
-       "Cached": round(mi["Cached"], 3), "SwapUsed": round(mi["SwapTotal"] - mi["SwapFree"], 3)}
+       "Cached": round(mi["Cached"], 3), "SwapUsed": round(mi["SwapTotal"] - mi["SwapFree"], 3),
+       "Slab": round(mi["Slab"], 3), "SUnreclaim": round(mi["SUnreclaim"], 3), "PageTables": round(mi["PageTables"], 3)}
+try:  # RDMA resources per HCA (qp/mr/cq): NCCL's IB connections show up here
+    rr = subprocess.run(["rdma", "resource", "show"], capture_output=True, text=True, timeout=5).stdout
+    out["rdma"] = {m.group(1): {k: int(v) for k, v in re.findall(r"(qp|mr|cq) (\d+)", m.group(2))}
+                   for m in re.finditer(r"\d+: (\S+): (.*)", rr)}
+except Exception:
+    out["rdma"] = None
 pids = subprocess.run(["pgrep", "-f", pat], capture_output=True, text=True).stdout.split()
 if pids:
     pid = pids[0]

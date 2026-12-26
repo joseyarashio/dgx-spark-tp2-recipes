@@ -1,0 +1,56 @@
+### item nccl: verdict KEEP_CANDIDATE fails []
+correctness {'S8_engine_dsml_zero': True, 'S5': True, 'S6': True, 'vision_4of4': True} speed {'cold_8k': True, 'cold_32k': True, 'decode': True, 'capacity': True}
+- RssShmem n1: ref 1.229 cand 0.135 GiB
+- RssShmem n2: ref 1.229 cand 0.136 GiB
+- idle MemAvailable n1: ref [5.989, 5.951] cand [7.578, 7.596] effect +1.617 GiB A/A 0.038 -> GAIN
+-   n1 RssAnon: ref [1.057, 1.057] cand [0.996, 0.996]
+-   n1 heap: ref [0.262, 0.262] cand [0.26, 0.26]
+-   n1 zero_rss: ref [1.197, 1.197] cand [0.104, 0.104]
+-   n1 Shmem: ref [1.23, 1.23] cand [0.136, 0.136]
+- idle MemAvailable n2: ref [6.897, 6.908] cand [8.488, 8.504] effect +1.593 GiB A/A 0.016 -> GAIN
+-   n2 RssAnon: ref [0.969, 0.968] cand [0.909, 0.909]
+-   n2 heap: ref [0.145, 0.145] cand [0.144, 0.144]
+-   n2 zero_rss: ref [1.197, 1.197] cand [0.104, 0.104]
+-   n2 Shmem: ref [1.283, 1.283] cand [0.19, 0.19]
+- scenario mem n1: ref min/med [(3.766, 4.276), (3.81, 4.194)] cand [(5.33, 5.905), (5.41, 5.773)]
+- scenario mem n2: ref min/med [(4.588, 5.216), (4.411, 5.154)] cand [(6.118, 6.706), (6.59, 6.965)]
+- S5 pooled ref 38/38 cand 48/48
+- S6 pooled ref 7/7 cand 5/5
+- cold 8k: ref [2393.9, 2436.7] cand [2455.2, 2401.0] ratio 1.005 A/A 54.2
+- cold 32k: ref [2470.0, 2400.0] cand [2469.0, 2468.1] ratio 1.014 A/A 70.0
+- decode sweep_greedy_tps: ref 88.09 cand 87.98 (0.999)
+- decode sweep_mtp_accept: ref 0.7373 cand 0.7373 (1.000)
+- decode c2_agg: ref 115.17500000000001 cand 117.07499999999999 (1.016)
+- decode c4_agg: ref 147.325 cand 149.10500000000002 (1.012)
+- decode c8_agg: ref 154.51 cand 156.89999999999998 (1.015)
+- main completed ref [247, 306] cand [239, 281]
+### item malloc: verdict NO_GAIN fails ['memory_gain']
+correctness {'S8_engine_dsml_zero': True, 'S5': True, 'S6': True, 'vision_4of4': True} speed {'cold_8k': True, 'cold_32k': True, 'decode': True, 'capacity': True}
+- idle MemAvailable n1: ref [7.578, 7.596] cand [7.574, 7.153] effect -0.223 GiB A/A 0.421 -> no gain
+-   n1 RssAnon: ref [0.996, 0.996] cand [0.976, 0.977]
+-   n1 heap: ref [0.26, 0.26] cand [0.058, 0.059]
+-   n1 zero_rss: ref [0.104, 0.104] cand [0.104, 0.104]
+-   n1 Shmem: ref [0.136, 0.136] cand [0.136, 0.136]
+- idle MemAvailable n2: ref [8.488, 8.504] cand [8.449, 8.532] effect -0.005 GiB A/A 0.083 -> no gain
+-   n2 RssAnon: ref [0.909, 0.909] cand [0.897, 0.897]
+-   n2 heap: ref [0.144, 0.144] cand [0.058, 0.058]
+-   n2 zero_rss: ref [0.104, 0.104] cand [0.104, 0.104]
+-   n2 Shmem: ref [0.19, 0.19] cand [0.19, 0.19]
+- scenario mem n1: ref min/med [(5.33, 5.905), (5.41, 5.773)] cand [(5.6, 5.997), (5.697, 5.98)]
+- scenario mem n2: ref min/med [(6.118, 6.706), (6.59, 6.965)] cand [(6.071, 6.514), (6.213, 6.564)]
+- S5 pooled ref 48/48 cand 52/52
+- S6 pooled ref 5/5 cand 3/4
+- cold 8k: ref [2455.2, 2401.0] cand [2387.3, 2396.8] ratio 0.985 A/A 54.2
+- cold 32k: ref [2469.0, 2468.1] cand [2461.2, 2455.6] ratio 0.996 A/A 5.6
+- decode sweep_greedy_tps: ref 87.98 cand 89.125 (1.013)
+- decode sweep_mtp_accept: ref 0.7373 cand 0.7373 (1.000)
+- decode c2_agg: ref 117.07499999999999 cand 116.055 (0.991)
+- decode c4_agg: ref 149.10500000000002 cand 144.71499999999997 (0.971)
+- decode c8_agg: ref 156.89999999999998 cand 157.73000000000002 (1.005)
+- main completed ref [239, 281] cand [313, 284]
+- arm r1_base: idle n1 {"MemAvailable": 5.989, "Shmem": 1.23, "RssShmem": 1.229, "RssAnon": 1.057, "heap": 0.262, "zero_maps": 149, "env": ["MALLOC_ARENA_MAX=4"]} n2 {"MemAvailable": 6.897, "Shmem": 1.283, "RssShmem": 1.229, "RssAnon": 0.969, "heap": 0.145, "zero_maps": 149, "env": []}; cold {'8k': {'n': 5, 'median': 2393.9, 'min': 2273.7, 'max': 2464.2}, '32k': {'n': 3, 'median': 2470.0, 'min': 2406.0, 'max': 2477.6}}; decode {"verdict": null, "sweep_greedy_tps": 87.18, "sweep_mtp_accept": 0.7373, "c2_agg": 115.43, "c4_agg": 147.67, "c8_agg": 152.54}; scenario {'main_completed': 247, 'main_429': 1, 'engine_failures': 0, 'dsml_tools': 0, 'abort': [], 'S5': '16/16', 'S6': '3/3', 'S8_wrong': [0, 19]}; scen mem {'n1': {'n': 1290, 'min': 3.766, 'median': 4.276}, 'n2': {'n': 1289, 'min': 4.588, 'median': 5.216}}
+- arm r2_nccl: idle n1 {"MemAvailable": 7.578, "Shmem": 0.136, "RssShmem": 0.135, "RssAnon": 0.996, "heap": 0.26, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=4", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]} n2 {"MemAvailable": 8.488, "Shmem": 0.19, "RssShmem": 0.136, "RssAnon": 0.909, "heap": 0.144, "zero_maps": 29, "env": ["NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}; cold {'8k': {'n': 5, 'median': 2455.2, 'min': 2392.7, 'max': 2461.9}, '32k': {'n': 3, 'median': 2469.0, 'min': 2459.5, 'max': 2471.1}}; decode {"verdict": null, "sweep_greedy_tps": 87.42, "sweep_mtp_accept": 0.7373, "c2_agg": 116.35, "c4_agg": 148.06, "c8_agg": 157.32}; scenario {'main_completed': 239, 'main_429': 0, 'engine_failures': 0, 'dsml_tools': 0, 'abort': [], 'S5': '20/20', 'S6': '3/3', 'S8_wrong': [0, 15]}; scen mem {'n1': {'n': 1298, 'min': 5.33, 'median': 5.905}, 'n2': {'n': 1297, 'min': 6.118, 'median': 6.706}}
+- arm r3_nm: idle n1 {"MemAvailable": 7.574, "Shmem": 0.136, "RssShmem": 0.135, "RssAnon": 0.976, "heap": 0.058, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=2", "MALLOC_MMAP_THRESHOLD_=131072", "MALLOC_TRIM_THRESHOLD_=131072", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]} n2 {"MemAvailable": 8.449, "Shmem": 0.19, "RssShmem": 0.135, "RssAnon": 0.897, "heap": 0.058, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=2", "MALLOC_MMAP_THRESHOLD_=131072", "MALLOC_TRIM_THRESHOLD_=131072", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}; cold {'8k': {'n': 5, 'median': 2387.3, 'min': 2246.6, 'max': 2393.4}, '32k': {'n': 3, 'median': 2461.2, 'min': 2460.8, 'max': 2465.1}}; decode {"verdict": null, "sweep_greedy_tps": 89.12, "sweep_mtp_accept": 0.7373, "c2_agg": 119.19, "c4_agg": 143.67, "c8_agg": 159.61}; scenario {'main_completed': 313, 'main_429': 0, 'engine_failures': 0, 'dsml_tools': 0, 'abort': [], 'S5': '26/26', 'S6': '1/2', 'S8_wrong': [0, 25]}; scen mem {'n1': {'n': 1446, 'min': 5.6, 'median': 5.997}, 'n2': {'n': 1445, 'min': 6.071, 'median': 6.514}}
+- arm r4_nm: idle n1 {"MemAvailable": 7.153, "Shmem": 0.136, "RssShmem": 0.135, "RssAnon": 0.977, "heap": 0.059, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=2", "MALLOC_MMAP_THRESHOLD_=131072", "MALLOC_TRIM_THRESHOLD_=131072", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]} n2 {"MemAvailable": 8.532, "Shmem": 0.19, "RssShmem": 0.135, "RssAnon": 0.897, "heap": 0.058, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=2", "MALLOC_MMAP_THRESHOLD_=131072", "MALLOC_TRIM_THRESHOLD_=131072", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}; cold {'8k': {'n': 5, 'median': 2396.8, 'min': 2372.0, 'max': 2397.3}, '32k': {'n': 3, 'median': 2455.6, 'min': 2454.0, 'max': 2458.3}}; decode {"verdict": null, "sweep_greedy_tps": 89.13, "sweep_mtp_accept": 0.7373, "c2_agg": 112.92, "c4_agg": 145.76, "c8_agg": 155.85}; scenario {'main_completed': 284, 'main_429': 1, 'engine_failures': 0, 'dsml_tools': 0, 'abort': [], 'S5': '26/26', 'S6': '2/2', 'S8_wrong': [0, 19]}; scen mem {'n1': {'n': 1459, 'min': 5.697, 'median': 5.98}, 'n2': {'n': 1458, 'min': 6.213, 'median': 6.564}}
+- arm r5_nccl: idle n1 {"MemAvailable": 7.596, "Shmem": 0.136, "RssShmem": 0.135, "RssAnon": 0.996, "heap": 0.26, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=4", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]} n2 {"MemAvailable": 8.504, "Shmem": 0.19, "RssShmem": 0.136, "RssAnon": 0.909, "heap": 0.144, "zero_maps": 29, "env": ["NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}; cold {'8k': {'n': 5, 'median': 2401.0, 'min': 2214.6, 'max': 2460.0}, '32k': {'n': 3, 'median': 2468.1, 'min': 2465.1, 'max': 2468.2}}; decode {"verdict": null, "sweep_greedy_tps": 88.54, "sweep_mtp_accept": 0.7373, "c2_agg": 117.8, "c4_agg": 150.15, "c8_agg": 156.48}; scenario {'main_completed': 281, 'main_429': 0, 'engine_failures': 0, 'dsml_tools': 0, 'abort': [], 'S5': '28/28', 'S6': '2/2', 'S8_wrong': [0, 22]}; scen mem {'n1': {'n': 1430, 'min': 5.41, 'median': 5.773}, 'n2': {'n': 1429, 'min': 6.59, 'median': 6.965}}
+- arm r6_base: idle n1 {"MemAvailable": 5.951, "Shmem": 1.23, "RssShmem": 1.229, "RssAnon": 1.057, "heap": 0.262, "zero_maps": 149, "env": ["MALLOC_ARENA_MAX=4"]} n2 {"MemAvailable": 6.908, "Shmem": 1.283, "RssShmem": 1.229, "RssAnon": 0.968, "heap": 0.145, "zero_maps": 149, "env": []}; cold {'8k': {'n': 5, 'median': 2436.7, 'min': 2388.5, 'max': 2458.0}, '32k': {'n': 3, 'median': 2400.0, 'min': 2347.0, 'max': 2452.5}}; decode {"verdict": null, "sweep_greedy_tps": 89.0, "sweep_mtp_accept": 0.7373, "c2_agg": 114.92, "c4_agg": 146.98, "c8_agg": 156.48}; scenario {'main_completed': 306, 'main_429': 0, 'engine_failures': 0, 'dsml_tools': 0, 'abort': [], 'S5': '22/22', 'S6': '4/4', 'S8_wrong': [0, 22]}; scen mem {'n1': {'n': 1490, 'min': 3.81, 'median': 4.194}, 'n2': {'n': 1489, 'min': 4.411, 'median': 5.154}}
