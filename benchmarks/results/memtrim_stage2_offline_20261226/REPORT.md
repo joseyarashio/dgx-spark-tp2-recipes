@@ -50,3 +50,6 @@ Of the three engine items, EX_STACKS and STREAM_LAZY target waste our engine doe
 upper bound. The memory that v1.5.2 recovers on our cluster was the NCCL item (shipped as `v2b2-p26-nccltrim`).
 The remaining open memory question is the heap growth after load (Node 1 0.97 → 1.84 GiB in the window), checked by
 the 24 h read-only snapshot.
+
+## Decision (2026-12-26)
+Owner closed stage 2: none of ARENA / EX_STACKS / STREAM_LAZY is ported, and the ARENA packing-slack measurement is not run. Memory trim closes with NCCL trim (`v2b2-p26-nccltrim`) only; the open follow-up is the 24 h read-only heap snapshot.
