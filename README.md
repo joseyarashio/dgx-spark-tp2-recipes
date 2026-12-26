@@ -31,7 +31,7 @@ Production recipe for **DeepSeek-V4.1-Flash-1214 (1M context)** on **two NVIDIA 
 | Model | DeepSeek-V4.1-Flash-1214, [nixlab EXL3 2.9bpw](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw) @ `307f7d7c`, Engram shards 47/48 of the official 1214 checkpoint |
 | Engine | fork [joseyarashio/TensorFold](https://github.com/joseyarashio/TensorFold) branch `p23-recallfix` @ `5e2053e74a` (x3gm prompt-chunk experts + Imprint recall fix) |
 | Binaries | rank 0 `tensorfold-native` sha256 `355bf51f…` (md5 `2534a882`), rank 1 `tf-dsv41-lanes` sha256 `725e765a…` (md5 `79a3e243`); release [`dgx-spark-tp2-p26-recallfix`](https://github.com/joseyarashio/TensorFold/releases/tag/dgx-spark-tp2-p26-recallfix) |
-| Launch | `~/start-dsv41.sh`, `scripts/rank0.sh` / `scripts/rank1.sh`: `--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`, `TF_DS_X3GM=1`, `TF_DS_STREAMS=8`, `TF_FILL_CUT_IN=8192` |
+| Launch | `~/start-dsv41.sh`, `scripts/rank0.sh` / `scripts/rank1.sh`: `--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`, `TF_DS_X3GM=1`, `TF_DS_STREAMS=8`, `TF_FILL_CUT_IN=8192`; NCCL trim on both ranks since 2026-12-26 (`NCCL_MAX_NCHANNELS=4`, `NCCL_BUFFSIZE=2097152`, `NCCL_PROTO=Simple`, recipes tag `v2b2-p26-nccltrim`) |
 | Served ids | `DeepSeek-V4.1-Flash-1214-TF`, `DeepSeek-V4.1-Flash-TF`, `current` (port 8888; priority proxy 8889) |
 | Recipe tag | [`v2b2-p26-recallfix`](https://github.com/joseyarashio/dgx-spark-tp2-recipes/releases/tag/v2b2-p26-recallfix) |
 
@@ -89,7 +89,8 @@ Same flow for every build: clean restart, OmniScenario-1h (30-question bank, thi
 
 | Version | Date | Change |
 | :--- | :--- | :--- |
-| **p26** `v2b2-p26-recallfix` | 2026-12-21 | Imprint recall fix (placement, rank 1 state part, follower acks, fail closed, wire handshake, DSKV v2); full regression above |
+| **p26 + NCCL trim** `v2b2-p26-nccltrim` | 2026-12-26 | env only, same binaries: NCCL 128 → 8 connections, idle MemAvailable +1.6 GiB per node; see [NCCL trim](#nccl-trim-on-p26-2026-12-2526) |
+| p26 `v2b2-p26-recallfix` | 2026-12-21 | Imprint recall fix (placement, rank 1 state part, follower acks, fail closed, wire handshake, DSKV v2); full regression above |
 | p24-ack | 2026-12-20 | first ack/fail-closed build (superseded) |
 | p22-x3gm | 2026-12-19 | x3gm routed experts in prompt chunks (`TF_DS_X3GM=1`) |
 | p21 | 2026-12-15 | model 1017 → 1214 (nixlab EXL3 2.9bpw) |
@@ -135,6 +136,33 @@ Four runs on 2026-12-15 (1017, 1214, 1214, 1017), each from an empty Imprint: Om
 - **Same:** 30-question bank 28/30 in all four runs (same two misses), tokenmap probe 4/5, vision probe 4/4, loop rate (0/739 and 0/771 on 1214), completions, 429s, memory floor (no sample under 3.0 GiB), no crash, rank restart or OOM.
 - **Worse or to watch:** uncached prefill +8.9% (1214 makes more parallel tool calls, so conversations grow faster). Seen once, in one run only: one DSML leak with one unparsable tool argument (a reply cut at 3000 tokens), one reply with 20 tool calls, one P0 rejected in a burst.
 - **Caveat:** a runner bug (`quiet()` reused the loop variable `i`) made run 3 reuse run 2's Imprint, so cache-dependent items (D1–D4, revisit) are excluded from the verdict.
+
+## NCCL trim on p26 (2026-12-25/26)
+
+**Status:** serving since 2026-12-26 13:15 (both ranks restarted once, RestartCount 0). Same p26 binaries (md5 `2534a882` / `79a3e243`); the only change is three exports before `exec` in `scripts/rank0.sh` and `scripts/rank1.sh`. Taken from MiaAI-Lab 1214 recipe v1.5.2 `ENGINE_NCCL_TRIM`. Recipes tag `v2b2-p26-nccltrim`.
+
+```
+export NCCL_MAX_NCHANNELS=4
+export NCCL_BUFFSIZE=2097152
+export NCCL_PROTO=Simple
+```
+
+**Mechanism (measured):** per rank, NCCL's `/dev/zero` shared-memory maps drop from 149 to 29 and RssShmem from 1.23 to 0.14 GiB; on the HCA each rank uses, RDMA qp 98 → 8, mr 386 → 26, cq 69 → 9. SUnreclaim falls only ~0.035 GiB, so about 0.45 GiB of the idle gain is not yet attributed.
+
+**Evidence** (gates predeclared and committed before each run):
+- ABCCBA on the served binary (`results/memtrim_abccba_20261225_1358`, gates `gates/memtrim_stage1_predeclared_gates.md`): NCCL trim KEEP_CANDIDATE (idle MemAvailable +1.62 / +1.59 GiB, A/A 0.04; exactness 5/5 every arm; cold, decode, capacity pass). The second MiaAI item, malloc thresholds (`MALLOC_ARENA_MAX=2`, MMAP/TRIM 131072), was NO_GAIN (heap −0.2 GiB, inside A/A) and is not shipped.
+- Dual review (`results/review_memtrim_nccl_20261226`): Fable 5.2 and Astra 6.3 both ADOPT_WITH_CONDITIONS; their conditions are in the window gates.
+- Production window (`results/memtrim_prodwindow_20261226_1307`, gates `gates/memtrim_nccl_prodwindow_gates.md`, verdict **ADOPT**, no rollback trigger). Reference: `results/p26_fullreg_20261221_1925` (same flow, same binaries, one run each):
+  - Idle MemAvailable before → 60 s after the switch: Node 1 4.89 → 6.80 GiB, Node 2 6.80 → 8.44 GiB.
+  - Scenario MemAvailable min / median: Node 1 4.38 / 4.90 GiB (ref 2.82 / 3.54), Node 2 5.67 / 6.08 GiB (ref 3.85 / 4.55); swap growth 0 on both (ref Node 1 +11.9 MiB).
+  - Bank 28/30 (ref 28/30), M2 23/28 (23/28), S1 tools 93/93, S5 vision 54/54, S6 needle 10/10, S8 fingerprints 59/59, no DSML leak, no engine failure.
+  - Cold prefill 8K median 2445 tok/s, 32K 2431 tok/s; long cold pre → post 64K 2441 → 2449, 128K 2344 → 2342, 250K 2181 → 2196 tok/s. Both RoCE rails carried equal traffic.
+  - Decode gate: first run C2 110.09 under the 111.36 floor (other items pass); rerun pass (greedy 88.1, MTP 0.737, C2 118.2, C4 148.7, C8 156.0). The reference run's first C2 was 107.0, so this is the known C2 spread, not attributed to the change.
+  - 0 crashes, rank restarts or OOM kills; no `NCCL WARN`.
+
+**Limits:** every window number is one run against one reference run. Higher main-load completions (639 vs 562) and lower TTFT are not attributed to the trim. After the hour, Node 1 heap grew 0.97 → 1.84 GiB and Node 2 heap 0.27 → 1.40 GiB (idle tail MemAvailable 4.86 / 5.89 GiB, still ~1.6 GiB above the reference tail); whether that is normal working-set growth is checked by a 24 h read-only snapshot. Loaded time ≥ 2350 MHz was 72.7 % (ref 81.7 %), not attributed.
+
+**Rollback:** `rank0.sh.bak.before-memtrim-nccl` (Node 1) and `rank1.sh.bak.before-memtrim-nccl` (Node 2), or remove the three exports, then `~/start-dsv41.sh`.
 
 ## Imprint recall fix: p20 → p26 (2026-12-20/21)
 

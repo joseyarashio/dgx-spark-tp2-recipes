@@ -1,0 +1,83 @@
+{
+ "label": "post",
+ "time": "2026-12-26 13:20:39",
+ "runs": [
+  {
+   "prompt_tokens": 64454,
+   "cached_tokens": 0,
+   "prefill_s": 26.496046334,
+   "wall_s": 26.538,
+   "tok_s": 2432.6,
+   "size": 64000,
+   "rep": 0
+  },
+  {
+   "prompt_tokens": 64456,
+   "cached_tokens": 0,
+   "prefill_s": 26.136265001,
+   "wall_s": 26.18,
+   "tok_s": 2466.2,
+   "size": 64000,
+   "rep": 1
+  },
+  {
+   "prompt_tokens": 129927,
+   "cached_tokens": 0,
+   "prefill_s": 55.303828198,
+   "wall_s": 55.397,
+   "tok_s": 2349.3,
+   "size": 128000,
+   "rep": 0
+  },
+  {
+   "prompt_tokens": 129933,
+   "cached_tokens": 0,
+   "prefill_s": 55.637375902,
+   "wall_s": 55.73,
+   "tok_s": 2335.4,
+   "size": 128000,
+   "rep": 1
+  },
+  {
+   "prompt_tokens": 254742,
+   "cached_tokens": 0,
+   "prefill_s": 117.237337478,
+   "wall_s": 117.426,
+   "tok_s": 2172.9,
+   "size": 250000,
+   "rep": 0
+  },
+  {
+   "prompt_tokens": 254744,
+   "cached_tokens": 0,
+   "prefill_s": 114.818279525,
+   "wall_s": 115.021,
+   "tok_s": 2218.7,
+   "size": 250000,
+   "rep": 1
+  }
+ ],
+ "by_size": {
+  "64K": {
+   "tok_s": [
+    2432.6,
+    2466.2
+   ],
+   "mean": 2449.4
+  },
+  "128K": {
+   "tok_s": [
+    2349.3,
+    2335.4
+   ],
+   "mean": 2342.4
+  },
+  "250K": {
+   "tok_s": [
+    2172.9,
+    2218.7
+   ],
+   "mean": 2195.8
+  }
+ }
+}

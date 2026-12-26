@@ -1,0 +1,41 @@
+[13:32:17 +  0.0m] swap_baseline {"n1_mib": 1096.4, "n2_mib": 1116.4}
+[13:32:19 +  0.1m] preflight_start {}
+[13:33:05 +  0.8m] preflight_done {"int_effort_400": true, "xhigh_200": true, "xhigh_engine": {"prompt": 40, "cached": 0, "thinking": true, "effort": "xhigh", "tokens": 15, "finish": "stop"}, "over_context_4xx": true, "over_context_status": 400, "malformed_json_4xx": true, "malformed_json_status": 400, "cancel_32k_release_s": 11.58,
+[13:33:05 +  0.8m] omni_standard_start {}
+[13:33:33 +  1.3m] omni_standard_done {"rc": 0, "s": 28.5}
+[13:33:33 +  1.3m] full_eval_start {}
+[13:37:59 +  5.7m] full_eval_done {"rc": 0, "s": 265.8}
+[13:37:59 +  5.7m] M1_start {}
+[13:38:08 +  5.9m] M1_done {"ok": 20, "n": 20, "fails": []}
+[13:38:08 +  5.9m] M3_start {}
+[13:38:14 +  6.0m] M3_done {"ok": 13, "n": 13, "fails": []}
+[13:38:14 +  6.0m] M6_start {}
+[13:38:19 +  6.0m] M6_done {"rc": 0, "summary": "mock loop fallback: 7/7 pass"}
+[13:38:19 +  6.0m] M245_start {}
+[13:39:15 +  7.0m] M4_done {"rows": [["auto|low", "tool_calls", 1, true, false], ["auto|high", "tool_calls", 2, true, false], ["required|low", "tool_calls", 1, true, false], ["required|high", "tool_calls", 2, true, false], ["function|low", "tool_calls", 1, true, false], ["function|high", "tool_calls", 1, true, false], ["none|
+[13:42:47 + 10.5m] M5_done {"turns": [[24446, 0, 2, true], [24970, 22528, 2, true], [25273, 24576, 2, true], [25560, 22528, 2, true], [33368, 24576, 3, true], [34340, 24576, 3, true], [39000, 24576, 2, true], [42748, 24576, 0, true], [43734, 32768, 2, true], [44554, 32768, 2, true]]}
+[13:42:59 + 10.7m] M2_done {"reasoning_tokens_by_effort": {"none": [0, 0, 0, 0], "minimal": [237, 460, 551, 949], "low": [250, 497, 662, 1559], "medium": [316, 498, 674, 2048], "high": [342, 611, 782, 1975], "xhigh": [340, 504, 734, 2048], "max": [525, 700, 1189, 2048]}, "correct": {"none": 3, "minimal": 4, "low": 4, "medium"
+[13:42:59 + 10.7m] main_load_start {"minutes": 37.0}
+[13:46:29 + 14.2m] mark_revisit_A_fire {}
+[13:46:59 + 14.7m] burst1_fire {}
+[13:46:59 + 14.7m] burst1_start {"px_active": 7, "px_wait": 0}
+[13:47:09 + 14.9m] burst1_done {"status_by_prio": {"p2:200": 6, "p2:429": 10, "p0:200": 2}, "reject_wall_s": [0.009, 0.009, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.011, 0.013], "p0_rejected": 0}
+[13:47:59 + 15.7m] mark_revisit_B_fire {}
+[13:49:59 + 17.7m] needle_fire {}
+[13:50:38 + 18.4m] needle_start {"est_tokens": 216124, "long_inflight": 2}
+[13:53:09 + 20.9m] needle_done {"found": true, "ttft": 148.967, "prompt_tokens": 252337, "min_n1_mem": 4.7753143310546875, "min_n2_mem": 6.0616912841796875}
+[13:58:59 + 26.7m] cancel100k_20_fire {}
+[13:59:24 + 27.1m] cancel100k_done {"after": 20.0, "cancelled": "prefill", "status": 200, "eng_conn_at_cancel": 7, "bad_lines": 0}
+[14:01:59 + 29.7m] cancel100k_40_fire {}
+[14:02:50 + 30.6m] cancel100k_done {"after": 40.0, "cancelled": "prefill", "status": 200, "eng_conn_at_cancel": 8, "bad_lines": 0}
+[14:06:59 + 34.7m] revisit_A_fire {}
+[14:07:46 + 35.5m] revisit_done {"session": "sess0_30k", "idle_s": 1157, "prompt": 47865, "cached": 36864, "ttft": 12.519, "disk_reads": [[2089.9, 36864], [2110.2, 2048]]}
+[14:09:00 + 36.7m] burst2_fire {}
+[14:09:00 + 36.7m] burst2_start {"px_active": 7, "px_wait": 0}
+[14:09:14 + 37.0m] burst2_done {"status_by_prio": {"p0:200": 6, "p1:200": 2, "p1:429": 4, "p2:429": 6}, "reject_wall_s": [0.003, 0.003, 0.004, 0.005, 0.005, 0.006, 0.007, 0.007, 0.008, 0.011], "p0_rejected": 0}
+[14:14:59 + 42.7m] revisit_B_fire {}
+[14:16:36 + 44.3m] revisit_done {"session": "sess1_50k", "idle_s": 1615, "prompt": 73135, "cached": 61440, "ttft": 19.544, "disk_reads": [[2576.1, 61440]]}
+[14:19:59 + 47.7m] main_load_stop_admit {}
+[14:20:45 + 48.5m] main_load_done {}
+[14:21:32 + 49.3m] final_checks {"close_wait_8888_8889": 0, "probes": [0.092, 0.09, 0.082, 0.081, 0.083], "cutin_short_ttft": 0.657, "n1_mem": 4.701324462890625, "n1_swap": 1096.39453125, "n2_mem": 5.890804290771484, "n2_swap": 1116.37109375, "imprint_files": 4569}
+[14:21:32 + 49.3m] run_done {"elapsed_min": 49.3, "abort": []}

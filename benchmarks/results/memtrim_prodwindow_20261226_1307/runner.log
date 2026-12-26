@@ -1,0 +1,32 @@
+2026-12-26 13:07:14 === NCCL trim production window start; gates 493c0ce 2026-12-26 13:05:44 +0800; n1 5.09 GiB, n2 6.81 GiB ===
+QUIET 30s at 13:07:42
+2026-12-26 13:07:43 P0 snapshot {"n1": {"MemAvailable": 4.894, "Shmem": 1.23, "AnonPages": 3.485, "Cached": 4.724, "SwapUsed": 1.071, "Slab": 1.416, "SUnreclaim": 1.225, "PageTables": 0.041, "rdma": {"rocep1s0f0": {"cq": 69, "qp": 98, "mr": 386}, "rocep1s0f1": {"cq": 3, "qp": 1, "mr": 0}, "roceP2p1s0f0": {"cq": 69, "qp": 98, "mr": 386}, "roceP2p1s0f1": {"cq": 3, "qp": 1, "mr": 0}}, "VmRSS": 3.373, "RssAnon": 1.903, "RssShmem": 1.229, "heap": 0.968, "zero_rss": 1.197, "zero_maps": 149, "env": ["MALLOC_ARENA_MAX=4"]}, "n2": {"MemAvailable": 6.802, "Shmem": 1.283, "AnonPages": 2.089, "Cached": 6.775, "SwapUsed": 1.09, "Slab": 1
+2026-12-26 13:07:46 A0 exact rc=0 greedy_chat_nothink 200 stop c3ad3e5253a0 greedy_code_nothink 200 stop a5c88d7bef40 greedy_think 200 stop 37b7b4308cd3 sampled_seed_nothink 200 stop e1b812065df7 greedy_tools 200 tool_calls 4d0e81d04e86 
+QUIET 30s at 13:08:15
+2026-12-26 13:14:53 P0 long cold rc=0 SUMMARY {"64K": 2441.2, "128K": 2344.1, "250K": 2180.6}
+QUIET 30s at 13:15:22
+2026-12-26 13:16:18 P1 live 2534a882/79a3e243; n1 6.64 GiB, n2 8.31 GiB
+2026-12-26 13:17:19 P2 snapshot {"n1": {"MemAvailable": 6.8, "Shmem": 0.136, "AnonPages": 3.129, "Cached": 5.841, "SwapUsed": 1.071, "Slab": 1.354, "SUnreclaim": 1.19, "PageTables": 0.037, "rdma": {"rocep1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "rocep1s0f1": {"cq": 3, "qp": 1, "mr": 0}, "roceP2p1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "roceP2p1s0f1": {"cq": 3, "qp": 1, "mr": 0}}, "VmRSS": 2.074, "RssAnon": 1.702, "RssShmem": 0.135, "heap": 0.966, "zero_rss": 0.104, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=4", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}, "n2": {"MemAvailable": 8.44, "Shmem": 0.19, "AnonPages": 1.884, "Cached": 5.727, "SwapUsed": 1.09, "Slab": 1.248, "SUnreclaim": 1.144, "PageTables": 
+2026-12-26 13:17:19 P2 learn-dir match 1; checks: ok
+QUIET 30s at 13:17:47
+2026-12-26 13:17:51 P3 exactness vs A0: 5/5
+2026-12-26 13:18:00 P3 vision answers 4/4
+2026-12-26 13:20:10 P3 cold rc=0 SUMMARY {"8k": {"n": 5, "median": 2445.1, "min": 2374.7, "max": 2456.9}, "32k": {"n": 3, "median": 2430.6, "min": 2425.6, "max": 2434.5}}; rails {"t": 1798262280, "n1": {"rocep1s0f0": 33869151720825, "roceP2p1s0f0": 33683049408488}, "n2": {"rocep1s0f1": 33204882097556, "roceP2p1s0f1": 33151691226544}} {"t": 1798262410, "n1": {"rocep1s0f0": 33901773675291, "roceP2p1s0f0": 33715669056109}, "n2": {"rocep1s0f1": 33237504055199, "roceP2p1s0f1": 33184310875652}} 
+QUIET 30s at 13:20:39
+2026-12-26 13:27:15 P3 long cold rc=0 SUMMARY {"64K": 2449.4, "128K": 2342.4, "250K": 2195.8}
+2026-12-26 13:32:16 idle 5 min done; n1 6.07 GiB, n2 7.91 GiB
+2026-12-26 14:21:32 scenario rc=0 ([14:21:32 + 49.3m] run_done {"elapsed_min": 49.3, "abort": []}); n1 4.78 GiB, n2 5.89 GiB
+2026-12-26 14:21:32 summary rc=0
+2026-12-26 14:21:33 hour checks: ok; crash/restart/OOM (r0 r1 rc0 rc1 oom1 oom2): 0 0 0 0 0 0
+2026-12-26 14:25:33 decode gate rc=1 ({"verdict": "fail", "sweep_prompts_clean": 9, "sweep_greedy_tps": 88.61, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 81.53, "sweep_greedy_max": 96.39, "c2_agg": 110.09, "c2_streams_ok": true, "c4_agg": 147.95, "c4_streams_ok": true, "c8_agg": 155.03, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-26 14:29:31 decode gate rerun rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 88.1, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 81.67, "sweep_greedy_max": 96.58, "c2_agg": 118.19, "c2_streams_ok": true, "c4_agg": 148.74, "c4_streams_ok": true, "c8_agg": 156.04, "c8_streams_ok": true, "checks": {"sweep_greed)
+2026-12-26 14:39:31 idle tail end: n1 4.86 GiB, n2 5.91 GiB
+2026-12-26 14:39:33 tail snapshot {"n1": {"MemAvailable": 4.861, "Shmem": 0.136, "AnonPages": 4.222, "Cached": 3.619, "SwapUsed": 1.071, "Slab": 1.385, "SUnreclaim": 1.205, "PageTables": 0.04, "rdma": {"rocep1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "rocep1s0f1": {"cq": 3, "qp": 1, "mr": 0}, "roceP2p1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "roceP2p1s0f1": {"cq": 3, "qp": 1, "mr": 0}}, "VmRSS": 3.206, "RssAnon": 2.825, "RssShmem": 0.136, "heap": 1.839, "zero_rss": 0.104, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=4", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}, "n2": {"MemAvailable": 5.89, "Shmem": 0.19, "An
+2026-12-26 14:39:34 final crash/restart/OOM: 0 0 0 0 0 0
+2026-12-26 14:39:34 === window done; NCCL trim left serving ===
+2026-12-26 14:39:34 verdict rc=0 ADOPT []
+2026-12-26 14:39:35 serving: rank0.sh md5 c7e0a4d2 (served c4bf7ff0 / nccl c7e0a4d2); live 2534a882/79a3e243; n1 4.85 GiB, n2 5.92 GiB
+2026-12-26 14:39:35 === runner exit ===
+Triggered job: NCCL 瘦身正式時段結論 (6d802494314f)
+  Next run: 2026-12-27T13:06:00.609880+08:00
+  Ran now: succeeded.

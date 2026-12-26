@@ -1,0 +1,1317 @@
+{"own": {"r": 1, "op": "+", "id": 15, "n": 15}}
+[rank1-debug] snap_persist received: id=15, key=d06ac927e79040f7, at=36864, base=1624064, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(15) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 16, "n": 16}}
+[rank1-debug] snap_persist received: id=16, key=8ac7c5b72bd15665, at=2048, base=1695744, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(16) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 17, "n": 17}}
+[rank1-debug] snap_persist received: id=17, key=e7652ff4ea7558eb, at=4096, base=1695744, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(17) found, writing .r1.bin
+info: dsv41: CUDA graphs: 64 kept
+{"own": {"r": 1, "op": "+", "id": 18, "n": 18}}
+{"own": {"r": 1, "op": "+", "id": 19, "n": 19}}
+[rank1-debug] snap_persist received: id=19, key=879c0e02172c9f7e, at=10240, base=1785856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(19) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 20, "n": 20}}
+[rank1-debug] snap_persist received: id=20, key=60fae92406694c19, at=14336, base=1830912, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(20) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 21, "n": 21}}
+[rank1-debug] snap_persist received: id=21, key=61a0787182b69629, at=59392, base=1880064, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(21) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 22, "n": 22}}
+[rank1-debug] snap_persist received: id=22, key=c917d8dd9e72e976, at=59392, base=1974272, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(22) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 23, "n": 23}}
+info: dsv41: CUDA graphs: 128 kept
+{"own": {"r": 1, "op": "+", "id": 24, "n": 24}}
+{"own": {"r": 1, "op": "+", "id": 25, "n": 25}}
+{"own": {"r": 1, "op": "+", "id": 26, "n": 26}}
+{"own": {"r": 1, "op": "+", "id": 27, "n": 27}}
+{"own": {"r": 1, "op": "+", "id": 28, "n": 28}}
+[rank1-debug] snap_persist received: id=28, key=7f8c16840be49d45, at=22528, base=212992, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(28) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 29, "n": 29}}
+[rank1-debug] snap_persist received: id=29, key=66d57a990982dd6b, at=24576, base=212992, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(29) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 30, "n": 30}}
+[rank1-debug] snap_persist received: id=30, key=71804c611909528b, at=24576, base=305152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(30) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 31, "n": 31}}
+[rank1-debug] snap_persist received: id=31, key=da14c64c909c3026, at=32768, base=305152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(31) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 7, "n": 30}}
+{"rank1_held": {"kept": 30, "kept_mib": 191, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 32, "n": 31}}
+[rank1-debug] snap_persist received: id=32, key=1ab7bc2231b421a9, at=32768, base=374784, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(32) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 33, "n": 32}}
+[rank1-debug] snap_persist received: id=33, key=770066f37d4e0b54, at=36864, base=305152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(33) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 31, "n": 31}}
+{"rank1_held": {"kept": 31, "kept_mib": 197, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 34, "n": 32}}
+[rank1-debug] snap_persist received: id=34, key=d4daf731be1e3c80, at=32768, base=305152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(34) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 35, "n": 33}}
+[rank1-debug] snap_persist received: id=35, key=1f1c2e90a86c37f8, at=40960, base=305152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(35) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 33, "n": 32}}
+{"rank1_held": {"kept": 32, "kept_mib": 204, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 36, "n": 33}}
+[rank1-debug] snap_persist received: id=36, key=33363146cb8bc3ad, at=43008, base=305152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(36) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 35, "n": 32}}
+{"rank1_held": {"kept": 32, "kept_mib": 204, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 37, "n": 33}}
+[rank1-debug] snap_persist received: id=37, key=3e51c4f0c56890c8, at=38912, base=305152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(37) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 38, "n": 34}}
+[rank1-debug] snap_persist received: id=38, key=ad8b42ab476f9e25, at=43008, base=305152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(38) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 36, "n": 33}}
+{"rank1_held": {"kept": 33, "kept_mib": 210, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 39, "n": 34}}
+{"own": {"r": 1, "op": "-", "id": 1, "n": 33}}
+{"rank1_held": {"kept": 33, "kept_mib": 210, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 2, "n": 32}}
+{"rank1_held": {"kept": 32, "kept_mib": 204, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 3, "n": 31}}
+{"rank1_held": {"kept": 31, "kept_mib": 197, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 4, "n": 30}}
+{"rank1_held": {"kept": 30, "kept_mib": 191, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 5, "n": 29}}
+{"rank1_held": {"kept": 29, "kept_mib": 184, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 6, "n": 28}}
+{"rank1_held": {"kept": 28, "kept_mib": 178, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 40, "n": 29}}
+[rank1-debug] snap_persist received: id=40, key=c535b9000a958d29, at=2048, base=0, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(40) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 41, "n": 30}}
+[rank1-debug] snap_persist received: id=41, key=58c17c31c2c93b6e, at=2048, base=282624, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(41) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 42, "n": 31}}
+[rank1-debug] snap_persist received: id=42, key=6f59566db356b69e, at=2048, base=8192, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(42) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 43, "n": 32}}
+[rank1-debug] snap_persist received: id=43, key=0e4212766351078a, at=36864, base=241664, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(43) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 8, "n": 31}}
+{"rank1_held": {"kept": 31, "kept_mib": 197, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 44, "n": 32}}
+[rank1-debug] snap_persist received: id=44, key=b14490695f417b78, at=2048, base=512000, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(44) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 45, "n": 33}}
+[rank1-debug] snap_persist received: id=45, key=89404d8ea4a63bba, at=61440, base=446464, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(45) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 9, "n": 32}}
+{"rank1_held": {"kept": 32, "kept_mib": 204, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 46, "n": 33}}
+[rank1-debug] snap_persist received: id=46, key=b1c73b0bf8d9943c, at=98304, base=514048, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(46) found, writing .r1.bin
+info: dsv41: CUDA graphs: 256 kept
+{"own": {"r": 1, "op": "+", "id": 47, "n": 34}}
+[rank1-debug] snap_persist received: id=47, key=e623566a5eceabdd, at=14336, base=94208, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(47) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 48, "n": 35}}
+{"own": {"r": 1, "op": "+", "id": 49, "n": 36}}
+{"own": {"r": 1, "op": "-", "id": 30, "n": 35}}
+{"rank1_held": {"kept": 35, "kept_mib": 223, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 34, "n": 34}}
+{"rank1_held": {"kept": 34, "kept_mib": 216, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 37, "n": 33}}
+{"rank1_held": {"kept": 33, "kept_mib": 210, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 38, "n": 32}}
+{"rank1_held": {"kept": 32, "kept_mib": 204, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 41, "n": 31}}
+{"rank1_held": {"kept": 31, "kept_mib": 197, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 44, "n": 30}}
+{"rank1_held": {"kept": 30, "kept_mib": 191, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 50, "n": 31}}
+[rank1-debug] snap_persist received: id=50, key=84bdf8d65d49e587, at=2048, base=352256, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(50) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 51, "n": 32}}
+[rank1-debug] snap_persist received: id=51, key=ad7688208c8bc8af, at=24576, base=313344, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(51) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 52, "n": 33}}
+[rank1-debug] snap_persist received: id=52, key=735fcdbb64d7819b, at=2048, base=169984, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(52) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 53, "n": 34}}
+[rank1-debug] snap_persist received: id=53, key=a9d8fd730f9aafd9, at=14336, base=194560, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(53) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 46, "n": 33}}
+{"rank1_held": {"kept": 33, "kept_mib": 210, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 54, "n": 34}}
+{"own": {"r": 1, "op": "-", "id": 10, "n": 33}}
+{"rank1_held": {"kept": 33, "kept_mib": 210, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 55, "n": 34}}
+[rank1-debug] snap_persist received: id=55, key=7daf6b2c84273857, at=2048, base=710656, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(55) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 56, "n": 35}}
+[rank1-debug] snap_persist received: id=56, key=5734d4e259ce9597, at=2048, base=356352, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(56) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 57, "n": 36}}
+[rank1-debug] snap_persist received: id=57, key=2b781211135455e4, at=34816, base=407552, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(57) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 58, "n": 37}}
+[rank1-debug] snap_persist received: id=58, key=bb07ed4e88c5fde0, at=45056, base=241664, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(58) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 59, "n": 38}}
+[rank1-debug] snap_persist received: id=59, key=58e24695cca0aad7, at=69632, base=446464, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(59) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 60, "n": 39}}
+[rank1-debug] snap_persist received: id=60, key=2af726521d4130d8, at=100352, base=718848, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(60) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 11, "n": 38}}
+{"rank1_held": {"kept": 38, "kept_mib": 242, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 61, "n": 39}}
+[rank1-debug] snap_persist received: id=61, key=dd04d1d00e9af8f5, at=34816, base=673792, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(61) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 12, "n": 38}}
+{"rank1_held": {"kept": 38, "kept_mib": 242, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 62, "n": 39}}
+{"own": {"r": 1, "op": "+", "id": 63, "n": 40}}
+[rank1-debug] snap_persist received: id=63, key=7e1a6c62997fe154, at=104448, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(63) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 55, "n": 39}}
+{"rank1_held": {"kept": 39, "kept_mib": 248, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 61, "n": 38}}
+{"rank1_held": {"kept": 38, "kept_mib": 242, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 64, "n": 39}}
+[rank1-debug] snap_persist received: id=64, key=ea4bfde5cc8442d5, at=2048, base=364544, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(64) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 65, "n": 40}}
+[rank1-debug] snap_persist received: id=65, key=0937241a926a30cb, at=2048, base=178176, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(65) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 66, "n": 41}}
+[rank1-debug] snap_persist received: id=66, key=e10d14ddc685ca26, at=145408, base=854016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(66) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 67, "n": 42}}
+{"own": {"r": 1, "op": "+", "id": 68, "n": 43}}
+{"own": {"r": 1, "op": "+", "id": 69, "n": 44}}
+{"own": {"r": 1, "op": "+", "id": 70, "n": 45}}
+{"own": {"r": 1, "op": "+", "id": 71, "n": 46}}
+[rank1-debug] snap_persist received: id=71, key=2fc5cfa8d20459d9, at=2048, base=567296, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(71) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 72, "n": 47}}
+[rank1-debug] snap_persist received: id=72, key=de40cb9e8534bf0a, at=2048, base=1038336, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(72) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 73, "n": 48}}
+[rank1-debug] snap_persist received: id=73, key=d7b042a121e4db67, at=34816, base=679936, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(73) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 74, "n": 49}}
+{"own": {"r": 1, "op": "+", "id": 75, "n": 50}}
+[rank1-debug] snap_persist received: id=75, key=aa2b583d7b15d90c, at=104448, base=1079296, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(75) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 13, "n": 49}}
+{"rank1_held": {"kept": 49, "kept_mib": 312, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 76, "n": 50}}
+[rank1-debug] snap_persist received: id=76, key=e13b774f9ddfb7d8, at=2048, base=1251328, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(76) found, writing .r1.bin
+warning: _index_score: a launch whose specialization no captured variant has runs variant fa1370b0f6cb (assumes less)
+{"own": {"r": 1, "op": "+", "id": 77, "n": 51}}
+[rank1-debug] snap_persist received: id=77, key=b3df7c48320b5b57, at=2048, base=1292288, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(77) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 78, "n": 52}}
+{"own": {"r": 1, "op": "+", "id": 79, "n": 53}}
+[rank1-debug] snap_persist received: id=79, key=c718125ebe8acde0, at=2048, base=1062912, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(79) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 80, "n": 54}}
+[rank1-debug] snap_persist received: id=80, key=8ef5cb0e3c45d90f, at=12288, base=1046528, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(80) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 81, "n": 55}}
+[rank1-debug] snap_persist received: id=81, key=14a6d4823162f49d, at=2048, base=1071104, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(81) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 82, "n": 56}}
+[rank1-debug] snap_persist received: id=82, key=3fb5bacff9420658, at=2048, base=1218560, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(82) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 83, "n": 57}}
+{"own": {"r": 1, "op": "+", "id": 84, "n": 58}}
+[rank1-debug] snap_persist received: id=84, key=c0ee3741f818c31a, at=151552, base=854016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(84) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 62, "n": 57}}
+{"rank1_held": {"kept": 57, "kept_mib": 363, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 72, "n": 56}}
+{"rank1_held": {"kept": 56, "kept_mib": 357, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 85, "n": 57}}
+[rank1-debug] snap_persist received: id=85, key=dd063c83c5ff9dfc, at=14336, base=1259520, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(85) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 86, "n": 58}}
+{"own": {"r": 1, "op": "+", "id": 87, "n": 59}}
+[rank1-debug] snap_persist received: id=87, key=b22096fd53fc69da, at=151552, base=854016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(87) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 84, "n": 58}}
+{"rank1_held": {"kept": 58, "kept_mib": 369, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 88, "n": 59}}
+[rank1-debug] snap_persist received: id=88, key=fdb8876e62489e7a, at=100352, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(88) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 89, "n": 60}}
+[rank1-debug] snap_persist received: id=89, key=1b0facf9319e22c1, at=104448, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(89) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 63, "n": 59}}
+{"rank1_held": {"kept": 59, "kept_mib": 376, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 73, "n": 58}}
+{"rank1_held": {"kept": 58, "kept_mib": 369, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 90, "n": 59}}
+[rank1-debug] snap_persist received: id=90, key=c3b12260b2a4165a, at=2048, base=1243136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(90) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 14, "n": 58}}
+{"rank1_held": {"kept": 58, "kept_mib": 369, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 91, "n": 59}}
+[rank1-debug] snap_persist received: id=91, key=6a9d91a105beb403, at=2048, base=1345536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(91) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 92, "n": 60}}
+[rank1-debug] snap_persist received: id=92, key=496d18f09f1c80ea, at=2048, base=1353728, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(92) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 93, "n": 61}}
+[rank1-debug] snap_persist received: id=93, key=e388792a59575da5, at=108544, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(93) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 94, "n": 62}}
+[rank1-debug] snap_persist received: id=94, key=f8356d8adb95f6f8, at=2048, base=1701888, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(94) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 95, "n": 63}}
+[rank1-debug] snap_persist received: id=95, key=de14b256589a8d60, at=2048, base=348160, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(95) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 96, "n": 64}}
+[rank1-debug] snap_persist received: id=96, key=1f997d220dd9502b, at=251904, base=1368064, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(96) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 97, "n": 65}}
+[rank1-debug] snap_persist received: id=97, key=8e3022b7b687a997, at=12288, base=1710080, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(97) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 15, "n": 64}}
+{"rank1_held": {"kept": 64, "kept_mib": 408, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 98, "n": 65}}
+[rank1-debug] snap_persist received: id=98, key=4841cc77c05c28a4, at=34816, base=1622016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(98) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 99, "n": 66}}
+[rank1-debug] snap_persist received: id=99, key=572c6c28cacdea05, at=14336, base=1753088, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(99) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 100, "n": 67}}
+{"own": {"r": 1, "op": "-", "id": 60, "n": 66}}
+{"rank1_held": {"kept": 66, "kept_mib": 420, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 93, "n": 65}}
+{"rank1_held": {"kept": 65, "kept_mib": 414, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 101, "n": 66}}
+[rank1-debug] snap_persist received: id=101, key=82d6b830ac3b30ef, at=110592, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(101) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 102, "n": 67}}
+{"own": {"r": 1, "op": "+", "id": 103, "n": 68}}
+[rank1-debug] snap_persist received: id=103, key=72e38001f1a91af9, at=2048, base=806912, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(103) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 104, "n": 69}}
+{"own": {"r": 1, "op": "-", "id": 87, "n": 68}}
+{"rank1_held": {"kept": 68, "kept_mib": 433, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 105, "n": 69}}
+[rank1-debug] snap_persist received: id=105, key=c68205b0a340c991, at=157696, base=854016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(105) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 106, "n": 70}}
+[rank1-debug] snap_persist received: id=106, key=3cdc526b5eb098f9, at=2048, base=722944, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(106) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 107, "n": 71}}
+[rank1-debug] snap_persist received: id=107, key=78de90de6bc71a8d, at=2048, base=731136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(107) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 108, "n": 72}}
+[rank1-debug] snap_persist received: id=108, key=468c84509d8ce9ce, at=2048, base=739328, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(108) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 109, "n": 73}}
+[rank1-debug] snap_persist received: id=109, key=b76c59fd69909be4, at=2048, base=747520, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(109) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 110, "n": 74}}
+[rank1-debug] snap_persist received: id=110, key=7cdd4f4ab250c2de, at=2048, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(110) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 111, "n": 75}}
+[rank1-debug] snap_persist received: id=111, key=0292992c1ed70239, at=2048, base=780288, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(111) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 112, "n": 76}}
+[rank1-debug] snap_persist received: id=112, key=85f661017bb71e4e, at=2048, base=792576, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(112) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 113, "n": 77}}
+[rank1-debug] snap_persist received: id=113, key=4c45206c7175ae68, at=2048, base=788480, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(113) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 114, "n": 78}}
+[rank1-debug] snap_persist received: id=114, key=5a07aea2a31f50f5, at=2048, base=815104, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(114) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 115, "n": 79}}
+[rank1-debug] snap_persist received: id=115, key=b96802300c9731ad, at=14336, base=823296, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(115) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 116, "n": 80}}
+[rank1-debug] snap_persist received: id=116, key=fc870f69f2f96956, at=2048, base=839680, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(116) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 117, "n": 81}}
+[rank1-debug] snap_persist received: id=117, key=38713ac70c26c0e1, at=2048, base=1335296, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(117) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 118, "n": 82}}
+[rank1-debug] snap_persist received: id=118, key=7dc802c8153bb112, at=2048, base=1726464, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(118) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 119, "n": 83}}
+[rank1-debug] snap_persist received: id=119, key=b85d0f8186cc8d00, at=2048, base=1798144, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(119) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 120, "n": 84}}
+{"own": {"r": 1, "op": "+", "id": 121, "n": 85}}
+{"own": {"r": 1, "op": "+", "id": 122, "n": 86}}
+[rank1-debug] snap_persist received: id=122, key=afb2092bd7e53b73, at=151552, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(122) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 16, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 17, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 18, "n": 83}}
+{"rank1_held": {"kept": 83, "kept_mib": 529, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 19, "n": 82}}
+{"rank1_held": {"kept": 82, "kept_mib": 522, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 20, "n": 81}}
+{"rank1_held": {"kept": 81, "kept_mib": 516, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 21, "n": 80}}
+{"rank1_held": {"kept": 80, "kept_mib": 510, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 22, "n": 79}}
+{"rank1_held": {"kept": 79, "kept_mib": 503, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 123, "n": 80}}
+[rank1-debug] snap_persist received: id=123, key=252e2be37559e90a, at=2048, base=1691648, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(123) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 124, "n": 81}}
+[rank1-debug] snap_persist received: id=124, key=9a66ab2b72fe3340, at=159744, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(124) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 125, "n": 82}}
+{"own": {"r": 1, "op": "+", "id": 126, "n": 83}}
+[rank1-debug] snap_persist received: id=126, key=6ba37830755dd134, at=2048, base=1734656, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(126) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 127, "n": 84}}
+[rank1-debug] snap_persist received: id=127, key=afa71be3d83b378b, at=2048, base=1742848, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(127) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 128, "n": 85}}
+[rank1-debug] snap_persist received: id=128, key=75361be44b0f0290, at=2048, base=1785856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(128) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 129, "n": 86}}
+[rank1-debug] snap_persist received: id=129, key=151e88c576a9a599, at=14336, base=1822720, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(129) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 101, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 130, "n": 86}}
+[rank1-debug] snap_persist received: id=130, key=3053e6d6eddafba6, at=112640, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(130) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 131, "n": 87}}
+[rank1-debug] snap_persist received: id=131, key=4f3c40f758252804, at=2048, base=1839104, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(131) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 124, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 132, "n": 87}}
+[rank1-debug] snap_persist received: id=132, key=00cdbd9f2b5f5272, at=169984, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(132) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 23, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 133, "n": 87}}
+[rank1-debug] snap_persist received: id=133, key=6d350f207cb9a724, at=34816, base=2048000, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(133) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 134, "n": 88}}
+{"own": {"r": 1, "op": "+", "id": 135, "n": 89}}
+[rank1-debug] snap_persist received: id=135, key=5ffa83168779c5b8, at=108544, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(135) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 136, "n": 90}}
+[rank1-debug] snap_persist received: id=136, key=1150801abc4f2cea, at=112640, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(136) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 130, "n": 89}}
+{"rank1_held": {"kept": 89, "kept_mib": 567, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 137, "n": 90}}
+[rank1-debug] snap_persist received: id=137, key=f604ff7ada5729b3, at=2048, base=2084864, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(137) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 138, "n": 91}}
+{"own": {"r": 1, "op": "-", "id": 106, "n": 90}}
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 139, "n": 91}}
+[rank1-debug] snap_persist received: id=139, key=5d22fdabc445f490, at=120832, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(139) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 139, "n": 90}}
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 140, "n": 91}}
+[rank1-debug] snap_persist received: id=140, key=aa6466a0b9f9804d, at=2048, base=301056, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(140) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 141, "n": 92}}
+[rank1-debug] snap_persist received: id=141, key=211d8debcfd71fd9, at=2048, base=366592, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(141) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 142, "n": 93}}
+[rank1-debug] snap_persist received: id=142, key=aeaea930ed2b22cc, at=122880, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(142) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 24, "n": 92}}
+{"rank1_held": {"kept": 92, "kept_mib": 586, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 25, "n": 91}}
+{"rank1_held": {"kept": 91, "kept_mib": 580, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 143, "n": 92}}
+{"own": {"r": 1, "op": "+", "id": 144, "n": 93}}
+[rank1-debug] snap_persist received: id=144, key=ed407b2ed8f8f45b, at=34816, base=10240, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(144) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 26, "n": 92}}
+{"rank1_held": {"kept": 92, "kept_mib": 586, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 27, "n": 91}}
+{"rank1_held": {"kept": 91, "kept_mib": 580, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 28, "n": 90}}
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 29, "n": 89}}
+{"rank1_held": {"kept": 89, "kept_mib": 567, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 32, "n": 88}}
+{"rank1_held": {"kept": 88, "kept_mib": 561, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 145, "n": 89}}
+[rank1-debug] snap_persist received: id=145, key=5b040168d46139b0, at=2048, base=65536, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(145) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 146, "n": 90}}
+[rank1-debug] snap_persist received: id=146, key=6a8a835f6d7185c4, at=34816, base=368640, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(146) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 147, "n": 91}}
+[rank1-debug] snap_persist received: id=147, key=a6f6325b1066f914, at=2048, base=69632, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(147) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 148, "n": 92}}
+[rank1-debug] snap_persist received: id=148, key=21d58058d077b246, at=2048, base=77824, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(148) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 149, "n": 93}}
+{"own": {"r": 1, "op": "-", "id": 39, "n": 92}}
+{"rank1_held": {"kept": 92, "kept_mib": 586, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 40, "n": 91}}
+{"rank1_held": {"kept": 91, "kept_mib": 580, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 42, "n": 90}}
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 43, "n": 89}}
+{"rank1_held": {"kept": 89, "kept_mib": 567, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 45, "n": 88}}
+{"rank1_held": {"kept": 88, "kept_mib": 561, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 47, "n": 87}}
+{"rank1_held": {"kept": 87, "kept_mib": 554, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 48, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 49, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 50, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 51, "n": 83}}
+{"rank1_held": {"kept": 83, "kept_mib": 529, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 52, "n": 82}}
+{"rank1_held": {"kept": 82, "kept_mib": 522, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 53, "n": 81}}
+{"rank1_held": {"kept": 81, "kept_mib": 516, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 54, "n": 80}}
+{"rank1_held": {"kept": 80, "kept_mib": 510, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 56, "n": 79}}
+{"rank1_held": {"kept": 79, "kept_mib": 503, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 57, "n": 78}}
+{"rank1_held": {"kept": 78, "kept_mib": 497, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 58, "n": 77}}
+{"rank1_held": {"kept": 77, "kept_mib": 490, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 59, "n": 76}}
+{"rank1_held": {"kept": 76, "kept_mib": 484, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 64, "n": 75}}
+{"rank1_held": {"kept": 75, "kept_mib": 478, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 65, "n": 74}}
+{"rank1_held": {"kept": 74, "kept_mib": 471, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 150, "n": 75}}
+{"own": {"r": 1, "op": "+", "id": 151, "n": 76}}
+[rank1-debug] snap_persist received: id=151, key=474a579bc4d53681, at=122880, base=129024, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(151) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 152, "n": 77}}
+{"own": {"r": 1, "op": "+", "id": 153, "n": 78}}
+[rank1-debug] snap_persist received: id=153, key=ecaff65a1aaaf83e, at=34816, base=438272, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(153) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 154, "n": 79}}
+[rank1-debug] snap_persist received: id=154, key=45b60ba444f04d7a, at=34816, base=479232, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(154) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 155, "n": 80}}
+[rank1-debug] snap_persist received: id=155, key=24b51b075896681a, at=120832, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(155) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 142, "n": 79}}
+{"rank1_held": {"kept": 79, "kept_mib": 503, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 156, "n": 80}}
+[rank1-debug] snap_persist received: id=156, key=5beb15fd6a8f4e72, at=122880, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(156) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 157, "n": 81}}
+[rank1-debug] snap_persist received: id=157, key=013df8ddcd3fd519, at=159744, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(157) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 158, "n": 82}}
+[rank1-debug] snap_persist received: id=158, key=79fd9368cc63dce2, at=176128, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(158) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 132, "n": 81}}
+{"rank1_held": {"kept": 81, "kept_mib": 516, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 133, "n": 80}}
+{"rank1_held": {"kept": 80, "kept_mib": 510, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 159, "n": 81}}
+[rank1-debug] snap_persist received: id=159, key=c592371fb129b29b, at=2048, base=47104, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(159) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 160, "n": 82}}
+[rank1-debug] snap_persist received: id=160, key=4bb862da204e2923, at=2048, base=55296, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(160) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 161, "n": 83}}
+[rank1-debug] snap_persist received: id=161, key=59064150f91182f6, at=34816, base=303104, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(161) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 162, "n": 84}}
+[rank1-debug] snap_persist received: id=162, key=244e724004252e3b, at=14336, base=86016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(162) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 163, "n": 85}}
+{"own": {"r": 1, "op": "+", "id": 164, "n": 86}}
+[rank1-debug] snap_persist received: id=164, key=3362e51cc3163911, at=2048, base=102400, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(164) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 165, "n": 87}}
+[rank1-debug] snap_persist received: id=165, key=5eda4d8ec69b1215, at=2048, base=268288, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(165) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 166, "n": 88}}
+[rank1-debug] snap_persist received: id=166, key=cf728a4ce71d2133, at=2048, base=352256, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(166) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 167, "n": 89}}
+[rank1-debug] snap_persist received: id=167, key=668f663e198cebf3, at=14336, base=405504, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(167) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 168, "n": 90}}
+[rank1-debug] snap_persist received: id=168, key=9d9de6462a744aa4, at=2048, base=421888, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(168) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 66, "n": 89}}
+{"rank1_held": {"kept": 89, "kept_mib": 567, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 67, "n": 88}}
+{"rank1_held": {"kept": 88, "kept_mib": 561, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 68, "n": 87}}
+{"rank1_held": {"kept": 87, "kept_mib": 554, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 69, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 70, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 71, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 74, "n": 83}}
+{"rank1_held": {"kept": 83, "kept_mib": 529, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 75, "n": 82}}
+{"rank1_held": {"kept": 82, "kept_mib": 522, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 169, "n": 83}}
+[rank1-debug] snap_persist received: id=169, key=3f4e61efe09ee838, at=124928, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(169) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 170, "n": 84}}
+[rank1-debug] snap_persist received: id=170, key=a047769a487230e6, at=2048, base=1198080, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(170) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 171, "n": 85}}
+[rank1-debug] snap_persist received: id=171, key=e23925b617be2825, at=2048, base=430080, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(171) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 172, "n": 86}}
+{"own": {"r": 1, "op": "+", "id": 173, "n": 87}}
+{"own": {"r": 1, "op": "+", "id": 174, "n": 88}}
+[rank1-debug] snap_persist received: id=174, key=dbbcccc13d25ce44, at=2048, base=1112064, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(174) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 175, "n": 89}}
+[rank1-debug] snap_persist received: id=175, key=d7b0a46bf61ddf48, at=14336, base=1173504, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(175) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 158, "n": 88}}
+{"rank1_held": {"kept": 88, "kept_mib": 561, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 176, "n": 89}}
+[rank1-debug] snap_persist received: id=176, key=6bbcdce7101ee3de, at=2048, base=1017856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(176) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 177, "n": 90}}
+[rank1-debug] snap_persist received: id=177, key=fd9e9b8f9316b6dc, at=178176, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(177) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 178, "n": 91}}
+[rank1-debug] snap_persist received: id=178, key=d85ed50a4f8499e6, at=2048, base=1026048, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(178) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 179, "n": 92}}
+[rank1-debug] snap_persist received: id=179, key=ca46aa6dc6a6d4a8, at=34816, base=1073152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(179) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 180, "n": 93}}
+[rank1-debug] snap_persist received: id=180, key=e8c10bc53b4b9a30, at=124928, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(180) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 169, "n": 92}}
+{"rank1_held": {"kept": 92, "kept_mib": 586, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 177, "n": 91}}
+{"rank1_held": {"kept": 91, "kept_mib": 580, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 181, "n": 92}}
+[rank1-debug] snap_persist received: id=181, key=21dc36a81dec5445, at=2048, base=1034240, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(181) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 182, "n": 93}}
+[rank1-debug] snap_persist received: id=182, key=2d50a8d392942010, at=169984, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(182) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 183, "n": 94}}
+[rank1-debug] snap_persist received: id=183, key=360052f7b9abf6b4, at=2048, base=1140736, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(183) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 184, "n": 95}}
+[rank1-debug] snap_persist received: id=184, key=d2aa3da10e323583, at=178176, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(184) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 185, "n": 96}}
+[rank1-debug] snap_persist received: id=185, key=98c28ce7720fb7ab, at=2048, base=1148928, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(185) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 186, "n": 97}}
+[rank1-debug] snap_persist received: id=186, key=396863eadd381dd4, at=2048, base=1157120, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(186) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 187, "n": 98}}
+[rank1-debug] snap_persist received: id=187, key=614a84cc86a7fe9d, at=34816, base=1294336, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(187) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 188, "n": 99}}
+[rank1-debug] snap_persist received: id=188, key=7cb13ed149975205, at=2048, base=1165312, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(188) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 189, "n": 100}}
+[rank1-debug] snap_persist received: id=189, key=3308b8e07fdf5d20, at=2048, base=1189888, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(189) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 76, "n": 99}}
+{"rank1_held": {"kept": 99, "kept_mib": 631, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 77, "n": 98}}
+{"rank1_held": {"kept": 98, "kept_mib": 624, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 78, "n": 97}}
+{"rank1_held": {"kept": 97, "kept_mib": 618, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 79, "n": 96}}
+{"rank1_held": {"kept": 96, "kept_mib": 612, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 80, "n": 95}}
+{"rank1_held": {"kept": 95, "kept_mib": 605, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 81, "n": 94}}
+{"rank1_held": {"kept": 94, "kept_mib": 599, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 190, "n": 95}}
+[rank1-debug] snap_persist received: id=190, key=6329184e97663047, at=2048, base=106496, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(190) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 191, "n": 96}}
+[rank1-debug] snap_persist received: id=191, key=329e9c680915f13e, at=124928, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(191) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 107, "n": 95}}
+{"rank1_held": {"kept": 95, "kept_mib": 605, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 180, "n": 94}}
+{"rank1_held": {"kept": 94, "kept_mib": 599, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 192, "n": 95}}
+[rank1-debug] snap_persist received: id=192, key=bc991c4c1d0c6ab9, at=34816, base=1036288, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(192) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 82, "n": 94}}
+{"rank1_held": {"kept": 94, "kept_mib": 599, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 85, "n": 93}}
+{"rank1_held": {"kept": 93, "kept_mib": 592, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 86, "n": 92}}
+{"rank1_held": {"kept": 92, "kept_mib": 586, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 193, "n": 93}}
+[rank1-debug] snap_persist received: id=193, key=8ff47a60f30978dd, at=34816, base=1251328, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(193) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 194, "n": 94}}
+[rank1-debug] snap_persist received: id=194, key=adb42ef7b19a27af, at=2048, base=339968, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(194) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 195, "n": 95}}
+[rank1-debug] snap_persist received: id=195, key=56cdc6185c0703b3, at=129024, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(195) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 196, "n": 96}}
+[rank1-debug] snap_persist received: id=196, key=91757f77a467c67e, at=2048, base=1206272, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(196) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 197, "n": 97}}
+[rank1-debug] snap_persist received: id=197, key=e90edd7ad8755731, at=2048, base=1214464, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(197) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 198, "n": 98}}
+[rank1-debug] snap_persist received: id=198, key=54b961800c5abaec, at=176128, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(198) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 199, "n": 99}}
+[rank1-debug] snap_persist received: id=199, key=f1a7e3c50148647b, at=180224, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(199) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 137, "n": 98}}
+{"rank1_held": {"kept": 98, "kept_mib": 624, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 184, "n": 97}}
+{"rank1_held": {"kept": 97, "kept_mib": 618, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 200, "n": 98}}
+[rank1-debug] snap_persist received: id=200, key=abee4a190b84f1c5, at=2048, base=1673216, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(200) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 201, "n": 99}}
+[rank1-debug] snap_persist received: id=201, key=2b700909fdec2438, at=2048, base=1681408, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(201) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 202, "n": 100}}
+[rank1-debug] snap_persist received: id=202, key=5deca3edbb3e3067, at=178176, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(202) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 203, "n": 101}}
+[rank1-debug] snap_persist received: id=203, key=06eb6c563d56f6fc, at=186368, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(203) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 199, "n": 100}}
+{"rank1_held": {"kept": 100, "kept_mib": 637, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 204, "n": 101}}
+[rank1-debug] snap_persist received: id=204, key=a3e272b89a81c9dd, at=2048, base=276480, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(204) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 205, "n": 102}}
+{"own": {"r": 1, "op": "-", "id": 83, "n": 101}}
+{"rank1_held": {"kept": 101, "kept_mib": 643, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 206, "n": 102}}
+{"own": {"r": 1, "op": "+", "id": 207, "n": 103}}
+[rank1-debug] snap_persist received: id=207, key=ff0f4baffd4f5ef1, at=2048, base=57344, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(207) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 208, "n": 104}}
+[rank1-debug] snap_persist received: id=208, key=daa72fe421349f99, at=2048, base=354304, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(208) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 209, "n": 105}}
+[rank1-debug] snap_persist received: id=209, key=ca1fe08276c03b3b, at=129024, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(209) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 195, "n": 104}}
+{"rank1_held": {"kept": 104, "kept_mib": 663, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 210, "n": 105}}
+[rank1-debug] snap_persist received: id=210, key=bec7f18e973634a9, at=2048, base=710656, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(210) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 211, "n": 106}}
+{"own": {"r": 1, "op": "-", "id": 90, "n": 105}}
+{"rank1_held": {"kept": 105, "kept_mib": 669, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 91, "n": 104}}
+{"rank1_held": {"kept": 104, "kept_mib": 663, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 92, "n": 103}}
+{"rank1_held": {"kept": 103, "kept_mib": 656, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 94, "n": 102}}
+{"rank1_held": {"kept": 102, "kept_mib": 650, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 95, "n": 101}}
+{"rank1_held": {"kept": 101, "kept_mib": 643, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 96, "n": 100}}
+{"rank1_held": {"kept": 100, "kept_mib": 637, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 212, "n": 101}}
+[rank1-debug] snap_persist received: id=212, key=59a6e669b5ab7981, at=47104, base=1398784, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(212) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 213, "n": 102}}
+[rank1-debug] snap_persist received: id=213, key=b6f8ede158007e5b, at=2048, base=1482752, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(213) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 214, "n": 103}}
+[rank1-debug] snap_persist received: id=214, key=9dce0bbc0014d2ad, at=2048, base=1523712, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(214) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 215, "n": 104}}
+{"own": {"r": 1, "op": "+", "id": 216, "n": 105}}
+[rank1-debug] snap_persist received: id=216, key=ed62bbcd2d53c9ed, at=2048, base=1599488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(216) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 217, "n": 106}}
+[rank1-debug] snap_persist received: id=217, key=2f7fa35372514027, at=2048, base=1243136, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(217) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 218, "n": 107}}
+[rank1-debug] snap_persist received: id=218, key=183b3577b8975523, at=2048, base=1343488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(218) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 219, "n": 108}}
+[rank1-debug] snap_persist received: id=219, key=3edb7419194748d5, at=2048, base=1351680, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(219) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 203, "n": 107}}
+{"rank1_held": {"kept": 107, "kept_mib": 682, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 220, "n": 108}}
+[rank1-debug] snap_persist received: id=220, key=95b05fa3ac745b5f, at=186368, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(220) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 212, "n": 107}}
+{"rank1_held": {"kept": 107, "kept_mib": 682, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 221, "n": 108}}
+[rank1-debug] snap_persist received: id=221, key=b081f4857169e3e2, at=51200, base=1398784, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(221) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 222, "n": 109}}
+[rank1-debug] snap_persist received: id=222, key=f60e828cab0784f6, at=129024, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(222) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 209, "n": 108}}
+{"rank1_held": {"kept": 108, "kept_mib": 688, "staged": 0, "staged_mib": 0}}
+warning: _index_score_rows: a launch whose specialization no captured variant has runs variant be2d90637413 (assumes less)
+{"own": {"r": 1, "op": "+", "id": 223, "n": 109}}
+[rank1-debug] snap_persist received: id=223, key=547a115d6a00f2cb, at=2048, base=1366016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(223) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 224, "n": 110}}
+[rank1-debug] snap_persist received: id=224, key=e5260b6c5e7fe0a7, at=2048, base=1374208, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(224) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 225, "n": 111}}
+[rank1-debug] snap_persist received: id=225, key=3c261d4c16a33445, at=180224, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(225) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 220, "n": 110}}
+{"rank1_held": {"kept": 110, "kept_mib": 701, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 226, "n": 111}}
+[rank1-debug] snap_persist received: id=226, key=c26bd8f6ac91f396, at=2048, base=1382400, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(226) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 227, "n": 112}}
+[rank1-debug] snap_persist received: id=227, key=baa47aa4f882d452, at=188416, base=1873920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(227) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 213, "n": 111}}
+{"rank1_held": {"kept": 111, "kept_mib": 707, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 221, "n": 110}}
+{"rank1_held": {"kept": 110, "kept_mib": 701, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 228, "n": 111}}
+[rank1-debug] snap_persist received: id=228, key=42f89d1a029c4141, at=45056, base=1398784, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(228) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 229, "n": 112}}
+[rank1-debug] snap_persist received: id=229, key=4e84d18510d55873, at=51200, base=1398784, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(229) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 230, "n": 113}}
+[rank1-debug] snap_persist received: id=230, key=e39e6f4f4c035ff8, at=12288, base=1484800, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(230) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 231, "n": 114}}
+[rank1-debug] snap_persist received: id=231, key=fca42c86dd166c42, at=131072, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(231) found, writing .r1.bin
+warning: _index_score: a launch whose specialization no captured variant has runs variant 5f4fceb20cc9 (assumes less)
+{"own": {"r": 1, "op": "-", "id": 108, "n": 113}}
+{"rank1_held": {"kept": 113, "kept_mib": 720, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 210, "n": 112}}
+{"rank1_held": {"kept": 112, "kept_mib": 714, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 232, "n": 113}}
+[rank1-debug] snap_persist received: id=232, key=d8fa22b66387bb09, at=2048, base=1390592, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(232) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 233, "n": 114}}
+{"own": {"r": 1, "op": "+", "id": 234, "n": 115}}
+[rank1-debug] snap_persist received: id=234, key=3aa5720555af8221, at=2048, base=348160, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(234) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 97, "n": 114}}
+{"rank1_held": {"kept": 114, "kept_mib": 726, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 98, "n": 113}}
+{"rank1_held": {"kept": 113, "kept_mib": 720, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 99, "n": 112}}
+{"rank1_held": {"kept": 112, "kept_mib": 714, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 100, "n": 111}}
+{"rank1_held": {"kept": 111, "kept_mib": 707, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 103, "n": 110}}
+{"rank1_held": {"kept": 110, "kept_mib": 701, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 104, "n": 109}}
+{"rank1_held": {"kept": 109, "kept_mib": 694, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 105, "n": 108}}
+{"rank1_held": {"kept": 108, "kept_mib": 688, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 109, "n": 107}}
+{"rank1_held": {"kept": 107, "kept_mib": 682, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 110, "n": 106}}
+{"rank1_held": {"kept": 106, "kept_mib": 675, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 111, "n": 105}}
+{"rank1_held": {"kept": 105, "kept_mib": 669, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 112, "n": 104}}
+{"rank1_held": {"kept": 104, "kept_mib": 663, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 113, "n": 103}}
+{"rank1_held": {"kept": 103, "kept_mib": 656, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 114, "n": 102}}
+{"rank1_held": {"kept": 102, "kept_mib": 650, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 115, "n": 101}}
+{"rank1_held": {"kept": 101, "kept_mib": 643, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 116, "n": 100}}
+{"rank1_held": {"kept": 100, "kept_mib": 637, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 117, "n": 99}}
+{"rank1_held": {"kept": 99, "kept_mib": 631, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 118, "n": 98}}
+{"rank1_held": {"kept": 98, "kept_mib": 624, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 119, "n": 97}}
+{"rank1_held": {"kept": 97, "kept_mib": 618, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 120, "n": 96}}
+{"rank1_held": {"kept": 96, "kept_mib": 612, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 121, "n": 95}}
+{"rank1_held": {"kept": 95, "kept_mib": 605, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 122, "n": 94}}
+{"rank1_held": {"kept": 94, "kept_mib": 599, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 123, "n": 93}}
+{"rank1_held": {"kept": 93, "kept_mib": 592, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 125, "n": 92}}
+{"rank1_held": {"kept": 92, "kept_mib": 586, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 126, "n": 91}}
+{"rank1_held": {"kept": 91, "kept_mib": 580, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 127, "n": 90}}
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 128, "n": 89}}
+{"rank1_held": {"kept": 89, "kept_mib": 567, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 129, "n": 88}}
+{"rank1_held": {"kept": 88, "kept_mib": 561, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 131, "n": 87}}
+{"rank1_held": {"kept": 87, "kept_mib": 554, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 134, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 138, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 235, "n": 86}}
+[rank1-debug] snap_persist received: id=235, key=fd3e80057b3552c7, at=186368, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(235) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 236, "n": 87}}
+[rank1-debug] snap_persist received: id=236, key=aedf77f23c8021ab, at=194560, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(236) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 237, "n": 88}}
+[rank1-debug] snap_persist received: id=237, key=f8f206fd76e1cb91, at=131072, base=1689600, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(237) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 238, "n": 89}}
+{"own": {"r": 1, "op": "+", "id": 239, "n": 90}}
+{"own": {"r": 1, "op": "+", "id": 240, "n": 91}}
+[rank1-debug] snap_persist received: id=240, key=e13e8e462492603c, at=2048, base=1642496, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(240) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 241, "n": 92}}
+[rank1-debug] snap_persist received: id=241, key=38d2ed6428965725, at=2048, base=284672, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(241) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 242, "n": 93}}
+{"own": {"r": 1, "op": "+", "id": 243, "n": 94}}
+[rank1-debug] snap_persist received: id=243, key=27cdade19db29b52, at=2048, base=741376, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(243) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 244, "n": 95}}
+[rank1-debug] snap_persist received: id=244, key=4daed39165c501e5, at=2048, base=1001472, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(244) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 245, "n": 96}}
+[rank1-debug] snap_persist received: id=245, key=e150cc335c40c9c9, at=2048, base=1009664, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(245) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 246, "n": 97}}
+[rank1-debug] snap_persist received: id=246, key=bb54a58f68c38890, at=47104, base=1398784, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(246) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 229, "n": 96}}
+{"rank1_held": {"kept": 96, "kept_mib": 612, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 247, "n": 97}}
+[rank1-debug] snap_persist received: id=247, key=73b8f3616d6397b8, at=2048, base=292864, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(247) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 248, "n": 98}}
+[rank1-debug] snap_persist received: id=248, key=cc4c13c6a60b40c5, at=2048, base=749568, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(248) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 249, "n": 99}}
+[rank1-debug] snap_persist received: id=249, key=dcead12011e9d360, at=2048, base=1120256, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(249) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 250, "n": 100}}
+[rank1-debug] snap_persist received: id=250, key=8dfa60805db47d18, at=65536, base=1398784, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(250) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 251, "n": 101}}
+[rank1-debug] snap_persist received: id=251, key=cb81e42db581e08d, at=2048, base=1331200, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(251) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 252, "n": 102}}
+[rank1-debug] snap_persist received: id=252, key=616cecb9ffcc89b4, at=2048, base=1566720, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(252) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 253, "n": 103}}
+[rank1-debug] snap_persist received: id=253, key=6fb44f4aef1bd416, at=2048, base=1591296, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(253) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 254, "n": 104}}
+[rank1-debug] snap_persist received: id=254, key=c5ec9c1dc3730704, at=14336, base=1574912, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(254) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 255, "n": 105}}
+{"own": {"r": 1, "op": "-", "id": 236, "n": 104}}
+{"rank1_held": {"kept": 104, "kept_mib": 663, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 256, "n": 105}}
+[rank1-debug] snap_persist received: id=256, key=4d69819d0eddac1d, at=2048, base=1634304, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(256) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 257, "n": 106}}
+[rank1-debug] snap_persist received: id=257, key=bcc0a50eeeddc91a, at=196608, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(257) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 258, "n": 107}}
+[rank1-debug] snap_persist received: id=258, key=344bcca6d7af2a30, at=131072, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(258) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 231, "n": 106}}
+{"rank1_held": {"kept": 106, "kept_mib": 675, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 259, "n": 107}}
+[rank1-debug] snap_persist received: id=259, key=5e7f323dc9f65796, at=2048, base=1855488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(259) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 260, "n": 108}}
+{"own": {"r": 1, "op": "-", "id": 102, "n": 107}}
+{"rank1_held": {"kept": 107, "kept_mib": 682, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 140, "n": 106}}
+{"rank1_held": {"kept": 106, "kept_mib": 675, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 141, "n": 105}}
+{"rank1_held": {"kept": 105, "kept_mib": 669, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 143, "n": 104}}
+{"rank1_held": {"kept": 104, "kept_mib": 663, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 144, "n": 103}}
+{"rank1_held": {"kept": 103, "kept_mib": 656, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 261, "n": 104}}
+[rank1-debug] snap_persist received: id=261, key=a0f667ba863475c7, at=34816, base=10240, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(261) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 262, "n": 105}}
+[rank1-debug] snap_persist received: id=262, key=3976f642a2528a78, at=2048, base=753664, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(262) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 263, "n": 106}}
+[rank1-debug] snap_persist received: id=263, key=17bf87a9ef233652, at=133120, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(263) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 145, "n": 105}}
+{"rank1_held": {"kept": 105, "kept_mib": 669, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 146, "n": 104}}
+{"rank1_held": {"kept": 104, "kept_mib": 663, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 264, "n": 105}}
+[rank1-debug] snap_persist received: id=264, key=b470f7a79641b779, at=2048, base=761856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(264) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 265, "n": 106}}
+[rank1-debug] snap_persist received: id=265, key=78ff9f8d1435fd42, at=34816, base=366592, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(265) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 266, "n": 107}}
+[rank1-debug] snap_persist received: id=266, key=8d201623d06d7d97, at=14336, base=712704, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(266) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 267, "n": 108}}
+[rank1-debug] snap_persist received: id=267, key=46b5f9be0a62bef1, at=14336, base=972800, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(267) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 268, "n": 109}}
+[rank1-debug] snap_persist received: id=268, key=60f03116b87cad7f, at=2048, base=1863680, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(268) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 269, "n": 110}}
+[rank1-debug] snap_persist received: id=269, key=36f66b6d7bb9e0dc, at=135168, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(269) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 263, "n": 109}}
+{"rank1_held": {"kept": 109, "kept_mib": 694, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 266, "n": 108}}
+{"rank1_held": {"kept": 108, "kept_mib": 688, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 270, "n": 109}}
+[rank1-debug] snap_persist received: id=270, key=d695d360e82850c3, at=14336, base=1468416, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(270) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 271, "n": 110}}
+[rank1-debug] snap_persist received: id=271, key=48cdfd8c35884e35, at=188416, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(271) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 244, "n": 109}}
+{"rank1_held": {"kept": 109, "kept_mib": 694, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 257, "n": 108}}
+{"rank1_held": {"kept": 108, "kept_mib": 688, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 267, "n": 107}}
+{"rank1_held": {"kept": 107, "kept_mib": 682, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 272, "n": 108}}
+[rank1-debug] snap_persist received: id=272, key=029e122afb57c25c, at=196608, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(272) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 273, "n": 109}}
+[rank1-debug] snap_persist received: id=273, key=ea5eb819eead78bd, at=2048, base=59392, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(273) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 274, "n": 110}}
+{"own": {"r": 1, "op": "+", "id": 275, "n": 111}}
+[rank1-debug] snap_persist received: id=275, key=93e20440a67fd428, at=2048, base=61440, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(275) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 88, "n": 110}}
+{"rank1_held": {"kept": 110, "kept_mib": 701, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 89, "n": 109}}
+{"rank1_held": {"kept": 109, "kept_mib": 694, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 135, "n": 108}}
+{"rank1_held": {"kept": 108, "kept_mib": 688, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 136, "n": 107}}
+{"rank1_held": {"kept": 107, "kept_mib": 682, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 147, "n": 106}}
+{"rank1_held": {"kept": 106, "kept_mib": 675, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 148, "n": 105}}
+{"rank1_held": {"kept": 105, "kept_mib": 669, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 149, "n": 104}}
+{"rank1_held": {"kept": 104, "kept_mib": 663, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 150, "n": 103}}
+{"rank1_held": {"kept": 103, "kept_mib": 656, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 151, "n": 102}}
+{"rank1_held": {"kept": 102, "kept_mib": 650, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 152, "n": 101}}
+{"rank1_held": {"kept": 101, "kept_mib": 643, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 153, "n": 100}}
+{"rank1_held": {"kept": 100, "kept_mib": 637, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 154, "n": 99}}
+{"rank1_held": {"kept": 99, "kept_mib": 631, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 155, "n": 98}}
+{"rank1_held": {"kept": 98, "kept_mib": 624, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 156, "n": 97}}
+{"rank1_held": {"kept": 97, "kept_mib": 618, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 157, "n": 96}}
+{"rank1_held": {"kept": 96, "kept_mib": 612, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 159, "n": 95}}
+{"rank1_held": {"kept": 95, "kept_mib": 605, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 160, "n": 94}}
+{"rank1_held": {"kept": 94, "kept_mib": 599, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 161, "n": 93}}
+{"rank1_held": {"kept": 93, "kept_mib": 592, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 162, "n": 92}}
+{"rank1_held": {"kept": 92, "kept_mib": 586, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 163, "n": 91}}
+{"rank1_held": {"kept": 91, "kept_mib": 580, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 164, "n": 90}}
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 165, "n": 89}}
+{"rank1_held": {"kept": 89, "kept_mib": 567, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 166, "n": 88}}
+{"rank1_held": {"kept": 88, "kept_mib": 561, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 167, "n": 87}}
+{"rank1_held": {"kept": 87, "kept_mib": 554, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 168, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 170, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 171, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 172, "n": 83}}
+{"rank1_held": {"kept": 83, "kept_mib": 529, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 173, "n": 82}}
+{"rank1_held": {"kept": 82, "kept_mib": 522, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 174, "n": 81}}
+{"rank1_held": {"kept": 81, "kept_mib": 516, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 175, "n": 80}}
+{"rank1_held": {"kept": 80, "kept_mib": 510, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 176, "n": 79}}
+{"rank1_held": {"kept": 79, "kept_mib": 503, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 178, "n": 78}}
+{"rank1_held": {"kept": 78, "kept_mib": 497, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 179, "n": 77}}
+{"rank1_held": {"kept": 77, "kept_mib": 490, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 181, "n": 76}}
+{"rank1_held": {"kept": 76, "kept_mib": 484, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 182, "n": 75}}
+{"rank1_held": {"kept": 75, "kept_mib": 478, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 183, "n": 74}}
+{"rank1_held": {"kept": 74, "kept_mib": 471, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 185, "n": 73}}
+{"rank1_held": {"kept": 73, "kept_mib": 465, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 186, "n": 72}}
+{"rank1_held": {"kept": 72, "kept_mib": 459, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 187, "n": 71}}
+{"rank1_held": {"kept": 71, "kept_mib": 452, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 188, "n": 70}}
+{"rank1_held": {"kept": 70, "kept_mib": 446, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 189, "n": 69}}
+{"rank1_held": {"kept": 69, "kept_mib": 439, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 190, "n": 68}}
+{"rank1_held": {"kept": 68, "kept_mib": 433, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 276, "n": 69}}
+[rank1-debug] snap_persist received: id=276, key=ce79ee54e1b0d652, at=2048, base=272384, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(276) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 277, "n": 70}}
+[rank1-debug] snap_persist received: id=277, key=69d8d75f83746f37, at=2048, base=436224, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(277) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 278, "n": 71}}
+[rank1-debug] snap_persist received: id=278, key=b5a10ec06ad89108, at=51200, base=1124352, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(278) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 279, "n": 72}}
+[rank1-debug] snap_persist received: id=279, key=48e1cdd50d38c83d, at=2048, base=477184, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(279) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 280, "n": 73}}
+[rank1-debug] snap_persist received: id=280, key=40a552845212545a, at=67584, base=1124352, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(280) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 281, "n": 74}}
+[rank1-debug] snap_persist received: id=281, key=50902b799ac3eac9, at=2048, base=1105920, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(281) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 282, "n": 75}}
+[rank1-debug] snap_persist received: id=282, key=cec38d96c333a5e7, at=194560, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(282) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 283, "n": 76}}
+[rank1-debug] snap_persist received: id=283, key=b26da414ad0b3722, at=196608, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(283) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 272, "n": 75}}
+{"rank1_held": {"kept": 75, "kept_mib": 478, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 284, "n": 76}}
+{"own": {"r": 1, "op": "+", "id": 285, "n": 77}}
+[rank1-debug] snap_persist received: id=285, key=1fc1cfb443b80c9f, at=143360, base=114688, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(285) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 286, "n": 78}}
+[rank1-debug] snap_persist received: id=286, key=8708c03b88f07d76, at=2048, base=47104, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(286) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 287, "n": 79}}
+[rank1-debug] snap_persist received: id=287, key=76e1189d7017943d, at=2048, base=69632, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(287) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 288, "n": 80}}
+[rank1-debug] snap_persist received: id=288, key=d528019522e6c46f, at=34816, base=1292288, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(288) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 289, "n": 81}}
+[rank1-debug] snap_persist received: id=289, key=62aef44c4e0607e3, at=34816, base=301056, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(289) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 290, "n": 82}}
+{"own": {"r": 1, "op": "+", "id": 291, "n": 83}}
+[rank1-debug] snap_persist received: id=291, key=0c399f70f2654558, at=71680, base=1017856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(291) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 191, "n": 82}}
+{"rank1_held": {"kept": 82, "kept_mib": 522, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 192, "n": 81}}
+{"rank1_held": {"kept": 81, "kept_mib": 516, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 292, "n": 82}}
+[rank1-debug] snap_persist received: id=292, key=8599137787014817, at=2048, base=77824, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(292) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 293, "n": 83}}
+[rank1-debug] snap_persist received: id=293, key=24c46b2a1deea5da, at=198656, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(293) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 294, "n": 84}}
+[rank1-debug] snap_persist received: id=294, key=407829c141c5d2e9, at=14336, base=403456, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(294) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 295, "n": 85}}
+[rank1-debug] snap_persist received: id=295, key=df65e856050b8c4f, at=34816, base=438272, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(295) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 296, "n": 86}}
+[rank1-debug] snap_persist received: id=296, key=47ad46ee0a04f5ce, at=145408, base=114688, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(296) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 297, "n": 87}}
+[rank1-debug] snap_persist received: id=297, key=efac5e5156599348, at=14336, base=86016, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(297) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 298, "n": 88}}
+[rank1-debug] snap_persist received: id=298, key=75159f6b3e4abfbb, at=2048, base=264192, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(298) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 299, "n": 89}}
+[rank1-debug] snap_persist received: id=299, key=872cb554bbe9400d, at=71680, base=1017856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(299) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 249, "n": 88}}
+{"rank1_held": {"kept": 88, "kept_mib": 561, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 281, "n": 87}}
+{"rank1_held": {"kept": 87, "kept_mib": 554, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 291, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 300, "n": 87}}
+[rank1-debug] snap_persist received: id=300, key=37f998dae36cf41c, at=12288, base=419840, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(300) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 196, "n": 86}}
+{"rank1_held": {"kept": 86, "kept_mib": 548, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 197, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 205, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 280, "n": 83}}
+{"rank1_held": {"kept": 83, "kept_mib": 529, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 301, "n": 84}}
+[rank1-debug] snap_persist received: id=301, key=c941855c4fb9186c, at=69632, base=1124352, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(301) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 302, "n": 85}}
+[rank1-debug] snap_persist received: id=302, key=14eae583261d0892, at=133120, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(302) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 303, "n": 86}}
+[rank1-debug] snap_persist received: id=303, key=7089fd5b369136c7, at=147456, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(303) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 269, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 274, "n": 84}}
+{"rank1_held": {"kept": 84, "kept_mib": 535, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 304, "n": 85}}
+[rank1-debug] snap_persist received: id=304, key=01717f4e4c164966, at=2048, base=485376, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(304) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 305, "n": 86}}
+[rank1-debug] snap_persist received: id=305, key=d749452192935679, at=198656, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(305) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 293, "n": 85}}
+{"rank1_held": {"kept": 85, "kept_mib": 541, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 306, "n": 86}}
+[rank1-debug] snap_persist received: id=306, key=8c45dbbc6980a283, at=2048, base=268288, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(306) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 307, "n": 87}}
+{"own": {"r": 1, "op": "+", "id": 308, "n": 88}}
+[rank1-debug] snap_persist received: id=308, key=8e64e49370c2d710, at=65536, base=1124352, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(308) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 301, "n": 87}}
+{"rank1_held": {"kept": 87, "kept_mib": 554, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 309, "n": 88}}
+[rank1-debug] snap_persist received: id=309, key=668ae610d9116189, at=73728, base=1124352, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(309) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 310, "n": 89}}
+{"own": {"r": 1, "op": "+", "id": 311, "n": 90}}
+[rank1-debug] snap_persist received: id=311, key=33e3f8596a9b8039, at=2048, base=280576, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(311) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 312, "n": 91}}
+[rank1-debug] snap_persist received: id=312, key=969db883e53f28f3, at=135168, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(312) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 313, "n": 92}}
+[rank1-debug] snap_persist received: id=313, key=52792467866ee6e5, at=153600, base=575488, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(313) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 243, "n": 91}}
+{"rank1_held": {"kept": 91, "kept_mib": 580, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 248, "n": 90}}
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 262, "n": 89}}
+{"rank1_held": {"kept": 89, "kept_mib": 567, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 264, "n": 88}}
+{"rank1_held": {"kept": 88, "kept_mib": 561, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 303, "n": 87}}
+{"rank1_held": {"kept": 87, "kept_mib": 554, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 314, "n": 88}}
+[rank1-debug] snap_persist received: id=314, key=5ad78cdbbff5359d, at=2048, base=763904, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(314) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 315, "n": 89}}
+[rank1-debug] snap_persist received: id=315, key=45ccd6fce6ddf61c, at=2048, base=561152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(315) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 316, "n": 90}}
+[rank1-debug] snap_persist received: id=316, key=84e21391158cb5d7, at=204800, base=772096, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(316) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 305, "n": 89}}
+{"rank1_held": {"kept": 89, "kept_mib": 567, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 317, "n": 90}}
+[rank1-debug] snap_persist received: id=317, key=24170ba68f347d96, at=14336, base=980992, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(317) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 318, "n": 91}}
+[rank1-debug] snap_persist received: id=318, key=25c3eccf6c8320c0, at=2048, base=1228800, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(318) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 299, "n": 90}}
+{"rank1_held": {"kept": 90, "kept_mib": 573, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 319, "n": 91}}
+[rank1-debug] snap_persist received: id=319, key=169d90e97d1c7f8b, at=69632, base=1017856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(319) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 320, "n": 92}}
+[rank1-debug] snap_persist received: id=320, key=e53861cc1ce3092d, at=73728, base=1017856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(320) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 321, "n": 93}}
+[rank1-debug] snap_persist received: id=321, key=b342b4136b9087a4, at=69632, base=1124352, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(321) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 322, "n": 94}}
+[rank1-debug] snap_persist received: id=322, key=4ca821ac87ce8060, at=75776, base=1124352, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(322) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 309, "n": 93}}
+{"rank1_held": {"kept": 93, "kept_mib": 592, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 323, "n": 94}}
+[rank1-debug] snap_persist received: id=323, key=b7d6cc3b2a109406, at=2048, base=49152, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(323) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 324, "n": 95}}
+[rank1-debug] snap_persist received: id=324, key=cb04ec056fa2e743, at=71680, base=1017856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(324) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 325, "n": 96}}
+[rank1-debug] snap_persist received: id=325, key=d5b8ee47581fff12, at=79872, base=1017856, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(325) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 320, "n": 95}}
+{"rank1_held": {"kept": 95, "kept_mib": 605, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 326, "n": 96}}
+[rank1-debug] snap_persist received: id=326, key=6b29c9998d4a5786, at=12288, base=729088, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(326) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 327, "n": 97}}
+[rank1-debug] snap_persist received: id=327, key=4d89fe60c1190a65, at=2048, base=563200, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(327) found, writing .r1.bin
+{"own": {"r": 1, "op": "+", "id": 328, "n": 98}}
+[rank1-debug] snap_persist received: id=328, key=4c5c212698292b98, at=75776, base=1124352, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(328) found, writing .r1.bin
+{"own": {"r": 1, "op": "-", "id": 318, "n": 97}}
+{"rank1_held": {"kept": 97, "kept_mib": 618, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "-", "id": 322, "n": 96}}
+{"rank1_held": {"kept": 96, "kept_mib": 612, "staged": 0, "staged_mib": 0}}
+{"own": {"r": 1, "op": "+", "id": 329, "n": 97}}
+[rank1-debug] snap_persist received: id=329, key=ce1f8f022727d28a, at=36864, base=1200128, dir=/home/joseyarashio/.cache/dsv41-nvme-imprint-1214/00000000564b5344
+[rank1-debug] kept.get(329) found, writing .r1.bin

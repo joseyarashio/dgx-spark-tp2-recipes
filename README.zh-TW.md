@@ -27,7 +27,7 @@
 - **模型：** DeepSeek-V4.1-Flash-1214，[nixlab EXL3 2.9bpw](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw) @ `307f7d7c`，Engram 用官方 1214 第 47/48 分片。
 - **引擎：** fork [joseyarashio/TensorFold](https://github.com/joseyarashio/TensorFold) branch `p23-recallfix` @ `5e2053e74a`（x3gm + Imprint 讀回修正）。
 - **Binary：** rank0 `tensorfold-native` sha256 `355bf51f…`（md5 `2534a882`）、rank1 `tf-dsv41-lanes` sha256 `725e765a…`（md5 `79a3e243`）；release [`dgx-spark-tp2-p26-recallfix`](https://github.com/joseyarashio/TensorFold/releases/tag/dgx-spark-tp2-p26-recallfix)。
-- **啟動：** `~/start-dsv41.sh`；`--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`，`TF_DS_X3GM=1`、`TF_DS_STREAMS=8`、`TF_FILL_CUT_IN=8192`。
+- **啟動：** `~/start-dsv41.sh`；`--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`，`TF_DS_X3GM=1`、`TF_DS_STREAMS=8`、`TF_FILL_CUT_IN=8192`；2026-12-26 起雙 rank 加 NCCL 瘦身（`NCCL_MAX_NCHANNELS=4`、`NCCL_BUFFSIZE=2097152`、`NCCL_PROTO=Simple`，配方 tag `v2b2-p26-nccltrim`）。
 - **服務名稱：** `DeepSeek-V4.1-Flash-1214-TF`、`DeepSeek-V4.1-Flash-TF`、`current`（port 8888；優先權代理 8889）。
 - **配方 tag：** [`v2b2-p26-recallfix`](https://github.com/joseyarashio/dgx-spark-tp2-recipes/releases/tag/v2b2-p26-recallfix)。
 
@@ -81,7 +81,8 @@
 
 | 版本 | 日期 | 變更 |
 | :--- | :--- | :--- |
-| **p26** `v2b2-p26-recallfix` | 2026-12-21 | Imprint 讀回修正（放置、rank1 狀態、回覆確認、fail closed、協定版本、DSKV v2）；上表全量回歸 |
+| **p26 + NCCL 瘦身** `v2b2-p26-nccltrim` | 2026-12-26 | 只改環境變數、binary 不變：NCCL 連線 128 → 8，每台閒置可用記憶體約 +1.6 GiB；見下方「NCCL 瘦身」 |
+| p26 `v2b2-p26-recallfix` | 2026-12-21 | Imprint 讀回修正（放置、rank1 狀態、回覆確認、fail closed、協定版本、DSKV v2）；上表全量回歸 |
 | p24-ack | 2026-12-20 | 第一版回覆確認（已取代） |
 | p22-x3gm | 2026-12-19 | prompt chunk 用 x3gm 專家（`TF_DS_X3GM=1`） |
 | p21 | 2026-12-15 | 模型 1017 → 1214（nixlab EXL3 2.9bpw） |
@@ -110,6 +111,33 @@ python3 benchmarks/compare_fullreg.py --json out.json p26=p26_fullreg_20261221_1
 - **[Plus-Ten](https://huggingface.co/Plus-Ten/DeepSeek-V4.1-Flash-1017-TensorFold-EXL3-2.9bpw)**：序列校準 2.9bpw 骨幹與 6-bit LM Head / MTP 草稿頭。
 - **[DeepSeek](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)**：官方開源檢查點與 43 層 FP32 路由偏置權重。
 - **[MiaAI-Lab](https://github.com/MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks)**：上游參考修補 Patch 0048 原生工具串流。
+
+## NCCL 瘦身（p26，2026-12-25/26）
+
+**狀態：** 2026-12-26 13:15 起服務中（雙 rank 各重啟一次，RestartCount 0）。binary 仍是 p26（md5 `2534a882` / `79a3e243`），唯一改動是 `scripts/rank0.sh`、`scripts/rank1.sh` 在 `exec` 前多 3 行 export。來源是 MiaAI-Lab 1214 配方 v1.5.2 的 `ENGINE_NCCL_TRIM`。配方 tag `v2b2-p26-nccltrim`。
+
+```
+export NCCL_MAX_NCHANNELS=4
+export NCCL_BUFFSIZE=2097152
+export NCCL_PROTO=Simple
+```
+
+**機制（實測）：** 每個 rank 的 NCCL `/dev/zero` 共享記憶體映射 149 → 29，RssShmem 1.23 → 0.14 GiB；各 rank 使用的 HCA 上 RDMA qp 98 → 8、mr 386 → 26、cq 69 → 9。SUnreclaim 只少約 0.035 GiB，閒置增益中約 0.45 GiB 尚未歸因。
+
+**證據**（每次執行前先 commit 門檻）：
+- 服務中 binary 的 ABCCBA（`results/memtrim_abccba_20261225_1358`，門檻 `gates/memtrim_stage1_predeclared_gates.md`）：NCCL 瘦身 KEEP_CANDIDATE（閒置可用記憶體 +1.62 / +1.59 GiB，A/A 0.04；各臂輸出指紋 5/5；冷 prefill、decode、容量通過）。第二項 malloc 門檻（`MALLOC_ARENA_MAX=2`、MMAP/TRIM 131072）NO_GAIN（heap −0.2 GiB，在 A/A 內），不採用。
+- 雙審查（`results/review_memtrim_nccl_20261226`）：Fable 5.2、Astra 6.3 皆 ADOPT_WITH_CONDITIONS，條件已寫入正式時段門檻。
+- 正式時段（`results/memtrim_prodwindow_20261226_1307`，門檻 `gates/memtrim_nccl_prodwindow_gates.md`，判定 **ADOPT**，未觸發回滾）。對照 `results/p26_fullreg_20261221_1925`（同流程、同 binary，各一次）：
+  - 切換前 → 切換後 60 秒閒置可用記憶體：Node1 4.89 → 6.80 GiB，Node2 6.80 → 8.44 GiB。
+  - 一小時場景可用記憶體最低／中位：Node1 4.38／4.90 GiB（對照 2.82／3.54），Node2 5.67／6.08 GiB（對照 3.85／4.55）；兩台 swap 增量 0（對照 Node1 +11.9 MiB）。
+  - 題庫 28/30（對照 28/30）、M2 23/28（23/28）、S1 工具 93/93、S5 看圖 54/54、S6 needle 10/10、S8 指紋 59/59；無 DSML 洩漏、無引擎錯誤。
+  - 冷 prefill 8K 中位 2445 tok/s、32K 2431 tok/s；長 prefill 切換前 → 後 64K 2441 → 2449、128K 2344 → 2342、250K 2181 → 2196 tok/s。兩條 RoCE 線流量平均。
+  - decode gate：第一次 C2 110.09 低於 111.36（其他項通過），重跑通過（greedy 88.1、MTP 0.737、C2 118.2、C4 148.7、C8 156.0）。對照組第一次 C2 也只有 107.0，屬已知 C2 波動，未歸因到本改動。
+  - 崩潰、rank 重啟、OOM 皆 0；無 `NCCL WARN`。
+
+**限制：** 正式時段數字都是單次對單次。主負載完成數較高（639 vs 562）與 TTFT 較低未歸因到瘦身。一小時後 Node1 heap 0.97 → 1.84 GiB、Node2 heap 0.27 → 1.40 GiB（收尾可用記憶體 4.86／5.89 GiB，仍比對照收尾高約 1.6 GiB）；是否屬正常工作集成長由 24 小時唯讀快照確認。負載中 ≥2350 MHz 時間 72.7 %（對照 81.7 %），未歸因。
+
+**回滾：** Node1 `rank0.sh.bak.before-memtrim-nccl`、Node2 `rank1.sh.bak.before-memtrim-nccl`（或刪掉這 3 行 export），再跑 `~/start-dsv41.sh`。
 
 ## Engram token map 修正與解碼門檻（2026-11-11）
 

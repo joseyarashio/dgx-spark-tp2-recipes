@@ -184,6 +184,12 @@ def run(require_reboot=True):
     _, genv = sh("docker inspect dsv41-rank0 --format '{{range .Config.Env}}{{println .}}{{end}}' | grep -E '^(TF_RDMA|NCCL_IB)_GID_INDEX='")
     add("RoCE v2 GID index 雙機一致且為服務所用", gi1.isdigit() and gi1 == gi2 and genv.split() == [f"TF_RDMA_GID_INDEX={gi1}", f"NCCL_IB_GID_INDEX={gi1}"],
         f"N1={gi1} N2={gi2} rank0 env={genv.split()}")
+    # 5a3. NCCL trim (v2b2-p26-nccltrim, 2026-12-26): both serving processes carry the three exports from rank{0,1}.sh
+    nccl_want = ["NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]
+    nccl_cmd = "tr '\\\\0' '\\\\n' < /proc/1/environ | grep -E '^NCCL_(MAX_NCHANNELS|BUFFSIZE|PROTO)=' | sort"
+    _, ne1 = sh(f"docker exec dsv41-rank0 sh -c \"{nccl_cmd}\"")
+    _, ne2 = n2(f"docker exec dsv41-rank1 sh -c \"{nccl_cmd}\"")
+    add("NCCL 瘦身環境變數雙 rank 生效", ne1.split() == nccl_want and ne2.split() == nccl_want, f"rank0={ne1.split()} rank1={ne2.split()}")
     _, gl = sh(f"tail -n 1 {HOME}/.cache/ms_dtc_governor.log")
     _, clk1 = sh("nvidia-smi --query-gpu=clocks.gr,temperature.gpu --format=csv,noheader,nounits")
     _, clk2 = n2("nvidia-smi --query-gpu=clocks.gr,temperature.gpu --format=csv,noheader,nounits")

@@ -1,0 +1,92 @@
+{
+ "verdict": "ADOPT",
+ "fails": [],
+ "rollback": null,
+ "checks": {
+  "bank": true,
+  "M2": true,
+  "S1_tool_ok": true,
+  "S5": true,
+  "S6": true,
+  "main_completed": true,
+  "P0_ttft_p50": true,
+  "S3a_ttft_p50": true,
+  "mem_n1": true,
+  "mem_n2": true,
+  "cold_8k": true,
+  "cold_32k": true,
+  "long_64K": true,
+  "long_128K": true,
+  "long_250K": true,
+  "decode": true,
+  "tail_rssshmem": true,
+  "rails": true
+ },
+ "notes": [
+  "bank: window 28/30 ref 28/30",
+  "M2: window 23/28 ref 23/28",
+  "S1_tool_ok: window 93/93 ref 102/102",
+  "S5: window 54/54 ref 50/50",
+  "S6: window 10/10 ref 10/10",
+  "main_completed: window 639 ref 562",
+  "P0_ttft_p50: window 1.646 ref 1.873",
+  "S3a_ttft_p50: window 0.243 ref 0.507",
+  "scenario mem n1: window min 4.384 median 4.902 | ref min 2.824 median 3.537",
+  "scenario mem n2: window min 5.665 median 6.077 | ref min 3.853 median 4.551",
+  "cold reps {'8k': {'n': 5, 'median': 2445.1, 'min': 2374.7, 'max': 2456.9}, '32k': {'n': 3, 'median': 2430.6, 'min': 2425.6, 'max': 2434.5}}",
+  "long cold 64K: pre [2444.6, 2437.8] post [2432.6, 2466.2] ratio 1.003",
+  "long cold 128K: pre [2345.4, 2342.8] post [2349.3, 2335.4] ratio 0.999",
+  "long cold 250K: pre [2192.3, 2168.8] post [2172.9, 2218.7] ratio 1.007",
+  "decode {'sweep_greedy_tps': 88.1, 'sweep_mtp_accept': 0.7373, 'c2_agg': 118.19, 'c4_agg': 148.74, 'c8_agg': 156.04} verdict pass streams_ok True below []",
+  "tail snapshot n1 MemAvailable 4.861 RssShmem 0.136 heap 1.839 | n2 5.89 0.136 1.401",
+  "P0->P2 n1: MemAvailable 4.894 -> 6.8, RssShmem 1.229 -> 0.135, zero_maps 149 -> 29, SUnreclaim 1.225 -> 1.19, rdma {'rocep1s0f0': {'cq': 69, 'qp': 98, 'mr': 386}, 'rocep1s0f1': {'cq': 3, 'qp': 1, 'mr': 0}, 'roceP2p1s0f0': {'cq': 69, 'qp': 98, 'mr': 386}, 'roceP2p1s0f1': {'cq': 3, 'qp': 1, 'mr': 0}} -> {'rocep1s0f0': {'cq': 9, 'qp': 8, 'mr': 26}, 'rocep1s0f1': {'cq': 3, 'qp': 1, 'mr': 0}, 'roceP2p1s0f0': {'cq': 9, 'qp': 8, 'mr': 26}, 'roceP2p1s0f1': {'cq': 3, 'qp': 1, 'mr': 0}}",
+  "P0->P2 n2: MemAvailable 6.802 -> 8.44, RssShmem 1.229 -> 0.136, zero_maps 149 -> 29, SUnreclaim 1.178 -> 1.144, rdma {'rocep1s0f0': {'cq': 3, 'qp': 1, 'mr': 0}, 'rocep1s0f1': {'cq': 69, 'qp': 98, 'mr': 386}, 'roceP2p1s0f0': {'cq': 3, 'qp': 1, 'mr': 0}, 'roceP2p1s0f1': {'cq': 69, 'qp': 98, 'mr': 386}} -> {'rocep1s0f0': {'cq': 3, 'qp': 1, 'mr': 0}, 'rocep1s0f1': {'cq': 9, 'qp': 8, 'mr': 26}, 'roceP2p1s0f0': {'cq': 3, 'qp': 1, 'mr': 0}, 'roceP2p1s0f1': {'cq': 9, 'qp': 8, 'mr': 26}}",
+  "rail xmit growth over cold reps (4-byte words) {'n1:rocep1s0f0': 32621954466, 'n1:roceP2p1s0f0': 32619647621, 'n2:rocep1s0f1': 32621957643, 'n2:roceP2p1s0f1': 32619649108}"
+ ],
+ "window": {
+  "bank": "28/30",
+  "M2": "23/28",
+  "S1_tool_ok": "93/93",
+  "S5": "54/54",
+  "S6": "10/10",
+  "main_completed": 639,
+  "P0_ttft_p50": 1.646,
+  "S3a_ttft_p50": 0.243,
+  "mem": {
+   "n1": {
+    "n": 2955,
+    "min": 4.384,
+    "median": 4.902
+   },
+   "n2": {
+    "n": 2954,
+    "min": 5.665,
+    "median": 6.077
+   }
+  },
+  "abort": []
+ },
+ "reference": {
+  "bank": "28/30",
+  "M2": "23/28",
+  "S1_tool_ok": "102/102",
+  "S5": "50/50",
+  "S6": "10/10",
+  "main_completed": 562,
+  "P0_ttft_p50": 1.873,
+  "S3a_ttft_p50": 0.507,
+  "mem": {
+   "n1": {
+    "n": 3048,
+    "min": 2.824,
+    "median": 3.537
+   },
+   "n2": {
+    "n": 3047,
+    "min": 3.853,
+    "median": 4.551
+   }
+  },
+  "abort": []
+ }
+}
