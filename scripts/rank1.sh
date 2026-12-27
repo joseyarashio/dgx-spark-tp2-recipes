@@ -3,6 +3,7 @@ set -euo pipefail
 export TF_DS_PROMPT_ALIAS=1
 export TF_DS_STREAMS=8
 export TF_DS_X3GM=1  # round3 x3gm (rank1 runs prompt chunks too: same env on both ranks)
+export MALLOC_ARENA_MAX=4  # parity with rank0 (glibc per-thread arena cap)
 export NCCL_MAX_NCHANNELS=4  # memtrim stage 1 (MiaAI v1.5.2 ENGINE_NCCL_TRIM): 128 -> 29 NCCL shm maps, +1.6 GiB a node
 export NCCL_BUFFSIZE=2097152
 export NCCL_PROTO=Simple
