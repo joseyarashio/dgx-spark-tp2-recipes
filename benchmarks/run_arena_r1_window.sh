@@ -41,16 +41,19 @@ print(sum(ok))
 EOF
 }
 # served pair = v2b2-p26-nccltrim (rank0 c7e0a4d2, rank1 18117a61 = rank1.sh.bak.before-arena); candidate rank1 = 4ac075c6
+# candidate comes from the recipes repo (commit 7b5c333); the live rank1.sh may be either version before P1
 cp -p "$R0" "$TOP/rank0.sh.served"; $SSH $W "cat $R1.bak.before-arena" < /dev/null > "$TOP/rank1.sh.served"
-$SSH $W "cat $R1" < /dev/null > "$TOP/rank1.sh.arena"; cp -p "$TOP/rank0.sh.served" "$TOP/rank0.sh.arena"
+cp $H/dgx-spark-tp2-recipes/scripts/rank1.sh "$TOP/rank1.sh.arena"; cp -p "$TOP/rank0.sh.served" "$TOP/rank0.sh.arena"
 [ "$(md5sum < $TOP/rank0.sh.served | cut -c1-8)" = c7e0a4d2 ] && [ "$(md5sum < $TOP/rank1.sh.served | cut -c1-8)" = 18117a61 ] \
-  && [ "$(md5sum < $TOP/rank1.sh.arena | cut -c1-8)" = 4ac075c6 ] && [ "$(md5sum < $R1 | cut -c1-8)" = 4ac075c6 ] \
+  && [ "$(md5sum < $TOP/rank1.sh.arena | cut -c1-8)" = 4ac075c6 ] \
   || { echo "ABORT: scripts differ from served nccltrim pair / candidate 4ac075c6" >> "$TOP/runner.log"; exit 1; }
+# 2026-12-27 first window: rank1.sh (rewritten 15:53 outside the runner) had mode 0664; the container exits 126
+# "Permission denied" -> start failed -> rollback. put() now sets 0775 and checks test -x on node 2.
 d=$(diff "$TOP/rank1.sh.served" "$TOP/rank1.sh.arena"); echo "$d" > "$TOP/rank1.diff"
 [ "$(echo "$d" | grep -c '^>')" = 1 ] && [ "$(echo "$d" | grep -c '^<')" = 0 ] && echo "$d" | grep -q '^> export MALLOC_ARENA_MAX=4 ' && bash -n "$TOP/rank1.sh.arena" \
   || { echo "ABORT: rank1 diff not the one MALLOC_ARENA_MAX export" >> "$TOP/runner.log"; exit 1; }
 scp -q $B/memtrim_snapshot.py $B/arena_probe.py $W:/home/joseyarashio/ || exit 1
-put() { cat "$TOP/rank1.sh.$1" | $SSH $W "cat > $R1"; cp "$TOP/rank1.sh.$1" "$R1"; bash -n "$R0" && $SSH $W "bash -n $R1" < /dev/null \
+put() { cat "$TOP/rank1.sh.$1" | $SSH $W "cat > $R1 && chmod 0775 $R1"; cp "$TOP/rank1.sh.$1" "$R1"; chmod 0775 "$R1"; bash -n "$R0" && $SSH $W "bash -n $R1 && test -x $R1" < /dev/null \
   && [ "$($SSH $W "md5sum < $R1" < /dev/null | cut -c1-8)" = "$(md5sum < $TOP/rank1.sh.$1 | cut -c1-8)" ] && [ "$(md5sum < $R0 | cut -c1-8)" = c7e0a4d2 ]; }
 restart() {
   $H/start-dsv41.sh > "$1" 2>&1 < /dev/null; local rc=$?
