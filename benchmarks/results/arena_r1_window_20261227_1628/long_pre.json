@@ -1,0 +1,83 @@
+{
+ "label": "pre",
+ "time": "2026-12-27 16:29:49",
+ "runs": [
+  {
+   "prompt_tokens": 64459,
+   "cached_tokens": 0,
+   "prefill_s": 27.307148587,
+   "wall_s": 27.354,
+   "tok_s": 2360.5,
+   "size": 64000,
+   "rep": 0
+  },
+  {
+   "prompt_tokens": 64458,
+   "cached_tokens": 0,
+   "prefill_s": 27.01516646,
+   "wall_s": 27.061,
+   "tok_s": 2386.0,
+   "size": 64000,
+   "rep": 1
+  },
+  {
+   "prompt_tokens": 129933,
+   "cached_tokens": 0,
+   "prefill_s": 56.44704436,
+   "wall_s": 56.541,
+   "tok_s": 2301.9,
+   "size": 128000,
+   "rep": 0
+  },
+  {
+   "prompt_tokens": 129929,
+   "cached_tokens": 0,
+   "prefill_s": 57.186847343,
+   "wall_s": 57.286,
+   "tok_s": 2272.0,
+   "size": 128000,
+   "rep": 1
+  },
+  {
+   "prompt_tokens": 254741,
+   "cached_tokens": 0,
+   "prefill_s": 117.600367623,
+   "wall_s": 117.791,
+   "tok_s": 2166.2,
+   "size": 250000,
+   "rep": 0
+  },
+  {
+   "prompt_tokens": 254737,
+   "cached_tokens": 0,
+   "prefill_s": 114.512263708,
+   "wall_s": 114.71,
+   "tok_s": 2224.5,
+   "size": 250000,
+   "rep": 1
+  }
+ ],
+ "by_size": {
+  "64K": {
+   "tok_s": [
+    2360.5,
+    2386.0
+   ],
+   "mean": 2373.2
+  },
+  "128K": {
+   "tok_s": [
+    2301.9,
+    2272.0
+   ],
+   "mean": 2286.9
+  },
+  "250K": {
+   "tok_s": [
+    2166.2,
+    2224.5
+   ],
+   "mean": 2195.3
+  }
+ }
+}

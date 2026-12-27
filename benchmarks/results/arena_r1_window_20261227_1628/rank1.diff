@@ -1,0 +1,2 @@
+5a6
+> export MALLOC_ARENA_MAX=4  # parity with rank0 (glibc per-thread arena cap)

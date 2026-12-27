@@ -1,0 +1,31 @@
+2026-12-27 16:28:48 === rank1 MALLOC_ARENA_MAX window start; gates 5ca25e4 2026-12-27 16:05:31 +0800; n1 6.49 GiB, n2 8.39 GiB ===
+QUIET 30s at 16:29:16
+2026-12-27 16:29:17 P0 snapshot {"n1": {"MemAvailable": 6.414, "Shmem": 0.137, "AnonPages": 3.434, "Cached": 4.852, "SwapUsed": 1.025, "Slab": 1.364, "SUnreclaim": 1.187, "PageTables": 0.037, "rdma": {"rocep1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "rocep1s0f1": {"cq": 3, "qp": 1, "mr": 0}, "roceP2p1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "roceP2p1s0f1": {"cq": 3, "qp": 1, "mr": 0}}, "VmRSS": 2.28, "RssAnon": 1.922, "RssShmem": 0.136, "heap": 0.98, "zero_rss": 0.104, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=4", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}, "n2": {"MemAvailable": 8.356, "Shmem": 0.19, "An
+2026-12-27 16:29:21 A0 exact rc=0 greedy_chat_nothink 200 stop c3ad3e5253a0 greedy_code_nothink 200 stop a5c88d7bef40 greedy_think 200 stop 37b7b4308cd3 sampled_seed_nothink 200 stop e1b812065df7 greedy_tools 200 tool_calls 4d0e81d04e86 
+QUIET 30s at 16:29:49
+2026-12-27 16:36:30 P0 long cold rc=0 SUMMARY {"64K": 2373.2, "128K": 2286.9, "250K": 2195.3}
+QUIET 30s at 16:36:59
+2026-12-27 16:37:54 P1 live 2534a882/79a3e243; n1 6.52 GiB, n2 8.55 GiB
+2026-12-27 16:38:56 P2 snapshot {"n1": {"MemAvailable": 6.77, "Shmem": 0.137, "AnonPages": 3.179, "Cached": 4.815, "SwapUsed": 1.025, "Slab": 1.363, "SUnreclaim": 1.19, "PageTables": 0.037, "rdma": {"rocep1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "rocep1s0f1": {"cq": 3, "qp": 1, "mr": 0}, "roceP2p1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "roceP2p1s0f1": {"cq": 3, "qp": 1, "mr": 0}}, "VmRSS": 2.069, "RssAnon": 1.705, "RssShmem": 0.135, "heap": 0.969, "zero_rss": 0.104, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=4", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}, "n2": {"MemAvailable": 8.614, "Shmem": 0.19, "AnonPages": 1.721, "Cached": 5.736, "SwapUsed": 1.089, "Slab": 1.251, "SUnreclaim": 1.144, "PageTables
+2026-12-27 16:38:56 P2 learn-dir match 1; checks: ok
+QUIET 30s at 16:39:25
+2026-12-27 16:39:29 P3 exactness vs A0: 5/5
+2026-12-27 16:39:37 P3 vision answers 4/4
+2026-12-27 16:41:48 P3 cold rc=0 SUMMARY {"8k": {"n": 5, "median": 2375.1, "min": 2218.0, "max": 2454.7}, "32k": {"n": 3, "median": 2471.2, "min": 2434.5, "max": 2472.7}}; rails {"t": 1798360777, "n1": {"rocep1s0f0": 35591610410027, "roceP2p1s0f0": 35403186759070}, "n2": {"rocep1s0f1": 34927340922848, "roceP2p1s0f1": 34871828786670}} {"t": 1798360908, "n1": {"rocep1s0f0": 35624230950246, "roceP2p1s0f0": 35435804993474}, "n2": {"rocep1s0f1": 34959961465578, "roceP2p1s0f1": 34904447019788}} 
+QUIET 30s at 16:42:17
+2026-12-27 16:48:50 P3 long cold rc=0 SUMMARY {"64K": 2452.8, "128K": 2354.1, "250K": 2216.0}
+2026-12-27 16:53:51 idle 5 min done; n1 6.08 GiB, n2 8.22 GiB
+2026-12-27 17:45:40 scenario rc=0 ([17:45:39 + 51.8m] run_done {"elapsed_min": 51.8, "abort": []}); n1 5.16 GiB, n2 6.50 GiB
+2026-12-27 17:45:40 summary rc=0
+2026-12-27 17:45:41 hour checks: ok; crash/restart/OOM (r0 r1 rc0 rc1 oom1 oom2): 0 0 0 0 0 0
+2026-12-27 17:49:39 decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 88.52, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 81.72, "sweep_greedy_max": 97.06, "c2_agg": 117.33, "c2_streams_ok": true, "c4_agg": 143.72, "c4_streams_ok": true, "c8_agg": 157.64, "c8_streams_ok": true, "checks": {"sweep_gree)
+2026-12-27 17:59:40 idle tail end: n1 5.17 GiB, n2 6.49 GiB
+2026-12-27 17:59:41 tail snapshot {"n1": {"MemAvailable": 5.175, "Shmem": 0.136, "AnonPages": 4.276, "Cached": 2.892, "SwapUsed": 1.041, "Slab": 1.386, "SUnreclaim": 1.201, "PageTables": 0.04, "rdma": {"rocep1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "rocep1s0f1": {"cq": 3, "qp": 1, "mr": 0}, "roceP2p1s0f0": {"cq": 9, "qp": 8, "mr": 26}, "roceP2p1s0f1": {"cq": 3, "qp": 1, "mr": 0}}, "VmRSS": 3.222, "RssAnon": 2.863, "RssShmem": 0.136, "heap": 1.934, "zero_rss": 0.104, "zero_maps": 29, "env": ["MALLOC_ARENA_MAX=4", "NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]}, "n2": {"MemAvailable": 6.491, "Shmem": 0.19, "A
+2026-12-27 17:59:42 final crash/restart/OOM: 0 0 0 0 0 0
+2026-12-27 17:59:42 === window done; rank1 MALLOC_ARENA_MAX=4 left serving ===
+2026-12-27 17:59:43 verdict rc=0 HOLD_NO_GAIN []
+2026-12-27 17:59:44 serving: rank0.sh md5 c7e0a4d2 (c7e0a4d2); rank1.sh 4ac075c6 (served 18117a61 / arena 4ac075c6); live 2534a882/79a3e243; n1 5.19 GiB, n2 6.54 GiB
+2026-12-27 17:59:44 === runner exit ===
+Triggered job: rank1 MALLOC_ARENA_MAX 正式時段結論 (25387d2a51a3)
+  Next run: 2026-12-28T16:05:59.799009+08:00
+  Ran now: succeeded.

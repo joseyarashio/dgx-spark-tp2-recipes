@@ -1,0 +1,7 @@
+[post] 64K rep0: pt=64459 cached=0 pf_s=26.511774672 -> 2431.3 tok/s
+[post] 64K rep1: pt=64457 cached=0 pf_s=26.051270902 -> 2474.2 tok/s
+[post] 128K rep0: pt=129934 cached=0 pf_s=55.023886788 -> 2361.4 tok/s
+[post] 128K rep1: pt=129932 cached=0 pf_s=55.369077955 -> 2346.7 tok/s
+[post] 250K rep0: pt=254745 cached=0 pf_s=115.596599333 -> 2203.7 tok/s
+[post] 250K rep1: pt=254740 cached=0 pf_s=114.321922015 -> 2228.3 tok/s
+SUMMARY {"64K": 2452.8, "128K": 2354.1, "250K": 2216.0}

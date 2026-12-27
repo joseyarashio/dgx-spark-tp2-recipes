@@ -1,0 +1,138 @@
+{
+ "summary": {
+  "8k": {
+   "n": 5,
+   "median": 2375.1,
+   "min": 2218.0,
+   "max": 2454.7
+  },
+  "32k": {
+   "n": 3,
+   "median": 2471.2,
+   "min": 2434.5,
+   "max": 2472.7
+  }
+ },
+ "rows": [
+  {
+   "size": "8k",
+   "rep": 0,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 6.139572727,
+   "tok_s": 2375.1,
+   "cached": 0,
+   "clk": [
+    2392,
+    2385
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 6.1536
+  },
+  {
+   "size": "8k",
+   "rep": 1,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 6.125058408,
+   "tok_s": 2380.7,
+   "cached": 0,
+   "clk": [
+    2392,
+    2379
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 6.1377
+  },
+  {
+   "size": "8k",
+   "rep": 2,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 6.487448434,
+   "tok_s": 2247.7,
+   "cached": 0,
+   "clk": [
+    2392,
+    2385
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 6.4985
+  },
+  {
+   "size": "8k",
+   "rep": 3,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 6.574446746,
+   "tok_s": 2218.0,
+   "cached": 0,
+   "clk": [
+    2392,
+    2385
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 6.5852
+  },
+  {
+   "size": "8k",
+   "rep": 4,
+   "status": 200,
+   "prompt_tokens": 14582,
+   "prefill_seconds": 5.940452342,
+   "tok_s": 2454.7,
+   "cached": 0,
+   "clk": [
+    2392,
+    2379
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 5.9516
+  },
+  {
+   "size": "32k",
+   "rep": 0,
+   "status": 200,
+   "prompt_tokens": 59018,
+   "prefill_seconds": 23.867454861,
+   "tok_s": 2472.7,
+   "cached": 0,
+   "clk": [
+    2392,
+    2372
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 23.912
+  },
+  {
+   "size": "32k",
+   "rep": 1,
+   "status": 200,
+   "prompt_tokens": 59018,
+   "prefill_seconds": 24.242712506,
+   "tok_s": 2434.5,
+   "cached": 0,
+   "clk": [
+    2392,
+    2372
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 24.2874
+  },
+  {
+   "size": "32k",
+   "rep": 2,
+   "status": 200,
+   "prompt_tokens": 59018,
+   "prefill_seconds": 23.882391943,
+   "tok_s": 2471.2,
+   "cached": 0,
+   "clk": [
+    2385,
+    2372
+   ],
+   "waited_idle_s": 0.0,
+   "ttft": 23.9235
+  }
+ ]
+}

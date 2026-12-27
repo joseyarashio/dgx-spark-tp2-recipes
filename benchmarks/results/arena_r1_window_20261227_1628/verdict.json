@@ -1,0 +1,101 @@
+{
+ "verdict": "HOLD_NO_GAIN",
+ "fails": [],
+ "memory": "NEUTRAL",
+ "memory_checks": {
+  "scen_cost": false,
+  "scen_gain": true,
+  "tail_cost": false,
+  "tail_gain": false
+ },
+ "rollback": null,
+ "checks": {
+  "bank": true,
+  "M2": true,
+  "S1_tool_ok": true,
+  "S5": true,
+  "S6": true,
+  "main_completed": true,
+  "P0_ttft_p50": true,
+  "S3a_ttft_p50": true,
+  "cold_8k": true,
+  "cold_32k": true,
+  "long_64K": true,
+  "long_128K": true,
+  "long_250K": true,
+  "decode": true,
+  "tail_rssshmem": true,
+  "mechanism_arenas_n2": true,
+  "rails": true
+ },
+ "notes": [
+  "bank: window 28/30 ref 28/30",
+  "M2: window 23/28 ref 23/28",
+  "S1_tool_ok: window 106/106 ref 93/93",
+  "S5: window 68/68 ref 54/54",
+  "S6: window 7/8 ref 10/10",
+  "main_completed: window 683 ref 639",
+  "P0_ttft_p50: window 1.77 ref 1.646",
+  "S3a_ttft_p50: window 0.265 ref 0.243",
+  "scenario mem n1: window min 4.397 median 4.984 | ref min 4.384 median 4.902",
+  "scenario mem n2: window min 5.739 median 6.433 | ref min 5.665 median 6.077",
+  "cold reps {'8k': {'n': 5, 'median': 2375.1, 'min': 2218.0, 'max': 2454.7}, '32k': {'n': 3, 'median': 2471.2, 'min': 2434.5, 'max': 2472.7}}",
+  "long cold 64K: pre [2360.5, 2386.0] post [2431.3, 2474.2] ratio 1.033",
+  "long cold 128K: pre [2301.9, 2272.0] post [2361.4, 2346.7] ratio 1.029",
+  "long cold 250K: pre [2166.2, 2224.5] post [2203.7, 2228.3] ratio 1.009",
+  "decode {'sweep_greedy_tps': 88.52, 'sweep_mtp_accept': 0.7373, 'c2_agg': 117.33, 'c4_agg': 143.72, 'c8_agg': 157.64} verdict pass streams_ok True below []",
+  "tail arena probe n1 {'pid': 1946459, 'threads': 81, 'heap_mib': 1980.8, 'arenas': 3, 'arena_rss_mib': 66.3, 'env': ['MALLOC_ARENA_MAX=4']} | n2 {'pid': 163948, 'threads': 76, 'heap_mib': 1405.8, 'arenas': 3, 'arena_rss_mib': 7.1, 'env': ['MALLOC_ARENA_MAX=4']}",
+  "tail rank1 heap 1.373 vs ref tail 1.401; n2 MemAvailable 6.491 vs ref 5.89; n1 heap 1.934 vs ref 1.839",
+  "tail snapshot n1 MemAvailable 5.175 RssShmem 0.136 heap 1.934 | n2 6.491 0.136 1.373",
+  "P0->P2 arena n2: {'pid': 4105745, 'threads': 76, 'heap_mib': 348.6, 'arenas': 8, 'arena_rss_mib': 5.1, 'env': []} -> {'pid': 163948, 'threads': 76, 'heap_mib': 147.1, 'arenas': 3, 'arena_rss_mib': 4.4, 'env': ['MALLOC_ARENA_MAX=4']}; heap n2 0.34 -> 0.144",
+  "P0->P2 n1: MemAvailable 6.414 -> 6.77, RssShmem 0.136 -> 0.135, zero_maps 29 -> 29, SUnreclaim 1.187 -> 1.19, rdma {'rocep1s0f0': {'cq': 9, 'qp': 8, 'mr': 26}, 'rocep1s0f1': {'cq': 3, 'qp': 1, 'mr': 0}, 'roceP2p1s0f0': {'cq': 9, 'qp': 8, 'mr': 26}, 'roceP2p1s0f1': {'cq': 3, 'qp': 1, 'mr': 0}} -> {'rocep1s0f0': {'cq': 9, 'qp': 8, 'mr': 26}, 'rocep1s0f1': {'cq': 3, 'qp': 1, 'mr': 0}, 'roceP2p1s0f0': {'cq': 9, 'qp': 8, 'mr': 26}, 'roceP2p1s0f1': {'cq': 3, 'qp': 1, 'mr': 0}}",
+  "P0->P2 n2: MemAvailable 8.356 -> 8.614, RssShmem 0.136 -> 0.135, zero_maps 29 -> 29, SUnreclaim 1.144 -> 1.144, rdma {'rocep1s0f0': {'cq': 3, 'qp': 1, 'mr': 0}, 'rocep1s0f1': {'cq': 9, 'qp': 8, 'mr': 26}, 'roceP2p1s0f0': {'cq': 3, 'qp': 1, 'mr': 0}, 'roceP2p1s0f1': {'cq': 9, 'qp': 8, 'mr': 26}} -> {'rocep1s0f0': {'cq': 3, 'qp': 1, 'mr': 0}, 'rocep1s0f1': {'cq': 9, 'qp': 8, 'mr': 26}, 'roceP2p1s0f0': {'cq': 3, 'qp': 1, 'mr': 0}, 'roceP2p1s0f1': {'cq': 9, 'qp': 8, 'mr': 26}}",
+  "rail xmit growth over cold reps (4-byte words) {'n1:rocep1s0f0': 32620540219, 'n1:roceP2p1s0f0': 32618234404, 'n2:rocep1s0f1': 32620542730, 'n2:roceP2p1s0f1': 32618233118}"
+ ],
+ "window": {
+  "bank": "28/30",
+  "M2": "23/28",
+  "S1_tool_ok": "106/106",
+  "S5": "68/68",
+  "S6": "7/8",
+  "main_completed": 683,
+  "P0_ttft_p50": 1.77,
+  "S3a_ttft_p50": 0.265,
+  "mem": {
+   "n1": {
+    "n": 3108,
+    "min": 4.397,
+    "median": 4.984
+   },
+   "n2": {
+    "n": 3107,
+    "min": 5.739,
+    "median": 6.433
+   }
+  },
+  "abort": []
+ },
+ "reference": {
+  "bank": "28/30",
+  "M2": "23/28",
+  "S1_tool_ok": "93/93",
+  "S5": "54/54",
+  "S6": "10/10",
+  "main_completed": 639,
+  "P0_ttft_p50": 1.646,
+  "S3a_ttft_p50": 0.243,
+  "mem": {
+   "n1": {
+    "n": 2955,
+    "min": 4.384,
+    "median": 4.902
+   },
+   "n2": {
+    "n": 2954,
+    "min": 5.665,
+    "median": 6.077
+   }
+  },
+  "abort": []
+ }
+}
