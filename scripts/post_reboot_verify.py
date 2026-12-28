@@ -182,7 +182,7 @@ def run(require_reboot=True):
     gid_py = f"{LOGS}/roce_gid.py"
     _, gi1 = sh(f"python3 {gid_py} rocep1s0f0,roceP2p1s0f0"); _, gi2 = n2(f"python3 {gid_py} rocep1s0f1,roceP2p1s0f1")
     _, genv = sh("docker inspect dsv41-rank0 --format '{{range .Config.Env}}{{println .}}{{end}}' | grep -E '^(TF_RDMA|NCCL_IB)_GID_INDEX='")
-    add("RoCE v2 GID index 雙機一致且為服務所用", gi1.isdigit() and gi1 == gi2 and genv.split() == [f"TF_RDMA_GID_INDEX={gi1}", f"NCCL_IB_GID_INDEX={gi1}"],
+    add("RoCE v2 GID index 雙機一致且為服務所用", gi1.isdigit() and gi1 == gi2 and sorted(genv.split()) == sorted([f"TF_RDMA_GID_INDEX={gi1}", f"NCCL_IB_GID_INDEX={gi1}"]),
         f"N1={gi1} N2={gi2} rank0 env={genv.split()}")
     # 5a3. NCCL trim (v2b2-p26-nccltrim, 2026-12-26): both serving processes carry the three exports from rank{0,1}.sh
     nccl_want = ["NCCL_BUFFSIZE=2097152", "NCCL_MAX_NCHANNELS=4", "NCCL_PROTO=Simple"]
