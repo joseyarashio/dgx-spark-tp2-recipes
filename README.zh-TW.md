@@ -27,7 +27,7 @@
 - **模型：** DeepSeek-V4.1-Flash-1214，[nixlab EXL3 2.9bpw](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw) @ `307f7d7c`，Engram 用官方 1214 第 47/48 分片。
 - **引擎：** fork [joseyarashio/TensorFold](https://github.com/joseyarashio/TensorFold) branch `p23-recallfix` @ `5e2053e74a`（x3gm + Imprint 讀回修正）。
 - **Binary：** rank0 `tensorfold-native` sha256 `355bf51f…`（md5 `2534a882`）、rank1 `tf-dsv41-lanes` sha256 `725e765a…`（md5 `79a3e243`）；release [`dgx-spark-tp2-p26-recallfix`](https://github.com/joseyarashio/TensorFold/releases/tag/dgx-spark-tp2-p26-recallfix)。
-- **啟動：** `~/start-dsv41.sh`；`--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`，`TF_DS_X3GM=1`、`TF_DS_STREAMS=8`、`TF_FILL_CUT_IN=8192`；2026-12-26 起雙 rank 加 NCCL 瘦身（`NCCL_MAX_NCHANNELS=4`、`NCCL_BUFFSIZE=2097152`、`NCCL_PROTO=Simple`，配方 tag `v2b2-p26-nccltrim`）。
+- **啟動：** `~/start-dsv41.sh`；`--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`，`TF_DS_X3GM=1`、`TF_DS_STREAMS=8`、`TF_FILL_CUT_IN=8192`；2026-12-26 起雙 rank 加 NCCL 瘦身（`NCCL_MAX_NCHANNELS=4`、`NCCL_BUFFSIZE=2097152`、`NCCL_PROTO=Simple`，配方 tag `v2b2-p26-nccltrim`）；雙 rank 皆 `MALLOC_ARENA_MAX=4`（rank1 自 2026-12-27 起，見下方「rank1 MALLOC_ARENA_MAX=4」）。
 - **服務名稱：** `DeepSeek-V4.1-Flash-1214-TF`、`DeepSeek-V4.1-Flash-TF`、`current`（port 8888；優先權代理 8889）。
 - **配方 tag：** [`v2b2-p26-recallfix`](https://github.com/joseyarashio/dgx-spark-tp2-recipes/releases/tag/v2b2-p26-recallfix)。
 
@@ -111,6 +111,23 @@ python3 benchmarks/compare_fullreg.py --json out.json p26=p26_fullreg_20261221_1
 - **[Plus-Ten](https://huggingface.co/Plus-Ten/DeepSeek-V4.1-Flash-1017-TensorFold-EXL3-2.9bpw)**：序列校準 2.9bpw 骨幹與 6-bit LM Head / MTP 草稿頭。
 - **[DeepSeek](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)**：官方開源檢查點與 43 層 FP32 路由偏置權重。
 - **[MiaAI-Lab](https://github.com/MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks)**：上游參考修補 Patch 0048 原生工具串流。
+
+## rank1 MALLOC_ARENA_MAX=4（2026-12-27）
+
+**狀態：** 2026-12-27 16:37 起服務中（rank1 重啟一次，RestartCount 0）。binary 仍是 p26，唯一改動是 `scripts/rank1.sh` 多一行 `export MALLOC_ARENA_MAX=4`（commit `7b5c333`），讓 rank1 跟 rank0 設定一致。判定 **HOLD_NO_GAIN**（所有門檻通過、記憶體中性），擁有者決定保留（commit `92a8cba`）。
+
+**機制（Node2 rank1 實測）：** 非主 glibc arena 8 → 3 塊（RSS 5.1 → 4.4 MiB）。這個設定管不到主 `[heap]`：一小時負載中仍從 0.147 漲到 1.406 GiB（對照收尾 1.401 GiB）。預期收益本來就只有幾 MiB，這階段記錄的是實測的「無收益」。
+
+**證據**（`results/arena_r1_window_20261227_1628`，門檻在執行前已 commit 於 `5ca25e4`；對照 `results/memtrim_prodwindow_20261226_1307`，各一次）：
+- 場景可用記憶體最低／中位：Node1 4.40／4.98 GiB（對照 4.38／4.90），Node2 5.74／6.43 GiB（對照 5.67／6.08）。收尾：rank1 heap 1.373 GiB（對照 1.401），Node2 可用記憶體 6.49 GiB（對照 5.89，多出的 0.6 GiB 未歸因）。
+- 題庫 28/30（對照 28/30）、M2 23/28（23/28）、S1 工具 106/106、S5 看圖 68/68、S6 needle 7/8（對照 10/10；依比率門檻通過，少的一題未歸因）。主負載完成數 683（對照 639）；P0 TTFT p50 1.77 秒（1.65）、S3a 0.265 秒（0.243），都在門檻內。
+- 切換前後輸出指紋 5/5、看圖 4/4。冷 prefill 8K 中位 2375 tok/s、32K 2471 tok/s；長 prefill 前 → 後 64K ×1.033、128K ×1.029、250K ×1.009。
+- decode gate 通過：greedy 88.52、MTP 0.737、C2 117.33、C4 143.72、C8 157.64。崩潰、重啟、OOM 皆 0；無 `NCCL WARN`。
+- 第一次時段（`results/arena_r1_window_20261227_1606`）沒有真正測到：rank1.sh 被寫成 0664，容器 exit 126，runner 自動回退。runner 已改為設 0775 並檢查 `test -x`（`91865b5`）。
+
+**未結：** rank1 主 heap 每小時負載約漲 1.2 GiB，原因未明，由唯讀快照追查。
+
+**回滾：** Node2 `~/.cache/dsv41-1214-logs/rank1.sh.bak.before-arena`（或刪掉該行 export），再跑 `~/start-dsv41.sh`。
 
 ## NCCL 瘦身（p26，2026-12-25/26）
 

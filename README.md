@@ -31,7 +31,7 @@ Production recipe for **DeepSeek-V4.1-Flash-1214 (1M context)** on **two NVIDIA 
 | Model | DeepSeek-V4.1-Flash-1214, [nixlab EXL3 2.9bpw](https://huggingface.co/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw) @ `307f7d7c`, Engram shards 47/48 of the official 1214 checkpoint |
 | Engine | fork [joseyarashio/TensorFold](https://github.com/joseyarashio/TensorFold) branch `p23-recallfix` @ `5e2053e74a` (x3gm prompt-chunk experts + Imprint recall fix) |
 | Binaries | rank 0 `tensorfold-native` sha256 `355bf51f…` (md5 `2534a882`), rank 1 `tf-dsv41-lanes` sha256 `725e765a…` (md5 `79a3e243`); release [`dgx-spark-tp2-p26-recallfix`](https://github.com/joseyarashio/TensorFold/releases/tag/dgx-spark-tp2-p26-recallfix) |
-| Launch | `~/start-dsv41.sh`, `scripts/rank0.sh` / `scripts/rank1.sh`: `--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`, `TF_DS_X3GM=1`, `TF_DS_STREAMS=8`, `TF_FILL_CUT_IN=8192`; NCCL trim on both ranks since 2026-12-26 (`NCCL_MAX_NCHANNELS=4`, `NCCL_BUFFSIZE=2097152`, `NCCL_PROTO=Simple`, recipes tag `v2b2-p26-nccltrim`) |
+| Launch | `~/start-dsv41.sh`, `scripts/rank0.sh` / `scripts/rank1.sh`: `--parallel 8 --context 1048576 --prompt-cache-gib 2.0 --learn-gib 186.26`, `TF_DS_X3GM=1`, `TF_DS_STREAMS=8`, `TF_FILL_CUT_IN=8192`; NCCL trim on both ranks since 2026-12-26 (`NCCL_MAX_NCHANNELS=4`, `NCCL_BUFFSIZE=2097152`, `NCCL_PROTO=Simple`, recipes tag `v2b2-p26-nccltrim`); `MALLOC_ARENA_MAX=4` on both ranks (rank1 since 2026-12-27, [details](#rank1-malloc_arena_max4-2026-12-27)) |
 | Served ids | `DeepSeek-V4.1-Flash-1214-TF`, `DeepSeek-V4.1-Flash-TF`, `current` (port 8888; priority proxy 8889) |
 | Recipe tag | [`v2b2-p26-recallfix`](https://github.com/joseyarashio/dgx-spark-tp2-recipes/releases/tag/v2b2-p26-recallfix) |
 
@@ -136,6 +136,23 @@ Four runs on 2026-12-15 (1017, 1214, 1214, 1017), each from an empty Imprint: Om
 - **Same:** 30-question bank 28/30 in all four runs (same two misses), tokenmap probe 4/5, vision probe 4/4, loop rate (0/739 and 0/771 on 1214), completions, 429s, memory floor (no sample under 3.0 GiB), no crash, rank restart or OOM.
 - **Worse or to watch:** uncached prefill +8.9% (1214 makes more parallel tool calls, so conversations grow faster). Seen once, in one run only: one DSML leak with one unparsable tool argument (a reply cut at 3000 tokens), one reply with 20 tool calls, one P0 rejected in a burst.
 - **Caveat:** a runner bug (`quiet()` reused the loop variable `i`) made run 3 reuse run 2's Imprint, so cache-dependent items (D1–D4, revisit) are excluded from the verdict.
+
+## rank1 MALLOC_ARENA_MAX=4 (2026-12-27)
+
+**Status:** serving since 2026-12-27 16:37 (rank1 restarted once, RestartCount 0). Same p26 binaries; the only change is `export MALLOC_ARENA_MAX=4` in `scripts/rank1.sh` (commit `7b5c333`), for parity with rank0, which has had it since earlier. Owner decision KEEP (commit `92a8cba`), verdict **HOLD_NO_GAIN**: no gate failed, memory NEUTRAL.
+
+**Mechanism (measured on Node 2 rank1):** non-main glibc arenas 8 → 3 (RSS 5.1 → 4.4 MiB). The knob does not cap the main `[heap]`: it still grew from 0.147 to 1.406 GiB during the 1 h load (reference tail 1.401 GiB). Expected gain was therefore a few MiB; this stage records that measured null.
+
+**Evidence** (`results/arena_r1_window_20261227_1628`, gates committed in `5ca25e4` before the run; reference `results/memtrim_prodwindow_20261226_1307`, one run each):
+- Scenario MemAvailable min / median: Node 1 4.40 / 4.98 GiB (ref 4.38 / 4.90), Node 2 5.74 / 6.43 GiB (ref 5.67 / 6.08). Tail: rank1 heap 1.373 GiB (ref 1.401), Node 2 MemAvailable 6.49 GiB (ref 5.89, the +0.6 GiB is not attributed).
+- Bank 28/30 (ref 28/30), M2 23/28 (23/28), S1 tools 106/106, S5 vision 68/68, S6 needle 7/8 (ref 10/10; passes the rate gate, the miss is not attributed). Main-load completions 683 (ref 639); P0 TTFT p50 1.77 s (1.65), S3a 0.265 s (0.243), inside the gates.
+- Exactness 5/5 before vs after, vision 4/4. Cold prefill 8K median 2375 tok/s, 32K 2471 tok/s; long cold pre → post 64K ×1.033, 128K ×1.029, 250K ×1.009.
+- Decode gate pass: greedy 88.52, MTP 0.737, C2 117.33, C4 143.72, C8 157.64. 0 crashes, restarts or OOM; no `NCCL WARN`.
+- The first window (`results/arena_r1_window_20261227_1606`) never tested the change: rank1.sh was written with mode 0664, the container exited 126, and the runner rolled back. The runner now sets 0775 and checks `test -x` (`91865b5`).
+
+**Open:** rank1 main-heap growth (~1.2 GiB per hour of load) is not explained and is tracked by a read-only snapshot.
+
+**Rollback:** `~/.cache/dsv41-1214-logs/rank1.sh.bak.before-arena` on Node 2 (or remove the export), then `~/start-dsv41.sh`.
 
 ## NCCL trim on p26 (2026-12-25/26)
 
