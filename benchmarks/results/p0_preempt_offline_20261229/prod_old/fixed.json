@@ -1,0 +1,97 @@
+[
+ {
+  "case": "p0_only_queue",
+  "extra_p0": {
+   "prio": 0,
+   "status": 429,
+   "reason": "queue_full",
+   "wall": 0.001
+  },
+  "pass": true
+ },
+ {
+  "tag": "no_p0_burst",
+  "order": "111111222222",
+  "by": {
+   "p1:200": 6,
+   "p2:429:bg_queue_capacity_reached": 6
+  },
+  "p0_rejected": 0,
+  "main_q_status": 200,
+  "rows": [
+   {
+    "prio": 1,
+    "status": 200,
+    "reason": null,
+    "wall": 0.751
+   },
+   {
+    "prio": 1,
+    "status": 200,
+    "reason": null,
+    "wall": 0.752
+   },
+   {
+    "prio": 1,
+    "status": 200,
+    "reason": null,
+    "wall": 0.751
+   },
+   {
+    "prio": 1,
+    "status": 200,
+    "reason": null,
+    "wall": 0.752
+   },
+   {
+    "prio": 1,
+    "status": 200,
+    "reason": null,
+    "wall": 0.751
+   },
+   {
+    "prio": 1,
+    "status": 200,
+    "reason": null,
+    "wall": 0.751
+   },
+   {
+    "prio": 2,
+    "status": 429,
+    "reason": "bg_queue_capacity_reached",
+    "wall": 0.004
+   },
+   {
+    "prio": 2,
+    "status": 429,
+    "reason": "bg_queue_capacity_reached",
+    "wall": 0.005
+   },
+   {
+    "prio": 2,
+    "status": 429,
+    "reason": "bg_queue_capacity_reached",
+    "wall": 0.005
+   },
+   {
+    "prio": 2,
+    "status": 429,
+    "reason": "bg_queue_capacity_reached",
+    "wall": 0.005
+   },
+   {
+    "prio": 2,
+    "status": 429,
+    "reason": "bg_queue_capacity_reached",
+    "wall": 0.007
+   },
+   {
+    "prio": 2,
+    "status": 429,
+    "reason": "bg_queue_capacity_reached",
+    "wall": 0.006
+   }
+  ],
+  "case": "no_p0_burst"
+ }
+]

@@ -1,0 +1,84 @@
+--- old/proxy.py	2026-12-29 15:45:35.902068912 +0800
++++ new/proxy.py	2026-12-29 15:46:54.907001023 +0800
+@@ -53,6 +53,7 @@
+ # error.code=reasoning_loop) instead of forcing the think block closed (which makes DeepSeek call read_file under
+ # long context + tools). The proxy then re-sends the same request once at LOOP_FALLBACK_EFFORT (default "none",
+ # thinking off) inside the same slot and splices that answer into the client's stream / reply.
++P0_PREEMPT_ENABLED = os.environ.get("SPARK_PROXY_P0_PREEMPT", "1") == "1"
+ LOOP_FALLBACK_ENABLED = os.environ.get("SPARK_PROXY_LOOP_FALLBACK", "1") == "1"
+ LOOP_FALLBACK_EFFORT = os.environ.get("SPARK_PROXY_LOOP_FALLBACK_EFFORT", "none")
+ 
+@@ -401,6 +402,7 @@
+         self.prefix_key = prefix_key
+         self.est_tokens = est_tokens
+         self.promoted = False
++        self.preempted = False  # set when a P0 arriving at a full queue takes this waiter's spot
+         self.extended = False
+         self.deadline = 0.0
+         self.enqueued_at = time.monotonic()
+@@ -748,6 +750,30 @@
+         await asyncio.sleep(state["poll_interval_seconds"])
+ 
+ 
++def _preempt_for_p0_locked() -> bool:
++    """Free one queue spot for an arriving P0 when the queue is full.
++    Victim: the waiter with the highest (least urgent) raw priority, newest first, so the request that has
++    waited least loses its spot. P0 waiters are never taken. Queue size comes from config (scale-free)."""
++    cands = [w for w in waiting_queue if w.priority > 0 and not w.promoted]
++    if not cands:
++        return False
++    victim = max(cands, key=lambda w: (w.priority, w.enqueued_at))
++    idx = waiting_queue.index(victim)
++    del waiting_queue[idx]
++    victim.preempted = True
++    victim.event.set()
++    for i in range(idx, len(waiting_queue)):
++        w = waiting_queue[i]
++        if w.pos != i:
++            w.pos = i
++            w.extended = False
++            w.event.set()
++    state["waiting_in_queue"] = len(waiting_queue)
++    state["p0_preemptions"] = state.get("p0_preemptions", 0) + 1
++    logger.info(f"P0 preemption: took queue spot of prio={victim.priority} waiter (was pos {idx+1})")
++    return True
++
++
+ async def acquire_slot(priority: int = 1, prefix_key: str = "", req_id: int = 0, est_tokens: int = 0) -> Tuple[bool, str]:
+     """
+     Acquire an execution slot with Tiered Dynamic Queue Management, Priority Scheduling, Anti-Herd Extension,
+@@ -836,9 +862,12 @@
+                     )
+                     return True, "direct"
+ 
+-            # 2. Check if queue is already full -> immediate fast-fail
++            # 2. Queue full: a P0 takes the spot of the newest lower-priority waiter (that waiter gets an
++            #    immediate 429 "preempted_by_p0", the same answer it would have got arriving one moment later).
++            #    Everyone else, or a P0 facing a queue of only P0s, fast-fails as before.
+             if len(waiting_queue) >= queue_max:
+-                return False, "queue_full"
++                if not (P0_PREEMPT_ENABLED and priority == 0 and _preempt_for_p0_locked()):
++                    return False, "queue_full"
+ 
+             # 3. Enter tiered queue with priority
+             pos = len(waiting_queue)
+@@ -865,6 +894,8 @@
+                         if waiter.promoted:
+                             slot_acquired = True
+                             return True, "promoted"
++                        if waiter.preempted:
++                            return False, "preempted_by_p0"
+ 
+                         # Anti-Herd Extension Check (restored to 5.0s P11 baseline)
+                         can_extend = False
+@@ -913,6 +944,10 @@
+                     )
+                     return True, "promoted"
+ 
++                if waiter.preempted:
++                    logger.warning(f"Queue spot taken by an arriving P0 (prio={priority}, pos {cur_pos+1}) -> fast-fail 429")
++                    return False, "preempted_by_p0"
++
+                 # Position advanced! Reset event, clear extension flag for new tier, and loop
+                 waiter.event.clear()
+                 waiter.extended = False
