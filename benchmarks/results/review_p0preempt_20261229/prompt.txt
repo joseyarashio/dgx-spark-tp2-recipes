@@ -1,0 +1,10 @@
+You are an independent reviewer for a production LLM serving cluster (two DGX Spark GB10, DeepSeek-V4.1-Flash TP=2, native Zig engine, Python asyncio admission proxy on :8889 in front of the engine on :8888). The operator proposes a proxy change: P0 queue preemption. Decide: GO (run the stage as planned) / GO_WITH_CONDITIONS / HOLD / REJECT.
+Rules: use only dossier facts; write 'unverified' plus the exact file/command that would settle anything missing. Examine:
+(1) correctness of _preempt_for_p0_locked and the waiter wake paths under asyncio: a victim woken by event.set() while in wait_for, a victim whose timeout fires at the same moment, a victim already promoted, position renumbering, extended flags, the leader single-flight cleanup in acquire_slot's finally, CancelledError paths, any way state counters (active_running, bg_running, waiting_in_queue, active_large_prefills) can drift;
+(2) whether the P0 can then fail anyway (it enqueues and still times out), and whether the gate rules would catch that;
+(3) starvation and fairness: can repeated P0 bursts starve P1 forever, does victim choice by raw priority interact badly with aging, warm-cache promotion and the 15 s anti-starvation ceiling;
+(4) whether the change is scale-invariant (queue_buffer, current_limit from config, no hardcoded 8);
+(5) the mock replay: does it reproduce the production failure mechanism faithfully, what it cannot show;
+(6) the stage plan and predeclared gates: are G1-G5 sufficient, is the auto-restore safe, is n=4 scenario runs enough given a ~14% base rate (state the miss chance), what extra gate or probe you require;
+(7) the operator's honesty claim that real external P0 traffic never hit this, and whether the change is worth shipping at all versus amending the gate.
+Answer in English, at most ~1200 words: verdict line first, then numbered findings (severity, evidence, required action), then conditions list.
