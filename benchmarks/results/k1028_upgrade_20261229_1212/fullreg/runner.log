@@ -1,0 +1,8 @@
+2026-12-29 12:28:29 idle 5 min done
+2026-12-29 12:28:30 === k1028 full regression start; live md5 2534a882 (expect 2534a882); n1 6.39 GiB, n2 7.17 GiB, swap n1 0.00 GiB, swap n2 0.00 GiB; rank0 0 rank1 0 ===
+2026-12-29 13:17:55 scenario rc=0 ([13:17:54 + 49.4m] run_done {"elapsed_min": 49.4, "abort": []}); n1 5.27 GiB, n2 5.43 GiB, swap n1 0.20 GiB, swap n2 0.00 GiB
+2026-12-29 13:17:55 summary rc=0
+2026-12-29 13:22:36 decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 92.44, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 84.58, "sweep_greedy_max": 100.74, "c2_agg": 121.01, "c2_streams_ok": true, "c4_agg": 153.62, "c4_streams_ok": true, "c8_agg": 164.15, "c8_streams_ok": true, "checks": {"sweep_gre)
+2026-12-29 13:32:37 idle tail end: n1 5.46 GiB, n2 5.33 GiB, swap n1 0.20 GiB, swap n2 0.00 GiB
+2026-12-29 13:32:39 crash lines since start: rank0 0 rank1 0; rank0 0 rank1 0; OOM kills n1 0 n2 0; Xid n1 0 n2 0
+2026-12-29 13:32:39 compare rc=1; === done; k1028 left serving ===

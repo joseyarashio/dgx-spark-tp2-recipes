@@ -1,0 +1,66 @@
+2026-12-29 12:12:17 === k1028 stage start; n1 7.0.0-1019-nvidia 580.178.04; n2 7.0.0-1019-nvidia 580.178.04 ; model DeepSeek-V4.1-Flash-1214-TF ===
+2026-12-29 12:12:18 [n1] mkdir -p /home/joseyarashio/.cache/k1028-upgrade/pref && rm -f /home/joseyarashio/.cache/k1028-upgrade/pref/* && for f in /etc/apt/preferences.d/*; do [ $(basename $f) = 99-spark-tp2-freeze ] || cp $f /home/joseyarashio/.cache/k1028-upgrade/pref/; done
+2026-12-29 12:12:18 [n2] mkdir -p /home/joseyarashio/.cache/k1028-upgrade/pref && rm -f /home/joseyarashio/.cache/k1028-upgrade/pref/* && for f in /etc/apt/preferences.d/*; do [ $(basename $f) = 99-spark-tp2-freeze ] || cp $f /home/joseyarashio/.cache/k1028-upgrade/pref/; done
+2026-12-29 12:12:18 rc n1=0 n2=0
+2026-12-29 12:12:18 [n1] sudo -n DEBIAN_FRONTEND=noninteractive apt-get -y -q --allow-change-held-packages -o Dir::Etc::PreferencesParts=/home/joseyarashio/.cache/k1028-upgrade/pref -o Dpkg::Options::=--force-confold -s install $(cat /home/joseyarashio/.cache/k1028-upgrade/args) > /home/joseyarashio/.cache/k1028-upgrade/sim.txt 2>&1; grep -E '^Remv' /home/joseyarashio/.cache/k1028-upgrade/sim.txt; ! grep -E '^Remv' /home/joseyarashio/.cache/k1028-upgrade/sim.txt | grep -qv linux-modules-nvidia-580-open-7.0.0-1019-nvidia && grep -q '^Inst linux-modules-nvidia-580-open-7.0.0-1028-nvidia' /home/joseyarashio/.cache/k1028-upgrade/sim.txt
+2026-12-29 12:12:20 [n2] sudo -n DEBIAN_FRONTEND=noninteractive apt-get -y -q --allow-change-held-packages -o Dir::Etc::PreferencesParts=/home/joseyarashio/.cache/k1028-upgrade/pref -o Dpkg::Options::=--force-confold -s install $(cat /home/joseyarashio/.cache/k1028-upgrade/args) > /home/joseyarashio/.cache/k1028-upgrade/sim.txt 2>&1; grep -E '^Remv' /home/joseyarashio/.cache/k1028-upgrade/sim.txt; ! grep -E '^Remv' /home/joseyarashio/.cache/k1028-upgrade/sim.txt | grep -qv linux-modules-nvidia-580-open-7.0.0-1019-nvidia && grep -q '^Inst linux-modules-nvidia-580-open-7.0.0-1028-nvidia' /home/joseyarashio/.cache/k1028-upgrade/sim.txt
+2026-12-29 12:12:21 rc n1=0 n2=0
+2026-12-29 12:12:21 [n1] sudo -n DEBIAN_FRONTEND=noninteractive apt-get -y -q --allow-change-held-packages -o Dir::Etc::PreferencesParts=/home/joseyarashio/.cache/k1028-upgrade/pref -o Dpkg::Options::=--force-confold install --download-only $(cat /home/joseyarashio/.cache/k1028-upgrade/args)
+2026-12-29 12:12:38 [n2] sudo -n DEBIAN_FRONTEND=noninteractive apt-get -y -q --allow-change-held-packages -o Dir::Etc::PreferencesParts=/home/joseyarashio/.cache/k1028-upgrade/pref -o Dpkg::Options::=--force-confold install --download-only $(cat /home/joseyarashio/.cache/k1028-upgrade/args)
+2026-12-29 12:12:55 rc n1=0 n2=0
+2026-12-29 12:12:55 download done; serving still up
+2026-12-29 12:12:56 no-restart-policy containers: n1 openshell-default--desk-123ea042-63b5-461b-943b-0e6845f32c3f-supervisor openshell-default--desk-123ea042-63b5-461b-943b-0e6845f32c3f openshell-default--tf-eb3050ac-9dfa-42f9-b5f3-1247048111de-supervisor openshell-default--tf-eb3050ac-9dfa-42f9-b5f3-1247048111de openshell-default--t4-2d39aa8f-f237-4876-92ea-a6dd67bbc2c5-supervisor openshell-default--t4-2d39aa8f-f237-4876-92ea-a6dd67bbc2c5 | n2 voyage-embed 
+QUIET 30s at 12:13:24
+2026-12-29 12:13:24 [n2] install
+2026-12-29 12:14:34 n2 install rc=0
+2026-12-29 12:14:34 [n1] install
+2026-12-29 12:15:43 n1 install rc=0
+2026-12-29 12:15:43 [n1] set -e; v=$(modinfo -k 7.0.0-1028-nvidia -F version nvidia); echo "1028 nvidia.ko $v"; [ "$v" = 580.196.11 ]; ls /boot/vmlinuz-7.0.0-1028-nvidia /boot/initrd.img-7.0.0-1028-nvidia; first=$(sudo -n awk "/^[[:space:]]*linux[[:space:]]/{print \$2; exit}" /boot/grub/grub.cfg); echo "grub first: $first"; [ "$first" = /boot/vmlinuz-7.0.0-1028-nvidia ]; sudo -n grep -q "gnulinux-7.0.0-1019-nvidia-advanced" /boot/grub/grub.cfg; echo "1019 entry kept"; ls /lib/modules/7.0.0-1028-nvidia/kernel/drivers/infiniband/hw/mlx5/mlx5_ib.ko* >/dev/null; dpkg -l | awk "/^ii/ && /580/ {print \$2, \$3}" | grep -v 580.196.11 | grep -v firmware-580-580 || true; dpkg --audit
+2026-12-29 12:15:44 [n2] set -e; v=$(modinfo -k 7.0.0-1028-nvidia -F version nvidia); echo "1028 nvidia.ko $v"; [ "$v" = 580.196.11 ]; ls /boot/vmlinuz-7.0.0-1028-nvidia /boot/initrd.img-7.0.0-1028-nvidia; first=$(sudo -n awk "/^[[:space:]]*linux[[:space:]]/{print \$2; exit}" /boot/grub/grub.cfg); echo "grub first: $first"; [ "$first" = /boot/vmlinuz-7.0.0-1028-nvidia ]; sudo -n grep -q "gnulinux-7.0.0-1019-nvidia-advanced" /boot/grub/grub.cfg; echo "1019 entry kept"; ls /lib/modules/7.0.0-1028-nvidia/kernel/drivers/infiniband/hw/mlx5/mlx5_ib.ko* >/dev/null; dpkg -l | awk "/^ii/ && /580/ {print \$2, \$3}" | grep -v 580.196.11 | grep -v firmware-580-580 || true; dpkg --audit
+2026-12-29 12:15:44 rc n1=0 n2=0
+n1 1028 nvidia.ko 580.196.11
+n1 grub first: /boot/vmlinuz-7.0.0-1028-nvidia
+n1 1019 entry kept
+n2 1028 nvidia.ko 580.196.11
+n2 grub first: /boot/vmlinuz-7.0.0-1028-nvidia
+n2 1019 entry kept
+2026-12-29 12:15:44 [n1] sudo -n grep -q 'gnulinux-7.0.0-1028-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99' /boot/grub/grub.cfg && cp /etc/default/grub /home/joseyarashio/.cache/k1028-upgrade/grub.default.bak && sudo -n sed -i 's|^GRUB_DEFAULT=.*|GRUB_DEFAULT=saved|' /etc/default/grub && sudo -n update-grub && sudo -n grub-set-default 'gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1019-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99' && sudo -n grub-reboot 'gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1028-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99' && sudo -n grub-editenv list
+2026-12-29 12:15:45 [n2] sudo -n grep -q 'gnulinux-7.0.0-1028-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99' /boot/grub/grub.cfg && cp /etc/default/grub /home/joseyarashio/.cache/k1028-upgrade/grub.default.bak && sudo -n sed -i 's|^GRUB_DEFAULT=.*|GRUB_DEFAULT=saved|' /etc/default/grub && sudo -n update-grub && sudo -n grub-set-default 'gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1019-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99' && sudo -n grub-reboot 'gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1028-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99' && sudo -n grub-editenv list
+2026-12-29 12:15:46 rc n1=0 n2=0
+n1 grubenv done
+n1 grubenv saved_entry=gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1019-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99
+n1 grubenv next_entry=gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1028-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99
+n2 grubenv done
+n2 grubenv saved_entry=gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1019-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99
+n2 grubenv next_entry=gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1028-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99
+2026-12-29 12:15:46 [n1] sudo -n cp /home/joseyarashio/.cache/k1028-upgrade/99-spark-tp2-freeze /etc/apt/preferences.d/99-spark-tp2-freeze && sudo -n apt-get -s -q dist-upgrade 2>/dev/null | grep -E '^(Inst|Remv)' | grep -E 'linux-(image|modules)|580' || true
+2026-12-29 12:15:56 [n2] sudo -n cp /home/joseyarashio/.cache/k1028-upgrade/99-spark-tp2-freeze /etc/apt/preferences.d/99-spark-tp2-freeze && sudo -n apt-get -s -q dist-upgrade 2>/dev/null | grep -E '^(Inst|Remv)' | grep -E 'linux-(image|modules)|580' || true
+2026-12-29 12:16:04 rc n1=0 n2=0
+Created symlink /home/joseyarashio/.config/systemd/user/default.target.wants/spark-k1028-postboot.service → /home/joseyarashio/.config/systemd/user/spark-k1028-postboot.service.
+2026-12-29 12:16:05 armed post_reboot_verify + spark-k1028-postboot
+2026-12-29 12:16:05 pre-reboot: n1 avail 5 GiB; rebooting Node2 then Node1
+2026-12-29 12:16:11 REBOOT issued
+2026-12-29 12:17:45 === postboot start; uptime n1 2026-12-29 12:17:35 ===
+2026-12-29 12:23:26 post_reboot_verify done: /home/joseyarashio/dgx-spark-tp2-recipes/benchmarks/results/post_reboot_verify_20261229_122311.json overall_pass=True
+2026-12-29 12:23:26 n1 7.0.0-1028-nvidia 580.196.11 | n2 7.0.0-1028-nvidia 580.196.11
+2026-12-29 12:23:28 grub n1: GRUB_DEFAULT=0 n2: GRUB_DEFAULT=0
+2026-12-29 12:23:28 n1 started openshell-default--desk-123ea042-63b5-461b-943b-0e6845f32c3f-supervisor
+2026-12-29 12:23:28 n1 started openshell-default--desk-123ea042-63b5-461b-943b-0e6845f32c3f
+2026-12-29 12:23:28 n1 started openshell-default--tf-eb3050ac-9dfa-42f9-b5f3-1247048111de-supervisor
+2026-12-29 12:23:28 n1 started openshell-default--tf-eb3050ac-9dfa-42f9-b5f3-1247048111de
+2026-12-29 12:23:28 n1 started openshell-default--t4-2d39aa8f-f237-4876-92ea-a6dd67bbc2c5-supervisor
+2026-12-29 12:23:28 n1 started openshell-default--t4-2d39aa8f-f237-4876-92ea-a6dd67bbc2c5
+2026-12-29 12:23:29 n2 started voyage-embed
+2026-12-29 12:28:29 idle 5 min done
+2026-12-29 12:28:30 === k1028 full regression start; live md5 2534a882 (expect 2534a882); n1 6.39 GiB, n2 7.17 GiB, swap n1 0.00 GiB, swap n2 0.00 GiB; rank0 0 rank1 0 ===
+2026-12-29 13:17:55 scenario rc=0 ([13:17:54 + 49.4m] run_done {"elapsed_min": 49.4, "abort": []}); n1 5.27 GiB, n2 5.43 GiB, swap n1 0.20 GiB, swap n2 0.00 GiB
+2026-12-29 13:17:55 summary rc=0
+2026-12-29 13:22:36 decode gate rc=0 ({"verdict": "pass", "sweep_prompts_clean": 9, "sweep_greedy_tps": 92.44, "sweep_mtp_accept": 0.7373, "sweep_greedy_min": 84.58, "sweep_greedy_max": 100.74, "c2_agg": 121.01, "c2_streams_ok": true, "c4_agg": 153.62, "c4_streams_ok": true, "c8_agg": 164.15, "c8_streams_ok": true, "checks": {"sweep_gre)
+2026-12-29 13:32:37 idle tail end: n1 5.46 GiB, n2 5.33 GiB, swap n1 0.20 GiB, swap n2 0.00 GiB
+2026-12-29 13:32:39 crash lines since start: rank0 0 rank1 0; rank0 0 rank1 0; OOM kills n1 0 n2 0; Xid n1 0 n2 0
+2026-12-29 13:32:39 compare rc=1; === done; k1028 left serving ===
+2026-12-29 13:32:39 === postboot runner exit ===
+REPORTED
+Triggered job: k1028+580.196.11 升級與全量回歸結果 (90db954c70f8)
+  Next run: 2026-12-29T18:11:03.352954+08:00
+  Ran now: succeeded.

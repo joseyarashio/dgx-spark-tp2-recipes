@@ -1,0 +1,242 @@
+{
+  "time": "2026-12-29 12:23:11 +0800",
+  "overall_pass": true,
+  "mode": "run",
+  "uptime_since": {
+    "node1": "2026-12-29 12:17:35",
+    "node2": "2026-12-29 12:17:32"
+  },
+  "recovered_by": "容器 restart policy 自動拉起",
+  "checks": [
+    {
+      "name": "Node2 SSH 可達",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Node1 已重開（boot_id 改變）",
+      "ok": true,
+      "detail": "93f47229→f6c61ca6"
+    },
+    {
+      "name": "Node2 已重開（boot_id 改變）",
+      "ok": true,
+      "detail": "e6a7ef73→e20435a6"
+    },
+    {
+      "name": "8888 /health 自動恢復",
+      "ok": true,
+      "detail": "等待 0s"
+    },
+    {
+      "name": "8889 proxy /health",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "模型 ID DeepSeek-V4.1-Flash-TF",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rank0 容器 running",
+      "ok": true,
+      "detail": "running 0 2026-12-29T04:17:48.78859312Z"
+    },
+    {
+      "name": "rank1 容器 running",
+      "ok": true,
+      "detail": "running 0 2026-12-29T04:17:45.43311296Z"
+    },
+    {
+      "name": "rank0 tensorfold-native sha256",
+      "ok": true,
+      "detail": "/home/joseyarashio/TensorFold-dsv41-zig/out.p26/native/bin/tensorfold-native"
+    },
+    {
+      "name": "rank1 tf-dsv41-lanes sha256（Node2）",
+      "ok": true,
+      "detail": "/home/joseyarashio/TensorFold-dsv41-zig/out.p26/bin/tf-dsv41-lanes"
+    },
+    {
+      "name": "rank0.sh / rank1.sh / start-dsv41.sh 未變",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "8889 proxy.py sha256 = manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Node2 fatbins 備份完好",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Engram token map sha 雙機 = engram.json",
+      "ok": true,
+      "detail": "de40bcdd71f24430"
+    },
+    {
+      "name": "spark-fastfail-proxy.service active",
+      "ok": true,
+      "detail": "active"
+    },
+    {
+      "name": "spark-ms-dtc-governor.service active",
+      "ok": true,
+      "detail": "active"
+    },
+    {
+      "name": "spark-dsv41-cluster.timer active",
+      "ok": true,
+      "detail": "active"
+    },
+    {
+      "name": "hermes-gateway.service active",
+      "ok": true,
+      "detail": "active"
+    },
+    {
+      "name": "舊 gpu-thermal-governor 雙機未啟動",
+      "ok": true,
+      "detail": "N1=inactive N2=inactive"
+    },
+    {
+      "name": "swappiness=1 雙機",
+      "ok": true,
+      "detail": "N1=1 N2=1"
+    },
+    {
+      "name": "RoCE 位址（10.100.184/185）雙機",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nvidia 模組檔與 srcversion 雙機一致",
+      "ok": true,
+      "detail": "N1=['1f32c6907b48', '59E82A5AD55C0C51EA4ECE3'] N2=['1f32c6907b48', '59E82A5AD55C0C51EA4ECE3']"
+    },
+    {
+      "name": "RoCE v2 GID index 雙機一致且為服務所用",
+      "ok": true,
+      "detail": "N1=3 N2=3 rank0 env=['NCCL_IB_GID_INDEX=3', 'TF_RDMA_GID_INDEX=3']"
+    },
+    {
+      "name": "NCCL 瘦身環境變數雙 rank 生效",
+      "ok": true,
+      "detail": "rank0=['NCCL_BUFFSIZE=2097152', 'NCCL_MAX_NCHANNELS=4', 'NCCL_PROTO=Simple'] rank1=['NCCL_BUFFSIZE=2097152', 'NCCL_MAX_NCHANNELS=4', 'NCCL_PROTO=Simple']"
+    },
+    {
+      "name": "rank0 啟動參數含 --loop-guard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "proxy 迴圈降級未被停用",
+      "ok": true,
+      "detail": "PYTHONUNBUFFERED=1"
+    },
+    {
+      "name": "迴圈攔截 → proxy 以 effort none 重送成功",
+      "ok": true,
+      "detail": "finish=length loop_period=None fallback_s=21.526 wall=62s"
+    },
+    {
+      "name": "structured output json_schema 合法",
+      "ok": true,
+      "detail": "{\"city\": \"Taipei\", \"pop_m\": 2.5}"
+    },
+    {
+      "name": "structured output 不支援的 regex 回 400",
+      "ok": true,
+      "detail": "HTTP 400"
+    },
+    {
+      "name": "品質題全過",
+      "ok": true,
+      "detail": "4/4"
+    },
+    {
+      "name": "工具呼叫門檻",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "32K 插隊 TTFT ≤ 1.5s",
+      "ok": true,
+      "detail": "0.5976"
+    },
+    {
+      "name": "解碼門檻 sweep_greedy_tps ≥ 基準 95%",
+      "ok": true,
+      "detail": "93.46（需 85.101，基準 89.58）"
+    },
+    {
+      "name": "解碼門檻 sweep_mtp_accept ≥ 基準 95%",
+      "ok": true,
+      "detail": "0.7373（需 0.7004，基準 0.7373）"
+    },
+    {
+      "name": "解碼門檻 c2_agg ≥ 基準 95%",
+      "ok": true,
+      "detail": "126.35（需 111.359，基準 117.22）"
+    },
+    {
+      "name": "解碼門檻 c4_agg ≥ 基準 95%",
+      "ok": true,
+      "detail": "152.76（需 142.3385，基準 149.83）"
+    },
+    {
+      "name": "解碼門檻 c8_agg ≥ 基準 95%",
+      "ok": true,
+      "detail": "164.39（需 149.834，基準 157.72）"
+    },
+    {
+      "name": "C2/C4/C8 每路都有產出",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "smoke_attempts": [
+    {
+      "file": "omni_eval_smoke_postreboot_1798518075.json",
+      "external_requests": 0,
+      "quality": "4/4",
+      "quality_all": true,
+      "tool_gate": true,
+      "greedy": 102.09,
+      "mtp": 0.7701,
+      "c2": 117.56,
+      "cut_in_s": 0.5976,
+      "cut_in_ok": true,
+      "prefill_8k_tok_s": 2490.6
+    }
+  ],
+  "gpu_clock_temp": {
+    "node1": "2392, 44",
+    "node2": "2392, 44"
+  },
+  "mem_available_gib": {
+    "node1": "7.18",
+    "node2": "7.89"
+  },
+  "governor_last": "[12:19:17] STEADY: cap=2400MHz T=57.0C (dT/dt=+0.00C/s) streams=0/8 wait=0",
+  "decode_gate": {
+    "sweep_prompts_clean": 9,
+    "sweep_greedy_tps": 93.46,
+    "sweep_mtp_accept": 0.7373,
+    "sweep_greedy_min": 86.28,
+    "sweep_greedy_max": 102.23,
+    "c2_agg": 126.35,
+    "c2_streams_ok": true,
+    "c4_agg": 152.76,
+    "c4_streams_ok": true,
+    "c8_agg": 164.39,
+    "c8_streams_ok": true
+  },
+  "perf_inconclusive": [],
+  "idle_wait_s": 0,
+  "elapsed_s": 215
+}

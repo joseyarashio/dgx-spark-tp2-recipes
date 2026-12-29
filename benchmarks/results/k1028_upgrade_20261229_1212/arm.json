@@ -1,0 +1,14 @@
+{
+  "armed_at": "2026-12-29 12:16:05 +0800",
+  "boot_id_node1": "93f47229-7aa6-4a30-814b-e9b3a3963af0",
+  "boot_id_node2": "e6a7ef73-a14c-4044-ace4-232b93f3d73b",
+  "expect": {
+    "native_sha256": "355bf51f873a312ab4e500abfb9f7834bd798ab7f49845be87040edae63ac371",
+    "lanes_sha256": "725e765af549229178233b230ec6b560333f3a57f58d8eff13db0970e0db5f90",
+    "rank0_sh": "9bf45b52b3b3477fae6aadd09fcf384c85783661ddc785b5b0ac85b6cb39c714",
+    "rank1_sh": "2f2152109abe33ac5e5ab3bd75aca379c0a1f76cafdcc4de5a46775cf37639f5",
+    "start_sh": "56128a18912447bc621c6e797e5386d46408d87d3da572581b1521c2bf268d05",
+    "proxy_sha256": "6003532d013978d1e010e723206dbe542fc2a5d494d2756a5e96bc03bf52b6e3",
+    "fatbins_concat": "6dc69eae563e3a0e8d6c3c9b3b39b8877e8b355c0d59dfa25108e4e439421b0a"
+  }
+}

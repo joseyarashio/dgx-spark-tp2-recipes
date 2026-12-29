@@ -54,8 +54,8 @@ def load(d, dl):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
     jp = next((sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == "--json"), None)
+    args = [a for i, a in enumerate(sys.argv[1:], 1) if not a.startswith("--") and sys.argv[i - 1] != "--json"]
     runs = {}
     for a in args:
         lab, rest = a.split("=", 1)

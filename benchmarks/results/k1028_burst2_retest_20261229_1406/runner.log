@@ -1,0 +1,22 @@
+2026-12-29 14:06:20 === k1028 burst2 retest start; kernel 7.0.0-1028-nvidia n2 7.0.0-1028-nvidia; driver 580.196.11; live md5 2534a882 (expect 2534a882); proxy sha 6003532d; n1 5.27 GiB, n2 5.39 GiB, swap n1 0.18 GiB; rc 0/0 ===
+2026-12-29 14:06:21 rep 1 start: proxy active=0; external POST last 10 min=0; n1 5.29 GiB, n2 5.39 GiB, swap n1 0.18 GiB; rc 0/0
+2026-12-29 14:28:12 rep 1 scenario rc=0 ([14:28:12 + 21.9m] run_done {"elapsed_min": 21.9, "abort": []})
+2026-12-29 14:28:12 rep 1 burst1: {"status_by_prio": {"p2:200": 6, "p2:429": 10, "p0:200": 2}, "reject_wall_s": [0.004, 0.005, 0.005, 0.007, 0.008, 0.008, 0.009, 0.011, 0.012, 0.013], "p0_rejected": 0, "kind": "burst1_done", "t": 145.0, "wall": "14:08:46
+2026-12-29 14:28:12 rep 1 burst2: {"status_by_prio": {"p0:200": 6, "p1:200": 4, "p1:429": 2, "p2:429": 6}, "reject_wall_s": [0.002, 0.003, 0.004, 0.004, 0.005, 0.006, 0.006, 0.01], "p0_rejected": 0, "kind": "burst2_done", "t": 848.6, "wall": "14:20:30"}
+2026-12-29 14:28:15 rep 1 health: rc_before=0/0 rc_after=0/0 crash_r0=0 crash_r1=0 oom_n1=0 oom_n2=0 xid_n1=0 xid_n2=0 ; n1 5.05 GiB, n2 5.11 GiB, swap n1 0.18 GiB
+2026-12-29 14:29:16 rep 2 start: proxy active=0; external POST last 10 min=0; n1 5.08 GiB, n2 5.11 GiB, swap n1 0.18 GiB; rc 0/0
+2026-12-29 14:50:54 rep 2 scenario rc=0 ([14:50:53 + 21.6m] run_done {"elapsed_min": 21.6, "abort": []})
+2026-12-29 14:50:54 rep 2 burst1: {"status_by_prio": {"p2:200": 6, "p2:429": 10, "p0:200": 2}, "reject_wall_s": [0.005, 0.006, 0.008, 0.008, 0.008, 0.009, 0.01, 0.011, 0.011, 0.012], "p0_rejected": 0, "kind": "burst1_done", "t": 137.6, "wall": "14:31:34"
+2026-12-29 14:50:54 rep 2 burst2: {"status_by_prio": {"p0:200": 6, "p1:200": 4, "p1:429": 2, "p2:429": 6}, "reject_wall_s": [0.005, 0.005, 0.005, 0.006, 0.006, 0.007, 0.008, 0.009], "p0_rejected": 0, "kind": "burst2_done", "t": 853.2, "wall": "14:43:30"}
+2026-12-29 14:50:56 rep 2 health: rc_before=0/0 rc_after=0/0 crash_r0=0 crash_r1=0 oom_n1=0 oom_n2=0 xid_n1=0 xid_n2=0 ; n1 5.38 GiB, n2 5.41 GiB, swap n1 0.18 GiB
+2026-12-29 14:51:57 rep 3 start: proxy active=0; external POST last 10 min=0; n1 5.43 GiB, n2 5.40 GiB, swap n1 0.18 GiB; rc 0/0
+2026-12-29 15:13:20 rep 3 scenario rc=0 ([15:13:20 + 21.4m] run_done {"elapsed_min": 21.4, "abort": []})
+2026-12-29 15:13:20 rep 3 burst1: {"status_by_prio": {"p2:200": 6, "p2:429": 10, "p0:200": 2}, "reject_wall_s": [0.003, 0.004, 0.005, 0.005, 0.006, 0.006, 0.006, 0.006, 0.007, 0.007], "p0_rejected": 0, "kind": "burst1_done", "t": 144.6, "wall": "14:54:22
+2026-12-29 15:13:20 rep 3 burst2: {"status_by_prio": {"p0:200": 6, "p1:200": 4, "p1:429": 2, "p2:429": 6}, "reject_wall_s": [0.007, 0.007, 0.008, 0.008, 0.008, 0.008, 0.009, 0.01], "p0_rejected": 0, "kind": "burst2_done", "t": 860.4, "wall": "15:06:18"}
+2026-12-29 15:13:22 rep 3 health: rc_before=0/0 rc_after=0/0 crash_r0=0 crash_r1=0 oom_n1=0 oom_n2=0 xid_n1=0 xid_n2=0 ; n1 5.23 GiB, n2 5.18 GiB, swap n1 0.18 GiB
+2026-12-29 15:14:22 === done; k1028 left serving ===
+2026-12-29 15:14:22 === runner exit ===
+2026-12-29 15:14:22 verdict: {"overall": "KEEP", "reps": [{"rep": 1, "burst2_fired": true, "burst2_p0_rejected": 0, "burst2_status": {"p0:200": 6, "p1:200": 4, "p1:429": 2, "p2:429": 6}, "burst2_start_px": 6, "burst1_p0_rejected": 0, "abort": [], "health": {"rc_before": "0/0", "rc_after": "0/0", "crash_r0": "0", "crash_r1": "0"
+Triggered job: k1028 burst2 重跑結論 (b2ff7be30567)
+  Next run: 2026-12-30T00:06:15.627513+08:00
+  Ran now: succeeded.

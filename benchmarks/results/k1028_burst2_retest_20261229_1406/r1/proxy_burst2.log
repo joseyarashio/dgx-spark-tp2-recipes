@@ -1,0 +1,31 @@
+12月 29 14:20:25.031483 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:25 [INFO] spark-fastfail-proxy: Direct GPU execution [running: 7/8, bg: 2/7, prio: 0, est_tok: 0] (model: DeepSeek-V4.1-Flash-1214-TF)
+12月 29 14:20:28.293776 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Direct GPU execution [running: 6/8, bg: 1/7, prio: 1, est_tok: 0] (model: DeepSeek-V4.1-Flash-1214-TF)
+12月 29 14:20:28.537258 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Direct GPU execution [running: 7/8, bg: 1/7, prio: 0, est_tok: 0] (model: DeepSeek-V4.1-Flash-1214-TF)
+12月 29 14:20:28.540651 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Direct GPU execution [running: 8/8, bg: 1/7, prio: 0, est_tok: 0] (model: DeepSeek-V4.1-Flash-1214-TF)
+12月 29 14:20:28.541196 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Entered standby queue at position 1/8 (prio=0, initial timeout=16.0s)
+12月 29 14:20:28.541809 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Entered standby queue at position 2/8 (prio=0, initial timeout=16.0s)
+12月 29 14:20:28.541946 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Entered standby queue at position 3/8 (prio=0, initial timeout=16.0s)
+12月 29 14:20:28.542522 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Entered standby queue at position 4/8 (prio=0, initial timeout=16.0s)
+12月 29 14:20:28.544122 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Entered standby queue at position 5/8 (prio=1, initial timeout=13.0s)
+12月 29 14:20:28.544186 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Entered standby queue at position 6/8 (prio=1, initial timeout=10.0s)
+12月 29 14:20:28.545947 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Entered standby queue at position 7/8 (prio=1, initial timeout=7.0s)
+12月 29 14:20:28.546936 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Entered standby queue at position 8/8 (prio=1, initial timeout=4.0s)
+12月 29 14:20:28.547024 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [WARNING] spark-fastfail-proxy: Fast-Fail 429 triggered: model 'DeepSeek-V4.1-Flash-1214-TF' (reason: bg_queue_capacity_reached, prio: 2, running: 8/8, queue: 8/8)
+12月 29 14:20:28.547471 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [WARNING] spark-fastfail-proxy: Fast-Fail 429 triggered: model 'DeepSeek-V4.1-Flash-1214-TF' (reason: queue_full, prio: 1, running: 8/8, queue: 8/8)
+12月 29 14:20:28.549205 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [WARNING] spark-fastfail-proxy: Fast-Fail 429 triggered: model 'DeepSeek-V4.1-Flash-1214-TF' (reason: bg_queue_capacity_reached, prio: 2, running: 8/8, queue: 8/8)
+12月 29 14:20:28.549474 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [WARNING] spark-fastfail-proxy: Fast-Fail 429 triggered: model 'DeepSeek-V4.1-Flash-1214-TF' (reason: bg_queue_capacity_reached, prio: 2, running: 8/8, queue: 8/8)
+12月 29 14:20:28.549917 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [WARNING] spark-fastfail-proxy: Fast-Fail 429 triggered: model 'DeepSeek-V4.1-Flash-1214-TF' (reason: bg_queue_capacity_reached, prio: 2, running: 8/8, queue: 8/8)
+12月 29 14:20:28.550059 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [WARNING] spark-fastfail-proxy: Fast-Fail 429 triggered: model 'DeepSeek-V4.1-Flash-1214-TF' (reason: queue_full, prio: 1, running: 8/8, queue: 8/8)
+12月 29 14:20:28.550849 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [WARNING] spark-fastfail-proxy: Fast-Fail 429 triggered: model 'DeepSeek-V4.1-Flash-1214-TF' (reason: bg_queue_capacity_reached, prio: 2, running: 8/8, queue: 8/8)
+12月 29 14:20:28.551250 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [WARNING] spark-fastfail-proxy: Fast-Fail 429 triggered: model 'DeepSeek-V4.1-Flash-1214-TF' (reason: bg_queue_capacity_reached, prio: 2, running: 8/8, queue: 8/8)
+12月 29 14:20:28.847857 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 1/7]
+12月 29 14:20:28.848442 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 1/7]
+12月 29 14:20:28.947121 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:28 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 1/7]
+12月 29 14:20:29.251233 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:29 [INFO] spark-fastfail-proxy: Entered standby queue at position 6/8 (prio=2, initial timeout=10.0s)
+12月 29 14:20:29.327207 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:29 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 1/7]
+12月 29 14:20:29.327847 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:29 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 1/7]
+12月 29 14:20:29.328277 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:29 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 1/7]
+12月 29 14:20:29.788622 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:29 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 7/8, bg: 1/7]
+12月 29 14:20:29.789233 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:29 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 7/8, bg: 1/7]
+12月 29 14:20:30.166777 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:30 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 7/8, bg: 2/7]
+12月 29 14:20:31.961241 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:20:31 [INFO] spark-fastfail-proxy: Direct GPU execution [running: 5/8, bg: 2/7, prio: 1, est_tok: 0] (model: DeepSeek-V4.1-Flash-1214-TF)

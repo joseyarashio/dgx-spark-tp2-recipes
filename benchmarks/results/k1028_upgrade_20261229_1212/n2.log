@@ -1,0 +1,299 @@
+Remv linux-modules-nvidia-580-open-7.0.0-1019-nvidia [7.0.0-1019.19~24.04.2+2] [linux-modules-nvidia-580-open-nvidia-hwe-24.04:arm64 ]
+正在讀取套件清單...
+正在重建相依關係...
+正在讀取狀態資料...
+以下套件為自動安裝，並且已經無用：
+  libfwupd2 libwoff1 nvidia-firmware-580-580.178.04
+使用 'sudo apt autoremove' 將之移除。
+下列的額外套件將被安裝：
+  linux-headers-7.0.0-1028-nvidia linux-image-7.0.0-1028-nvidia
+  linux-modules-7.0.0-1028-nvidia
+  linux-modules-nvidia-580-open-7.0.0-1028-nvidia
+  linux-modules-nvidia-fs-7.0.0-1028-nvidia
+  linux-nvidia-7.0-headers-7.0.0-1028 linux-nvidia-7.0-tools-7.0.0-1028
+  linux-tools-7.0.0-1028-nvidia
+建議套件：
+  linux-perf linux-nvidia-7.0-tools nvidia-driver-580
+推薦套件：
+  nvidia-prime
+下列套件將會被【移除】：
+  linux-modules-nvidia-580-open-7.0.0-1019-nvidia
+下列【新】套件將會被安裝：
+  linux-headers-7.0.0-1028-nvidia linux-image-7.0.0-1028-nvidia
+  linux-modules-7.0.0-1028-nvidia
+  linux-modules-nvidia-580-open-7.0.0-1028-nvidia
+  linux-modules-nvidia-fs-7.0.0-1028-nvidia
+  linux-nvidia-7.0-headers-7.0.0-1028 linux-nvidia-7.0-tools-7.0.0-1028
+  linux-tools-7.0.0-1028-nvidia nvidia-firmware-580-580.196.11
+下列被保留 (hold) 的套件將會被更改：
+  linux-headers-nvidia-hwe-24.04 linux-image-nvidia-hwe-24.04
+  linux-modules-nvidia-580-open-7.0.0-1019-nvidia
+  linux-modules-nvidia-580-open-nvidia-hwe-24.04 linux-nvidia-hwe-24.04
+  linux-tools-nvidia-hwe-24.04
+下列套件將會被升級：
+  libnvidia-cfg1-580 libnvidia-common-580 libnvidia-compute-580
+  libnvidia-decode-580 libnvidia-encode-580 libnvidia-extra-580
+  libnvidia-fbc1-580 libnvidia-gl-580 linux-headers-nvidia-hwe-24.04
+  linux-image-nvidia-hwe-24.04 linux-modules-nvidia-580-open-nvidia-hwe-24.04
+  linux-nvidia-hwe-24.04 linux-tools-nvidia-hwe-24.04 nvidia-compute-utils-580
+  nvidia-driver-580-open nvidia-kernel-common-580
+  nvidia-kernel-source-580-open nvidia-utils-580 xserver-xorg-video-nvidia-580
+升級 19 個，新安裝 9 個，移除 1 個，有 401 個未被升級。
+需要下載 628 MB 的套件檔。
+此操作完成之後，會多佔用 560 MB 的磁碟空間。
+下載:1 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-modules-7.0.0-1028-nvidia arm64 7.0.0-1028.29~24.04.1 [285 MB]
+下載:2 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-image-7.0.0-1028-nvidia arm64 7.0.0-1028.29~24.04.1 [21.4 MB]
+下載:3 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-modules-nvidia-fs-7.0.0-1028-nvidia arm64 7.0.0-1028.29~24.04.1 [481 kB]
+下載:4 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 nvidia-driver-580-open arm64 580.196.11-0ubuntu0.24.04.1 [14.6 kB]
+下載:5 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 libnvidia-extra-580 arm64 580.196.11-0ubuntu0.24.04.1 [78.1 kB]
+下載:6 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 libnvidia-common-580 all 580.196.11-0ubuntu0.24.04.1 [18.7 kB]
+下載:7 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 nvidia-utils-580 arm64 580.196.11-0ubuntu0.24.04.1 [582 kB]
+下載:8 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 libnvidia-gl-580 arm64 580.196.11-0ubuntu0.24.04.1 [139 MB]
+下載:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 libnvidia-fbc1-580 arm64 580.196.11-0ubuntu0.24.04.1 [94.0 kB]
+下載:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 libnvidia-encode-580 arm64 580.196.11-0ubuntu0.24.04.1 [110 kB]
+下載:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 libnvidia-decode-580 arm64 580.196.11-0ubuntu0.24.04.1 [3,159 kB]
+下載:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 libnvidia-compute-580 arm64 580.196.11-0ubuntu0.24.04.1 [58.1 MB]
+下載:13 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 xserver-xorg-video-nvidia-580 arm64 580.196.11-0ubuntu0.24.04.1 [1,580 kB]
+下載:14 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 libnvidia-cfg1-580 arm64 580.196.11-0ubuntu0.24.04.1 [159 kB]
+下載:15 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 nvidia-kernel-common-580 arm64 580.196.11-0ubuntu0.24.04.1 [36.0 kB]
+下載:16 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-nvidia-hwe-24.04 arm64 7.0.0-1028.29~24.04.1 [2,984 B]
+下載:17 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 linux-modules-nvidia-580-open-nvidia-hwe-24.04 arm64 7.0.0-1028.29~24.04.1+1 [7,188 B]
+下載:18 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-image-nvidia-hwe-24.04 arm64 7.0.0-1028.29~24.04.1 [3,050 B]
+下載:19 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-nvidia-7.0-headers-7.0.0-1028 all 7.0.0-1028.29~24.04.1 [15.2 MB]
+下載:20 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-headers-7.0.0-1028-nvidia arm64 7.0.0-1028.29~24.04.1 [3,822 kB]
+下載:21 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-headers-nvidia-hwe-24.04 arm64 7.0.0-1028.29~24.04.1 [2,932 B]
+下載:22 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 nvidia-kernel-source-580-open arm64 580.196.11-0ubuntu0.24.04.1 [8,337 kB]
+下載:23 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 nvidia-compute-utils-580 arm64 580.196.11-0ubuntu0.24.04.1 [121 kB]
+下載:24 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 nvidia-firmware-580-580.196.11 arm64 580.196.11-0ubuntu0.24.04.1 [76.0 MB]
+下載:25 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 linux-modules-nvidia-580-open-7.0.0-1028-nvidia arm64 7.0.0-1028.29~24.04.1+1 [7,927 kB]
+下載:26 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-nvidia-7.0-tools-7.0.0-1028 arm64 7.0.0-1028.29~24.04.1 [6,949 kB]
+下載:27 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-tools-7.0.0-1028-nvidia arm64 7.0.0-1028.29~24.04.1 [399 kB]
+下載:28 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 linux-tools-nvidia-hwe-24.04 arm64 7.0.0-1028.29~24.04.1 [2,940 B]
+取得 628 MB 用了 17s (37.8 MB/s)
+下載完成，且這是『僅下載』模式
+正在讀取套件清單...
+正在重建相依關係...
+正在讀取狀態資料...
+以下套件為自動安裝，並且已經無用：
+  libfwupd2 libwoff1 nvidia-firmware-580-580.178.04
+使用 'sudo apt autoremove' 將之移除。
+下列的額外套件將被安裝：
+  linux-headers-7.0.0-1028-nvidia linux-image-7.0.0-1028-nvidia
+  linux-modules-7.0.0-1028-nvidia
+  linux-modules-nvidia-580-open-7.0.0-1028-nvidia
+  linux-modules-nvidia-fs-7.0.0-1028-nvidia
+  linux-nvidia-7.0-headers-7.0.0-1028 linux-nvidia-7.0-tools-7.0.0-1028
+  linux-tools-7.0.0-1028-nvidia
+建議套件：
+  linux-perf linux-nvidia-7.0-tools nvidia-driver-580
+推薦套件：
+  nvidia-prime
+下列套件將會被【移除】：
+  linux-modules-nvidia-580-open-7.0.0-1019-nvidia
+下列【新】套件將會被安裝：
+  linux-headers-7.0.0-1028-nvidia linux-image-7.0.0-1028-nvidia
+  linux-modules-7.0.0-1028-nvidia
+  linux-modules-nvidia-580-open-7.0.0-1028-nvidia
+  linux-modules-nvidia-fs-7.0.0-1028-nvidia
+  linux-nvidia-7.0-headers-7.0.0-1028 linux-nvidia-7.0-tools-7.0.0-1028
+  linux-tools-7.0.0-1028-nvidia nvidia-firmware-580-580.196.11
+下列被保留 (hold) 的套件將會被更改：
+  linux-headers-nvidia-hwe-24.04 linux-image-nvidia-hwe-24.04
+  linux-modules-nvidia-580-open-7.0.0-1019-nvidia
+  linux-modules-nvidia-580-open-nvidia-hwe-24.04 linux-nvidia-hwe-24.04
+  linux-tools-nvidia-hwe-24.04
+下列套件將會被升級：
+  libnvidia-cfg1-580 libnvidia-common-580 libnvidia-compute-580
+  libnvidia-decode-580 libnvidia-encode-580 libnvidia-extra-580
+  libnvidia-fbc1-580 libnvidia-gl-580 linux-headers-nvidia-hwe-24.04
+  linux-image-nvidia-hwe-24.04 linux-modules-nvidia-580-open-nvidia-hwe-24.04
+  linux-nvidia-hwe-24.04 linux-tools-nvidia-hwe-24.04 nvidia-compute-utils-580
+  nvidia-driver-580-open nvidia-kernel-common-580
+  nvidia-kernel-source-580-open nvidia-utils-580 xserver-xorg-video-nvidia-580
+升級 19 個，新安裝 9 個，移除 1 個，有 401 個未被升級。
+需要下載 0 B/628 MB 的套件檔。
+此操作完成之後，會多佔用 560 MB 的磁碟空間。
+選取了原先未選的套件 linux-modules-7.0.0-1028-nvidia。
+（讀取資料庫 ... （讀取資料庫 ... 5%（讀取資料庫 ... 10%（讀取資料庫 ... 15%（讀取資料庫 ... 20%（讀取資料庫 ... 25%（讀取資料庫 ... 30%（讀取資料庫 ... 35%（讀取資料庫 ... 40%（讀取資料庫 ... 45%（讀取資料庫 ... 50%（讀取資料庫 ... 55%（讀取資料庫 ... 60%（讀取資料庫 ... 65%（讀取資料庫 ... 70%（讀取資料庫 ... 75%（讀取資料庫 ... 80%（讀取資料庫 ... 85%（讀取資料庫 ... 90%（讀取資料庫 ... 95%（讀取資料庫 ... 100%（讀取資料庫 ... 目前共安裝了 307860 個檔案和目錄。）
+正在準備解包 .../linux-modules-7.0.0-1028-nvidia_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-modules-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) 安裝中...
+選取了原先未選的套件 linux-image-7.0.0-1028-nvidia。
+正在準備解包 .../linux-image-7.0.0-1028-nvidia_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-image-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) 安裝中...
+選取了原先未選的套件 linux-modules-nvidia-fs-7.0.0-1028-nvidia。
+正在準備解包 .../linux-modules-nvidia-fs-7.0.0-1028-nvidia_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-modules-nvidia-fs-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) 安裝中...
+正在準備解包 .../nvidia-driver-580-open_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 nvidia-driver-580-open (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+dpkg: linux-modules-nvidia-580-open-7.0.0-1019-nvidia：發生相依上的問題，但還是應您要求強制移除：
+ linux-modules-nvidia-580-open-nvidia-hwe-24.04 相依於 linux-modules-nvidia-580-open-7.0.0-1019-nvidia (= 7.0.0-1019.19~24.04.2+2).
+
+（讀取資料庫 ... （讀取資料庫 ... 5%（讀取資料庫 ... 10%（讀取資料庫 ... 15%（讀取資料庫 ... 20%（讀取資料庫 ... 25%（讀取資料庫 ... 30%（讀取資料庫 ... 35%（讀取資料庫 ... 40%（讀取資料庫 ... 45%（讀取資料庫 ... 50%（讀取資料庫 ... 55%（讀取資料庫 ... 60%（讀取資料庫 ... 65%（讀取資料庫 ... 70%（讀取資料庫 ... 75%（讀取資料庫 ... 80%（讀取資料庫 ... 85%（讀取資料庫 ... 90%（讀取資料庫 ... 95%（讀取資料庫 ... 100%（讀取資料庫 ... 目前共安裝了 319696 個檔案和目錄。）
+正在移除 linux-modules-nvidia-580-open-7.0.0-1019-nvidia (7.0.0-1019.19~24.04.2+2)……
+（讀取資料庫 ... （讀取資料庫 ... 5%（讀取資料庫 ... 10%（讀取資料庫 ... 15%（讀取資料庫 ... 20%（讀取資料庫 ... 25%（讀取資料庫 ... 30%（讀取資料庫 ... 35%（讀取資料庫 ... 40%（讀取資料庫 ... 45%（讀取資料庫 ... 50%（讀取資料庫 ... 55%（讀取資料庫 ... 60%（讀取資料庫 ... 65%（讀取資料庫 ... 70%（讀取資料庫 ... 75%（讀取資料庫 ... 80%（讀取資料庫 ... 85%（讀取資料庫 ... 90%（讀取資料庫 ... 95%（讀取資料庫 ... 100%（讀取資料庫 ... 目前共安裝了 319685 個檔案和目錄。）
+正在準備解包 .../00-libnvidia-extra-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 libnvidia-extra-580:arm64 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../01-libnvidia-common-580_580.196.11-0ubuntu0.24.04.1_all.deb……
+解開 libnvidia-common-580 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../02-nvidia-utils-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 nvidia-utils-580 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../03-libnvidia-gl-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+dpkg-query: 找不到符合 libnvidia-gl-550 的套件
+解開 libnvidia-gl-580:arm64 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../04-libnvidia-fbc1-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 libnvidia-fbc1-580:arm64 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../05-libnvidia-encode-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 libnvidia-encode-580:arm64 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../06-libnvidia-decode-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 libnvidia-decode-580:arm64 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../07-libnvidia-compute-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 libnvidia-compute-580:arm64 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../08-xserver-xorg-video-nvidia-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 xserver-xorg-video-nvidia-580 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../09-libnvidia-cfg1-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 libnvidia-cfg1-580:arm64 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../10-nvidia-kernel-common-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 nvidia-kernel-common-580 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../11-linux-nvidia-hwe-24.04_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1) 安裝中...，並覆蓋 (7.0.0-1019.19~24.04.2)
+正在準備解包 .../12-linux-modules-nvidia-580-open-nvidia-hwe-24.04_7.0.0-1028.29~24.04.1+1_arm64.deb……
+解開 linux-modules-nvidia-580-open-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1+1) 安裝中...，並覆蓋 (7.0.0-1019.19~24.04.2+2)
+正在準備解包 .../13-linux-image-nvidia-hwe-24.04_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-image-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1) 安裝中...，並覆蓋 (7.0.0-1019.19~24.04.2)
+選取了原先未選的套件 linux-nvidia-7.0-headers-7.0.0-1028。
+正在準備解包 .../14-linux-nvidia-7.0-headers-7.0.0-1028_7.0.0-1028.29~24.04.1_all.deb……
+解開 linux-nvidia-7.0-headers-7.0.0-1028 (7.0.0-1028.29~24.04.1) 安裝中...
+選取了原先未選的套件 linux-headers-7.0.0-1028-nvidia。
+正在準備解包 .../15-linux-headers-7.0.0-1028-nvidia_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-headers-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) 安裝中...
+正在準備解包 .../16-linux-headers-nvidia-hwe-24.04_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-headers-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1) 安裝中...，並覆蓋 (7.0.0-1019.19~24.04.2)
+正在準備解包 .../17-nvidia-kernel-source-580-open_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 nvidia-kernel-source-580-open (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+正在準備解包 .../18-nvidia-compute-utils-580_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 nvidia-compute-utils-580 (580.196.11-0ubuntu0.24.04.1) 安裝中...，並覆蓋 (580.178.04-0ubuntu0.24.04.1)
+選取了原先未選的套件 nvidia-firmware-580-580.196.11。
+正在準備解包 .../19-nvidia-firmware-580-580.196.11_580.196.11-0ubuntu0.24.04.1_arm64.deb……
+解開 nvidia-firmware-580-580.196.11 (580.196.11-0ubuntu0.24.04.1) 安裝中...
+選取了原先未選的套件 linux-modules-nvidia-580-open-7.0.0-1028-nvidia。
+正在準備解包 .../20-linux-modules-nvidia-580-open-7.0.0-1028-nvidia_7.0.0-1028.29~24.04.1+1_arm64.deb……
+解開 linux-modules-nvidia-580-open-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1+1) 安裝中...
+選取了原先未選的套件 linux-nvidia-7.0-tools-7.0.0-1028。
+正在準備解包 .../21-linux-nvidia-7.0-tools-7.0.0-1028_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-nvidia-7.0-tools-7.0.0-1028 (7.0.0-1028.29~24.04.1) 安裝中...
+選取了原先未選的套件 linux-tools-7.0.0-1028-nvidia。
+正在準備解包 .../22-linux-tools-7.0.0-1028-nvidia_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-tools-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) 安裝中...
+正在準備解包 .../23-linux-tools-nvidia-hwe-24.04_7.0.0-1028.29~24.04.1_arm64.deb……
+解開 linux-tools-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1) 安裝中...，並覆蓋 (7.0.0-1019.19~24.04.2)
+設定 linux-modules-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) ...
+設定 linux-nvidia-7.0-tools-7.0.0-1028 (7.0.0-1028.29~24.04.1) ...
+設定 linux-image-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) ...
+I: /boot/vmlinuz.old is now a symlink to vmlinuz-7.0.0-1019-nvidia
+I: /boot/initrd.img.old is now a symlink to initrd.img-7.0.0-1019-nvidia
+I: /boot/vmlinuz is now a symlink to vmlinuz-7.0.0-1028-nvidia
+I: /boot/initrd.img is now a symlink to initrd.img-7.0.0-1028-nvidia
+設定 nvidia-firmware-580-580.196.11 (580.196.11-0ubuntu0.24.04.1) ...
+設定 nvidia-kernel-common-580 (580.196.11-0ubuntu0.24.04.1) ...
+update-initramfs: deferring update (trigger activated)
+update-initramfs: Generating /boot/initrd.img-7.0.0-1019-nvidia
+設定 linux-nvidia-7.0-headers-7.0.0-1028 (7.0.0-1028.29~24.04.1) ...
+設定 libnvidia-extra-580:arm64 (580.196.11-0ubuntu0.24.04.1) ...
+設定 libnvidia-common-580 (580.196.11-0ubuntu0.24.04.1) ...
+設定 linux-tools-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) ...
+設定 libnvidia-gl-580:arm64 (580.196.11-0ubuntu0.24.04.1) ...
+設定 linux-modules-nvidia-fs-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) ...
+設定 libnvidia-cfg1-580:arm64 (580.196.11-0ubuntu0.24.04.1) ...
+設定 linux-tools-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1) ...
+設定 nvidia-kernel-source-580-open (580.196.11-0ubuntu0.24.04.1) ...
+設定 xserver-xorg-video-nvidia-580 (580.196.11-0ubuntu0.24.04.1) ...
+設定 libnvidia-compute-580:arm64 (580.196.11-0ubuntu0.24.04.1) ...
+設定 linux-modules-nvidia-580-open-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1+1) ...
+設定 libnvidia-fbc1-580:arm64 (580.196.11-0ubuntu0.24.04.1) ...
+設定 nvidia-compute-utils-580 (580.196.11-0ubuntu0.24.04.1) ...
+設定 linux-image-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1) ...
+設定 linux-headers-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) ...
+設定 linux-headers-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1) ...
+設定 libnvidia-decode-580:arm64 (580.196.11-0ubuntu0.24.04.1) ...
+設定 nvidia-utils-580 (580.196.11-0ubuntu0.24.04.1) ...
+設定 linux-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1) ...
+設定 linux-modules-nvidia-580-open-nvidia-hwe-24.04 (7.0.0-1028.29~24.04.1+1) ...
+設定 libnvidia-encode-580:arm64 (580.196.11-0ubuntu0.24.04.1) ...
+設定 nvidia-driver-580-open (580.196.11-0ubuntu0.24.04.1) ...
+執行 libc-bin (2.39-0ubuntu8.9) 的觸發程式……
+執行 man-db (2.12.0-4build2) 的觸發程式……
+執行 initramfs-tools (0.142ubuntu25.8) 的觸發程式……
+update-initramfs: Generating /boot/initrd.img-7.0.0-1019-nvidia
+執行 linux-image-7.0.0-1028-nvidia (7.0.0-1028.29~24.04.1) 的觸發程式……
+/etc/kernel/postinst.d/initramfs-tools:
+update-initramfs: Generating /boot/initrd.img-7.0.0-1028-nvidia
+/etc/kernel/postinst.d/kdump-tools:
+kdump-tools: Generating /var/lib/kdump/initrd.img-7.0.0-1028-nvidia
+/etc/kernel/postinst.d/zz-update-grub:
+Sourcing file `/etc/default/grub'
+Sourcing file `/etc/default/grub.d/disable-init-on-alloc.cfg'
+Sourcing file `/etc/default/grub.d/grubserial.cfg'
+Sourcing file `/etc/default/grub.d/iommu.cfg'
+Sourcing file `/etc/default/grub.d/kdump-tools.cfg'
+Sourcing file `/etc/default/grub.d/menu.cfg'
+Sourcing file `/etc/default/grub.d/no-grubmenu.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-console-settings.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-earlycon.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-spark-initcall-bl.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-spark-kho.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-spark-pci.cfg'
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-7.0.0-1028-nvidia
+Found initrd image: /boot/initrd.img-7.0.0-1028-nvidia
+Found linux image: /boot/vmlinuz-7.0.0-1019-nvidia
+Found initrd image: /boot/initrd.img-7.0.0-1019-nvidia
+Found linux image: /boot/vmlinuz-6.17.0-1014-nvidia
+Found initrd image: /boot/initrd.img-6.17.0-1014-nvidia
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+
+處理器微碼似乎是最新版。
+
+沒有服務需要重新啟動。
+
+沒有容器需要重新啟動。
+
+沒有使用者工作階段正在執行過時的執行檔。
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+1028 nvidia.ko 580.196.11
+/boot/initrd.img-7.0.0-1028-nvidia
+/boot/vmlinuz-7.0.0-1028-nvidia
+grub first: /boot/vmlinuz-7.0.0-1028-nvidia
+1019 entry kept
+linux-modules-nvidia-580-open-7.0.0-1028-nvidia 7.0.0-1028.29~24.04.1+1
+linux-modules-nvidia-580-open-nvidia-hwe-24.04 7.0.0-1028.29~24.04.1+1
+Sourcing file `/etc/default/grub'
+Sourcing file `/etc/default/grub.d/disable-init-on-alloc.cfg'
+Sourcing file `/etc/default/grub.d/grubserial.cfg'
+Sourcing file `/etc/default/grub.d/iommu.cfg'
+Sourcing file `/etc/default/grub.d/kdump-tools.cfg'
+Sourcing file `/etc/default/grub.d/menu.cfg'
+Sourcing file `/etc/default/grub.d/no-grubmenu.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-console-settings.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-earlycon.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-spark-initcall-bl.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-spark-kho.cfg'
+Sourcing file `/etc/default/grub.d/nvidia-spark-pci.cfg'
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-7.0.0-1028-nvidia
+Found initrd image: /boot/initrd.img-7.0.0-1028-nvidia
+Found linux image: /boot/vmlinuz-7.0.0-1019-nvidia
+Found initrd image: /boot/initrd.img-7.0.0-1019-nvidia
+Found linux image: /boot/vmlinuz-6.17.0-1014-nvidia
+Found initrd image: /boot/initrd.img-6.17.0-1014-nvidia
+Warning: os-prober will not be executed to detect other bootable partitions.
+Systems on them will not be added to the GRUB boot configuration.
+Check GRUB_DISABLE_OS_PROBER documentation entry.
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+saved_entry=gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1019-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99
+next_entry=gnulinux-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99>gnulinux-7.0.0-1028-nvidia-advanced-9f3cd4b6-f34e-435e-9fcf-ed7861f7cf99

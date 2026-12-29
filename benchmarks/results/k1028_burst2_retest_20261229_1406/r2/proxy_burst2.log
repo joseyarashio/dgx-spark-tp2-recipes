@@ -1,0 +1,6 @@
+12月 29 14:43:27.278457 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:43:27 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 2/7]
+12月 29 14:43:28.225745 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:43:28 [INFO] spark-fastfail-proxy: Entered standby queue at position 4/8 (prio=1, initial timeout=16.0s)
+12月 29 14:43:29.173447 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:43:29 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 2/7]
+12月 29 14:43:29.175840 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:43:29 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 1/7]
+12月 29 14:43:29.176317 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:43:29 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 1/7]
+12月 29 14:43:29.532410 johnny-dgx-spark uvicorn[2272]: 2026-12-29 14:43:29 [INFO] spark-fastfail-proxy: Promoted to GPU execution [running: 8/8, bg: 1/7]

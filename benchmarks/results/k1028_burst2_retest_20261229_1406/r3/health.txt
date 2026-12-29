@@ -1,0 +1,8 @@
+rc_before=0/0
+rc_after=0/0
+crash_r0=0
+crash_r1=0
+oom_n1=0
+oom_n2=0
+xid_n1=0
+xid_n2=0

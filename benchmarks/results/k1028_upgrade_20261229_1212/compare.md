@@ -1,0 +1,28 @@
+- **main_valid_excl_429**: p26_k1019 "477/496" | k1028 "639/655"
+- **main_completed**: p26_k1019 562 | k1028 737
+- **S1_tool_ok**: p26_k1019 "102/102" | k1028 "101/101"
+- **S1_ttft_p50**: p26_k1019 8.544 | k1028 8.097
+- **S2_ttft_p50**: p26_k1019 2.924 | k1028 2.178
+- **S3a_ttft_p50**: p26_k1019 0.507 | k1028 0.181
+- **S5_vision**: p26_k1019 "50/50" | k1028 "60/60"
+- **S6_correct**: p26_k1019 "10/10" | k1028 "8/8"
+- **S8_wrong**: p26_k1019 "0/60 (35 cached)" | k1028 "0/77 (53 cached)"
+- **S4_dsml**: p26_k1019 "0/39" | k1028 "0/56"
+- **dsml_leak_tools_active**: p26_k1019 0 | k1028 0
+- **engine_failures**: p26_k1019 0 | k1028 0
+- **tool_args_unparsable**: p26_k1019 0 | k1028 0
+- **loop_shadow**: p26_k1019 "0/792" | k1028 "0/984"
+- **M2_by_effort**: p26_k1019 {"none": "3/4", "minimal": "4/4", "low": "4/4", "medium": "3/4", "high": "3/4", "xhigh": "3/4", "max": "3/4"} | k1028 {"none": "3/4", "minimal": "4/4", "low": "4/4", "medium": "3/4", "high": "3/4", "xhigh": "3/4", "max": "3/4"}
+- **P0**: p26_k1019 {"n": 41, "ok": 39, "ttft_p50": 1.873, "ttft_p95": 9.891, "ttft_max": 10.959} | k1028 {"n": 41, "ok": 41, "ttft_p50": 1.912, "ttft_p95": 7.114, "ttft_max": 8.671}
+- **burst1_p0_rejected**: p26_k1019 0 | k1028 0
+- **burst2_p0_rejected**: p26_k1019 0 | k1028 1
+- **needle**: p26_k1019 {"found": true, "ttft": 188.799, "prompt": 252216} | k1028 {"found": true, "ttft": 154.379, "prompt": 252338}
+- **revisit**: p26_k1019 {"sess0_30k": {"ttft": 17.723, "cached": 36864, "prompt": 47083}, "sess1_50k": {"ttft": 11.786, "cached": 65536, "prompt": 83008}} | k1028 {"sess0_30k": {"ttft": 21.667, "cached": 36864, "prompt": 48931}, "sess1_50k": {"ttft": 16.643, "cached": 61440, "prompt": 72899}}
+- **n1_min**: p26_k1019 2.84 | k1028 4.86
+- **n2_min**: p26_k1019 3.88 | k1028 4.95
+- **n1_swap_delta_mib**: p26_k1019 11.9 | k1028 206.7
+- **clock_ge2350_pct**: p26_k1019 81.7 | k1028 73.5
+- **n1_temp_max**: p26_k1019 82 | k1028 78
+- **decode**: p26_k1019 {"verdict": "fail", "sweep_greedy_tps": 86.27, "sweep_mtp_accept": 0.7321, "c2_agg": 107.01, "c4_agg": 145.0, "c8_agg": 153.93} | k1028 {"verdict": "pass", "sweep_greedy_tps": 92.44, "sweep_mtp_accept": 0.7373, "c2_agg": 121.01, "c4_agg": 153.62, "c8_agg": 164.15}
+- **crash_restart_oom**: p26_k1019 ["0", "0", "0", "0", "0", "0"] | k1028 ["0", "0", "0", "0", "0", "0"]
+- **bank**: p26_k1019 {"math": {"passed": 4, "total": 5, "score_pct": 80.0}, "mmlu_pro": {"passed": 9, "total": 10, "score_pct": 90.0}, "code": {"passed": 5, "total": 5, "score_pct": 100.0}, "ifeval": {"passed": 5, "total": 5, "score_pct": 100.0}, "agent_vision": {"passed": 5, "total": 5, "score_pct": 100.0}, "overall": {"passed": 28, "total": 30, "score_pct": 93.3}} | k1028 {"math": {"passed": 4, "total": 5, "score_pct": 80.0}, "mmlu_pro": {"passed": 9, "total": 10, "score_pct": 90.0}, "code": {"passed": 5, "total": 5, "score_pct": 100.0}, "ifeval": {"passed": 5, "total": 5, "score_pct": 100.0}, "agent_vision": {"passed": 5, "total": 5, "score_pct": 100.0}, "overall": {"passed": 28, "total": 30, "score_pct": 93.3}}
