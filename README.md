@@ -150,7 +150,7 @@ Four runs on 2026-12-15 (1017, 1214, 1214, 1017), each from an empty Imprint: Om
 - Decode gate pass: greedy 88.52, MTP 0.737, C2 117.33, C4 143.72, C8 157.64. 0 crashes, restarts or OOM; no `NCCL WARN`.
 - The first window (`results/arena_r1_window_20261227_1606`) never tested the change: rank1.sh was written with mode 0664, the container exited 126, and the runner rolled back. The runner now sets 0775 and checks `test -x` (`91865b5`).
 
-**Open:** rank1 main-heap growth (~1.2 GiB per hour of load) is not explained and is tracked by a read-only snapshot.
+**Open:** rank1 main heap is **presumed bounded at ~1.4–1.55 GiB** (owner decision 2026-12-31, closed on side evidence; `results/heap_watch_48h_20261228_1620/VERDICT.md`). It reaches ~1.37–1.41 GiB after the first loaded hour and stayed there after ≈3.5 h of load in a later lifetime (1.409 GiB), and was flat at idle for 19.5 h. **Not yet verified within one process lifetime**: the 48 h watch was cut at 40/96 samples by the k1028 reboot and saw only 118 requests, so no heap sample exists after loaded hours 2 and 3 of the same PIDs. Reopen if rank1 heap exceeds ~1.6 GiB or Node 2 MemAvailable trends down across loaded windows.
 
 **Rollback:** `~/.cache/dsv41-1214-logs/rank1.sh.bak.before-arena` on Node 2 (or remove the export), then `~/start-dsv41.sh`.
 
@@ -177,7 +177,7 @@ export NCCL_PROTO=Simple
   - Decode gate: first run C2 110.09 under the 111.36 floor (other items pass); rerun pass (greedy 88.1, MTP 0.737, C2 118.2, C4 148.7, C8 156.0). The reference run's first C2 was 107.0, so this is the known C2 spread, not attributed to the change.
   - 0 crashes, rank restarts or OOM kills; no `NCCL WARN`.
 
-**Limits:** every window number is one run against one reference run. Higher main-load completions (639 vs 562) and lower TTFT are not attributed to the trim. After the hour, Node 1 heap grew 0.97 → 1.84 GiB and Node 2 heap 0.27 → 1.40 GiB (idle tail MemAvailable 4.86 / 5.89 GiB, still ~1.6 GiB above the reference tail); whether that is normal working-set growth is checked by a 24 h read-only snapshot. Loaded time ≥ 2350 MHz was 72.7 % (ref 81.7 %), not attributed.
+**Limits:** every window number is one run against one reference run. Higher main-load completions (639 vs 562) and lower TTFT are not attributed to the trim. After the hour, Node 1 heap grew 0.97 → 1.84 GiB and Node 2 heap 0.27 → 1.40 GiB (idle tail MemAvailable 4.86 / 5.89 GiB, still ~1.6 GiB above the reference tail); whether that is normal working-set growth was followed up by a read-only heap watch (INCONCLUSIVE, closed as presumed bounded; see the MALLOC_ARENA_MAX section's Open note). Loaded time ≥ 2350 MHz was 72.7 % (ref 81.7 %), not attributed.
 
 **Rollback:** `rank0.sh.bak.before-memtrim-nccl` (Node 1) and `rank1.sh.bak.before-memtrim-nccl` (Node 2), or remove the three exports, then `~/start-dsv41.sh`.
 

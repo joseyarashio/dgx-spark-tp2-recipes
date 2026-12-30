@@ -27,3 +27,6 @@ The question is whether rank1 heap keeps growing with request volume. This windo
 
 ## Next step (proposed, not executed)
 Relaunch the same read-only watcher (`run_heap_watch_48h.sh`, new OUT dir) on the current PIDs and add 2–3 one-hour standard scenarios spaced ≥ 12 h apart, so heap is sampled after cumulative load hours 1, 2, 3+ in one lifetime. Rule: rank1 heap rise ≤ 0.05 GiB from the 2nd to the 3rd loaded hour → BOUNDED; ≥ 0.3 GiB per loaded hour with no flattening → LEAK_SUSPECT, then read-only heap sampling.
+
+## Owner decision (2026-12-31)
+Option 2: close on side evidence as **presumed BOUNDED (~1.4–1.55 GiB)**. The same-lifetime relaunch with 2–3 loaded hours was not run. README Open note records that this is not yet verified within one process lifetime. Node 1 swap +0.43 GiB at idle is left unattributed (no follow-up opened).
