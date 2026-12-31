@@ -1,0 +1,4 @@
+dossier chars 8598
+gpt-6.3-astra True stop 34.6 7632 {'prompt_tokens': 2881, 'completion_tokens': 1604, 'total_tokens': 4485, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 45}}
+anthropic/claude-fable-5-2 True stop 141.2 5432 {'prompt_tokens': 4476, 'completion_tokens': 12647, 'total_tokens': 17123, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 10667}}
+ALL DONE

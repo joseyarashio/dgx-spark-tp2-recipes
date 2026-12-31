@@ -1,0 +1,51 @@
+--- scripts/cluster_watchdog.sh	2026-12-15 18:31:10.371412512 +0800
++++ scripts/cluster_watchdog.candidate.sh	2026-12-31 11:39:16.525208190 +0800
+@@ -7,7 +7,8 @@
+ #      a. rank1 on Node2 is not running, or its RestartCount grew since the last run. The ring is set up once at
+ #         start, so a restarted rank1 cannot rejoin the running rank0.
+ #      b. the engine is idle (running = waiting = 0) and a 1-token request gets no answer within PROBE_S, twice.
+-# HEALTH_URL / METRICS_URL / CHAT_URL / RANK1_INSPECT / DRY_RUN=1 exist for testing.
++#      c. requests are running but neither the RoCE rails nor the engine's progress counters move for STALL_S.
++# HEALTH_URL / METRICS_URL / CHAT_URL / RANK1_INSPECT / RDMA_COUNTERS / STALL_S / DRY_RUN=1 exist for testing.
+ set -uo pipefail
+ HEALTH_URL="${HEALTH_URL:-http://127.0.0.1:8888/health}"
+ METRICS_URL="${METRICS_URL:-http://127.0.0.1:8888/metrics}"
+@@ -87,4 +88,38 @@
+   probe && exit 0
+   heal "1-token probe got no answer within ${PROBE_S}s twice (first sent while idle) and /health is 200"
+ fi
++
++# 2c. busy but frozen. 2b never fires while a request is in flight, and a follower that dies or wedges inside a
++#     decode collective leaves rank0 /health at 200 with its requests hanging (G6 capture 2026-12-21). Every TP=2
++#     step, prefill chunk or decode round, moves bytes over the RoCE rails, so a pair that makes progress moves
++#     port_xmit_data. Measured 2026-12-31 on p26: longest flat gap while requests ran was 2.2 s (400K cold
++#     prefill, mixed prefill + decode + thinking), 0 s for a vision request. Heal only when, for all of STALL_S:
++#     requests are running, both rail counters stay flat, and the engine's own progress counters stay flat.
++#     No slot count or load level is assumed. RDMA_COUNTERS (files) / STALL_S / STALL_STEP exist for testing.
++STALL_S="${STALL_S:-120}"
++STALL_STEP="${STALL_STEP:-5}"
++RDMA_COUNTERS="${RDMA_COUNTERS:-$(ls /sys/class/infiniband/*/ports/1/counters/port_xmit_data 2>/dev/null | tr '\n' ' ')}"
++rdma_sum() { local s=0 f v; for f in $RDMA_COUNTERS; do v="$(cat "$f" 2>/dev/null)" || return 1; s=$((s + v)); done; echo "$s"; }
++progress() {  # running count + engine counters that move on any prefill or decode work
++  local m; m="$(curl -s -m 5 "$METRICS_URL")" || return 1
++  echo "$m" | awk '/^tensorfold:requests_running /{r=$2}
++    /^tensorfold:(generation_tokens_running|decode_rounds_total|prompt_tokens_total|generation_tokens_total|request_latency_seconds_count) /{p=p $2 ","}
++    END{if (r == "") exit 1; print r " " p}'
++}
++if [ -n "$RDMA_COUNTERS" ]; then
++  p0="$(progress)" || exit 0
++  [ "${p0%% *}" -gt 0 ] 2>/dev/null || exit 0
++  x0="$(rdma_sum)" || exit 0
++  waited=0
++  while [ "$waited" -lt "$STALL_S" ]; do
++    sleep "$STALL_STEP"; waited=$((waited + STALL_STEP))
++    pgrep -f '[s]tart-dsv41.sh' >/dev/null && { log "start-dsv41.sh started during the stall check; skip."; exit 0; }
++    p="$(progress)" || exit 0
++    [ "${p%% *}" -gt 0 ] 2>/dev/null || exit 0      # drained: not frozen
++    [ "${p#* }" = "${p0#* }" ] || exit 0             # engine counters moved
++    x="$(rdma_sum)" || exit 0
++    [ "$x" = "$x0" ] || exit 0                       # rails moved
++  done
++  heal "busy but frozen: ${p0%% *} request(s) running, RoCE xmit counters and engine progress counters flat for ${STALL_S}s, /health is 200"
++fi
+ exit 0

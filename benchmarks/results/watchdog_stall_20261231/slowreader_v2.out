@@ -1,0 +1,8 @@
+gauge 0 at 35.5 s (socket still unread)
+unread-hold: running gauge returned to 0 at 35.5s
+after close running 0
+mid-stream running 1
+after abort running 0
+watchdog log:
+[2026-12-31 12:24:30] [WATCHDOG] 2c: drained (running 0)
+

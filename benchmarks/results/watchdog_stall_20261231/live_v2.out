@@ -1,0 +1,10 @@
+ REQ 185.9 399917 2
+A prefill-only 400K runs 34
+ REQ 117.4 239947 2
+ REQ 152.6 48 2500
+ REQ 164.1 14 2500
+B mixed runs 30
+1 ('=== A prefill-only 400K', 'drained (running 0)')
+33 ('=== A prefill-only 400K', 'rails moved')
+1 ('=== B mixed', 'drained (running 0)')
+29 ('=== B mixed', 'rails moved')

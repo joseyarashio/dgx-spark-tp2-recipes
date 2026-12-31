@@ -1,0 +1,9 @@
+12:12:29.395 start; rank1 running_0_2026-12-29T04:17:45.43311296Z
+12:12:41.744 SIGSTOP rank1
+12:12:44.170 rank1 state while stopped: running_0
+12:16:15.649 candidate exit 0 : [2026-12-31 12:16:15] [WATCHDOG] 2c: WOULD HEAL (STALL_MODE=observe): busy but frozen: 1 request(s) running, ACTIVE RoCE xmit and engine progress flat for 211s, 1-token probe got no answer within 90s, /health now 200
+12:16:15.651 SIGCONT rank1
+12:16:16.348 post-CONT probe 1 -> 200
+12:17:28.262 victim: HTTP 200 298.515215s
+12:17:28.265 rank1 after: running_0; rank0 running_0
+12:17:30.487 DONE

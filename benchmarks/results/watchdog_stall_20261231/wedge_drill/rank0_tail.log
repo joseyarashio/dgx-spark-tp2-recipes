@@ -1,0 +1,5 @@
+[tensorfold] ended chatcmpl-24def94c26a32ddacf083f49e7cafdce reason=client-left prompt=5 tokens=0 after=90.52s
+[tensorfold] done chatcmpl-e9b78516090d6747bcd8cb6cdda85851 prompt=5 cached=0 thinking=False effort=none tokens=4 sha=e4283f7c055c finish=length rounds=2 accepted=1/3
+[tensorfold] 127.0.0.1 "POST /v1/chat/completions HTTP/1.1" 200 -
+[tensorfold] done chatcmpl-afe0e2f59c2f616009e32cb7eba5919b prompt=21 cached=0 thinking=False effort=none tokens=6000 sha=8ad2fe4b0b44 finish=length rounds=2561 accepted=3439/5370
+[tensorfold] 127.0.0.1 "POST /v1/chat/completions HTTP/1.1" 200 -

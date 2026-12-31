@@ -1,0 +1,29 @@
+FAIL S1 frozen + probe hangs -> heal                            expect=heal       got=noheal     rc=1 wall=34s ::  Auto-heal FAILED (exit 1).
+PASS S1o same, STALL_MODE=observe -> log only                   expect=would_heal got=would_heal rc=0 wall=34s ::  2c: WOULD HEAL (STALL_MODE=observe): busy but frozen: 1 request(s) running, ACTIVE RoCE xmit and engine progress flat for 33s, 1-token probe got no answer within 3s, /
+PASS S1p frozen but probe answers -> anomaly, no heal           expect=noheal     got=noheal     rc=0 wall=31s ::  2c: anomaly: 1 request(s) running, rails and engine counters flat for 30s, but a 1-token probe answered; no heal.
+PASS S2 active rail A moves at 10s                              expect=noheal     got=noheal     rc=0 wall=11s ::  2c: rails moved (+500 B) after 10s
+PASS S2b only rail B moves (single rail traffic)                expect=noheal     got=noheal     rc=0 wall=11s ::  2c: rails moved (+1 B) after 10s
+PASS S2c only DOWN rail C moves (ignored) -> heal               expect=heal       got=heal       rc=0 wall=34s ::  Auto-heal completed.
+PASS S3 decode_rounds moves, rails flat                         expect=noheal     got=noheal     rc=0 wall=11s ::  2c: engine counters moved after 11s, rails flat
+PASS S4 prompt_tokens moves, rails flat                         expect=noheal     got=noheal     rc=0 wall=11s ::  2c: engine counters moved after 10s, rails flat
+PASS S5 drained to running=0                                    expect=noheal     got=noheal     rc=0 wall=10s ::  2c: drained (running 0)
+PASS S6 /metrics hangs mid-window (curl -m 5)                   expect=noheal     got=noheal     rc=0 wall=16s ::  2c: coverage degraded: /metrics lost during the stall check; no stall verdict this run.
+PASS S6b /metrics HTTP 500 with full body                       expect=noheal     got=noheal     rc=0 wall=11s ::  2c: coverage degraded: /metrics lost during the stall check; no stall verdict this run.
+PASS S6c /metrics only requests_running (partial)               expect=noheal     got=noheal     rc=0 wall=11s ::  2c: coverage degraded: /metrics lost during the stall check; no stall verdict this run.
+PASS S6d /metrics partial from the start                        expect=noheal     got=noheal     rc=0 wall=0s ::  2c: coverage degraded: /metrics unreachable, non-2xx, or missing generation_tokens_running decode_rounds_total prompt_tokens_total generation_tokens_total; no stall ve
+PASS S7 rail A file removed mid-window                          expect=noheal     got=noheal     rc=0 wall=11s ::  2c: coverage degraded: RoCE counter unreadable during the stall check; no stall verdict this run.
+PASS S7b rail A non-numeric mid-window                          expect=noheal     got=noheal     rc=0 wall=11s ::  2c: coverage degraded: RoCE counter unreadable during the stall check; no stall verdict this run.
+PASS S7c rail A goes DOWN (port set changes)                    expect=noheal     got=noheal     rc=0 wall=11s ::  2c: coverage degraded: ACTIVE RoCE port set changed during the stall check; no stall verdict this run.
+PASS S7d only DOWN ports discoverable                           expect=noheal     got=noheal     rc=0 wall=0s ::  2c: coverage degraded: no ACTIVE RoCE port under /home/joseyarashio/.hermes/cache/scratch/wdtest/ib; no stall verdict this run.
+PASS S7e empty-ish counter at start                             expect=noheal     got=noheal     rc=0 wall=0s ::  2c: coverage degraded: RoCE counter unreadable or non-numeric (/home/joseyarashio/.hermes/cache/scratch/wdtest/ib/railA/ports/1/counters/port_xmit_data /home/joseyaras
+PASS S8 rail moves at 27s (just inside 30s)                     expect=noheal     got=noheal     rc=0 wall=29s ::  2c: rails moved (+1 B) after 29s
+PASS S9 'bash .../start-dsv41.sh' appears mid-window            expect=noheal     got=noheal     rc=0 wall=11s ::  2c: start-dsv41.sh started during the stall check; skip.
+PASS S9b editor with start-dsv41.sh in args (not a restart)     expect=heal       got=heal       rc=0 wall=34s ::  Auto-heal completed.
+PASS S10 metrics 4.9 s slow each (window is wall clock)         expect=heal       got=heal       rc=0 wall=48s ::  Auto-heal completed.
+PASS S11 STALL_S=0 rejected                                     expect=noheal     got=noheal     rc=0 wall=0s ::  2c: STALL_S=0 STALL_STEP=2 out of range (STALL_S >= 30, 1 <= STALL_STEP <= STALL_S); 2c off.
+PASS S11b STALL_STEP=0 rejected                                 expect=noheal     got=noheal     rc=0 wall=0s ::  2c: STALL_S=30 STALL_STEP=0 out of range (STALL_S >= 30, 1 <= STALL_STEP <= STALL_S); 2c off.
+PASS S11c STALL_S=abc rejected                                  expect=noheal     got=noheal     rc=0 wall=0s ::  2c: STALL_S/STALL_STEP not integers (abc/2); 2c off.
+PASS S12 /health 503 at end: message must not claim 200         expect=heal       got=heal       rc=0 wall=34s ::  Auto-heal completed.
+/health now 503
+S13 lock held: start ran=no (expect no) ::  Auto-heal FAILED (exit 1).
+S14 idle rc=0 log lines=0 (expect 0)

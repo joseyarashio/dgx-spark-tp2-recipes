@@ -1,0 +1,1 @@
+PASS S1 frozen + probe hangs -> heal (rerun, lock free)         expect=heal       got=heal       rc=0 wall=34s ::  Auto-heal completed.

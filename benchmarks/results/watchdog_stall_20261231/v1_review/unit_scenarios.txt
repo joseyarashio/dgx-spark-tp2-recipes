@@ -1,0 +1,10 @@
+PASS S1 frozen (running=1, rdma+engine flat) expect=heal got=heal rc=0 wall=20s :: [2026-12-31 11:49:59] [WATCHDOG] busy but frozen: 1 request(s) running, RoCE xmit counters and engine progress counters flat for 20s, /health is 200. Triggering auto-heal
+PASS S2 rdma moves at 8s expect=noheal got=noheal rc=0 wall=9s :: 
+PASS S3 decode_rounds moves at 8s (rdma flat) expect=noheal got=noheal rc=0 wall=8s :: 
+PASS S4 prompt_tokens moves (prefill, rdma flat) expect=noheal got=noheal rc=0 wall=8s :: 
+PASS S5 drained to running=0 at 8s expect=noheal got=noheal rc=0 wall=8s :: 
+PASS S6 metrics endpoint dies at 8s expect=noheal got=noheal rc=0 wall=8s :: 
+PASS S7 rdma file unreadable at 8s expect=noheal got=noheal rc=0 wall=8s :: 
+PASS S8 rdma moves only at 18s (just before 20s) expect=noheal got=noheal rc=0 wall=19s :: 
+PASS S9 start-dsv41.sh appears at 8s expect=noheal got=noheal rc=0 wall=14s :: [2026-12-31 11:51:15] [WATCHDOG] start-dsv41.sh started during the stall check; skip.
+S10 idle rc=0 log=0 lines (expect rc=0, 0 lines)

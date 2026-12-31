@@ -1,0 +1,1 @@
+[2026-12-31 12:16:15] [WATCHDOG] 2c: WOULD HEAL (STALL_MODE=observe): busy but frozen: 1 request(s) running, ACTIVE RoCE xmit and engine progress flat for 211s, 1-token probe got no answer within 90s, /health now 200
