@@ -51,6 +51,15 @@ if restart_running; then
   log "start-dsv41.sh already running; skip."; exit 0
 fi
 
+probe() {
+  [ "$(curl -s -m "$PROBE_S" -o /dev/null -w '%{http_code}' "$CHAT_URL" -H 'Content-Type: application/json' \
+    -d '{"model":"current","messages":[{"role":"user","content":"ok"}],"max_tokens":1,"temperature":0,"chat_template_kwargs":{"enable_thinking":false}}')" = 200 ]
+}
+
+# SHADOW=1: 2c only, observe only, never restarts (paths 1/2a/2b stay with the production watchdog). Forces
+# DRY_RUN=1 and STALL_MODE=observe so a shadow unit cannot heal even if its environment is edited wrongly.
+if [ "${SHADOW:-0}" = 1 ]; then DRY_RUN=1; STALL_MODE=observe; fi
+if [ "${SHADOW:-0}" != 1 ]; then
 # 1. /health
 healthy=0
 for i in {1..30}; do
@@ -92,16 +101,13 @@ idle() {
   local m; m="$(curl -s -m 5 "$METRICS_URL")" || return 1
   echo "$m" | grep -q '^tensorfold:requests_running 0$' && echo "$m" | grep -q '^tensorfold:requests_waiting 0$'
 }
-probe() {
-  [ "$(curl -s -m "$PROBE_S" -o /dev/null -w '%{http_code}' "$CHAT_URL" -H 'Content-Type: application/json' \
-    -d '{"model":"current","messages":[{"role":"user","content":"ok"}],"max_tokens":1,"temperature":0,"chat_template_kwargs":{"enable_thinking":false}}')" = 200 ]
-}
 if idle; then
   probe && exit 0
   sleep 10
   probe && exit 0
   heal "1-token probe got no answer within ${PROBE_S}s twice (first sent while idle) and /health is 200"
 fi
+fi  # end of paths 1/2a/2b (skipped when SHADOW=1)
 
 # 2c. busy but frozen. 2b never fires while a request is in flight, and a follower that dies or wedges inside a
 #     decode collective leaves rank0 /health at 200 with its requests hanging (G6 capture 2026-12-21). Every TP=2
@@ -152,7 +158,7 @@ progress() {  # "<running> <fingerprint>"; fails unless HTTP 2xx and every key i
 }
 
 p0="$(progress)" || degraded "/metrics unreachable, non-2xx, or missing $PROG_KEYS"
-[ "${p0%% *}" -gt 0 ] || exit 0
+[ "${p0%% *}" -gt 0 ] || exit 0   # idle: nothing to judge (not logged; 1440 runs/day)
 rails="$(active_rails)"
 [ -n "$rails" ] || degraded "no ACTIVE RoCE port under $IB_ROOT"
 x0="$(rdma_sum "$rails")" || degraded "RoCE counter unreadable or non-numeric ($rails)"

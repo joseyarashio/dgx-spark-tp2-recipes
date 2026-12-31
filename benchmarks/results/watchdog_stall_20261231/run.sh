@@ -53,7 +53,7 @@ go "S12 /health 503 at end: message must not claim 200"    heal       "sleep 25;
 grep -h "busy but frozen" wd.log | tail -1 | grep -o "/health now [0-9]*"
 # S13 lock held by another heal -> FAILED, start not run
 reset; flock lock sleep 60 & LP=$!; sleep 0.5
-env HEALTH_URL=http://127.0.0.1:18899/health METRICS_URL=http://127.0.0.1:18899/metrics CHAT_URL=http://127.0.0.1:18899/v1/chat/completions RANK1_INSPECT="echo running_0_x" RANK0_STARTED="echo x" LOG=$T/wd.log STATE=$T/state IB_ROOT=$T/ib START=$T/fake_start.sh RESTART_LOCK=$T/lock PROBE_S=3 STALL_S=30 STALL_STEP=2 STALL_MODE=heal bash $W; echo "S13 lock held: start ran=$([ -e fake_start.ran ] && echo yes || echo no) (expect no) :: $(tail -1 wd.log | cut -c33-140)"; kill $LP
+env HEALTH_URL=http://127.0.0.1:18899/health METRICS_URL=http://127.0.0.1:18899/metrics CHAT_URL=http://127.0.0.1:18899/v1/chat/completions RANK1_INSPECT="echo running_0_x" RANK0_STARTED="echo x" LOG=$T/wd.log STATE=$T/state IB_ROOT=$T/ib START=$T/fake_start.sh RESTART_LOCK=$T/lock PROBE_S=3 STALL_S=30 STALL_STEP=2 STALL_MODE=heal bash $W; echo "S13 lock held: start ran=$([ -e fake_start.ran ] && echo yes || echo no) (expect no) :: $(tail -1 wd.log | cut -c33-140)"; pkill -f "^sleep 60$"; kill $LP 2>/dev/null
 # S14 idle engine: path 2b answers, 2c must not run, no log
 reset; met 0 0 900 400; rm -f probe_hang
 env HEALTH_URL=http://127.0.0.1:18899/health METRICS_URL=http://127.0.0.1:18899/metrics CHAT_URL=http://127.0.0.1:18899/v1/chat/completions RANK1_INSPECT="echo running_0_x" RANK0_STARTED="echo x" LOG=$T/wd.log STATE=$T/state IB_ROOT=$T/ib START=$T/fake_start.sh RESTART_LOCK=$T/lock STALL_MODE=heal timeout 20 bash $W; echo "S14 idle rc=$? log lines=$(cat wd.log 2>/dev/null | wc -l) (expect 0)"

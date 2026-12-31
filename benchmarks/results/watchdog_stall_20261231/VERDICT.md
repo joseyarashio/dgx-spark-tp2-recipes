@@ -14,3 +14,14 @@ Status: CANDIDATE, not deployed. Production `scripts/cluster_watchdog.sh` unchan
 - Before heal mode: re-check rails/fingerprint/running after the failed probe; same lock inside start-dsv41.sh
   (flock -o); stricter numeric/HTTP/rail-coverage validation; 8-stream + sustained-backpressure capture; drill with
   client churn; post-start grace; owner accepts ~8.5 min worst-case detection and the blind spots.
+
+## Shadow deployment (2026-12-31 15:14)
+- Candidate gained `SHADOW=1`: skips paths 1/2a/2b, forces DRY_RUN=1 + STALL_MODE=observe. Isolation test
+  (`shadow_test.sh`): every path that heals in normal mode ran the starter 0 times and wrote no state in shadow
+  mode, including with STALL_MODE=heal DRY_RUN=0 in the env. Unit regression v3: 26/26 PASS + S13/S14 OK.
+- Units `systemd/spark-dsv41-watchdog-shadow.{service,timer}` (every 1 min), log
+  `~/.cache/dsv41-1214-logs/watchdog_shadow.log` (idle runs not logged). First live busy run: "rails moved after 5s".
+- Alert: Hermes cron `watchdog-2c-shadow-alert` (hourly, script-only, silent unless WOULD HEAL / anomaly / degraded /
+  config lines or the timer stops). Weekly review: cron `watchdog-2c-shadow-weekly` 2027-01-07 15:30.
+- Summary: `scripts/watchdog_shadow_summary.py` (CLEAN needs >= 500 busy evaluations and 0 bad lines).
+- Production watchdog unchanged (md5 ab946452).

@@ -1,0 +1,14 @@
+[Unit]
+Description=DGX Spark TP=2 watchdog path 2c SHADOW (busy-but-frozen detector, observe only, never restarts)
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+# SHADOW=1 forces DRY_RUN=1 and STALL_MODE=observe inside the script; separate LOG/STATE from the production watchdog.
+Environment=SHADOW=1
+Environment=DEBUG=1
+Environment=LOG=/home/joseyarashio/.cache/dsv41-1214-logs/watchdog_shadow.log
+Environment=STATE=/home/joseyarashio/.cache/dsv41-1214-logs/watchdog_shadow.rank1
+Environment=RESTART_LOCK=/home/joseyarashio/.cache/dsv41-1214-logs/watchdog_shadow.lock
+TimeoutStartSec=600
+ExecStart=/home/joseyarashio/dgx-spark-tp2-recipes/scripts/cluster_watchdog.candidate.sh
